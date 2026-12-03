@@ -1,5 +1,6 @@
 import { useNavigate } from 'react-router-dom'
 import { CHU_DICH_REGISTRY } from '../data/chu-dich/registry'
+import { QuoteCard, quoteOfDay } from './ChuDichDanhNgonPage'
 
 export default function ChuDichIntroPage() {
   const navigate = useNavigate()
@@ -22,10 +23,10 @@ export default function ChuDichIntroPage() {
       <div className="card p-5 border-l-4 border-primary">
         <h2 className="text-xs font-bold uppercase tracking-wider text-primary mb-2">⚡ Cam kết về nguồn</h2>
         <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
-          Nguyên văn chữ Hán và bản dịch tham khảo được tra cứu từ nguồn học thuật công khai
-          (Chinese Text Project, James Legge 1899, đối chiếu Wikisource) — không tự sáng tác. Nếu
-          có nhiều cách dịch khác nhau, module sẽ trình bày trung lập, không khẳng định chỉ có 1
-          cách hiểu đúng.
+          Nguyên văn chữ Hán lấy từ nguồn học thuật công khai (Chinese Text Project, Wikisource), bản
+          dịch tiếng Anh tham khảo của James Legge (1899) — không tự sáng tác nguyên văn. Phiên âm Hán
+          Việt và bản dịch tiếng Việt do module biên soạn, đối chiếu cách hiểu phổ biến (Chu Hy, Trình Di).
+          Nếu có nhiều cách hiểu khác nhau, module trình bày trung lập, không khẳng định chỉ có 1 cách đúng.
         </p>
       </div>
 
@@ -42,6 +43,22 @@ export default function ChuDichIntroPage() {
             </ul>
           </li>
         </ul>
+      </div>
+
+      <div>
+        <h2 className="text-xs font-bold uppercase tracking-wider text-gray-400 dark:text-gray-500 mb-2 px-1">🪶 Danh ngôn hôm nay</h2>
+        <QuoteCard q={quoteOfDay()} compact />
+      </div>
+
+      <div className="grid grid-cols-2 gap-3">
+        <button onClick={() => navigate('/chu-dich/he-tu')} className="card p-4 text-left hover:ring-2 hover:ring-primary/30 transition-all">
+          <div className="text-sm font-bold text-gray-900 dark:text-gray-100">📚 Hệ Từ truyện →</div>
+          <p className="text-xs text-gray-500 dark:text-gray-400 mt-1 leading-relaxed">24 chương triết lý chung của Dịch, nguyên văn + dịch.</p>
+        </button>
+        <button onClick={() => navigate('/chu-dich/danh-ngon')} className="card p-4 text-left hover:ring-2 hover:ring-primary/30 transition-all">
+          <div className="text-sm font-bold text-gray-900 dark:text-gray-100">🪶 Danh ngôn →</div>
+          <p className="text-xs text-gray-500 dark:text-gray-400 mt-1 leading-relaxed">Câu nổi tiếng theo chủ đề, có nguồn chính xác.</p>
+        </button>
       </div>
 
       <button

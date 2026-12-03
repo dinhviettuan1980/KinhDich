@@ -1,0 +1,533 @@
+{
+ "themes": {
+  "tu-cuong": "💪 Tự cường & đức",
+  "khiem": "🙇 Khiêm & tu thân",
+  "bien": "🔄 Biến thông & thời",
+  "loi-noi": "🗣️ Lời nói & đồng lòng",
+  "an-nguy": "⚠️ An nguy & cẩn trọng",
+  "triet-ly": "☯️ Âm dương & Đạo",
+  "thanh-ngu": "📌 Thành ngữ gốc từ Dịch"
+ },
+ "quotes": [
+  {
+   "id": 1,
+   "theme": "tu-cuong",
+   "hanzi": "天行健，君子以自強不息。",
+   "hanviet": "Thiên hành kiện, quân tử dĩ tự cường bất tức.",
+   "translation": "Trời vận hành mạnh mẽ; người quân tử noi theo mà tự cường không ngừng.",
+   "explain": "Câu nổi tiếng nhất của Kinh Dịch, là khẩu hiệu của Đại học Thanh Hoa (自強不息). Sức mạnh thật không phải bùng nổ một lần, mà là bền bỉ mỗi ngày như trời đất xoay vần.",
+   "source": "Quẻ Càn · Đại Tượng",
+   "link": "/chu-dich/que/1"
+  },
+  {
+   "id": 2,
+   "theme": "tu-cuong",
+   "hanzi": "地勢坤，君子以厚德載物。",
+   "hanviet": "Địa thế Khôn, quân tử dĩ hậu đức tải vật.",
+   "translation": "Thế đất thuận theo; người quân tử noi theo mà lấy đức dày để chở muôn vật.",
+   "explain": "Cặp đôi với câu trên (cùng là hiệu huấn Thanh Hoa). Tự cường mà thiếu đức dày thì cứng gãy; đức dày như đất mới dung chứa được người khác.",
+   "source": "Quẻ Khôn · Đại Tượng",
+   "link": "/chu-dich/que/2"
+  },
+  {
+   "id": 3,
+   "theme": "tu-cuong",
+   "hanzi": "潛龍勿用。",
+   "hanviet": "Tiềm long vật dụng.",
+   "translation": "Rồng còn ẩn dưới nước, chưa nên dùng.",
+   "explain": "Khi tài chưa đủ, thời chưa tới thì nên trau dồi trong im lặng. Không phải vô dụng, mà là chưa đến lúc.",
+   "source": "Quẻ Càn · Sơ Cửu",
+   "link": "/chu-dich/que/1"
+  },
+  {
+   "id": 4,
+   "theme": "tu-cuong",
+   "hanzi": "亢龍有悔。",
+   "hanviet": "Kháng long hữu hối.",
+   "translation": "Rồng bay lên quá cao, ắt có hối hận.",
+   "explain": "Lên đến đỉnh mà không biết dừng thì sẽ hối. Văn Ngôn giải: “biết tiến mà không biết lui, biết còn mà không biết mất”.",
+   "source": "Quẻ Càn · Thượng Cửu",
+   "link": "/chu-dich/que/1"
+  },
+  {
+   "id": 5,
+   "theme": "tu-cuong",
+   "hanzi": "君子進德脩業。忠信，所以進德也；脩辭立其誠，所以居業也。",
+   "hanviet": "Quân tử tiến đức tu nghiệp. Trung tín, sở dĩ tiến đức dã; tu từ lập kỳ thành, sở dĩ cư nghiệp dã.",
+   "translation": "Người quân tử tiến đức, sửa nghiệp. Trung tín là để tiến đức; sửa lời nói, đặt nó trên lòng thành, là để giữ nghiệp.",
+   "explain": "“Tu từ lập kỳ thành”: lời văn hay mấy cũng phải đứng trên sự chân thành. Câu này về sau thành nguyên tắc của văn chương Nho gia.",
+   "source": "Văn Ngôn truyện · quẻ Càn",
+   "link": "/chu-dich/que/1"
+  },
+  {
+   "id": 6,
+   "theme": "tu-cuong",
+   "hanzi": "君子以果行育德。",
+   "hanviet": "Quân tử dĩ quả hành dục đức.",
+   "translation": "Người quân tử noi theo mà hành động quả quyết, nuôi dưỡng đức.",
+   "explain": "Từ quẻ Mông (giáo dục): học thì phải đi đôi với làm dứt khoát; đức được nuôi qua hành động, không chỉ qua sách.",
+   "source": "Quẻ Mông · Đại Tượng",
+   "link": "/chu-dich/que/4"
+  },
+  {
+   "id": 7,
+   "theme": "tu-cuong",
+   "hanzi": "君子以順德，積小以高大。",
+   "hanviet": "Quân tử dĩ thuận đức, tích tiểu dĩ cao đại.",
+   "translation": "Người quân tử noi theo mà thuận đức, tích cái nhỏ để thành cao lớn.",
+   "explain": "Từ quẻ Thăng (đi lên): cây lớn lên từng chút từ lòng đất. Thành tựu lớn là cộng dồn của nhiều việc nhỏ.",
+   "source": "Quẻ Thăng · Đại Tượng",
+   "link": "/chu-dich/que/46"
+  },
+  {
+   "id": 8,
+   "theme": "tu-cuong",
+   "hanzi": "君子以致命遂志。",
+   "hanviet": "Quân tử dĩ trí mệnh toại chí.",
+   "translation": "Người quân tử (gặp cảnh khốn) dám liều cả mạng sống để thực hiện chí hướng.",
+   "explain": "Từ quẻ Khốn: lúc cùng quẫn chính là lúc thử chí. Hoàn cảnh có thể lấy đi mọi thứ, trừ chí hướng.",
+   "source": "Quẻ Khốn · Đại Tượng",
+   "link": "/chu-dich/que/47"
+  },
+  {
+   "id": 9,
+   "theme": "khiem",
+   "hanzi": "謙謙君子，卑以自牧也。",
+   "hanviet": "Khiêm khiêm quân tử, ti dĩ tự mục dã.",
+   "translation": "Người quân tử khiêm rồi lại khiêm, tự hạ mình để tự chăn dắt (tu dưỡng) bản thân.",
+   "explain": "Gốc của thành ngữ “khiêm khiêm quân tử”. Khiêm không phải tự ti, mà là cách tự rèn mình.",
+   "source": "Quẻ Khiêm · Tiểu Tượng hào Sơ Lục",
+   "link": "/chu-dich/que/15"
+  },
+  {
+   "id": 10,
+   "theme": "khiem",
+   "hanzi": "天道虧盈而益謙，地道變盈而流謙，鬼神害盈而福謙，人道惡盈而好謙。",
+   "hanviet": "Thiên đạo khuy doanh nhi ích Khiêm, địa đạo biến doanh nhi lưu Khiêm, quỷ thần hại doanh nhi phúc Khiêm, nhân đạo ố doanh nhi hiếu Khiêm.",
+   "translation": "Đạo trời bớt chỗ đầy mà thêm chỗ khiêm; đạo đất đổi chỗ đầy mà rót về chỗ khiêm; quỷ thần hại kẻ đầy mà ban phúc cho người khiêm; đạo người ghét kẻ tự mãn mà ưa người khiêm.",
+   "explain": "Khiêm là quẻ duy nhất có cả sáu hào đều tốt. Cả trời, đất, thần, người đều ưu ái người khiêm tốn.",
+   "source": "Quẻ Khiêm · Thoán truyện",
+   "link": "/chu-dich/que/15"
+  },
+  {
+   "id": 11,
+   "theme": "khiem",
+   "hanzi": "勞而不伐，有功而不德，厚之至也。",
+   "hanviet": "Lao nhi bất phạt, hữu công nhi bất đức, hậu chi chí dã.",
+   "translation": "Khó nhọc mà không khoe, có công mà không cho là ơn mình, đó là đức dày đến cùng.",
+   "explain": "Khổng Tử giảng hào Cửu Tam quẻ Khiêm: “lao khiêm”, tức có công lớn mà vẫn khiêm, là khó nhất.",
+   "source": "Hệ Từ thượng · chương 8",
+   "link": "/chu-dich/he-tu#thuong-8"
+  },
+  {
+   "id": 12,
+   "theme": "khiem",
+   "hanzi": "君子以見善則遷，有過則改。",
+   "hanviet": "Quân tử dĩ kiến thiện tắc thiên, hữu quá tắc cải.",
+   "translation": "Người quân tử thấy điều thiện thì theo, có lỗi thì sửa.",
+   "explain": "Từ quẻ Ích (tăng thêm): cách duy nhất để thực sự “tăng” bản thân là học điều hay và sửa điều dở.",
+   "source": "Quẻ Ích · Đại Tượng",
+   "link": "/chu-dich/que/42"
+  },
+  {
+   "id": 13,
+   "theme": "khiem",
+   "hanzi": "君子以懲忿窒慾。",
+   "hanviet": "Quân tử dĩ trừng phẫn tắc dục.",
+   "translation": "Người quân tử noi theo mà răn cơn giận, ngăn lòng ham muốn.",
+   "explain": "Từ quẻ Tổn (bớt đi): thứ đầu tiên nên bớt là giận dữ và tham muốn.",
+   "source": "Quẻ Tổn · Đại Tượng",
+   "link": "/chu-dich/que/41"
+  },
+  {
+   "id": 14,
+   "theme": "khiem",
+   "hanzi": "君子以反身修德。",
+   "hanviet": "Quân tử dĩ phản thân tu đức.",
+   "translation": "Người quân tử (gặp gian nan) quay lại xét mình mà sửa đức.",
+   "explain": "Từ quẻ Kiển (trở ngại): gặp khó, trước tiên hỏi mình đã làm gì, chưa vội đổ lỗi hoàn cảnh.",
+   "source": "Quẻ Kiển · Đại Tượng",
+   "link": "/chu-dich/que/39"
+  },
+  {
+   "id": 15,
+   "theme": "khiem",
+   "hanzi": "君子以虛受人。",
+   "hanviet": "Quân tử dĩ hư thụ nhân.",
+   "translation": "Người quân tử lấy lòng trống rỗng (khiêm hư) mà tiếp nhận người.",
+   "explain": "Từ quẻ Hàm (cảm ứng): như cái chén phải rỗng mới đựng được nước, lòng phải rỗng mới nghe được người.",
+   "source": "Quẻ Hàm · Đại Tượng",
+   "link": "/chu-dich/que/31"
+  },
+  {
+   "id": 16,
+   "theme": "khiem",
+   "hanzi": "君子以非禮弗履。",
+   "hanviet": "Quân tử dĩ phi lễ phất lý.",
+   "translation": "Người quân tử không làm điều trái lễ.",
+   "explain": "Từ quẻ Đại Tráng (rất mạnh): càng mạnh càng phải tự giới hạn; sức mạnh thật là biết dừng đúng chỗ.",
+   "source": "Quẻ Đại Tráng · Đại Tượng",
+   "link": "/chu-dich/que/34"
+  },
+  {
+   "id": 17,
+   "theme": "khiem",
+   "hanzi": "君子以言有物而行有恆。",
+   "hanviet": "Quân tử dĩ ngôn hữu vật nhi hành hữu hằng.",
+   "translation": "Người quân tử nói thì có nội dung, làm thì có trước có sau.",
+   "explain": "Từ quẻ Gia Nhân (gia đình): trong nhà, lời nói suông và việc làm thất thường làm mất uy tín nhanh nhất.",
+   "source": "Quẻ Gia Nhân · Đại Tượng",
+   "link": "/chu-dich/que/37"
+  },
+  {
+   "id": 18,
+   "theme": "bien",
+   "hanzi": "易窮則變，變則通，通則久。",
+   "hanviet": "Dịch cùng tắc biến, biến tắc thông, thông tắc cửu.",
+   "translation": "Dịch: cùng thì biến, biến thì thông, thông thì lâu bền.",
+   "explain": "Gốc của câu “cùng tắc biến, biến tắc thông”. Đến bước đường cùng là lúc buộc phải đổi mới, và đổi mới đúng thì mở ra đường dài.",
+   "source": "Hệ Từ hạ · chương 2",
+   "link": "/chu-dich/he-tu#ha-2"
+  },
+  {
+   "id": 19,
+   "theme": "bien",
+   "hanzi": "時止則止，時行則行，動靜不失其時，其道光明。",
+   "hanviet": "Thời chỉ tắc chỉ, thời hành tắc hành, động tĩnh bất thất kỳ thời, kỳ đạo quang minh.",
+   "translation": "Lúc nên dừng thì dừng, lúc nên đi thì đi; động tĩnh không lỡ thời, đạo ấy sáng sủa.",
+   "explain": "Từ quẻ Cấn (dừng lại): dừng không phải là thua; biết dừng đúng thời cũng quan trọng như biết đi.",
+   "source": "Quẻ Cấn · Thoán truyện",
+   "link": "/chu-dich/que/52"
+  },
+  {
+   "id": 20,
+   "theme": "bien",
+   "hanzi": "湯武革命，順乎天而應乎人。",
+   "hanviet": "Thang Vũ Cách mệnh, thuận hồ thiên nhi ứng hồ nhân.",
+   "translation": "Thang, Vũ làm cách mạng, thuận theo trời mà ứng với lòng người.",
+   "explain": "Đây là nơi chữ “cách mạng” (革命) xuất hiện lần đầu: đổi mệnh trời của một triều đại. Thay đổi chính đáng phải hợp thời và hợp lòng người.",
+   "source": "Quẻ Cách · Thoán truyện",
+   "link": "/chu-dich/que/49"
+  },
+  {
+   "id": 21,
+   "theme": "bien",
+   "hanzi": "君子豹變，小人革面。",
+   "hanviet": "Quân tử báo biến, tiểu nhân cách diện.",
+   "translation": "Người quân tử biến đổi như vằn báo (thay đổi rõ rệt từ bên trong); kẻ tiểu nhân chỉ đổi bộ mặt.",
+   "explain": "Gốc của thành ngữ “cách diện” (đổi mặt) và “báo biến”. Thay đổi thật là từ trong ra, không phải chỉ đổi vẻ ngoài.",
+   "source": "Quẻ Cách · Thượng Lục",
+   "link": "/chu-dich/que/49"
+  },
+  {
+   "id": 22,
+   "theme": "bien",
+   "hanzi": "天地革而四時成。",
+   "hanviet": "Thiên địa Cách nhi tứ thời thành.",
+   "translation": "Trời đất đổi thay mà bốn mùa thành.",
+   "explain": "Biến đổi là quy luật tự nhiên; không có thay đổi thì không có mùa màng.",
+   "source": "Quẻ Cách · Thoán truyện",
+   "link": "/chu-dich/que/49"
+  },
+  {
+   "id": 23,
+   "theme": "bien",
+   "hanzi": "君子藏器於身，待時而動。",
+   "hanviet": "Quân tử tàng khí ư thân, đãi thời nhi động.",
+   "translation": "Người quân tử cất sẵn tài năng trong mình, chờ thời mà hành động.",
+   "explain": "Chuẩn bị trước, ra tay đúng lúc. Thời đến mà chưa có “khí” (năng lực) thì cũng bỏ lỡ.",
+   "source": "Hệ Từ hạ · chương 5",
+   "link": "/chu-dich/he-tu#ha-5"
+  },
+  {
+   "id": 24,
+   "theme": "bien",
+   "hanzi": "君子見幾而作，不俟終日。",
+   "hanviet": "Quân tử kiến cơ nhi tác, bất sĩ chung nhật.",
+   "translation": "Người quân tử thấy dấu hiệu manh nha thì hành động ngay, không đợi hết ngày.",
+   "explain": "“Cơ” (幾) là dấu hiệu đầu tiên của sự việc. Nhìn thấy sớm và quyết sớm là tinh thần của Dịch.",
+   "source": "Hệ Từ hạ · chương 5",
+   "link": "/chu-dich/he-tu#ha-5"
+  },
+  {
+   "id": 25,
+   "theme": "loi-noi",
+   "hanzi": "二人同心，其利斷金。同心之言，其臭如蘭。",
+   "hanviet": "Nhị nhân đồng tâm, kỳ lợi đoạn kim. Đồng tâm chi ngôn, kỳ xú như lan.",
+   "translation": "Hai người cùng một lòng, sắc bén chặt đứt được kim loại; lời của những người cùng lòng thơm như hoa lan.",
+   "explain": "Gốc của các chữ “đồng tâm”, “kim lan” (tình bạn kim lan). Đồng lòng là sức mạnh lớn nhất.",
+   "source": "Hệ Từ thượng · chương 8",
+   "link": "/chu-dich/he-tu#thuong-8"
+  },
+  {
+   "id": 26,
+   "theme": "loi-noi",
+   "hanzi": "言行，君子之樞機；樞機之發，榮辱之主也。",
+   "hanviet": "Ngôn hành, quân tử chi xu cơ; xu cơ chi phát, vinh nhục chi chủ dã.",
+   "translation": "Lời nói và việc làm là then chốt của người quân tử; then chốt ấy phát ra là gốc của vinh hay nhục.",
+   "explain": "Một lời nói ra ảnh hưởng tới nghìn dặm. Vinh hay nhục đều bắt đầu từ cửa miệng.",
+   "source": "Hệ Từ thượng · chương 8",
+   "link": "/chu-dich/he-tu#thuong-8"
+  },
+  {
+   "id": 27,
+   "theme": "loi-noi",
+   "hanzi": "同聲相應，同氣相求。",
+   "hanviet": "Đồng thanh tương ứng, đồng khí tương cầu.",
+   "translation": "Cùng tiếng thì ứng nhau, cùng khí thì tìm nhau.",
+   "explain": "Người cùng chí hướng sẽ tự tìm đến nhau, như ngưu tầm ngưu, mã tầm mã nhưng theo nghĩa tốt.",
+   "source": "Văn Ngôn truyện · quẻ Càn",
+   "link": "/chu-dich/que/1"
+  },
+  {
+   "id": 28,
+   "theme": "loi-noi",
+   "hanzi": "方以類聚，物以羣分。",
+   "hanviet": "Phương dĩ loại tụ, vật dĩ quần phân.",
+   "translation": "Muôn sự theo loài mà tụ, muôn vật theo bầy mà chia.",
+   "explain": "Gốc của thành ngữ “vật dĩ loại tụ”. Nhìn bạn bè một người có thể đoán được người đó.",
+   "source": "Hệ Từ thượng · chương 1",
+   "link": "/chu-dich/he-tu#thuong-1"
+  },
+  {
+   "id": 29,
+   "theme": "loi-noi",
+   "hanzi": "吉人之辭寡，躁人之辭多。",
+   "hanviet": "Cát nhân chi từ quả, táo nhân chi từ đa.",
+   "translation": "Người tốt ít lời, người nóng nảy nhiều lời.",
+   "explain": "Câu kết của Hệ Từ: nhìn lời nói mà biết lòng người. Càng vững vàng càng ít cần nói nhiều.",
+   "source": "Hệ Từ hạ · chương 12",
+   "link": "/chu-dich/he-tu#ha-12"
+  },
+  {
+   "id": 30,
+   "theme": "loi-noi",
+   "hanzi": "鳴鶴在陰，其子和之。",
+   "hanviet": "Minh hạc tại âm, kỳ tử hòa chi.",
+   "translation": "Hạc kêu trong bóng râm, con nó hoạ lại.",
+   "explain": "Từ quẻ Trung Phu (lòng thành): lòng thành thật thì không cần phô ra, vẫn có người cảm ứng.",
+   "source": "Quẻ Trung Phu · Cửu Nhị",
+   "link": "/chu-dich/que/61"
+  },
+  {
+   "id": 31,
+   "theme": "an-nguy",
+   "hanzi": "履霜，堅冰至。",
+   "hanviet": "Lý sương, kiên băng chí.",
+   "translation": "Giẫm lên sương giá thì biết băng cứng sắp tới.",
+   "explain": "Thấy dấu hiệu nhỏ phải biết hậu quả lớn đang đến. Văn Ngôn giải tiếp bằng câu “tích thiện chi gia…”.",
+   "source": "Quẻ Khôn · Sơ Lục",
+   "link": "/chu-dich/que/2"
+  },
+  {
+   "id": 32,
+   "theme": "an-nguy",
+   "hanzi": "積善之家，必有餘慶；積不善之家，必有餘殃。",
+   "hanviet": "Tích thiện chi gia, tất hữu dư khánh; tích bất thiện chi gia, tất hữu dư ương.",
+   "translation": "Nhà tích điều thiện ắt có phúc thừa; nhà tích điều bất thiện ắt có tai ương thừa.",
+   "explain": "Gốc của quan niệm “tích đức cho con cháu”. Văn Ngôn nói tiếp: tôi giết vua, con giết cha không phải chuyện một sớm một chiều.",
+   "source": "Văn Ngôn truyện · quẻ Khôn",
+   "link": "/chu-dich/que/2"
+  },
+  {
+   "id": 33,
+   "theme": "an-nguy",
+   "hanzi": "善不積不足以成名，惡不積不足以滅身。",
+   "hanviet": "Thiện bất tích bất túc dĩ thành danh, ác bất tích bất túc dĩ diệt thân.",
+   "translation": "Điều thiện không tích thì không đủ thành danh, điều ác không tích thì không đủ hại thân.",
+   "explain": "Kẻ tiểu nhân cho điều thiện nhỏ là vô ích, điều ác nhỏ là vô hại. Chính những điều nhỏ cộng dồn mới quyết định.",
+   "source": "Hệ Từ hạ · chương 5",
+   "link": "/chu-dich/he-tu#ha-5"
+  },
+  {
+   "id": 34,
+   "theme": "an-nguy",
+   "hanzi": "君子安而不忘危，存而不忘亡，治而不忘亂。",
+   "hanviet": "Quân tử an nhi bất vong nguy, tồn nhi bất vong vong, trị nhi bất vong loạn.",
+   "translation": "Người quân tử lúc yên không quên lúc nguy, lúc còn không quên lúc mất, lúc trị không quên lúc loạn.",
+   "explain": "Gốc của thành ngữ “cư an tư nguy”. Nguy hiểm nhất là lúc tưởng mình an toàn.",
+   "source": "Hệ Từ hạ · chương 5",
+   "link": "/chu-dich/he-tu#ha-5"
+  },
+  {
+   "id": 35,
+   "theme": "an-nguy",
+   "hanzi": "德薄而位尊，知小而謀大，力小而任重，鮮不及矣。",
+   "hanviet": "Đức bạc nhi vị tôn, trí tiểu nhi mưu đại, lực tiểu nhi nhậm trọng, tiển bất cập hĩ.",
+   "translation": "Đức mỏng mà ngôi cao, trí nhỏ mà mưu lớn, sức yếu mà gánh nặng, ít ai không gặp hoạ.",
+   "explain": "Khổng Tử giảng hào “đỉnh chiết túc” (vạc gãy chân): giao việc quá sức người thì việc đổ.",
+   "source": "Hệ Từ hạ · chương 5",
+   "link": "/chu-dich/he-tu#ha-5"
+  },
+  {
+   "id": 36,
+   "theme": "an-nguy",
+   "hanzi": "君子以思患而預防之。",
+   "hanviet": "Quân tử dĩ tư hoạn nhi dự phòng chi.",
+   "translation": "Người quân tử nghĩ tới hoạn nạn mà phòng bị từ trước.",
+   "explain": "Từ quẻ Ký Tế (đã xong): chính lúc mọi việc đã thành là lúc phải lo phòng bị, vì thành rồi thì dễ suy.",
+   "source": "Quẻ Ký Tế · Đại Tượng",
+   "link": "/chu-dich/que/63"
+  },
+  {
+   "id": 37,
+   "theme": "an-nguy",
+   "hanzi": "其亡其亡，繫于苞桑。",
+   "hanviet": "Kỳ vong kỳ vong, hệ vu bao tang.",
+   "translation": "Sắp mất rồi, sắp mất rồi! (Phải) buộc chặt vào gốc dâu.",
+   "explain": "Luôn tự nhắc “có thể mất”, nhờ vậy mà vững như buộc vào bụi dâu rễ sâu.",
+   "source": "Quẻ Bĩ · Cửu Ngũ",
+   "link": "/chu-dich/que/12"
+  },
+  {
+   "id": 38,
+   "theme": "an-nguy",
+   "hanzi": "不出戶庭，无咎。",
+   "hanviet": "Bất xuất hộ đình, vô cữu.",
+   "translation": "Không ra khỏi sân trong, không lỗi.",
+   "explain": "Khổng Tử giảng: việc cơ mật không kín thì hại; biết giữ kín là một dạng tiết chế.",
+   "source": "Quẻ Tiết · Sơ Cửu",
+   "link": "/chu-dich/que/60"
+  },
+  {
+   "id": 39,
+   "theme": "triet-ly",
+   "hanzi": "一陰一陽之謂道。",
+   "hanviet": "Nhất âm nhất dương chi vị đạo.",
+   "translation": "Một âm một dương, gọi là Đạo.",
+   "explain": "Định nghĩa ngắn nhất về Đạo trong Nho gia: Đạo không phải một thứ đứng yên, mà là sự luân chuyển âm dương.",
+   "source": "Hệ Từ thượng · chương 5",
+   "link": "/chu-dich/he-tu#thuong-5"
+  },
+  {
+   "id": 40,
+   "theme": "triet-ly",
+   "hanzi": "仁者見之謂之仁，知者見之謂之知。",
+   "hanviet": "Nhân giả kiến chi vị chi nhân, trí giả kiến chi vị chi trí.",
+   "translation": "Người nhân thấy nó gọi là nhân, người trí thấy nó gọi là trí.",
+   "explain": "Gốc của thành ngữ “nhân giả kiến nhân, trí giả kiến trí”: mỗi người nhìn sự thật qua lăng kính của mình.",
+   "source": "Hệ Từ thượng · chương 5",
+   "link": "/chu-dich/he-tu#thuong-5"
+  },
+  {
+   "id": 41,
+   "theme": "triet-ly",
+   "hanzi": "日新之謂盛德，生生之謂易。",
+   "hanviet": "Nhật tân chi vị thịnh đức, sinh sinh chi vị Dịch.",
+   "translation": "Mỗi ngày mỗi mới gọi là đức thịnh; sinh sinh không ngừng gọi là Dịch.",
+   "explain": "Chữ “Dịch” được định nghĩa ở đây: sự sống tiếp nối sự sống, không bao giờ dừng.",
+   "source": "Hệ Từ thượng · chương 5",
+   "link": "/chu-dich/he-tu#thuong-5"
+  },
+  {
+   "id": 42,
+   "theme": "triet-ly",
+   "hanzi": "易有太極，是生兩儀，兩儀生四象，四象生八卦。",
+   "hanviet": "Dịch hữu thái cực, thị sinh lưỡng nghi, lưỡng nghi sinh tứ tượng, tứ tượng sinh bát quái.",
+   "translation": "Dịch có Thái Cực, Thái Cực sinh Lưỡng Nghi, Lưỡng Nghi sinh Tứ Tượng, Tứ Tượng sinh Bát Quái.",
+   "explain": "Sơ đồ vũ trụ nổi tiếng nhất. Về toán học: 1 → 2 → 4 → 8, đúng là dãy nhị phân 2⁰, 2¹, 2², 2³ mà Leibniz từng say mê.",
+   "source": "Hệ Từ thượng · chương 11",
+   "link": "/chu-dich/he-tu#thuong-11"
+  },
+  {
+   "id": 43,
+   "theme": "triet-ly",
+   "hanzi": "形而上者謂之道，形而下者謂之器。",
+   "hanviet": "Hình nhi thượng giả vị chi đạo, hình nhi hạ giả vị chi khí.",
+   "translation": "Cái ở trên hình thể gọi là Đạo, cái ở dưới hình thể gọi là Khí.",
+   "explain": "Gốc của chữ “hình nhi thượng học” mà người Nhật dùng để dịch “metaphysics” (siêu hình học).",
+   "source": "Hệ Từ thượng · chương 12",
+   "link": "/chu-dich/he-tu#thuong-12"
+  },
+  {
+   "id": 44,
+   "theme": "triet-ly",
+   "hanzi": "書不盡言，言不盡意。",
+   "hanviet": "Thư bất tận ngôn, ngôn bất tận ý.",
+   "translation": "Chữ không nói hết lời, lời không nói hết ý.",
+   "explain": "Vì vậy thánh nhân phải “lập tượng để nói hết ý”: hình ảnh nói được nhiều hơn chữ.",
+   "source": "Hệ Từ thượng · chương 12",
+   "link": "/chu-dich/he-tu#thuong-12"
+  },
+  {
+   "id": 45,
+   "theme": "triet-ly",
+   "hanzi": "天下同歸而殊途，一致而百慮。",
+   "hanviet": "Thiên hạ đồng quy nhi thù đồ, nhất trí nhi bách lự.",
+   "translation": "Thiên hạ cùng về một chỗ mà đường đi khác nhau, cùng một đích mà trăm mối lo.",
+   "explain": "Gốc của thành ngữ “thù đồ đồng quy”: mục đích giống nhau, cách đi có thể khác nhau.",
+   "source": "Hệ Từ hạ · chương 5",
+   "link": "/chu-dich/he-tu#ha-5"
+  },
+  {
+   "id": 46,
+   "theme": "triet-ly",
+   "hanzi": "天地之大德曰生。",
+   "hanviet": "Thiên địa chi đại đức viết sinh.",
+   "translation": "Đức lớn của trời đất là sinh.",
+   "explain": "Theo Dịch, giá trị cao nhất của vũ trụ là nuôi dưỡng sự sống.",
+   "source": "Hệ Từ hạ · chương 1",
+   "link": "/chu-dich/he-tu#ha-1"
+  },
+  {
+   "id": 47,
+   "theme": "triet-ly",
+   "hanzi": "樂天知命，故不憂。",
+   "hanviet": "Lạc thiên tri mệnh, cố bất ưu.",
+   "translation": "Vui với trời, biết mệnh, nên không lo.",
+   "explain": "Gốc của thành ngữ “lạc thiên tri mệnh”. Không phải buông xuôi, mà là hiểu quy luật nên lòng yên.",
+   "source": "Hệ Từ thượng · chương 4",
+   "link": "/chu-dich/he-tu#thuong-4"
+  },
+  {
+   "id": 48,
+   "theme": "thanh-ngu",
+   "hanzi": "觀乎天文，以察時變；觀乎人文，以化成天下。",
+   "hanviet": "Quan hồ thiên văn, dĩ sát thời biến; quan hồ nhân văn, dĩ hóa thành thiên hạ.",
+   "translation": "Xem văn trời để xét sự đổi thay của thời tiết; xem văn người để giáo hoá thành thiên hạ.",
+   "explain": "Nơi chữ “nhân văn” (人文) xuất hiện. Chữ “văn hoá” (文化) thường được giải thích là rút gọn từ cụm “nhân văn hoá thành” trong câu này.",
+   "source": "Quẻ Bí · Thoán truyện",
+   "link": "/chu-dich/que/22"
+  },
+  {
+   "id": 49,
+   "theme": "thanh-ngu",
+   "hanzi": "突如其來如，焚如，死如，棄如。",
+   "hanviet": "Đột như kỳ lai như, phần như, tử như, khí như.",
+   "translation": "Đột ngột mà đến, như lửa đốt, như chết, như bị bỏ.",
+   "explain": "Gốc của thành ngữ “đột như kỳ lai” (đến bất ngờ), tiếng Việt còn giữ chữ “đột ngột”.",
+   "source": "Quẻ Ly · Cửu Tứ",
+   "link": "/chu-dich/que/30"
+  },
+  {
+   "id": 50,
+   "theme": "thanh-ngu",
+   "hanzi": "渙有丘，匪夷所思。",
+   "hanviet": "Hoán hữu khâu, phỉ di sở tư.",
+   "translation": "Tan đàn mà lại tụ thành gò, điều người thường không nghĩ tới.",
+   "explain": "Gốc của thành ngữ “phỉ di sở tư”: điều khác thường ngoài sức tưởng tượng.",
+   "source": "Quẻ Hoán · Cửu Tứ",
+   "link": "/chu-dich/que/59"
+  },
+  {
+   "id": 51,
+   "theme": "thanh-ngu",
+   "hanzi": "自天佑之，吉无不利。",
+   "hanviet": "Tự thiên hựu chi, cát vô bất lợi.",
+   "translation": "Được trời giúp, tốt, không gì không lợi.",
+   "explain": "Hệ Từ giải: trời giúp người thuận, người giúp người tin. “Được trời giúp” là kết quả của sống thuận và giữ chữ tín.",
+   "source": "Quẻ Đại Hữu · Thượng Cửu",
+   "link": "/chu-dich/que/14"
+  },
+  {
+   "id": 52,
+   "theme": "thanh-ngu",
+   "hanzi": "三人行，則損一人；一人行，則得其友。",
+   "hanviet": "Tam nhân hành, tắc tổn nhất nhân; nhất nhân hành, tắc đắc kỳ hữu.",
+   "translation": "Ba người cùng đi thì bớt một người; một người đi thì gặp được bạn.",
+   "explain": "Hệ Từ giải là “trí nhất”, tức hợp lại thành một: quan hệ tốt nhất là từng cặp đồng lòng.",
+   "source": "Quẻ Tổn · Lục Tam",
+   "link": "/chu-dich/que/41"
+  }
+ ]
+}

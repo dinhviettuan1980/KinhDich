@@ -1,0 +1,715 @@
+{
+ "source": "Nguyên văn: Wikisource 易傳/繫辭上, 易傳/繫辭下 (public domain). Chia chương theo Chu Hy, Chu Dịch bản nghĩa (12 + 12 chương). Phiên âm và bản dịch tiếng Việt do module biên soạn.",
+ "parts": [
+  {
+   "key": "thuong",
+   "title": "Hệ Từ thượng truyện (繫辭上傳)",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Càn Khôn định vị",
+     "summary": "Trời đất tôn ti mà Càn Khôn định; đức của Càn là dễ, của Khôn là giản; nắm được dễ và giản là nắm được lẽ thiên hạ.",
+     "units": [
+      {
+       "hanzi": "天尊地卑，乾坤定矣。卑高以陳，貴賤位矣。動靜有常，剛柔斷矣。方以類聚，物以羣分，吉凶生矣。在天成象，在地成形，變化見矣。",
+       "hanviet": "Thiên tôn địa ti, Càn Khôn định hĩ. Ti cao dĩ trần, quý tiện vị hĩ. Động tĩnh hữu thường, cương nhu đoán hĩ. Phương dĩ loại tụ, vật dĩ quần phân, cát hung sinh hĩ. Tại thiên thành tượng, tại địa thành hình, biến hóa hiện hĩ.",
+       "translation": "Trời cao quý, đất thấp hèn, thế là Càn Khôn được định. Thấp cao đã bày ra, sang hèn có ngôi thứ. Động tĩnh có lẽ thường, thế là cương nhu phân rõ. Muôn sự theo loài mà tụ, muôn vật theo bầy mà chia, thế là cát hung sinh ra. Trên trời thành hình tượng, dưới đất thành hình thể, thế là biến hoá hiện ra."
+      },
+      {
+       "hanzi": "是故剛柔相摩，八卦相荡，鼓之以雷霆，潤之以風雨，日月運行，一寒一暑。",
+       "hanviet": "Thị cố cương nhu tương ma, bát quái tương đãng, cổ chi dĩ lôi đình, nhuận chi dĩ phong vũ, nhật nguyệt vận hành, nhất hàn nhất thử.",
+       "translation": "Cho nên cương nhu cọ xát nhau, tám quái xô đẩy nhau; lấy sấm sét mà cổ động, lấy gió mưa mà thấm nhuần; mặt trời mặt trăng xoay vần, một lạnh một nóng."
+      },
+      {
+       "hanzi": "乾道成男，坤道成女；乾知大始，坤作成物；乾以易知，坤以簡能；易則易知，簡則易從；易知則有親，易從則有功；有親則可久，有功則可大；可久則賢人之德，可大則賢人之業。",
+       "hanviet": "Càn đạo thành nam, Khôn đạo thành nữ; Càn tri đại thủy, Khôn tác thành vật; Càn dĩ dị tri, Khôn dĩ giản năng; dị tắc dị tri, giản tắc dị tòng; dị tri tắc hữu thân, dị tòng tắc hữu công; hữu thân tắc khả cửu, hữu công tắc khả đại; khả cửu tắc hiền nhân chi đức, khả đại tắc hiền nhân chi nghiệp.",
+       "translation": "Đạo Càn thành nam, đạo Khôn thành nữ. Càn chủ trì lúc khởi đầu lớn, Khôn làm nên muôn vật. Càn nhờ dễ dàng mà biết, Khôn nhờ giản dị mà làm được. Dễ thì dễ biết, giản thì dễ theo; dễ biết thì có người thân, dễ theo thì có công; có người thân thì bền lâu được, có công thì lớn được; bền lâu là đức của người hiền, lớn được là sự nghiệp của người hiền."
+      },
+      {
+       "hanzi": "易簡，而天下之理得矣。天下之理得，而成位乎其中矣。",
+       "hanviet": "Dị giản, nhi thiên hạ chi lý đắc hĩ. Thiên hạ chi lý đắc, nhi thành vị hồ kỳ trung hĩ.",
+       "translation": "Dễ và giản, thì lẽ của thiên hạ nắm được. Nắm được lẽ của thiên hạ, thì đứng vững ngôi vị ở giữa trời đất."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Thánh nhân bày quẻ",
+     "summary": "Cát hung, hối lận, biến hoá, cương nhu đều là hình tượng của đời sống; quân tử lúc yên thì ngẫm lời, lúc động thì xem biến.",
+     "units": [
+      {
+       "hanzi": "聖人設卦觀象，繫辭焉而明吉凶；剛柔相推而生變化。是故吉凶者，失得之象也。悔吝者，憂虞之象也。變化者，進退之象也。剛柔者，晝夜之象也。",
+       "hanviet": "Thánh nhân thiết quái quan tượng, hệ từ yên nhi minh cát hung; cương nhu tương suy nhi sinh biến hóa. Thị cố cát hung giả, thất đắc chi tượng dã. Hối lận giả, ưu ngu chi tượng dã. Biến hóa giả, tiến thoái chi tượng dã. Cương nhu giả, trú dạ chi tượng dã.",
+       "translation": "Thánh nhân bày quẻ, xem hình tượng, buộc lời vào để làm rõ cát hung; cương nhu đẩy nhau mà sinh biến hoá. Cho nên cát hung là hình tượng của mất và được; hối lận là hình tượng của lo âu; biến hoá là hình tượng của tiến lui; cương nhu là hình tượng của ngày đêm."
+      },
+      {
+       "hanzi": "六爻之動，三極之道也。是故君子所居而安者，易之序也。所樂而玩者，爻之辭也。",
+       "hanviet": "Lục hào chi động, tam cực chi đạo dã. Thị cố quân tử sở cư nhi an giả, Dịch chi tự dã. Sở lạc nhi ngoạn giả, hào chi từ dã.",
+       "translation": "Sáu hào chuyển động là đạo của ba cực (trời, đất, người). Cho nên điều người quân tử ở yên được là trật tự của Dịch; điều vui mà nghiền ngẫm là lời của các hào."
+      },
+      {
+       "hanzi": "是故君子居則觀其象而玩其辭，動則觀其變而玩其占；是以自天祐之，吉无不利。",
+       "hanviet": "Thị cố quân tử cư tắc quan kỳ tượng nhi ngoạn kỳ từ, động tắc quan kỳ biến nhi ngoạn kỳ chiêm; thị dĩ tự thiên hựu chi, cát vô bất lợi.",
+       "translation": "Cho nên người quân tử lúc ở yên thì xem hình tượng mà ngẫm lời; lúc hành động thì xem sự biến mà ngẫm lời chiêm. Vì vậy được trời giúp, tốt, không gì không lợi."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Thoán, hào và các chữ đoán",
+     "summary": "Giải nghĩa các thuật ngữ: thoán, hào, cát hung, hối lận, vô cữu (= khéo sửa lỗi).",
+     "units": [
+      {
+       "hanzi": "彖者，言乎象者也。爻者，言乎變者也。吉凶者，言乎其失得也。悔吝者，言乎其小疵也。无咎者，善補過也。",
+       "hanviet": "Thoán giả, ngôn hồ tượng giả dã. Hào giả, ngôn hồ biến giả dã. Cát hung giả, ngôn hồ kỳ thất đắc dã. Hối lận giả, ngôn hồ kỳ tiểu tì dã. Vô cữu giả, thiện bổ quá dã.",
+       "translation": "Thoán là lời nói về hình tượng (cả quẻ); hào là lời nói về sự biến. Cát hung là nói về mất được; hối lận là nói về lỗi nhỏ; vô cữu là khéo sửa lỗi."
+      },
+      {
+       "hanzi": "是故列貴賤者存乎位，齊小大者存乎卦，辯吉凶者存乎辭，憂悔吝者存乎介，震无咎者存乎悔。是故卦有小大，辭有險易，辭也者，各指其所之。",
+       "hanviet": "Thị cố liệt quý tiện giả tồn hồ vị, tề tiểu đại giả tồn hồ quái, biện cát hung giả tồn hồ từ, ưu hối lận giả tồn hồ giới, chấn vô cữu giả tồn hồ hối. Thị cố quái hữu tiểu đại, từ hữu hiểm dị, từ dã giả, các chỉ kỳ sở chi.",
+       "translation": "Cho nên bày ra sang hèn là ở ngôi hào; định lớn nhỏ là ở quẻ; phân cát hung là ở lời; lo hối lận là ở chỗ ranh giới nhỏ; đến được vô cữu là nhờ biết hối. Cho nên quẻ có lớn có nhỏ, lời có hiểm có dễ; lời là để chỉ ra chỗ mỗi việc đi tới."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Dịch lấy trời đất làm chuẩn",
+     "summary": "Dịch bao quát đạo trời đất; vì thế 'vui trời biết mệnh nên không lo'; 'thần vô phương, Dịch vô thể'.",
+     "units": [
+      {
+       "hanzi": "易與天地準，故能彌綸天地之道。仰以觀於天文，俯以察於地理，是故知幽明之故。原始反終，故知死生之說。精氣為物，遊魂為變，是故知鬼神之情狀。",
+       "hanviet": "Dịch dữ thiên địa chuẩn, cố năng di luân thiên địa chi đạo. Ngưỡng dĩ quan ư thiên văn, phủ dĩ sát ư địa lý, thị cố tri u minh chi cố. Nguyên thủy phản chung, cố tri tử sinh chi thuyết. Tinh khí vi vật, du hồn vi biến, thị cố tri quỷ thần chi tình trạng.",
+       "translation": "Dịch lấy trời đất làm chuẩn, nên bao quát được đạo của trời đất. Ngửa xem văn trời, cúi xét lý đất, nên biết lẽ của tối và sáng. Truy về khởi đầu, quay lại chỗ kết thúc, nên hiểu lẽ sống chết. Tinh khí tụ thành vật, hồn phách tan đi thành biến, nên biết tình trạng của quỷ thần."
+      },
+      {
+       "hanzi": "與天地相似，故不違；知周乎萬物，而道濟天下，故不過；旁行而不流，樂天知命，故不憂；安土敦乎仁，故能愛；範圍天地之化而不過，曲成萬物而不遺，通乎晝夜之道而知，故神无方而易无體。",
+       "hanviet": "Dữ thiên địa tương tự, cố bất vi; trí chu hồ vạn vật, nhi đạo tế thiên hạ, cố bất quá; bàng hành nhi bất lưu, lạc thiên tri mệnh, cố bất ưu; an thổ đôn hồ nhân, cố năng ái; phạm vi thiên địa chi hóa nhi bất quá, khúc thành vạn vật nhi bất di, thông hồ trú dạ chi đạo nhi tri, cố thần vô phương nhi Dịch vô thể.",
+       "translation": "Giống với trời đất nên không trái ngược; trí biết khắp muôn vật mà đạo cứu giúp thiên hạ nên không sai lệch; đi rộng khắp mà không trôi dạt, vui với trời, biết mệnh, nên không lo; yên nơi mình ở, dày lòng nhân, nên thương yêu được. Khuôn theo sự biến hoá của trời đất mà không vượt quá, uốn mình thành tựu muôn vật mà không bỏ sót, thông đạo ngày đêm mà biết; cho nên thần không có chỗ cố định, Dịch không có hình thể cố định."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Một âm một dương gọi là Đạo",
+     "summary": "Chương nổi tiếng nhất: nhất âm nhất dương chi vị đạo; nhật tân chi vị thịnh đức; sinh sinh chi vị Dịch.",
+     "units": [
+      {
+       "hanzi": "一陰一陽之謂道：繼之者善也，成之者性也；仁者見之謂之仁，知者見之謂之知；百姓日用而不知，故君子之道鮮矣。",
+       "hanviet": "Nhất âm nhất dương chi vị đạo: Kế chi giả thiện dã, thành chi giả tính dã; nhân giả kiến chi vị chi nhân, trí giả kiến chi vị chi trí; bách tính nhật dụng nhi bất tri, cố quân tử chi đạo tiển hĩ.",
+       "translation": "Một âm một dương, gọi là Đạo. Nối tiếp được đạo ấy là thiện, làm thành đạo ấy là tính. Người nhân thấy nó gọi là nhân, người trí thấy nó gọi là trí; trăm họ hằng ngày dùng mà không biết, cho nên đạo người quân tử ít ai thấu."
+      },
+      {
+       "hanzi": "顯諸仁，藏諸用，鼓萬物而不與聖人同憂，盛德大業至矣哉！",
+       "hanviet": "Hiển chư nhân, tàng chư dụng, cổ vạn vật nhi bất dữ thánh nhân đồng ưu, thịnh đức đại nghiệp chí hĩ tai!",
+       "translation": "Đạo hiện ra ở lòng nhân, ẩn tàng ở công dụng; cổ động muôn vật mà không cùng lo âu như thánh nhân; đức thịnh, nghiệp lớn, thật là tột bậc thay!"
+      },
+      {
+       "hanzi": "富有之謂大業，日新之謂盛德，生生之謂易，成象之謂乾，效法之謂坤，極數知來之謂占，通變之謂事，陰陽不測之謂神。",
+       "hanviet": "Phú hữu chi vị đại nghiệp, nhật tân chi vị thịnh đức, sinh sinh chi vị Dịch, thành tượng chi vị Càn, hiệu pháp chi vị Khôn, cực số tri lai chi vị chiêm, thông biến chi vị sự, âm dương bất trắc chi vị thần.",
+       "translation": "Giàu có gọi là nghiệp lớn; mỗi ngày mỗi mới gọi là đức thịnh; sinh sinh không ngừng gọi là Dịch; làm thành hình tượng gọi là Càn; noi theo phép tắc gọi là Khôn; dùng số đến cùng mà biết việc sắp tới gọi là chiêm; thông được biến gọi là sự; âm dương không lường được gọi là thần."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title": "Dịch rộng lớn",
+     "summary": "Càn tĩnh thì chuyên, động thì thẳng; Khôn tĩnh thì khép, động thì mở; Dịch sánh với trời đất, bốn mùa, nhật nguyệt.",
+     "units": [
+      {
+       "hanzi": "夫易，廣矣！大矣！以言乎遠則不禦，以言乎邇則靜而正，以言乎天地之間則備矣！夫乾，其靜也專，其動也直，是以大生焉。",
+       "hanviet": "Phù Dịch, quảng hĩ! Đại hĩ! Dĩ ngôn hồ viễn tắc bất ngự, dĩ ngôn hồ nhĩ tắc tĩnh nhi chính, dĩ ngôn hồ thiên địa chi gian tắc bị hĩ! Phù Càn, kỳ tĩnh dã chuyên, kỳ động dã trực, thị dĩ đại sinh yên.",
+       "translation": "Dịch rộng thay, lớn thay! Nói về xa thì không gì ngăn được; nói về gần thì lặng yên mà ngay chính; nói về khoảng giữa trời đất thì đầy đủ cả. Càn, lúc tĩnh thì chuyên nhất, lúc động thì thẳng tới, nên sinh ra cái lớn."
+      },
+      {
+       "hanzi": "夫坤，其靜也翕，其動也闢，是以廣生焉。廣大配天地，變通配四時，陰陽之義配日月，易簡之善配至德。",
+       "hanviet": "Phù Khôn, kỳ tĩnh dã hấp, kỳ động dã tịch, thị dĩ quảng sinh yên. Quảng đại phối thiên địa, biến thông phối tứ thời, âm dương chi nghĩa phối nhật nguyệt, dị giản chi thiện phối chí đức.",
+       "translation": "Khôn, lúc tĩnh thì khép lại, lúc động thì mở ra, nên sinh ra cái rộng. Rộng lớn sánh với trời đất, biến thông sánh với bốn mùa, nghĩa âm dương sánh với mặt trời mặt trăng, cái hay của dễ và giản sánh với đức tột bậc."
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "title": "Sùng đức quảng nghiệp",
+     "summary": "Khổng Tử: Dịch để nâng đức, mở nghiệp; trí thì cao như trời, lễ thì thấp như đất.",
+     "units": [
+      {
+       "hanzi": "子曰：「易其至矣乎！夫易，聖人所以崇德而廣業也，知崇禮卑，崇效天，卑法地。天地設位，而易行乎其中矣。成性存存，道義之門。」",
+       "hanviet": "Tử viết: “Dịch kỳ chí hĩ hồ! Phù Dịch, thánh nhân sở dĩ sùng đức nhi quảng nghiệp dã, trí sùng lễ ti, sùng hiệu thiên, ti pháp địa. Thiên địa thiết vị, nhi Dịch hành hồ kỳ trung hĩ. Thành tính tồn tồn, đạo nghĩa chi môn.”",
+       "translation": "Khổng Tử nói: “Dịch thật là tột bậc thay! Dịch là cái thánh nhân dùng để nâng cao đức và mở rộng nghiệp. Trí thì cao, lễ thì thấp: cao là bắt chước trời, thấp là noi theo đất. Trời đất đặt ngôi, Dịch vận hành ở giữa. Giữ gìn mãi cái bản tính đã thành, đó là cửa ngõ của đạo nghĩa.”"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "title": "Nghĩ rồi mới nói, bàn rồi mới làm",
+     "summary": "Khổng Tử giảng bảy lời hào về lời nói, cẩn trọng, khiêm, kín đáo: 'nhị nhân đồng tâm, kỳ lợi đoạn kim'.",
+     "units": [
+      {
+       "hanzi": "聖人有以見天下之賾，而擬諸其形容，象其物宜，是故謂之象。聖人有以見天下之動，而觀其會通，以行其典禮，繫辭焉以斷其吉凶，是故謂之爻。",
+       "hanviet": "Thánh nhân hữu dĩ kiến thiên hạ chi trách, nhi nghĩ chư kỳ hình dung, tượng kỳ vật nghi, thị cố vị chi tượng. Thánh nhân hữu dĩ kiến thiên hạ chi động, nhi quan kỳ hội thông, dĩ hành kỳ điển lễ, hệ từ yên dĩ đoán kỳ cát hung, thị cố vị chi hào.",
+       "translation": "Thánh nhân thấy được những điều sâu kín phức tạp của thiên hạ, phỏng theo hình dáng của nó, tượng trưng cho tính chất của vật, nên gọi là tượng. Thánh nhân thấy được sự chuyển động của thiên hạ, xem chỗ hội tụ thông suốt của nó để thi hành điển lễ, buộc lời vào để đoán cát hung, nên gọi là hào."
+      },
+      {
+       "hanzi": "言天下之至賾而不可惡也，言天下之至動而不可亂也。擬之而後言，議之而後動，擬議以成其變化。",
+       "hanviet": "Ngôn thiên hạ chi chí trách nhi bất khả ố dã, ngôn thiên hạ chi chí động nhi bất khả loạn dã. Nghĩ chi nhi hậu ngôn, nghị chi nhi hậu động, nghĩ nghị dĩ thành kỳ biến hóa.",
+       "translation": "Nói đến điều phức tạp nhất của thiên hạ mà không thể chán ghét; nói đến điều biến động nhất của thiên hạ mà không thể rối loạn. Phỏng xét rồi mới nói, bàn bạc rồi mới làm; phỏng xét và bàn bạc để thành tựu sự biến hoá."
+      },
+      {
+       "hanzi": "「鳴鶴在陰，其子和之。我有好爵，吾與爾靡之。」",
+       "hanviet": "“Minh hạc tại âm, kỳ tử họa chi. Ngã hữu hảo tước, ngô dữ nhĩ mĩ chi.”",
+       "translation": "(Hào Cửu Nhị quẻ Trung Phu) “Hạc kêu trong bóng râm, con nó hoạ lại. Ta có chén rượu ngon, cùng ngươi chia nhau.”"
+      },
+      {
+       "hanzi": "子曰：「君子居其室，出其言善，則千里之外應之，況其邇者乎！居其室，出其言不善，則千里之外違之，況其邇者乎！言出乎身加乎民；行發乎邇見乎遠。言行，君子之樞機；樞機之發，榮辱之主也。言行，君子之所以動天地也，可不慎乎！」",
+       "hanviet": "Tử viết: “Quân tử cư kỳ thất, xuất kỳ ngôn thiện, tắc thiên lý chi ngoại ứng chi, huống kỳ nhĩ giả hồ! Cư kỳ thất, xuất kỳ ngôn bất thiện, tắc thiên lý chi ngoại vi chi, huống kỳ nhĩ giả hồ! Ngôn xuất hồ thân gia hồ dân; hành phát hồ nhĩ hiện hồ viễn. Ngôn hành, quân tử chi xu cơ; xu cơ chi phát, vinh nhục chi chủ dã. Ngôn hành, quân tử chi sở dĩ động thiên địa dã, khả bất thận hồ!”",
+       "translation": "Khổng Tử nói: “Người quân tử ở trong nhà, nói ra lời tốt thì ngoài nghìn dặm cũng hưởng ứng, huống chi người gần! Ở trong nhà, nói ra lời không tốt thì ngoài nghìn dặm cũng chống lại, huống chi người gần! Lời nói từ thân mình mà ảnh hưởng tới dân; việc làm phát từ chỗ gần mà hiện ra ở chỗ xa. Lời nói và việc làm là then chốt của người quân tử; then chốt ấy phát ra là gốc của vinh hay nhục. Lời nói và việc làm là cái người quân tử dùng để lay động trời đất, có thể không thận trọng sao!”"
+      },
+      {
+       "hanzi": "「同人，先號咷而後笑。」子曰：「君子之道，或出或處，或默或語。二人同心，其利斷金。同心之言，其臭如蘭。」",
+       "hanviet": "“Đồng Nhân, tiên hào đào nhi hậu tiếu.” Tử viết: “Quân tử chi đạo, hoặc xuất hoặc xử, hoặc mặc hoặc ngữ. Nhị nhân đồng tâm, kỳ lợi đoạn kim. Đồng tâm chi ngôn, kỳ xú như lan.”",
+       "translation": "(Hào Cửu Ngũ quẻ Đồng Nhân) “Đồng Nhân, trước kêu khóc mà sau cười.” Khổng Tử nói: “Đạo người quân tử, có lúc ra làm, có lúc ở ẩn, có lúc im lặng, có lúc lên tiếng. Hai người cùng một lòng, sắc bén chặt đứt được kim loại. Lời nói của những người cùng lòng, thơm như hoa lan.”"
+      },
+      {
+       "hanzi": "「初六，藉用白茅，无咎。」子曰：「苟錯諸地而可矣。藉之用茅，何咎之有！慎之至也。夫茅之為物薄而用可重也，慎斯術也以往，其无所失矣。」",
+       "hanviet": "“Sơ Lục, tạ dụng bạch mao, vô cữu.” Tử viết: “Cẩu thố chư địa nhi khả hĩ. Tạ chi dụng mao, hà cữu chi hữu! Thận chi chí dã. Phù mao chi vi vật bạc nhi dụng khả trọng dã, thận tư thuật dã dĩ vãng, kỳ vô sở thất hĩ.”",
+       "translation": "(Hào Sơ Lục quẻ Đại Quá) “Lót bằng cỏ tranh trắng, không lỗi.” Khổng Tử nói: “Cứ đặt xuống đất cũng được rồi; lại lót bằng cỏ tranh thì còn lỗi gì! Đó là cẩn thận đến cùng. Cỏ tranh là vật mỏng manh nhưng dùng thì có thể nặng giá trị. Giữ cách cẩn thận ấy mà làm việc thì không bao giờ sơ suất.”"
+      },
+      {
+       "hanzi": "「勞謙，君子有終，吉。」子曰：「勞而不伐，有功而不德，厚之至也；語以其功下人者也。德言盛，禮言恭；謙也者，致恭以存其位者也。」",
+       "hanviet": "“Lao Khiêm, quân tử hữu chung, cát.” Tử viết: “Lao nhi bất phạt, hữu công nhi bất đức, hậu chi chí dã; ngữ dĩ kỳ công hạ nhân giả dã. Đức ngôn thịnh, lễ ngôn cung; khiêm dã giả, trí cung dĩ tồn kỳ vị giả dã.”",
+       "translation": "(Hào Cửu Tam quẻ Khiêm) “Khó nhọc mà khiêm, người quân tử có kết quả tốt, cát.” Khổng Tử nói: “Khó nhọc mà không khoe, có công mà không cho là ơn mình, đó là đức dày đến cùng; là nói người có công mà vẫn tự hạ mình dưới người khác. Đức thì nói đến thịnh, lễ thì nói đến cung kính; khiêm là hết mực cung kính để giữ được ngôi vị của mình.”"
+      },
+      {
+       "hanzi": "「亢龍有悔。」子曰：「貴而无位，高而无民，賢人在下位而无輔，是以動而有悔也。」",
+       "hanviet": "“Kháng long hữu hối.” Tử viết: “Quý nhi vô vị, cao nhi vô dân, hiền nhân tại hạ vị nhi vô phụ, thị dĩ động nhi hữu hối dã.”",
+       "translation": "(Hào Thượng Cửu quẻ Càn) “Rồng lên quá cao, có hối.” Khổng Tử nói: “Sang mà không có ngôi, cao mà không có dân, người hiền ở dưới mà không giúp, nên hễ động là có hối.”"
+      },
+      {
+       "hanzi": "「不出戶庭，无咎。」子曰：「亂之所生也，則言語以為階。君不密則失臣，臣不密則失身，幾事不密則害成；是以君子慎密而不出也。」",
+       "hanviet": "“Bất xuất hộ đình, vô cữu.” Tử viết: “Loạn chi sở sinh dã, tắc ngôn ngữ dĩ vi giai. Quân bất mật tắc thất thần, thần bất mật tắc thất thân, cơ sự bất mật tắc hại thành; thị dĩ quân tử thận mật nhi bất xuất dã.”",
+       "translation": "(Hào Sơ Cửu quẻ Tiết) “Không ra khỏi sân trong, không lỗi.” Khổng Tử nói: “Loạn nảy sinh thì lời nói là bậc thang dẫn tới. Vua không kín đáo thì mất bề tôi, bề tôi không kín đáo thì mất thân, việc cơ mật không kín thì hại việc thành. Cho nên người quân tử thận trọng, kín đáo, không để lộ ra.”"
+      },
+      {
+       "hanzi": "子曰：「作易者，其知盜乎！易曰：『負且乘，致寇至。』負也者，小人之事也。乘也者，君子之器也。小人而乘君子之器，盜思奪之矣。上慢下暴，盜思伐之矣。慢藏誨盜，冶容誨淫。易曰：『負且乘，致寇至。』盜之招也。」",
+       "hanviet": "Tử viết: “Tác Dịch giả, kỳ tri đạo hồ! Dịch viết: ‘Phụ thả thừa, trí khấu chí.’ Phụ dã giả, tiểu nhân chi sự dã. Thừa dã giả, quân tử chi khí dã. Tiểu nhân nhi thừa quân tử chi khí, đạo tư đoạt chi hĩ. Thượng mạn hạ bạo, đạo tư phạt chi hĩ. Mạn tàng hối đạo, dã dung hối dâm. Dịch viết: ‘Phụ thả thừa, trí khấu chí.’ Đạo chi chiêu dã.”",
+       "translation": "Khổng Tử nói: “Người làm ra Dịch hẳn hiểu kẻ trộm chăng! Dịch nói: 'Vừa gánh vác vừa ngồi xe, rước giặc tới.' Gánh vác là việc của kẻ tiểu nhân; xe là đồ dùng của người quân tử. Kẻ tiểu nhân mà ngồi xe của quân tử thì kẻ trộm nghĩ cách cướp. Bề trên khinh mạn, bề dưới bạo ngược, thì giặc nghĩ cách đánh. Cất giữ cẩu thả là dạy kẻ trộm, trang điểm lẳng lơ là dạy kẻ dâm. Dịch nói 'Vừa gánh vác vừa ngồi xe, rước giặc tới', ấy là tự chuốc lấy trộm cướp.”"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "title": "Số trời đất và phép bói cỏ thi",
+     "summary": "Số trời đất 55; số đại diễn 50 dùng 49; cách chia que cỏ thi ra 6, 7, 8, 9 — gốc của phép gieo quẻ.",
+     "units": [
+      {
+       "hanzi": "天一地二，天三地四，天五地六，天七地八，天九地十。天數五，地數五，五位相得而各有合。",
+       "hanviet": "Thiên nhất địa nhị, thiên tam địa tứ, thiên ngũ địa lục, thiên thất địa bát, thiên cửu địa thập. Thiên số ngũ, địa số ngũ, ngũ vị tương đắc nhi các hữu hợp.",
+       "translation": "Trời một, đất hai; trời ba, đất bốn; trời năm, đất sáu; trời bảy, đất tám; trời chín, đất mười. Số trời có năm, số đất có năm; năm ngôi hợp nhau, mỗi cặp có chỗ kết hợp."
+      },
+      {
+       "hanzi": "天數二十有五，地數三十，凡天地之數，五十有五，此所以成變化，而行鬼神也。",
+       "hanviet": "Thiên số nhị thập hữu ngũ, địa số tam thập, phàm thiên địa chi số, ngũ thập hữu ngũ, thử sở dĩ thành biến hóa, nhi hành quỷ thần dã.",
+       "translation": "Số trời cộng là hai mươi lăm, số đất cộng là ba mươi; tổng số trời đất là năm mươi lăm. Đó là cái làm nên biến hoá và vận hành quỷ thần."
+      },
+      {
+       "hanzi": "大衍之數五十，其用四十有九，分而為二以象兩，掛一以象三，揲之以四以象四時，歸奇於扐以象閏，五歲再閏，故再扐而後掛。",
+       "hanviet": "Đại diễn chi số ngũ thập, kỳ dụng tứ thập hữu cửu, phân nhi vi nhị dĩ tượng lưỡng, quải nhất dĩ tượng tam, thiệt chi dĩ tứ dĩ tượng tứ thời, quy cơ ư lặc dĩ tượng nhuận, ngũ tuế tái nhuận, cố tái lặc nhi hậu quải.",
+       "translation": "Số đại diễn là năm mươi, chỉ dùng bốn mươi chín. Chia làm hai để tượng trưng lưỡng nghi; gác ra một để tượng trưng tam tài; đếm từng bốn để tượng trưng bốn mùa; dồn số lẻ vào kẽ ngón tay để tượng trưng tháng nhuận; năm năm có hai lần nhuận, nên dồn hai lần rồi mới gác lại."
+      },
+      {
+       "hanzi": "乾之策，二百一十有六，坤之策，百四十有四，凡三百有六十，當期之日。二篇之策，萬有一千五百二十，當萬物之數也。",
+       "hanviet": "Càn chi sách, nhị bách nhất thập hữu lục, Khôn chi sách, bách tứ thập hữu tứ, phàm tam bách hữu lục thập, đương kỳ chi nhật. Nhị thiên chi sách, vạn hữu nhất thiên ngũ bách nhị thập, đương vạn vật chi số dã.",
+       "translation": "Số que của Càn là hai trăm mười sáu, của Khôn là một trăm bốn mươi bốn, cộng là ba trăm sáu mươi, ứng với số ngày một năm. Số que của hai thiên (64 quẻ) là một vạn một nghìn năm trăm hai mươi, ứng với số muôn vật."
+      },
+      {
+       "hanzi": "是故四營而成易，十有八變而成卦，八卦而小成；引而伸之，觸類而長之，天下之能事畢矣。顯道神德行，是故可與酬酢，可與祐神矣。",
+       "hanviet": "Thị cố tứ doanh nhi thành Dịch, thập hữu bát biến nhi thành quái, bát quái nhi tiểu thành; dẫn nhi thân chi, xúc loại nhi trưởng chi, thiên hạ chi năng sự tất hĩ. Hiển đạo thần đức hạnh, thị cố khả dữ thù tạc, khả dữ hựu thần hĩ.",
+       "translation": "Cho nên bốn bước thao tác làm thành một lần biến, mười tám lần biến thành một quẻ; tám quái là thành tựu nhỏ. Kéo dài ra, chạm loại mà suy rộng, thì mọi việc trong thiên hạ đều bao hết. Làm sáng tỏ đạo, làm thần diệu đức hạnh, nên có thể cùng (người) ứng đối, có thể giúp vào việc thần."
+      },
+      {
+       "hanzi": "子曰：「知變化之道者，其知神之所為乎！」",
+       "hanviet": "Tử viết: “Tri biến hóa chi đạo giả, kỳ tri thần chi sở vi hồ!”",
+       "translation": "Khổng Tử nói: “Người biết đạo biến hoá, hẳn biết được việc làm của thần!”"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "title": "Bốn đạo thánh nhân trong Dịch",
+     "summary": "Dùng Dịch để nói, để làm, để chế đồ vật, để bói; Dịch 'tịch nhiên bất động, cảm nhi toại thông'.",
+     "units": [
+      {
+       "hanzi": "易有聖人之道四焉：以言者尚其辭，以動者尚其變，以制器者尚其象，以卜筮者尚其占。",
+       "hanviet": "Dịch hữu thánh nhân chi đạo tứ yên: Dĩ ngôn giả thượng kỳ từ, dĩ động giả thượng kỳ biến, dĩ chế khí giả thượng kỳ tượng, dĩ bốc thệ giả thượng kỳ chiêm.",
+       "translation": "Dịch có bốn điều thuộc đạo thánh nhân: dùng để nói thì chuộng lời; dùng để hành động thì chuộng sự biến; dùng để chế tạo đồ vật thì chuộng hình tượng; dùng để bói toán thì chuộng lời chiêm."
+      },
+      {
+       "hanzi": "是以君子將有為也，將有行也，問焉而以言，其受命也如響，无有遠近幽深，遂知來物。非天下之至精，其孰能與於此！",
+       "hanviet": "Thị dĩ quân tử tương hữu vi dã, tương hữu hành dã, vấn yên nhi dĩ ngôn, kỳ thụ mệnh dã như hưởng, vô hữu viễn cận u thâm, toại tri lai vật. Phi thiên hạ chi chí tinh, kỳ thục năng dự ư thử!",
+       "translation": "Cho nên người quân tử sắp làm việc gì, sắp đi đâu, đem lời hỏi Dịch, Dịch đáp lại nhanh như tiếng vang, không kể xa gần sâu kín, liền biết việc sắp tới. Không phải cái tinh vi nhất thiên hạ thì sao làm được như vậy!"
+      },
+      {
+       "hanzi": "參伍以變，錯綜其數，通其變，遂成天下之文，極其數，遂定天下之象；非天下之至變，其孰能與於此！",
+       "hanviet": "Tham ngũ dĩ biến, thác tống kỳ số, thông kỳ biến, toại thành thiên hạ chi văn, cực kỳ số, toại định thiên hạ chi tượng; phi thiên hạ chi chí biến, kỳ thục năng dự ư thử!",
+       "translation": "Đếm ba đếm năm mà biến, đan xen và đảo ngược các con số; thông được sự biến thì thành văn vẻ thiên hạ, tận cùng con số thì định được hình tượng thiên hạ. Không phải cái biến hoá nhất thiên hạ thì sao làm được như vậy!"
+      },
+      {
+       "hanzi": "易，无思也，无為也，寂然不動，感而遂通天下之故。非天下之至神，其孰能與於此！",
+       "hanviet": "Dịch, vô tư dã, vô vi dã, tịch nhiên bất động, cảm nhi toại thông thiên hạ chi cố. Phi thiên hạ chi chí thần, kỳ thục năng dự ư thử!",
+       "translation": "Dịch không suy nghĩ, không làm gì, lặng yên bất động; cảm ứng thì thông suốt mọi lẽ của thiên hạ. Không phải cái thần diệu nhất thiên hạ thì sao làm được như vậy!"
+      },
+      {
+       "hanzi": "夫易，聖人之所以極深而研幾也！唯深也，故能通天下之志；唯幾也，故能成天下之務；唯神也，故不疾而速，不行而至。",
+       "hanviet": "Phù Dịch, thánh nhân chi sở dĩ cực thâm nhi nghiên cơ dã! Duy thâm dã, cố năng thông thiên hạ chi chí; duy cơ dã, cố năng thành thiên hạ chi vụ; duy thần dã, cố bất tật nhi tốc, bất hành nhi chí.",
+       "translation": "Dịch là cái thánh nhân dùng để đi tới chỗ sâu nhất và xét tới chỗ manh nha nhất. Chỉ vì sâu, nên thông được chí của thiên hạ; chỉ vì xét manh nha, nên làm xong được việc của thiên hạ; chỉ vì thần diệu, nên không vội mà nhanh, không đi mà tới."
+      },
+      {
+       "hanzi": "子曰「易有聖人之道四焉」者，此之謂也。",
+       "hanviet": "Tử viết “Dịch hữu thánh nhân chi đạo tứ yên” giả, thử chi vị dã.",
+       "translation": "Khổng Tử nói “Dịch có bốn điều thuộc đạo thánh nhân”, là nói như vậy."
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "title": "Dịch có Thái Cực",
+     "summary": "Dịch để 'khai vật thành vụ'; Thái Cực sinh Lưỡng Nghi, Tứ Tượng, Bát Quái; Hà Đồ, Lạc Thư.",
+     "units": [
+      {
+       "hanzi": "子曰：「夫易，何為者也？夫易，開物成務，冒天下之道，如斯而已者也。」是故聖人以通天下之志，以定天下之業，以斷天下之疑。",
+       "hanviet": "Tử viết: “Phù Dịch, hà vi giả dã? Phù Dịch, khai vật thành vụ, mạo thiên hạ chi đạo, như tư nhi dĩ giả dã.” Thị cố thánh nhân dĩ thông thiên hạ chi chí, dĩ định thiên hạ chi nghiệp, dĩ đoán thiên hạ chi nghi.",
+       "translation": "Khổng Tử nói: “Dịch để làm gì? Dịch mở mang muôn vật, làm thành công việc, bao trùm đạo của thiên hạ, chỉ có thế mà thôi.” Cho nên thánh nhân dùng nó để thông chí hướng của thiên hạ, định sự nghiệp của thiên hạ, giải nỗi ngờ của thiên hạ."
+      },
+      {
+       "hanzi": "是故蓍之德圓而神，卦之德方以知，六爻之義易以貢；聖人以此洗心，退藏於密，吉凶與民同患，神以知來，知以藏往，其孰能與此哉？",
+       "hanviet": "Thị cố thi chi đức viên nhi thần, quái chi đức phương dĩ trí, lục hào chi nghĩa dịch dĩ cống; thánh nhân dĩ thử tẩy tâm, thoái tàng ư mật, cát hung dữ dân đồng hoạn, thần dĩ tri lai, trí dĩ tàng vãng, kỳ thục năng dự thử tai?",
+       "translation": "Cho nên đức của cỏ thi thì tròn mà thần diệu, đức của quẻ thì vuông mà sáng suốt, nghĩa của sáu hào thì biến đổi để chỉ bảo. Thánh nhân dùng nó để gột rửa lòng mình, lui về cất giữ nơi kín đáo; cát hung thì cùng lo với dân; thần diệu để biết việc tới, trí tuệ để giữ việc đã qua. Ai làm được như thế?"
+      },
+      {
+       "hanzi": "古之聦明叡知神武而不殺者夫！是以明於天之道，而察於民之故，是興神物以前民用；聖人以此齊戒以神明其德夫！",
+       "hanviet": "Cổ chi thông minh duệ trí thần vũ nhi bất sát giả phù! Thị dĩ minh ư thiên chi đạo, nhi sát ư dân chi cố, thị hưng thần vật dĩ tiền dân dụng; thánh nhân dĩ thử trai giới dĩ thần minh kỳ đức phù!",
+       "translation": "Hẳn là các bậc thông minh, sáng suốt, trí tuệ, thần võ mà không giết chóc thời xưa! Cho nên hiểu rõ đạo trời, xét kỹ việc dân, mới đặt ra vật thần diệu (Dịch) để dẫn đường cho dân dùng. Thánh nhân nhờ đó mà trai giới, làm cho đức mình sáng suốt như thần!"
+      },
+      {
+       "hanzi": "是故闔戶謂之坤，闢戶謂之乾，一闔一闢謂之變；往來不窮謂之通，見乃謂之象，形乃謂之器，制而用之謂之法，利用出入，民咸用之謂之神。",
+       "hanviet": "Thị cố hạp hộ vị chi Khôn, tịch hộ vị chi Càn, nhất hạp nhất tịch vị chi biến; vãng lai bất cùng vị chi thông, hiện nãi vị chi tượng, hình nãi vị chi khí, chế nhi dụng chi vị chi pháp, lợi dụng xuất nhập, dân hàm dụng chi vị chi thần.",
+       "translation": "Cho nên đóng cửa gọi là Khôn, mở cửa gọi là Càn; một đóng một mở gọi là biến; qua lại không cùng gọi là thông; hiện ra gọi là tượng; có hình gọi là khí (đồ vật); chế ra mà dùng gọi là pháp; dùng nó ra vào lợi ích, dân ai cũng dùng mà không biết, gọi là thần."
+      },
+      {
+       "hanzi": "是故易有太極，是生兩儀，兩儀生四象，四象生八卦，八卦定吉凶，吉凶生大業。",
+       "hanviet": "Thị cố Dịch hữu thái cực, thị sinh lưỡng nghi, lưỡng nghi sinh tứ tượng, tứ tượng sinh bát quái, bát quái định cát hung, cát hung sinh đại nghiệp.",
+       "translation": "Cho nên Dịch có Thái Cực, Thái Cực sinh Lưỡng Nghi, Lưỡng Nghi sinh Tứ Tượng, Tứ Tượng sinh Bát Quái. Bát Quái định cát hung, cát hung sinh ra sự nghiệp lớn."
+      },
+      {
+       "hanzi": "是故法象莫大乎天地；變通莫大乎四時；縣象著明莫大乎日月；崇高莫大乎富貴；備物致用，立成器以為天下利，莫大乎聖人；探賾索隱，鉤深致遠，以定天下之吉凶，成天下之亹亹者，莫大乎蓍龜。",
+       "hanviet": "Thị cố pháp tượng mạc đại hồ thiên địa; biến thông mạc đại hồ tứ thời; huyền tượng trứ minh mạc đại hồ nhật nguyệt; sùng cao mạc đại hồ phú quý; bị vật trí dụng, lập thành khí dĩ vi thiên hạ lợi, mạc đại hồ thánh nhân; thám trách sách ẩn, câu thâm trí viễn, dĩ định thiên hạ chi cát hung, thành thiên hạ chi vỉ vỉ giả, mạc đại hồ thi quy.",
+       "translation": "Cho nên làm khuôn mẫu không gì lớn bằng trời đất; biến thông không gì lớn bằng bốn mùa; treo hình tượng sáng rõ không gì lớn bằng mặt trời mặt trăng; cao quý không gì lớn bằng giàu sang; sắm đủ đồ vật, chế ra khí cụ để làm lợi cho thiên hạ, không ai lớn bằng thánh nhân; tìm tòi điều sâu kín, câu lên chỗ sâu, vươn tới chỗ xa, để định cát hung thiên hạ, giúp thiên hạ siêng năng gắng gỏi, không gì lớn bằng cỏ thi và mai rùa."
+      },
+      {
+       "hanzi": "是故天生神物，聖人則之。天地變化，聖人效之。天垂象，見吉凶，聖人象之。河出圖，洛出書，聖人則之。易有四象，所以示也。繫辭焉，所以告也。",
+       "hanviet": "Thị cố thiên sinh thần vật, thánh nhân tắc chi. Thiên địa biến hóa, thánh nhân hiệu chi. Thiên thùy tượng, hiện cát hung, thánh nhân tượng chi. Hà xuất Đồ, Lạc xuất Thư, thánh nhân tắc chi. Dịch hữu tứ tượng, sở dĩ thị dã. Hệ từ yên, sở dĩ cáo dã.",
+       "translation": "Cho nên trời sinh vật thần, thánh nhân lấy làm phép; trời đất biến hoá, thánh nhân bắt chước; trời rủ hình tượng, hiện ra cát hung, thánh nhân phỏng theo; sông Hoàng Hà hiện ra Đồ, sông Lạc hiện ra Thư, thánh nhân lấy làm phép. Dịch có Tứ Tượng là để chỉ bày; buộc lời vào là để báo cho biết."
+      },
+      {
+       "hanzi": "定之以吉凶，所以斷也。",
+       "hanviet": "Định chi dĩ cát hung, sở dĩ đoán dã.",
+       "translation": "Định ra cát hung là để quyết đoán."
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "title": "Hình nhi thượng gọi là Đạo",
+     "summary": "Chữ không nói hết lời, lời không nói hết ý, nên thánh nhân lập tượng; hình nhi thượng là Đạo, hình nhi hạ là Khí.",
+     "units": [
+      {
+       "hanzi": "易曰：「自天祐之，吉无不利」。",
+       "hanviet": "Dịch viết: “Tự thiên hựu chi, cát vô bất lợi”.",
+       "translation": "Dịch nói: “Được trời giúp, tốt, không gì không lợi.”"
+      },
+      {
+       "hanzi": "子曰：「祐者，助也。天之所助者，順也。人之所助者，信也。履信思乎順，又以尚賢也，是以『自天祐之，吉无不利。』也。」",
+       "hanviet": "Tử viết: “Hựu giả, trợ dã. Thiên chi sở trợ giả, thuận dã. Nhân chi sở trợ giả, tín dã. Lý tín tư hồ thuận, hựu dĩ thượng hiền dã, thị dĩ ‘tự thiên hựu chi, cát vô bất lợi.’ Dã.”",
+       "translation": "Khổng Tử nói: “Hựu nghĩa là giúp. Trời giúp người thuận, người giúp người tin. Thực hành chữ tín, nghĩ tới chữ thuận, lại tôn trọng người hiền, cho nên 'được trời giúp, tốt, không gì không lợi'.”"
+      },
+      {
+       "hanzi": "子曰：「書不盡言，言不盡意。」然則聖人之意，其不可見乎？",
+       "hanviet": "Tử viết: “Thư bất tận ngôn, ngôn bất tận ý.” Nhiên tắc thánh nhân chi ý, kỳ bất khả kiến hồ?",
+       "translation": "Khổng Tử nói: “Chữ viết không nói hết lời, lời không nói hết ý.” Vậy thì ý của thánh nhân không thể thấy được sao?"
+      },
+      {
+       "hanzi": "子曰：「聖人立象以盡意，設卦以盡情偽，繫辭以盡其言，變而通之以盡利，鼓之舞之以盡神。」",
+       "hanviet": "Tử viết: “Thánh nhân lập tượng dĩ tận ý, thiết quái dĩ tận tình nguỵ, hệ từ dĩ tận kỳ ngôn, biến nhi thông chi dĩ tận lợi, cổ chi vũ chi dĩ tận thần.”",
+       "translation": "Khổng Tử nói: “Thánh nhân lập ra hình tượng để nói hết ý, bày ra quẻ để nói hết thật giả, buộc lời vào để nói hết điều muốn nói, biến đổi mà thông suốt để đem hết cái lợi, cổ vũ để phát huy hết cái thần.”"
+      },
+      {
+       "hanzi": "乾坤，其易之縕邪！乾坤成列，而易立乎其中矣。乾坤毀，則无以見易，易不可見，則乾坤或幾乎息矣。",
+       "hanviet": "Càn Khôn, kỳ Dịch chi uẩn da! Càn Khôn thành liệt, nhi Dịch lập hồ kỳ trung hĩ. Càn Khôn huỷ, tắc vô dĩ kiến Dịch, Dịch bất khả kiến, tắc Càn Khôn hoặc cơ hồ tức hĩ.",
+       "translation": "Càn Khôn là chỗ chứa đựng của Dịch! Càn Khôn bày thành hàng thì Dịch đứng ở giữa. Càn Khôn mất đi thì không thấy được Dịch; Dịch không thấy được thì Càn Khôn cũng gần như ngừng nghỉ."
+      },
+      {
+       "hanzi": "是故形而上者謂之道，形而下者謂之器，化而裁之謂之變，推而行之謂之通，舉而錯之天下之民謂之事業。",
+       "hanviet": "Thị cố hình nhi thượng giả vị chi đạo, hình nhi hạ giả vị chi khí, hóa nhi tài chi vị chi biến, suy nhi hành chi vị chi thông, cử nhi thố chi thiên hạ chi dân vị chi sự nghiệp.",
+       "translation": "Cho nên cái ở trên hình thể gọi là Đạo, cái ở dưới hình thể gọi là Khí (vật cụ thể); biến hoá mà cắt đặt gọi là biến; suy ra mà thực hành gọi là thông; đem đặt vào dân thiên hạ gọi là sự nghiệp."
+      },
+      {
+       "hanzi": "是故夫象，聖人有以見天下之賾，而擬諸其形容，象其物宜，是故謂之象。聖人有以見天下之動，而觀其會通，以行其典禮，繫辭焉以斷其吉凶，是故謂之爻。",
+       "hanviet": "Thị cố phù tượng, thánh nhân hữu dĩ kiến thiên hạ chi trách, nhi nghĩ chư kỳ hình dung, tượng kỳ vật nghi, thị cố vị chi tượng. Thánh nhân hữu dĩ kiến thiên hạ chi động, nhi quan kỳ hội thông, dĩ hành kỳ điển lễ, hệ từ yên dĩ đoán kỳ cát hung, thị cố vị chi hào.",
+       "translation": "Cho nên tượng là thánh nhân thấy được điều sâu kín phức tạp của thiên hạ, phỏng theo hình dáng, tượng trưng tính chất của vật, nên gọi là tượng. Thánh nhân thấy được sự chuyển động của thiên hạ, xem chỗ hội tụ thông suốt để thi hành điển lễ, buộc lời vào để đoán cát hung, nên gọi là hào."
+      },
+      {
+       "hanzi": "極天下之賾者存乎卦；鼓天下之動者存乎辭；化而裁之存乎變；推而行之存乎通；神而明之，存乎其人；默而成之，不言而信，存乎德行。",
+       "hanviet": "Cực thiên hạ chi trách giả tồn hồ quái; cổ thiên hạ chi động giả tồn hồ từ; hóa nhi tài chi tồn hồ biến; suy nhi hành chi tồn hồ thông; thần nhi minh chi, tồn hồ kỳ nhân; mặc nhi thành chi, bất ngôn nhi tín, tồn hồ đức hạnh.",
+       "translation": "Tận cùng điều sâu kín của thiên hạ là ở quẻ; cổ động sự chuyển động của thiên hạ là ở lời; biến hoá mà cắt đặt là ở biến; suy ra mà thực hành là ở thông; làm cho thần diệu sáng tỏ là ở con người; lặng lẽ mà làm nên, không nói mà được tin, là ở đức hạnh."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ha",
+   "title": "Hệ Từ hạ truyện (繫辭下傳)",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Đức lớn của trời đất là sinh",
+     "summary": "Biến nằm sẵn trong hào; cát hung sinh từ động; 'thiên địa chi đại đức viết sinh'.",
+     "units": [
+      {
+       "hanzi": "八卦成列，象在其中矣；因而重之，爻在其中矣；剛柔相推，變在其中矣；繫辭焉而命之，動在其中矣。吉凶悔吝者，生乎動者也。",
+       "hanviet": "Bát quái thành liệt, tượng tại kỳ trung hĩ; nhân nhi trùng chi, hào tại kỳ trung hĩ; cương nhu tương suy, biến tại kỳ trung hĩ; hệ từ yên nhi mệnh chi, động tại kỳ trung hĩ. Cát hung hối lận giả, sinh hồ động giả dã.",
+       "translation": "Tám quái bày thành hàng, hình tượng đã ở trong đó; chồng lên nhau, hào đã ở trong đó; cương nhu đẩy nhau, biến đã ở trong đó; buộc lời vào mà chỉ bảo, động đã ở trong đó. Cát hung hối lận đều sinh ra từ động."
+      },
+      {
+       "hanzi": "剛柔者，立本者也；變通者，趣時者也；吉凶者，貞勝者也。天地之道，貞觀者也；日月之道，貞明者也；天下之動，貞夫一者也。",
+       "hanviet": "Cương nhu giả, lập bản giả dã; biến thông giả, thú thời giả dã; cát hung giả, trinh thắng giả dã. Thiên địa chi đạo, trinh quan giả dã; nhật nguyệt chi đạo, trinh minh giả dã; thiên hạ chi động, trinh phù nhất giả dã.",
+       "translation": "Cương nhu là cái gốc được dựng lên; biến thông là để theo kịp thời thế; cát hung là cái chính mà thắng. Đạo trời đất là chính mà cho thấy; đạo mặt trời mặt trăng là chính mà sáng; sự chuyển động của thiên hạ là chính ở chỗ quy về một."
+      },
+      {
+       "hanzi": "夫乾，確然示人易矣；夫坤，隤然示人簡矣。爻也者，效此者也；象也者，像此者也。爻象動乎內，吉凶見乎外，功業見乎變，聖人之情見乎辭。",
+       "hanviet": "Phù Càn, xác nhiên thị nhân dị hĩ; phù Khôn, đồi nhiên thị nhân giản hĩ. Hào dã giả, hiệu thử giả dã; tượng dã giả, tượng thử giả dã. Hào tượng động hồ nội, cát hung hiện hồ ngoại, công nghiệp hiện hồ biến, thánh nhân chi tình hiện hồ từ.",
+       "translation": "Càn vững chắc, chỉ cho người thấy sự dễ dàng; Khôn mềm thuận, chỉ cho người thấy sự giản dị. Hào là bắt chước điều đó; tượng là phỏng theo điều đó. Hào và tượng động ở bên trong, cát hung hiện ra bên ngoài; công nghiệp hiện ra ở sự biến, tấm lòng thánh nhân hiện ra ở lời."
+      },
+      {
+       "hanzi": "天地之大德曰生，聖人之大寶曰位，何以守位曰仁，何以聚人曰財，理財正辭，禁民為非曰義。",
+       "hanviet": "Thiên địa chi đại đức viết sinh, thánh nhân chi đại bảo viết vị, hà dĩ thủ vị viết nhân, hà dĩ tụ nhân viết tài, lý tài chính từ, cấm dân vi phi viết nghĩa.",
+       "translation": "Đức lớn của trời đất là sinh; báu lớn của thánh nhân là ngôi vị. Lấy gì giữ ngôi? Là nhân. Lấy gì tụ người? Là của cải. Quản lý của cải, nói lời ngay thẳng, cấm dân làm điều sai, gọi là nghĩa."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Thánh nhân chế khí cụ từ quẻ",
+     "summary": "Phục Hy vạch bát quái; các thánh nhân dựa ý quẻ làm lưới, cày, chợ, thuyền, nhà, chữ viết; 'cùng tắc biến, biến tắc thông, thông tắc cửu'.",
+     "units": [
+      {
+       "hanzi": "古者包犧氏之王天下也，仰則觀象於天，俯則觀法於地，觀鳥獸之文，與地之宜，近取諸身，遠取諸物；於是始作八卦，以通神明之德，以類萬物之情。",
+       "hanviet": "Cổ giả Bao Hy thị chi vương thiên hạ dã, ngưỡng tắc quan tượng ư thiên, phủ tắc quan pháp ư địa, quan điểu thú chi văn, dữ địa chi nghi, cận thủ chư thân, viễn thủ chư vật; ư thị thủy tác bát quái, dĩ thông thần minh chi đức, dĩ loại vạn vật chi tình.",
+       "translation": "Xưa kia họ Bao Hy (Phục Hy) làm vua thiên hạ, ngửa lên xem hình tượng trên trời, cúi xuống xem phép tắc dưới đất, xem văn vẻ của chim muông và những gì hợp với đất; gần thì lấy ở thân mình, xa thì lấy ở muôn vật; từ đó bắt đầu vạch ra tám quái để thông với đức của thần minh, để phân loại tình trạng muôn vật."
+      },
+      {
+       "hanzi": "作結繩而為罔罟，以佃以漁，蓋取諸離。",
+       "hanviet": "Tác kết thằng nhi vi võng cổ, dĩ điền dĩ ngư, cái thủ chư Ly.",
+       "translation": "Thắt dây làm lưới để săn bắt và đánh cá, có lẽ là lấy ý từ quẻ Ly."
+      },
+      {
+       "hanzi": "包犧氏沒，神農氏作，斲木為耜，揉木為耒，耒耨之利，以教天下，蓋取諸益。日中為市，致天下之民，聚天下之貨，交易而退，各得其所，蓋取諸噬嗑。",
+       "hanviet": "Bao Hy thị một, Thần Nông thị tác, trác mộc vi tỉ, nhu mộc vi lỗi, lỗi nậu chi lợi, dĩ giáo thiên hạ, cái thủ chư Ích. Nhật trung vi thị, trí thiên hạ chi dân, tụ thiên hạ chi hoá, giao dịch nhi thoái, các đắc kỳ sở, cái thủ chư Phệ Hạp.",
+       "translation": "Họ Bao Hy mất, họ Thần Nông lên, đẽo gỗ làm lưỡi cày, uốn gỗ làm cán cày; cái lợi của cày bừa đem dạy thiên hạ, có lẽ là lấy ý từ quẻ Ích. Giữa trưa họp chợ, đưa dân thiên hạ tới, gom hàng hoá thiên hạ lại, trao đổi rồi về, ai nấy được thứ mình cần, có lẽ là lấy ý từ quẻ Phệ Hạp."
+      },
+      {
+       "hanzi": "神農氏沒，黃帝、堯、舜氏作，通其變，使民不倦；神而化之，使民宜之；易窮則變，變則通，通則久；是以自天祐之，吉无不利。",
+       "hanviet": "Thần Nông thị một, Hoàng Đế, Nghiêu, Thuấn thị tác, thông kỳ biến, sử dân bất quyện; thần nhi hóa chi, sử dân nghi chi; Dịch cùng tắc biến, biến tắc thông, thông tắc cửu; thị dĩ tự thiên hựu chi, cát vô bất lợi.",
+       "translation": "Họ Thần Nông mất, Hoàng Đế, Nghiêu, Thuấn lên, thông suốt sự biến đổi khiến dân không mỏi mệt; biến hoá một cách thần diệu khiến dân thấy thích hợp. Dịch, cùng thì biến, biến thì thông, thông thì lâu bền. Vì vậy được trời giúp, tốt, không gì không lợi."
+      },
+      {
+       "hanzi": "黃帝、堯、舜垂衣裳而天下治，蓋取諸乾坤。",
+       "hanviet": "Hoàng Đế, Nghiêu, Thuấn thùy y thường nhi thiên hạ trị, cái thủ chư Càn Khôn.",
+       "translation": "Hoàng Đế, Nghiêu, Thuấn rủ áo xiêm mà thiên hạ trị, có lẽ là lấy ý từ quẻ Càn, quẻ Khôn."
+      },
+      {
+       "hanzi": "刳木為舟，剡木為楫，舟楫之利以濟不通，致遠以利天下，蓋取諸渙。",
+       "hanviet": "Khô mộc vi chu, diệm mộc vi tiếp, chu tiếp chi lợi dĩ tế bất thông, trí viễn dĩ lợi thiên hạ, cái thủ chư Hoán.",
+       "translation": "Khoét gỗ làm thuyền, vót gỗ làm mái chèo; cái lợi của thuyền chèo là qua được chỗ không thông, đi xa để làm lợi cho thiên hạ, có lẽ là lấy ý từ quẻ Hoán."
+      },
+      {
+       "hanzi": "服牛乘馬，引重致遠以利天下，蓋取諸隨。重門擊柝以待暴客，蓋取諸豫。",
+       "hanviet": "Phục ngưu thừa mã, dẫn trọng trí viễn dĩ lợi thiên hạ, cái thủ chư Tùy. Trùng môn kích thác dĩ đãi bạo khách, cái thủ chư Dự.",
+       "translation": "Dùng trâu kéo, cưỡi ngựa, chở nặng đi xa để làm lợi cho thiên hạ, có lẽ là lấy ý từ quẻ Tùy. Làm hai lớp cửa, đánh mõ canh để phòng kẻ bạo, có lẽ là lấy ý từ quẻ Dự."
+      },
+      {
+       "hanzi": "斷木為杵，掘地為臼，臼杵之利，萬民以濟，蓋取諸小過。",
+       "hanviet": "Đoạn mộc vi chử, quật địa vi cữu, cữu chử chi lợi, vạn dân dĩ tế, cái thủ chư Tiểu Quá.",
+       "translation": "Chặt gỗ làm chày, đào đất làm cối; cái lợi của chày cối giúp muôn dân, có lẽ là lấy ý từ quẻ Tiểu Quá."
+      },
+      {
+       "hanzi": "弦木為弧，剡木為矢，弧矢之利，以威天下，蓋取諸睽。",
+       "hanviet": "Huyền mộc vi hồ, diệm mộc vi thỉ, hồ thỉ chi lợi, dĩ uy thiên hạ, cái thủ chư Khuê.",
+       "translation": "Uốn gỗ làm cung, vót gỗ làm tên; cái lợi của cung tên là để ra uy với thiên hạ, có lẽ là lấy ý từ quẻ Khuê."
+      },
+      {
+       "hanzi": "上古穴居而野處，後世聖人易之以宮室，上棟下宇，以待風雨，蓋取諸大壯。",
+       "hanviet": "Thượng cổ huyệt cư nhi dã xử, hậu thế thánh nhân dịch chi dĩ cung thất, thượng đống hạ vũ, dĩ đãi phong vũ, cái thủ chư Đại Tráng.",
+       "translation": "Thời thượng cổ ở hang, sống ngoài đồng; thánh nhân đời sau đổi lại bằng nhà cửa, trên có nóc, dưới có mái, để chống gió mưa, có lẽ là lấy ý từ quẻ Đại Tráng."
+      },
+      {
+       "hanzi": "古之葬者，厚衣之以薪，葬之中野，不封不樹，喪期无數，後世聖人易之以棺槨，蓋取諸大過。",
+       "hanviet": "Cổ chi táng giả, hậu ý chi dĩ tân, táng chi trung dã, bất phong bất thụ, tang kỳ vô số, hậu thế thánh nhân dịch chi dĩ quan quách, cái thủ chư Đại Quá.",
+       "translation": "Người xưa chôn cất, lấy cành củi phủ dày lên, chôn giữa đồng, không đắp mộ, không trồng cây, tang không định ngày; thánh nhân đời sau đổi lại bằng quan quách, có lẽ là lấy ý từ quẻ Đại Quá."
+      },
+      {
+       "hanzi": "上古結繩而治，後世聖人易之以書契，百官以治，萬民以察，蓋取諸夬。",
+       "hanviet": "Thượng cổ kết thằng nhi trị, hậu thế thánh nhân dịch chi dĩ thư khế, bách quan dĩ trị, vạn dân dĩ sát, cái thủ chư Quải.",
+       "translation": "Thời thượng cổ thắt nút dây mà trị; thánh nhân đời sau đổi lại bằng văn tự khế ước, trăm quan nhờ đó mà trị, muôn dân nhờ đó mà xét, có lẽ là lấy ý từ quẻ Quải."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Dịch là tượng",
+     "summary": "Dịch là hình tượng; tượng là phỏng theo; thoán là tài chất; hào là bắt chước sự động.",
+     "units": [
+      {
+       "hanzi": "是故易者，象也。象也者，像也。彖者，材也。爻也者，效天下之動者也。是故吉凶生而悔吝著也。",
+       "hanviet": "Thị cố Dịch giả, tượng dã. Tượng dã giả, tượng dã. Thoán giả, tài dã. Hào dã giả, hiệu thiên hạ chi động giả dã. Thị cố cát hung sinh nhi hối lận trứ dã.",
+       "translation": "Cho nên Dịch là hình tượng. Tượng là phỏng theo. Thoán là tài chất (của quẻ). Hào là bắt chước sự chuyển động của thiên hạ. Cho nên cát hung sinh ra và hối lận hiện rõ."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Quái dương, quái âm",
+     "summary": "Vì sao quái dương nhiều hào âm và ngược lại: dương một vua hai dân là đạo quân tử.",
+     "units": [
+      {
+       "hanzi": "陽卦多陰，陰卦多陽，其故何也？陽卦奇，陰卦偶。其德行何也？陽一君而二民，君子之道也；陰二君而一民，小人之道也。",
+       "hanviet": "Dương quái đa âm, âm quái đa dương, kỳ cố hà dã? Dương quái cơ, âm quái ngẫu. Kỳ đức hạnh hà dã? Dương nhất quân nhi nhị dân, quân tử chi đạo dã; âm nhị quân nhi nhất dân, tiểu nhân chi đạo dã.",
+       "translation": "Quái dương có nhiều hào âm, quái âm có nhiều hào dương, vì sao? Vì quái dương có số lẻ, quái âm có số chẵn. Đức hạnh của chúng thế nào? Dương: một vua hai dân, là đạo người quân tử; âm: hai vua một dân, là đạo kẻ tiểu nhân."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Khổng Tử giảng mười một lời hào",
+     "summary": "Đồng quy thù đồ; tích thiện, tích ác; an không quên nguy; đức mỏng ngôi cao; biết cơ; Nhan Hồi không phạm lỗi hai lần.",
+     "units": [
+      {
+       "hanzi": "易曰：「憧憧往來，朋從爾思。」",
+       "hanviet": "Dịch viết: “Sung sung vãng lai, bằng tùng nhĩ tư.”",
+       "translation": "(Hào Cửu Tứ quẻ Hàm) Dịch nói: “Bồn chồn qua lại, bạn bè theo ý nghĩ của ngươi.”"
+      },
+      {
+       "hanzi": "子曰：「天下何思何慮！天下同歸而殊途，一致而百慮，天下何思何慮！日往則月來，月往則日來，日月相推而明生焉。寒往則暑來，暑往則寒來，寒暑相推而歲成焉。往者，屈也；來者，信也。屈信相感而利生焉。尺蠖之屈，以求信也。龍蛇之蟄，以存身也。精義入神，以致用也。利用安身，以崇德也。過此以往，未之或知也。窮神知化，德之盛也。」",
+       "hanviet": "Tử viết: “Thiên hạ hà tư hà lự! Thiên hạ đồng quy nhi thù đồ, nhất trí nhi bách lự, thiên hạ hà tư hà lự! Nhật vãng tắc nguyệt lai, nguyệt vãng tắc nhật lai, nhật nguyệt tương suy nhi minh sinh yên. Hàn vãng tắc thử lai, thử vãng tắc hàn lai, hàn thử tương suy nhi tuế thành yên. Vãng giả, khuất dã; lai giả, thân dã. Khuất thân tương cảm nhi lợi sinh yên. Xích hoạch chi khuất, dĩ cầu thân dã. Long xà chi trập, dĩ tồn thân dã. Tinh nghĩa nhập thần, dĩ trí dụng dã. Lợi dụng an thân, dĩ sùng đức dã. Quá thử dĩ vãng, vị chi hoặc tri dã. Cùng thần tri hóa, đức chi thịnh dã.”",
+       "translation": "Khổng Tử nói: “Thiên hạ cần gì nghĩ, cần gì lo! Thiên hạ cùng về một chỗ mà đường đi khác nhau, cùng một đích mà trăm mối lo. Thiên hạ cần gì nghĩ, cần gì lo! Mặt trời đi thì mặt trăng tới, mặt trăng đi thì mặt trời tới; mặt trời mặt trăng đẩy nhau mà ánh sáng sinh ra. Lạnh đi thì nóng tới, nóng đi thì lạnh tới; lạnh nóng đẩy nhau mà thành năm tháng. Đi là co lại, tới là duỗi ra; co duỗi cảm ứng nhau mà cái lợi sinh ra. Con sâu đo co mình là để duỗi ra; rồng rắn nằm im là để giữ thân. Tinh thông nghĩa lý tới chỗ thần diệu là để đem ra dùng; dùng cho lợi, yên thân là để nâng cao đức. Vượt qua chỗ đó thì chưa ai biết được. Hiểu thấu cái thần, biết được sự hoá, ấy là đức thịnh vậy.”"
+      },
+      {
+       "hanzi": "易曰：「困于石，據于蒺蔾，入于其宮，不見其妻，凶。」子曰：「非所困而困焉，名必辱；非所據而據焉，身必危；既辱且危，死期將至，妻其可得見耶！」",
+       "hanviet": "Dịch viết: “Khốn vu thạch, cứ vu tật lê, nhập vu kỳ cung, bất kiến kỳ thê, hung.” Tử viết: “Phi sở khốn nhi khốn yên, danh tất nhục; phi sở cứ nhi cứ yên, thân tất nguy; ký nhục thả nguy, tử kỳ tương chí, thê kỳ khả đắc kiến da!”",
+       "translation": "(Hào Lục Tam quẻ Khốn) Dịch nói: “Khốn vì đá, dựa vào gai tật lê, vào nhà không thấy vợ, hung.” Khổng Tử nói: “Không phải chỗ đáng khốn mà khốn, tên tuổi ắt nhục; không phải chỗ đáng dựa mà dựa, thân ắt nguy. Đã nhục lại nguy, ngày chết sắp tới, còn thấy được vợ sao!”"
+      },
+      {
+       "hanzi": "易曰：「公用射隼于高墉之上，獲之，无不利。」",
+       "hanviet": "Dịch viết: “Công dụng xạ chuẩn vu cao dung chi thượng, hoạch chi, vô bất lợi.”",
+       "translation": "(Hào Thượng Lục quẻ Giải) Dịch nói: “Bậc công bắn chim cắt trên tường thành cao, bắn được, không gì không lợi.”"
+      },
+      {
+       "hanzi": "子曰：「隼者，禽也；弓矢者，器也。射之者，人也。君子藏器於身，待時而動，何不利之有。動而不括，是以出而有獲，語成器而動者也。」",
+       "hanviet": "Tử viết: “Chuẩn giả, cầm dã; cung thỉ giả, khí dã. Xạ chi giả, nhân dã. Quân tử tàng khí ư thân, đãi thời nhi động, hà bất lợi chi hữu. Động nhi bất quát, thị dĩ xuất nhi hữu hoạch, ngữ thành khí nhi động giả dã.”",
+       "translation": "Khổng Tử nói: “Chim cắt là loài cầm thú; cung tên là đồ dùng; người bắn là con người. Người quân tử cất giữ đồ dùng trong mình, chờ thời mà động, thì có gì không lợi? Động mà không bị vướng, nên ra tay là có thu hoạch. Ấy là nói phải có sẵn khí cụ rồi mới hành động.”"
+      },
+      {
+       "hanzi": "子曰：「小人不恥不仁，不畏不義，不見利不勸，不威不懲，小懲而大誡，此小人之福也。易曰：『履校滅趾，无咎。』此之謂也。善不積不足以成名，惡不積不足以滅身，小人以小善為无益而弗為也，以小惡為无傷而弗去也；故惡積而不可揜，罪大而不可解。易曰：『何校滅耳，凶。』」",
+       "hanviet": "Tử viết: “Tiểu nhân bất sỉ bất nhân, bất úy bất nghĩa, bất kiến lợi bất khuyến, bất uy bất trừng, tiểu trừng nhi đại giới, thử tiểu nhân chi phúc dã. Dịch viết: ‘Lý giáo diệt chỉ, vô cữu.’ Thử chi vị dã. Thiện bất tích bất túc dĩ thành danh, ác bất tích bất túc dĩ diệt thân, tiểu nhân dĩ tiểu thiện vi vô ích nhi phất vi dã, dĩ tiểu ác vi vô thương nhi phất khứ dã; cố ác tích nhi bất khả yểm, tội đại nhi bất khả giải. Dịch viết: ‘Hà giáo diệt nhĩ, hung.’”",
+       "translation": "Khổng Tử nói: “Kẻ tiểu nhân không xấu hổ vì bất nhân, không sợ điều bất nghĩa; không thấy lợi thì không gắng, không bị răn thì không chừa. Phạt nhỏ mà răn lớn, đó là phúc của kẻ tiểu nhân. Dịch nói 'Đeo cùm chân, mất ngón chân, không lỗi', là nói vậy. Điều thiện không tích thì không đủ thành danh, điều ác không tích thì không đủ hại thân. Kẻ tiểu nhân cho điều thiện nhỏ là vô ích nên không làm, cho điều ác nhỏ là vô hại nên không bỏ; vì vậy ác chồng chất mà không che giấu được, tội lớn mà không gỡ được. Dịch nói: 'Đeo gông lên cổ, mất tai, hung.'”"
+      },
+      {
+       "hanzi": "子曰：「危者，安其位者也。亡者，保其存者也。亂者，有其治者也。是故君子安而不忘危，存而不忘亡，治而不忘亂，是以身安而國家可保也。易曰：『其亡其亡，繫于苞桑。』」",
+       "hanviet": "Tử viết: “Nguy giả, an kỳ vị giả dã. Vong giả, bảo kỳ tồn giả dã. Loạn giả, hữu kỳ trị giả dã. Thị cố quân tử an nhi bất vong nguy, tồn nhi bất vong vong, trị nhi bất vong loạn, thị dĩ thân an nhi quốc gia khả bảo dã. Dịch viết: ‘Kỳ vong kỳ vong, hệ vu bao tang.’”",
+       "translation": "Khổng Tử nói: “Kẻ gặp nguy là kẻ từng cho ngôi mình là yên; kẻ bị mất là kẻ từng cho rằng mình giữ chắc được; kẻ gặp loạn là kẻ từng cho rằng mình đã trị yên. Cho nên người quân tử lúc yên không quên lúc nguy, lúc còn không quên lúc mất, lúc trị không quên lúc loạn; vì vậy thân yên mà nước nhà giữ được. Dịch nói: 'Sắp mất rồi, sắp mất rồi! Buộc chặt vào gốc dâu.'”"
+      },
+      {
+       "hanzi": "子曰：「德薄而位尊，知小而謀大，力小而任重，鮮不及矣。易曰：『鼎折足，覆公餗，其形渥，凶。』言不勝其任也。」",
+       "hanviet": "Tử viết: “Đức bạc nhi vị tôn, trí tiểu nhi mưu đại, lực tiểu nhi nhậm trọng, tiển bất cập hĩ. Dịch viết: ‘Đỉnh chiết túc, phúc công tốc, kỳ hình ác, hung.’ Ngôn bất thắng kỳ nhậm dã.”",
+       "translation": "Khổng Tử nói: “Đức mỏng mà ngôi cao, trí nhỏ mà mưu lớn, sức yếu mà gánh nặng, ít ai không gặp hoạ. Dịch nói: 'Vạc gãy chân, đổ cơm của bậc công, thân mình ướt đẫm, hung.' Là nói không kham nổi trách nhiệm.”"
+      },
+      {
+       "hanzi": "子曰：「知幾其神乎！君子上交不諂，下交不瀆，其知幾乎！幾者，動之微，吉之先見者也。君子見幾而作，不俟終日。易曰：『介于石，不終日，貞吉。』介如石焉，寧用終日，斷可識矣。君子知微知彰，知柔知剛，萬夫之望。」",
+       "hanviet": "Tử viết: “Tri cơ kỳ thần hồ! Quân tử thượng giao bất siểm, hạ giao bất độc, kỳ tri cơ hồ! Cơ giả, động chi vi, cát chi tiên hiện giả dã. Quân tử kiến cơ nhi tác, bất sĩ chung nhật. Dịch viết: ‘Giới vu thạch, bất chung nhật, trinh cát.’ Giới như thạch yên, ninh dụng chung nhật, đoán khả thức hĩ. Quân tử tri vi tri chương, tri nhu tri cương, vạn phu chi vọng.”",
+       "translation": "Khổng Tử nói: “Biết được cái cơ (dấu hiệu manh nha) thì thật là thần diệu! Người quân tử giao với người trên không nịnh, giao với người dưới không khinh nhờn, ấy là biết cơ chăng! Cơ là chỗ nhỏ nhất của sự động, là dấu hiệu tốt hiện ra trước. Người quân tử thấy cơ thì làm ngay, không đợi hết ngày. Dịch nói: 'Vững như đá, không đợi hết ngày, giữ chính thì tốt.' Đã vững như đá thì cần gì đợi hết ngày, quyết đoán được rồi. Người quân tử biết cái nhỏ, biết cái rõ, biết cái mềm, biết cái cứng, được muôn người trông theo.”"
+      },
+      {
+       "hanzi": "子曰：「顏氏之子，其殆庶幾乎！有不善，未嘗不知；知之，未嘗復行也。易曰：『不遠復，无祇悔，元吉。』天地絪縕，萬物化醇；男女構精，萬物化生。易曰：『三人行，則損一人；一人行，則得其友。』言致一也。」",
+       "hanviet": "Tử viết: “Nhan thị chi tử, kỳ đãi thứ cơ hồ! Hữu bất thiện, vị thường bất tri; tri chi, vị thường phục hành dã. Dịch viết: ‘Bất viễn Phục, vô kỳ hối, nguyên cát.’ Thiên địa nhân uẩn, vạn vật hóa thuần; nam nữ cấu tinh, vạn vật hóa sinh. Dịch viết: ‘Tam nhân hành, tắc tổn nhất nhân; nhất nhân hành, tắc đắc kỳ hữu.’ Ngôn trí nhất dã.”",
+       "translation": "Khổng Tử nói: “Con nhà họ Nhan (Nhan Hồi) có lẽ gần đạt rồi! Có điều không tốt chưa từng không biết; biết rồi chưa từng làm lại. Dịch nói: 'Đi chưa xa đã quay lại, không đến nỗi phải hối, rất tốt.' Trời đất giao hoà, muôn vật hoá thành tinh thuần; nam nữ hợp tinh, muôn vật hoá sinh. Dịch nói: 'Ba người cùng đi thì bớt một người; một người đi thì gặp được bạn.' Là nói đạt tới chỗ hợp nhất.”"
+      },
+      {
+       "hanzi": "子曰：「君子安其身而後動，易其心而後語，定其交而後求。君子脩此三者，故全也。危以動，則民不與也。懼以語，則民不應也。无交而求，則民不與也。莫之與，則傷之者至矣。易曰：『莫益之，或擊之。立心勿恒，凶。』」",
+       "hanviet": "Tử viết: “Quân tử an kỳ thân nhi hậu động, dị kỳ tâm nhi hậu ngữ, định kỳ giao nhi hậu cầu. Quân tử tu thử tam giả, cố toàn dã. Nguy dĩ động, tắc dân bất dữ dã. Cụ dĩ ngữ, tắc dân bất ứng dã. Vô giao nhi cầu, tắc dân bất dữ dã. Mạc chi dữ, tắc thương chi giả chí hĩ. Dịch viết: ‘Mạc ích chi, hoặc kích chi. Lập tâm vật Hằng, hung.’”",
+       "translation": "Khổng Tử nói: “Người quân tử yên thân rồi mới hành động, bình tâm rồi mới nói, định rõ quan hệ rồi mới cầu xin. Người quân tử sửa được ba điều này nên được vẹn toàn. Nguy mà hành động thì dân không theo; sợ mà nói thì dân không hưởng ứng; không có quan hệ mà cầu xin thì dân không cho. Không ai theo mình thì kẻ hại mình sẽ tới. Dịch nói: 'Không ai giúp, lại có kẻ đánh; lập tâm không bền, hung.'”"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title": "Càn Khôn là cửa của Dịch",
+     "summary": "Âm dương hợp đức; Dịch làm rõ việc qua, xét việc tới; lời nhỏ mà ý lớn.",
+     "units": [
+      {
+       "hanzi": "子曰：「乾坤，其易之門邪！乾，陽物也；坤，陰物也。陰陽合德，而剛柔有體，以體天地之撰，以通神明之德。」",
+       "hanviet": "Tử viết: “Càn Khôn, kỳ Dịch chi môn da! Càn, dương vật dã; Khôn, âm vật dã. Âm dương hợp đức, nhi cương nhu hữu thể, dĩ thể thiên địa chi soạn, dĩ thông thần minh chi đức.”",
+       "translation": "Khổng Tử nói: “Càn Khôn là cửa của Dịch chăng! Càn là vật dương, Khôn là vật âm. Âm dương hợp đức mà cương nhu có hình thể, để thể hiện việc làm của trời đất, để thông với đức của thần minh.”"
+      },
+      {
+       "hanzi": "其稱名也，雜而不越，於稽其類，其衰世之意邪！夫易，彰往而察來，而微顯闡幽，開而當名辨物，正言斷辭，則備矣。",
+       "hanviet": "Kỳ xưng danh dã, tạp nhi bất việt, ư khể kỳ loại, kỳ suy thế chi ý da! Phù Dịch, chương vãng nhi sát lai, nhi vi hiển xiển u, khai nhi đáng danh biện vật, chính ngôn đoán từ, tắc bị hĩ.",
+       "translation": "Tên gọi (các quẻ) tuy lẫn tạp mà không vượt ra ngoài (lẽ âm dương); xét đến loại của chúng, có lẽ là ý tứ của thời suy chăng! Dịch làm rõ việc đã qua mà xét việc sắp tới, làm hiện rõ điều nhỏ, làm sáng điều tối; mở ra thì gọi đúng tên, phân biệt vật, lời ngay, phán đoán dứt khoát, thế là đầy đủ."
+      },
+      {
+       "hanzi": "其稱名也小，其取類也大，其旨遠，其辭文，其言曲而中，其事肆而隱，因貳以濟民行，以明失得之報。",
+       "hanviet": "Kỳ xưng danh dã tiểu, kỳ thủ loại dã đại, kỳ chỉ viễn, kỳ từ văn, kỳ ngôn khúc nhi trúng, kỳ sự tứ nhi ẩn, nhân nhị dĩ tế dân hành, dĩ minh thất đắc chi báo.",
+       "translation": "Tên gọi thì nhỏ mà loại suy thì lớn; ý chỉ xa xôi, lời văn có văn vẻ; lời nói quanh co mà trúng, việc bày ra mà ẩn ý; nhân chỗ còn nghi ngờ mà giúp dân hành động, để làm rõ sự báo ứng của mất và được."
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "title": "Chín quẻ tu đức",
+     "summary": "Người làm Dịch có nỗi lo hoạn nạn; chín quẻ Lý, Khiêm, Phục, Hằng, Tổn, Ích, Khốn, Tỉnh, Tốn được giảng ba lượt như con đường tu thân.",
+     "units": [
+      {
+       "hanzi": "易之興也，其於中古乎！作易者，其有憂患乎！是故：",
+       "hanviet": "Dịch chi hưng dã, kỳ ư trung cổ hồ! Tác Dịch giả, kỳ hữu ưu hoạn hồ! Thị cố:",
+       "translation": "Dịch thịnh lên có lẽ vào thời trung cổ chăng! Người làm ra Dịch có lẽ mang nỗi lo hoạn nạn chăng! Cho nên:"
+      },
+      {
+       "hanzi": "履，德之基也。謙，德之柄也。復，德之本也。恒，德之固也。損，德之脩也。益，德之裕也。困，德之辨也。井，德之地也。巽，德之制也。",
+       "hanviet": "Lý, đức chi cơ dã. Khiêm, đức chi bính dã. Phục, đức chi bản dã. Hằng, đức chi cố dã. Tổn, đức chi tu dã. Ích, đức chi dụ dã. Khốn, đức chi biện dã. Tỉnh, đức chi địa dã. Tốn, đức chi chế dã.",
+       "translation": "Lý (lễ, nếp ăn ở) là nền móng của đức. Khiêm là cán (chỗ cầm) của đức. Phục là gốc của đức. Hằng là sự bền chắc của đức. Tổn là sự tu sửa của đức. Ích là sự dồi dào của đức. Khốn là phép thử của đức. Tỉnh là mảnh đất của đức. Tốn là sự tiết chế của đức."
+      },
+      {
+       "hanzi": "履，和而至。謙，尊而光。復，小而辨於物。恒，雜而不厭。損，先難而後易。益，長裕而不没。困，窮而通。井，居其所而遷。巽，稱而隱。",
+       "hanviet": "Lý, hòa nhi chí. Khiêm, tôn nhi quang. Phục, tiểu nhi biện ư vật. Hằng, tạp nhi bất yếm. Tổn, tiên nan nhi hậu dị. Ích, trưởng dụ nhi bất một. Khốn, cùng nhi thông. Tỉnh, cư kỳ sở nhi thiên. Tốn, xứng nhi ẩn.",
+       "translation": "Lý: hoà mà tới được. Khiêm: được tôn mà càng sáng. Phục: nhỏ mà phân biệt được sự vật. Hằng: lẫn tạp mà không chán. Tổn: trước khó sau dễ. Ích: lớn lên dồi dào mà không phô trương. Khốn: cùng quẫn mà thông. Tỉnh: ở yên chỗ mình mà ơn lan ra. Tốn: cân nhắc mà kín đáo."
+      },
+      {
+       "hanzi": "履，以和行。謙，以制禮。復，以自知。恒，以一德。損，以遠害。益，以興利。困，以寡怨。井，以辯義。巽，以行權。",
+       "hanviet": "Lý, dĩ hòa hành. Khiêm, dĩ chế lễ. Phục, dĩ tự tri. Hằng, dĩ nhất đức. Tổn, dĩ viễn hại. Ích, dĩ hưng lợi. Khốn, dĩ quả oán. Tỉnh, dĩ biện nghĩa. Tốn, dĩ hành quyền.",
+       "translation": "Lý để hành xử hoà nhã. Khiêm để giữ lễ. Phục để tự biết mình. Hằng để giữ đức chuyên nhất. Tổn để tránh hại. Ích để làm lợi. Khốn để ít oán hận. Tỉnh để phân biệt nghĩa. Tốn để biết quyền biến."
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "title": "Duy biến sở thích",
+     "summary": "Dịch không thể lấy làm khuôn cứng: biến động không ngừng, chỉ theo biến mà đi; nhưng không có người xứng đáng thì đạo không tự vận hành.",
+     "units": [
+      {
+       "hanzi": "易之為書也不可遠，為道也屢遷；變動不居，周流六虛，上下无常，剛柔相易，不可為典要，唯變所適。其出入以度，外內使知懼。",
+       "hanviet": "Dịch chi vi thư dã bất khả viễn, vi đạo dã lũ thiên; biến động bất cư, chu lưu lục hư, thượng hạ vô thường, cương nhu tương dịch, bất khả vi điển yếu, duy biến sở thích. Kỳ xuất nhập dĩ độ, ngoại nội sử tri cụ.",
+       "translation": "Dịch là sách không thể xa rời; đạo của nó thay đổi luôn: biến động không ở yên, chu lưu khắp sáu ngôi, trên dưới không cố định, cương nhu thay đổi nhau, không thể lấy làm khuôn mẫu cứng nhắc, chỉ theo sự biến mà đi. Ra vào đều có chừng mực, trong ngoài đều khiến người biết sợ."
+      },
+      {
+       "hanzi": "又明於憂患與故，无有師保，如臨父母。初率其辭而揆其方，既有典常，苟非其人，道不虛行。",
+       "hanviet": "Hựu minh ư ưu hoạn dữ cố, vô hữu sư bảo, như lâm phụ mẫu. Sơ suất kỳ từ nhi quỹ kỳ phương, ký hữu điển thường, cẩu phi kỳ nhân, đạo bất hư hành.",
+       "translation": "Lại làm rõ điều lo hoạn và nguyên do; tuy không có thầy dạy, như đứng trước cha mẹ. Ban đầu theo lời mà suy xét phương hướng, thì thấy có phép thường. Nếu không phải người xứng đáng thì đạo không tự vận hành."
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "title": "Sáu hào: gốc ngọn và vị trí",
+     "summary": "Hào đầu khó biết, hào trên dễ biết; 'nhị đa dự, tứ đa cụ; tam đa hung, ngũ đa công'.",
+     "units": [
+      {
+       "hanzi": "易之為書也，原始要終以為質也。六爻相雜，唯其時物也。其初難知，其上易知，本末也。初辭擬之，卒成之終。若夫雜物撰德，辨是與非，則非其中爻不備。",
+       "hanviet": "Dịch chi vi thư dã, nguyên thủy yêu chung dĩ vi chất dã. Lục hào tương tạp, duy kỳ thời vật dã. Kỳ sơ nan tri, kỳ thượng dị tri, bản mạt dã. Sơ từ nghĩ chi, tốt thành chi chung. Nhược phù tạp vật soạn đức, biện thị dữ phi, tắc phi kỳ trung hào bất bị.",
+       "translation": "Dịch là sách truy về khởi đầu, xét tới kết thúc làm thể chất. Sáu hào lẫn nhau, chỉ là thời và vật. Hào đầu khó biết, hào trên dễ biết, vì là gốc và ngọn. Lời hào đầu là phỏng định, rốt cuộc thành ở hào cuối. Còn như xen tạp các vật, bày ra đức, phân biệt phải trái, thì không có các hào giữa sẽ không đủ."
+      },
+      {
+       "hanzi": "噫，亦要存亡吉凶，則居可知矣。知者觀其彖辭，則思過半矣。",
+       "hanviet": "Y, diệc yêu tồn vong cát hung, tắc cư khả tri hĩ. Trí giả quan kỳ thoán từ, tắc tư quá bán hĩ.",
+       "translation": "Ôi, cũng là để tìm hiểu còn mất, cát hung, ngồi yên cũng biết được. Người trí xem lời Thoán thì đã hiểu quá nửa."
+      },
+      {
+       "hanzi": "二與四同功而異位，其善不同：二多譽，四多懼，近也。柔之為道，不利近者，其要無咎，其用柔中也。",
+       "hanviet": "Nhị dữ tứ đồng công nhi dị vị, kỳ thiện bất đồng: Nhị đa dự, tứ đa cụ, cận dã. Nhu chi vi đạo, bất lợi cận giả, kỳ yếu vô cữu, kỳ dụng nhu trung dã.",
+       "translation": "Hào hai và hào bốn cùng công dụng (đều là vị âm) mà khác ngôi, chỗ tốt không giống nhau: hào hai thường được khen, hào bốn thường lo sợ, vì gần (vua). Đạo của mềm (âm) vốn không lợi ở chỗ xa; cốt yếu là không lỗi, vì nó dùng cái mềm mà đắc trung."
+      },
+      {
+       "hanzi": "三與五同功而異位，其遇不同：三多凶，五多功，貴賤之等也。其柔危，其剛勝邪？",
+       "hanviet": "Tam dữ ngũ đồng công nhi dị vị, kỳ ngộ bất đồng: Tam đa hung, ngũ đa công, quý tiện chi đẳng dã. Kỳ nhu nguy, kỳ cương thắng da?",
+       "translation": "Hào ba và hào năm cùng công dụng (đều là vị dương) mà khác ngôi, cảnh ngộ không giống nhau: hào ba thường gặp hung, hào năm thường có công, vì sang hèn có thứ bậc. Hào mềm ở đó thì nguy, hào cứng thì thắng được chăng?"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "title": "Ba tài",
+     "summary": "Dịch gồm đạo trời, người, đất; nhân đôi ba tài thành sáu hào.",
+     "units": [
+      {
+       "hanzi": "易之為書也，廣大悉備：有天道焉，有人道焉，有地道焉，兼三材而兩之，故六。六者，非它也，三材之道也。",
+       "hanviet": "Dịch chi vi thư dã, quảng đại tất bị: Hữu thiên đạo yên, hữu nhân đạo yên, hữu địa đạo yên, kiêm tam tài nhi lưỡng chi, cố lục. Lục giả, phi tha dã, tam tài chi đạo dã.",
+       "translation": "Dịch là sách rộng lớn đầy đủ: có đạo trời, có đạo người, có đạo đất. Gồm ba tài mà nhân đôi, nên thành sáu. Sáu ấy không phải gì khác, chính là đạo của ba tài."
+      },
+      {
+       "hanzi": "道有變動，故曰爻；爻有等，故曰物；物相雜，故曰文；文不當，故吉凶生焉。",
+       "hanviet": "Đạo hữu biến động, cố viết hào; hào hữu đẳng, cố viết vật; vật tương tạp, cố viết văn; văn bất đáng, cố cát hung sinh yên.",
+       "translation": "Đạo có biến động nên gọi là hào; hào có thứ bậc nên gọi là vật; vật lẫn nhau nên gọi là văn; văn không xứng đáng nên cát hung sinh ra."
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "title": "Dịch ra đời trong lo âu",
+     "summary": "Dịch hưng vào cuối Ân đầu Chu, thời Văn Vương và Trụ; lời nhiều lo sợ, lo sợ thì bình yên.",
+     "units": [
+      {
+       "hanzi": "易之興也，其當殷之末世，周之盛德邪！當文王與紂之事邪！",
+       "hanviet": "Dịch chi hưng dã, kỳ đương Ân chi mạt thế, Chu chi thịnh đức da! Đương Văn Vương dữ Trụ chi sự da!",
+       "translation": "Dịch thịnh lên có lẽ vào cuối đời Ân, lúc đức nhà Chu đang thịnh chăng! Vào lúc có chuyện giữa Văn Vương và vua Trụ chăng!"
+      },
+      {
+       "hanzi": "是故其辭危，危者使平，易者使傾，其道甚大，百物不廢，懼以終始，其要无咎；此之謂易之道也。",
+       "hanviet": "Thị cố kỳ từ nguy, nguy giả sử bình, dị giả sử khuynh, kỳ đạo thậm đại, bách vật bất phế, cụ dĩ chung thủy, kỳ yếu vô cữu; thử chi vị Dịch chi đạo dã.",
+       "translation": "Cho nên lời của nó đầy lo sợ: lo sợ thì được bình yên, khinh dễ thì bị nghiêng đổ. Đạo ấy rất lớn, trăm vật không bỏ sót; giữ lòng lo sợ từ đầu đến cuối, cốt yếu là không lỗi. Đó gọi là đạo của Dịch."
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "title": "Dễ để biết hiểm, giản để biết trở",
+     "summary": "Càn dễ mà biết hiểm, Khôn giản mà biết trở; cuối cùng: nhìn lời nói biết lòng người.",
+     "units": [
+      {
+       "hanzi": "夫乾，天下之至健也；德行恒易以知險。夫坤，天下之至順也；德行恒簡以知阻。能說諸心，能研諸侯之慮，定天下之吉凶，成天下之亹亹者。",
+       "hanviet": "Phù Càn, thiên hạ chi chí kiện dã; đức hạnh hằng dị dĩ tri hiểm. Phù Khôn, thiên hạ chi chí thuận dã; đức hạnh hằng giản dĩ tri trở. Năng duyệt chư tâm, năng nghiên chư hầu chi lự, định thiên hạ chi cát hung, thành thiên hạ chi vỉ vỉ giả.",
+       "translation": "Càn là cái mạnh nhất thiên hạ, đức hạnh luôn dễ dàng mà biết chỗ hiểm; Khôn là cái thuận nhất thiên hạ, đức hạnh luôn giản dị mà biết chỗ trở ngại. Làm vui được lòng người, nghiền ngẫm được nỗi lo của chư hầu, định được cát hung thiên hạ, giúp thiên hạ siêng năng gắng gỏi."
+      },
+      {
+       "hanzi": "是故變化云為，吉事有祥，象事知器，占事知來。",
+       "hanviet": "Thị cố biến hóa vân vi, cát sự hữu tường, tượng sự tri khí, chiêm sự tri lai.",
+       "translation": "Cho nên biến hoá trong lời nói việc làm, việc tốt có điềm lành; xem tượng của việc thì biết khí cụ, chiêm việc thì biết việc sắp tới."
+      },
+      {
+       "hanzi": "天地設位，聖人成能；人謀鬼謀，百姓與能。八卦以象告，爻彖以情言，剛柔雜居，而吉凶可見矣。變動以利言，吉凶以情遷。",
+       "hanviet": "Thiên địa thiết vị, thánh nhân thành năng; nhân mưu quỷ mưu, bách tính dự năng. Bát quái dĩ tượng cáo, hào thoán dĩ tình ngôn, cương nhu tạp cư, nhi cát hung khả kiến hĩ. Biến động dĩ lợi ngôn, cát hung dĩ tình thiên.",
+       "translation": "Trời đất đặt ngôi, thánh nhân làm nên tài năng; người mưu, quỷ thần mưu, trăm họ cùng tham dự. Tám quái dùng hình tượng để báo, hào và thoán dùng tình ý để nói; cương nhu ở lẫn nhau mà thấy được cát hung. Biến động thì nói theo lợi, cát hung thì đổi theo tình."
+      },
+      {
+       "hanzi": "是故愛惡相攻而吉凶生，遠近相取而悔吝生，情偽相感而利害生。凡易之情，近而不相得，則凶或害之，悔且吝。",
+       "hanviet": "Thị cố ái ố tương công nhi cát hung sinh, viễn cận tương thủ nhi hối lận sinh, tình nguỵ tương cảm nhi lợi hại sinh. Phàm Dịch chi tình, cận nhi bất tương đắc, tắc hung hoặc hại chi, hối thả lận.",
+       "translation": "Cho nên yêu ghét đánh nhau mà sinh cát hung, xa gần lấy nhau mà sinh hối lận, thật giả cảm nhau mà sinh lợi hại. Phàm tình trong Dịch, gần nhau mà không hợp thì hung, hoặc bị hại, hối và lận."
+      },
+      {
+       "hanzi": "將叛者其辭慚，中心疑者其辭枝；吉人之辭寡，躁人之辭多；誣善之人其辭游，失其守者其辭屈。",
+       "hanviet": "Tương bạn giả kỳ từ tàm, trung tâm nghi giả kỳ từ chi; cát nhân chi từ quả, táo nhân chi từ đa; vu thiện chi nhân kỳ từ du, thất kỳ thủ giả kỳ từ khuất.",
+       "translation": "Kẻ sắp phản thì lời ngượng ngập; kẻ trong lòng ngờ vực thì lời rẽ nhánh; người tốt lời ít; người nóng nảy lời nhiều; kẻ vu cho người thiện thì lời lông bông; kẻ mất chỗ đứng của mình thì lời khuất phục."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
