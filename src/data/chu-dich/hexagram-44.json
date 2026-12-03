@@ -15,6 +15,14 @@
     "english": "Gou shows a female who is bold and strong. It will not be good to marry (such) a female."
   },
 
+  "thoanTruyen": {
+    "hanzi": "姤，遇也，柔遇剛也。勿用取女，不可與長也。天地相遇，品物咸章也。剛遇中正，天下大行也。姤之時義大矣哉！",
+    "hanviet": "Cấu, ngộ dã, nhu ngộ cương dã. Vật dụng thủ nữ, bất khả dữ trường dã. Thiên địa tương ngộ, phẩm vật hàm chương dã. Cương ngộ trung chính, thiên hạ đại hành dã. Cấu chi thời nghĩa đại hĩ tai!",
+    "translation": "Cấu là gặp, mềm gặp cứng. Đừng lấy người con gái ấy, vì không thể sống với nhau lâu dài. Trời đất gặp nhau thì muôn loài đều rực rỡ. Cứng gặp được chỗ trung chính, thì thiên hạ đại hành. Ý nghĩa của thời Cấu lớn lao thay!",
+    "explain": "Cấu là cuộc gặp bất ngờ: một chút âm vừa xuất hiện dưới năm dương. Mầm nhỏ có thể lớn nhanh, nên phải cảnh giác từ đầu, nhưng gặp gỡ đúng đắn thì sinh ra điều lớn.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "天下有風，姤；后以施命誥四方。",
     "hanviet": "Thiên hạ hữu phong, cấu; hậu dĩ thi mệnh cáo tứ phương.",
@@ -69,12 +77,17 @@
       "id": 1,
       "name": "Sơ Lục",
       "hanzi": "初六：繫于金柅，貞吉，有攸往，見凶，羸豕孚蹢躅。",
-      "hanviet": "Sơ Lục: Hệ vu kim chi, trinh cát, hữu du vãng, kiến hung, luy thử phu đích tục.",
+      "hanviet": "Sơ Lục: Hệ vu kim chi, trinh cát, hữu du vãng, kiến hung, luy thỉ phu đích tục.",
       "translation": "Buộc chặt vào kim loại phanh xe, giữ bền là tốt, có nơi để tiến nhưng thấy liền thì xấu; như lợn gầy, tin chắc sẽ dùi dụi không dừng.",
       "english": "Subject should be kept (like a carriage) tied and fastened to a metal drag for good fortune. Moving brings evil; he resembles a lean pig, which is sure to keep jumping about.",
       "explain": "Vị trí thấp nhất, được gặp bất ngờ — nên giữ chặt bản thân bằng kỷ luật, đừng chạy theo điều mới gặp ngay.",
       "itExample": "Gặp được startup/tool mới hấp dẫn — team muốn thử ngay, nhưng cần 'buộc chặt' quyết định, giữ vững strategy cũ trước khi POC xong.",
-      "lifeExample": "Gặp được người mới hấp dẫn — nên giữ bình tĩnh, buộc chặt cảm xúc, không vội bay lắc ngay."
+      "lifeExample": "Gặp được người mới hấp dẫn — nên giữ bình tĩnh, buộc chặt cảm xúc, không vội bay lắc ngay.",
+      "tieuTuong": {
+        "hanzi": "係于金柅，柔道牽也。",
+        "hanviet": "Hệ vu kim nỉ, nhu đạo khiên dã.",
+        "translation": "Buộc vào trụ phanh bằng kim loại, vì đạo mềm đang lôi kéo."
+      }
     },
     {
       "id": 2,
@@ -85,7 +98,12 @@
       "english": "He has a wallet of fish. There will be no error. But it will not be well to let (the subject of the first line) go forward to the guests.",
       "explain": "Có kho tàng riêng, không lỗi — nhưng không nên chia sẻ hay chiêu đãi khách mới, đừng để nó thành tài sản công khai.",
       "itExample": "Team có một tool/codebase nội bộ tốt nhưng không nên open source hay share với đối tác mới; giữ kín là an toàn hơn.",
-      "lifeExample": "Có một bí quyết/tài năng riêng, không nên chia sẻ với người mới gặp — giữ kín để tự bảo vệ."
+      "lifeExample": "Có một bí quyết/tài năng riêng, không nên chia sẻ với người mới gặp — giữ kín để tự bảo vệ.",
+      "tieuTuong": {
+        "hanzi": "包有魚，義不及賓也。",
+        "hanviet": "Bao hữu ngư, nghĩa bất cập tân dã.",
+        "translation": "Trong bọc có cá, theo lẽ không đến tay khách."
+      }
     },
     {
       "id": 3,
@@ -96,7 +114,12 @@
       "english": "One from whose buttocks the skin has been stripped walks with difficulty. The position is perilous, but there will be no great error.",
       "explain": "Tổn thương từ lần gặp gỡ — bước đi khó khăn, nguy hiểm, nhưng vẫn có thể vượt qua nếu cảnh báo cao độ.",
       "itExample": "Integrate với API mới, gặp khó khăn không lường (performance issue, security hole) — bị tổn thương nhưng nếu nhận ra sớm, fix nhanh thì không thành vấn đề lớn.",
-      "lifeExample": "Gặp người mới có sự cố nho nhỏ — bị tổn thương, nhưng nếu lý trí cảnh báo, không đi sâu vào thì không bị tổn hại lớn."
+      "lifeExample": "Gặp người mới có sự cố nho nhỏ — bị tổn thương, nhưng nếu lý trí cảnh báo, không đi sâu vào thì không bị tổn hại lớn.",
+      "tieuTuong": {
+        "hanzi": "其行次且，行未牽也。",
+        "hanviet": "Kỳ hành thứ thả, hành vị khiên dã.",
+        "translation": "Đi đứng ngập ngừng, vì đi mà chưa bị lôi kéo."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "Subject carries a wallet, but no fish in it. This will give rise to evil.",
       "explain": "Cố gắng kết nối mà không có gì để đáp lại — đó là lỗi, sẽ tạo ra xung đột.",
       "itExample": "Đi partnership mà team không có gì tốt để mang ra trao đổi — đối tác sẽ thất vọng, xảy ra xung đột.",
-      "lifeExample": "Gặp người mới, cố tỏ ra thân thiện nhưng không có gì chân thực để cho — sẽ bị coi là giả tạo, xảy ra hiểu lầm."
+      "lifeExample": "Gặp người mới, cố tỏ ra thân thiện nhưng không có gì chân thực để cho — sẽ bị coi là giả tạo, xảy ra hiểu lầm.",
+      "tieuTuong": {
+        "hanzi": "无魚之凶，遠民也。",
+        "hanviet": "Vô ngư chi hung, viễn dân dã.",
+        "translation": "Cái xấu của việc không có cá, vì xa dân."
+      }
     },
     {
       "id": 5,
@@ -118,18 +146,28 @@
       "english": "A medlar tree overspreading the gourd beneath it. If he keep his brilliant qualities concealed, (a good issue) will descend (as) from Heaven.",
       "explain": "Vị trí vua, gặp được cái quý tuy khó, nhưng giữ kín sáng suốt của mình — thiên lời sẽ ban phát.",
       "itExample": "Leader gặp được acquisition offer hoặc partnership lớn, nhưng giữ kín chiến lược riêng, không vội tỏ lộ mục tiêu — kết quả tốt lành sẽ đến từ trên cao (board, investor).",
-      "lifeExample": "Gặp được cơ hội tốt, nhưng giữ bình tĩnh, không khoe khoang — kết quả may mắn sẽ tự đến từ trời."
+      "lifeExample": "Gặp được cơ hội tốt, nhưng giữ bình tĩnh, không khoe khoang — kết quả may mắn sẽ tự đến từ trời.",
+      "tieuTuong": {
+        "hanzi": "九五含章，中正也。有隕自天，志不舍命也。",
+        "hanviet": "Cửu Ngũ hàm chương, trung chính dã. Hữu vẫn tự thiên, chí bất xả mệnh dã.",
+        "translation": "Cửu Ngũ ngậm vẻ đẹp, vì trung chính. Có điều từ trời rơi xuống, vì chí không bỏ mệnh."
+      }
     },
     {
       "id": 6,
       "name": "Thượng Cửu",
       "hanzi": "上九：姤其角，吝，无咎。",
-      "hanviet": "Thượng Cửu: Cấu kỳ giác, lạp, vô cữu.",
+      "hanviet": "Thượng Cửu: Cấu kỳ giác, lận, vô cữu.",
       "translation": "Gặp bằng sừng, có chút xấu hổ, nhưng không có lỗi.",
       "english": "Receiving others on his horns. There will be occasion for regret, but there will be no error.",
       "explain": "Hào cuối, cao quá, gặp từ trên xuống — hơi xấu hổ, nhưng nếu vẫn giữ được nguyên tắc thì không sai.",
       "itExample": "VIP customer gặp tại hội nghị lớn, nhưng kỳ vọng cao — có chút xấu hổ nếu không meet expectations, nhưng nếu giữ vững value proposition thì không bị chỉ trích.",
-      "lifeExample": "Gặp được người lớn hay có uy tín — có chút lo sợ bị nhìn thấp, nhưng nếu giữ vững bản thân thì không có lỗi."
+      "lifeExample": "Gặp được người lớn hay có uy tín — có chút lo sợ bị nhìn thấp, nhưng nếu giữ vững bản thân thì không có lỗi.",
+      "tieuTuong": {
+        "hanzi": "姤其角，上窮吝也。",
+        "hanviet": "Cấu kỳ giác, thượng cùng lận dã.",
+        "translation": "Gặp ở chỗ sừng, vì ở trên đã cùng mà đáng tiếc."
+      }
     }
   ],
 

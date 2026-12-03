@@ -10,9 +10,17 @@
 
   "judgment": {
     "hanzi": "未濟：亨。小狐汔濟，濡其尾，无攸利。",
-    "hanviet": "Vị Tế: Hanh. Tiểu hồ khí tế, nhuận kỳ vĩ, vô du lợi.",
+    "hanviet": "Vị Tế: Hanh. Tiểu hồ ngật tế, nhu kỳ vĩ, vô du lợi.",
     "translation": "Vị Tế (Chưa qua được): hanh thông; con cáo nhỏ gần như qua được dòng, nhưng bị ướt đuôi — không có lợi gì.",
     "english": "Wei Ji intimates progress and success (in the circumstances which it implies). (We see) a young fox that has nearly crossed (the stream), when its tail gets immersed. There will be no advantage in any way."
+  },
+
+  "thoanTruyen": {
+    "hanzi": "未濟，亨；柔得中也。小狐汔濟，未出中也。濡其尾，无攸利；不續終也。雖不當位，剛柔應也。",
+    "hanviet": "Vị Tế, hanh; nhu đắc trung dã. Tiểu hồ ngật tế, vị xuất trung dã. Nhu kỳ vĩ, vô du lợi; bất tục chung dã. Tuy bất đáng vị, cương nhu ứng dã.",
+    "translation": "Vị Tế hanh thông, vì mềm được giữa. Cáo nhỏ gần qua sông, vì chưa ra khỏi chỗ giữa. Ướt đuôi, không có gì lợi, vì không nối tiếp đến cùng. Tuy không đúng ngôi, nhưng cứng mềm đều ứng nhau.",
+    "explain": "Vị Tế là \"chưa qua sông\", quẻ cuối cùng của Kinh Dịch. Kết thúc bằng sự chưa hoàn tất để nói rằng biến dịch không bao giờ dừng: mọi kết thúc là một khởi đầu mới, và phải cẩn thận đến bước cuối.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
   },
 
   "daTuong": {
@@ -59,12 +67,17 @@
       "id": 1,
       "name": "Sơ Lục",
       "hanzi": "初六：濡其尾，吝。",
-      "hanviet": "Sơ Lục: Nhuận kỳ vĩ, lận.",
+      "hanviet": "Sơ Lục: Nhu kỳ vĩ, lận.",
       "translation": "Ướt đuôi — tiếc nuối, tự hối.",
       "english": "The first SIX, divided, shows its subject (like a fox) whose tail gets immersed. There will be occasion for regret.",
       "explain": "Bước đầu chưa qua được — nước chưa qua mà đuôi đã ướt, còn phải đi xa, đó là tiếc nuối.",
       "itExample": "MVP chưa launch, nhưng đã gặp bug — chưa qua finish line mà đã tổn thương.",
-      "lifeExample": "Bước vào dự án chưa sẵn sàng, gặp khó ngay — tiếc nuối vì khiêm tốn hơn."
+      "lifeExample": "Bước vào dự án chưa sẵn sàng, gặp khó ngay — tiếc nuối vì khiêm tốn hơn.",
+      "tieuTuong": {
+        "hanzi": "濡其尾，亦不知極也。",
+        "hanviet": "Nhu kỳ vĩ, diệc bất tri cực dã.",
+        "translation": "Ướt đuôi, cũng là không biết đến giới hạn."
+      }
     },
     {
       "id": 2,
@@ -75,7 +88,12 @@
       "english": "The second NINE, undivided, shows its subject dragging back his (carriage-) wheel. With firmness and correctness there will be good fortune.",
       "explain": "Nhận thấy chưa sẵn sàng, kéo lại làm lại — dù chậm nhưng kiên định sẽ tốt.",
       "itExample": "Feature chưa ready, rollback, fix proper — dù delay deadline nhưng quality tốt, cuối cùng lucky.",
-      "lifeExample": "Khi thấy hướng sai, kéo lại, làm lại — dù tốn thời gian nhưng cuối cùng tốt."
+      "lifeExample": "Khi thấy hướng sai, kéo lại, làm lại — dù tốn thời gian nhưng cuối cùng tốt.",
+      "tieuTuong": {
+        "hanzi": "九二貞吉，中以行正也。",
+        "hanviet": "Cửu Nhị trinh cát, trung dĩ hành chính dã.",
+        "translation": "Cửu Nhị bền thì tốt, vì giữ trung mà làm điều chính."
+      }
     },
     {
       "id": 3,
@@ -86,7 +104,12 @@
       "english": "The third SIX, divided, shows its subject, with (the state of things) not yet remedied, advancing on; which will lead to evil. But there will be advantage in (trying to) cross the great stream.",
       "explain": "Chưa xong mà cố tiến là xấu, nhưng có cơ hội lớn (qua dòng lớn) nên cũng có lợi.",
       "itExample": "Hiện tại có bug nhưng cơ hội market lớn, phải quyết định: fix hoàn hảo hay launch với risk.",
-      "lifeExample": "Giai đoạn chưa hoàn toàn sẵn sàng nhưng cơ hội lớn đến — cần quyết định có dám bước vào risk."
+      "lifeExample": "Giai đoạn chưa hoàn toàn sẵn sàng nhưng cơ hội lớn đến — cần quyết định có dám bước vào risk.",
+      "tieuTuong": {
+        "hanzi": "未濟征凶，位不當也。",
+        "hanviet": "Vị tế chinh hung, vị bất đáng dã.",
+        "translation": "Chưa qua sông mà tiến lên thì xấu, vì ngôi không xứng."
+      }
     },
     {
       "id": 4,
@@ -97,7 +120,12 @@
       "english": "The fourth NINE, undivided, shows its subject by firm correctness obtaining good fortune, so that all occasion for repentance disappears.",
       "explain": "Gần vị trí lãnh đạo — kiên định sẽ được thưởng sau 3 năm chờ đợi (công tác dài hạn).",
       "itExample": "Long term project: discipline execution, kiên định theo kế hoạch 3 năm, cuối cùng success được công nhân.",
-      "lifeExample": "Career growth: kiên định, đúng hướng, 3-5 năm sẽ harvest kết quả."
+      "lifeExample": "Career growth: kiên định, đúng hướng, 3-5 năm sẽ harvest kết quả.",
+      "tieuTuong": {
+        "hanzi": "貞吉悔亡，志行也。",
+        "hanviet": "Trinh cát hối vong, chí hành dã.",
+        "translation": "Bền thì tốt, hối hận mất, vì chí được thi hành."
+      }
     },
     {
       "id": 5,
@@ -108,18 +136,28 @@
       "english": "The fifth SIX, divided, shows its subject by firm correctness obtaining good fortune, and having no occasion for repentance. (We see in him) the brightness of a superior man, and the possession of sincerity. There will be good fortune.",
       "explain": "Vị trí lãnh đạo tối cao, chưa qua được nhưng vẫn tỏa sáng bằng chính trực, lòng tin — sẽ tốt.",
       "itExample": "Leader vẫn đang journey, nhưng tỏa sáng qua integrity, transparency, user feedback loop — company vẫn grow.",
-      "lifeExample": "Sự nghiệp chưa 'arrived', nhưng tỏa sáng qua chính trực, tin tưởng — mọi người tin theo."
+      "lifeExample": "Sự nghiệp chưa 'arrived', nhưng tỏa sáng qua chính trực, tin tưởng — mọi người tin theo.",
+      "tieuTuong": {
+        "hanzi": "君子之光，其暉吉也。",
+        "hanviet": "Quân tử chi quang, kỳ huy cát dã.",
+        "translation": "Ánh sáng của người quân tử, toả rạng mà tốt."
+      }
     },
     {
       "id": 6,
       "name": "Thượng Cửu",
       "hanzi": "有孚于飲酒，无咎，濡其首，有孚失是。",
-      "hanviet": "Thượng Cửu: Hữu phu vu uống tửu, vô cữu, nhuận kỳ thủ, hữu phu thất thị.",
+      "hanviet": "Thượng Cửu: Hữu phu vu ẩm tửu, vô cữu, nhu kỳ thủ, hữu phu thất thị.",
       "translation": "Có lòng tin trong việc uống rượu tươi vui, không lỗi; nhúng cả đầu (tham lam), lòng tin mất ý đó.",
       "english": "The topmost NINE, undivided, shows its subject full of confidence and therefore feasting (quietly). There will be no error. (If he) cherish this confidence, till he (is like the fox who) gets his head immersed, it will fail of what is right.",
       "explain": "Hào cuối, cảnh báo: dừng lại 'uống rượu tươi vui' (thoả mãn tiến độ hiện tại) là an toàn; tham lam thêm (nhúng cả đầu) sẽ mất lòng tin.",
       "itExample": "MVP thành công, celebrate — đó là điểm kết thúc tốt. Cố tham thêm scale mà chưa ready → overwhelm → fail.",
-      "lifeExample": "Đạt được giai đoạn, dừng lại celebrate, học bài học, sẵn sàng giai đoạn kế tiếp — đó là khôn ngoan. Cố vội vàng tiếp tục → thất bại."
+      "lifeExample": "Đạt được giai đoạn, dừng lại celebrate, học bài học, sẵn sàng giai đoạn kế tiếp — đó là khôn ngoan. Cố vội vàng tiếp tục → thất bại.",
+      "tieuTuong": {
+        "hanzi": "飲酒濡首，亦不知節也。",
+        "hanviet": "Ẩm tửu nhu thủ, diệc bất tri tiết dã.",
+        "translation": "Uống rượu ướt đầu, cũng là không biết tiết độ."
+      }
     }
   ],
 

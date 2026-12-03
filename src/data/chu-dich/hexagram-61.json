@@ -15,6 +15,14 @@
     "english": "In Zhong Fu we have the (two) weak lines in the innermost part (of the figure), and strong lines occupying the central places (in the trigrams)... Pigs and fish (are moved), and there will be good fortune. There will be advantage in crossing the great stream. There will be advantage in being firm and correct."
   },
 
+  "thoanTruyen": {
+    "hanzi": "中孚，柔在內而剛得中。說而巽，孚，乃化邦也。豚魚吉，信及豚魚也。利涉大川，乘木舟虛也。中孚以利貞，乃應乎天也。",
+    "hanviet": "Trung Phu, nhu tại nội nhi cương đắc trung. Duyệt nhi tốn, phu, nãi hóa bang dã. Đồn ngư cát, tín cập đồn ngư dã. Lợi thiệp đại xuyên, thừa mộc chu hư dã. Trung Phu dĩ lợi trinh, nãi ứng hồ thiên dã.",
+    "translation": "Trung Phu: mềm ở bên trong mà cứng được giữa. Vui mà khiêm, có lòng tin, thì cảm hoá được cả nước. Heo cá cũng tốt, vì lòng tin lan đến cả heo cá. Lợi qua sông lớn, vì cưỡi thuyền gỗ rỗng. Lòng tin bên trong mà lợi bền, là ứng với trời.",
+    "explain": "Trung Phu là lòng thành từ bên trong (lòng trống, không thành kiến; cốt vững). Chữ tín thật sự cảm hoá được cả những kẻ khó cảm hoá nhất.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "澤上有風，中孚；君子以議獄緩死。",
     "hanviet": "Trạch thượng hữu phong, Trung Phu; quân tử dĩ nghị ngục hoãn tử.",
@@ -23,7 +31,7 @@
     "note": "Đại Tượng truyện (大象傳) — thuộc Thập Dực, lời bình về hình tượng quẻ, không phải Thoán từ gốc."
   },
 
-  "meaning": "Trung Phu là hình ảnh của lòng tin thật từ trong bụng (trung = giữa/nội tâm, phu = vợ/cặp đôi nguyên thủy = trung thành/tín chuẩn). Đặc biệt ở chỗ 2 hào âm dứa ở giữa, bao quanh bởi 4 hào dương mạnh — tượng trưng cho cái mềm mại/ẩn kín nhưng chân thành ở trung tâm. Lòng tin thật sự mạnh đến nỗi 'cho cả heo lợn cá' (những con vật hạ đẳng nhất) cũng phải tuân theo — ý chỉ sức mạnh siêu nhiên của sự chân thành. Sáu hào kể câu chuyện: yên tâm từ trong lòng (Cửu Sơ) → kêu gọi với tâm thành (Cửu Nhị, giống tiếng hạc gọi con) → gặp được đối tác nhưng lại bất ổn định (Lục Tam) → khoảng cách khoa học (Lục Tứ, mặt trăng gần tròn, ngựa bị mất) → niềm tin tuyệt đối (Cửu Ngũ) → cảnh báo sai lệch (Thượng Cửu, tiếng gà trống bay lên trời, từ đó sai lệch).",
+  "meaning": "Trung Phu là hình ảnh của lòng tin thật từ trong bụng (trung = giữa/nội tâm, phu = vợ/cặp đôi nguyên thủy = trung thành/tín chuẩn). Đặc biệt ở chỗ 2 hào âm dứa ở giữa, bao quanh bởi 4 hào dương mạnh — tượng trưng cho cái mềm mại/ẩn kín nhưng chân thành ở trung tâm. Lòng tin thật sự mạnh đến nỗi 'cho cả heo lợn cá' (những con vật hạ đẳng nhất) cũng phải tuân theo — ý chỉ sức mạnh siêu nhiên của sự chân thành. Sáu hào kể câu chuyện: yên tâm từ trong lòng (Sơ Cửu) → kêu gọi với tâm thành (Cửu Nhị, giống tiếng hạc gọi con) → gặp được đối tác nhưng lại bất ổn định (Lục Tam) → khoảng cách khoa học (Lục Tứ, mặt trăng gần tròn, ngựa bị mất) → niềm tin tuyệt đối (Cửu Ngũ) → cảnh báo sai lệch (Thượng Cửu, tiếng gà trống bay lên trời, từ đó sai lệch).",
 
   "computer_science": "Trung Phu giống internal API contract/invariant — một thỏa thuận mềm nhưng chân thành giữa các module/service. Không phải quy định cứng nhắc (contract test, type checking) mà là sự 'hiểu biết ngầm' lẫn nhau giữa các phần hệ thống. Khi hiểu biết này sâu sắc (genuine), hệ thống chạy mượt — ngay cả những 'heo lợn' (edge case, low-level component) cũng tự động align.",
 
@@ -77,14 +85,19 @@
   "yao": [
     {
       "id": 1,
-      "name": "Cửu Sơ",
+      "name": "Sơ Cửu",
       "hanzi": "初九：虞吉，有它不燕。",
-      "hanviet": "Cửu Sơ: Ngu cát, hữu tha bất yên.",
+      "hanviet": "Sơ Cửu: Ngu cát, hữu tha bất yên.",
       "translation": "Yên tâm từ trong, tốt lành; nếu còn tham lam không yên.",
       "english": "The first NINE, undivided, shows its subject resting (in himself). There will be good fortune. If he sought to any other, he would not find rest.",
       "explain": "Hào dưới cùng, gốc của sự tin tưởng — yên tâm từ trong lòng chính mình, không tìm kiếm ở ngoài.",
       "itExample": "Một engineer tự tin vào kiến thức/năng lực nội tại, không cần mưu mở ra bên ngoài — yên tâm, tập trung.",
-      "lifeExample": "Người có lòng tin thật đối với mục đích/con đường của mình, không dao động theo lời người khác — an tâm."
+      "lifeExample": "Người có lòng tin thật đối với mục đích/con đường của mình, không dao động theo lời người khác — an tâm.",
+      "tieuTuong": {
+        "hanzi": "初九虞吉，志未變也。",
+        "hanviet": "Sơ Cửu ngu cát, chí vị biến dã.",
+        "translation": "Sơ Cửu yên ổn thì tốt, vì chí chưa đổi."
+      }
     },
     {
       "id": 2,
@@ -95,18 +108,28 @@
       "english": "The second NINE, undivided, shows its subject (like) the crane crying out in her hidden retirement, and her young ones responding to her. (It is as if it were said), 'I have a cup of good spirits,' (and the response were), 'I will partake of it with you.'",
       "explain": "Gọi ra từ tâm với lòng thành tín — những người khác tự động đáp lại (con hạc nghe tiếng mẹ), tạo thành cộng đồng tự phát.",
       "itExample": "Một engineer chia sẻ ý tưởng/giải pháp chân thành trong team — người khác tự động chạm vào, cộng tác.",
-      "lifeExample": "Khi gọi ra từ lòng chân thành, mọi người tự động hưởng ứng — tạo nên dòng chảy tự nhiên."
+      "lifeExample": "Khi gọi ra từ lòng chân thành, mọi người tự động hưởng ứng — tạo nên dòng chảy tự nhiên.",
+      "tieuTuong": {
+        "hanzi": "其子和之，中心願也。",
+        "hanviet": "Kỳ tử hòa chi, trung tâm nguyện dã.",
+        "translation": "Con nó hoà theo, vì đó là mong muốn từ trong lòng."
+      }
     },
     {
       "id": 3,
       "name": "Lục Tam",
       "hanzi": "六三：得敵，或鼓或罷，或泣或歌。",
-      "hanviet": "Lục Tam: Đắc địch, hoặc cổ hoặc bả, hoặc khí hoặc ca.",
+      "hanviet": "Lục Tam: Đắc địch, hoặc cổ hoặc bả, hoặc khấp hoặc ca.",
       "translation": "Gặp được đối tác, lúc rơi rơi vãi vãi (lúc đánh trống reo, lúc thôi chuyên dùng, lúc khóc, lúc hát).",
       "english": "The third SIX, divided, shows its subject having met with his mate. Now he beats his drum, and now he leaves off. Now he weeps, and now he sings.",
       "explain": "Gặp được đối tác nhưng vẫn có sự bất ổn định, dao động — tình cảm bất định giữa vui buồn.",
       "itExample": "Partnership mới bắt đầu: năng lượng cao lúc, mệt mỏi lúc — qua giai đoạn adjustment.",
-      "lifeExample": "Mối quan hệ mới bắt đầu: hôm nay vui, hôm sau sợ, hôm khác lại bất an — chưa ổn định."
+      "lifeExample": "Mối quan hệ mới bắt đầu: hôm nay vui, hôm sau sợ, hôm khác lại bất an — chưa ổn định.",
+      "tieuTuong": {
+        "hanzi": "可鼓或罷，位不當也。",
+        "hanviet": "Khả cổ hoặc bãi, vị bất đáng dã.",
+        "translation": "Lúc đánh trống lúc ngừng, vì ngôi không xứng."
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "The fourth SIX, divided, shows its subject (like) the moon nearly full, and (like) a horse (in a chariot) whose fellow disappears. There will be no error.",
       "explain": "Giai đoạn chuẩn bị trưởng thành, nhưng cần tách rời một số thứ cũ — không phải lỗi mà là thiên nhiên.",
       "itExample": "Một project chuẩn bị mature: phải loại bỏ dependency cũ, tách rời legacy code — nó là bước thiên nhiên.",
-      "lifeExample": "Mối quan hệ trưởng thành: phải buông bỏ một số độc lập/kỳ vọng cũ — tách rời để gắn kết thật."
+      "lifeExample": "Mối quan hệ trưởng thành: phải buông bỏ một số độc lập/kỳ vọng cũ — tách rời để gắn kết thật.",
+      "tieuTuong": {
+        "hanzi": "馬匹亡，絕類上也。",
+        "hanviet": "Mã thất vong, tuyệt loại thượng dã.",
+        "translation": "Ngựa mất bạn đi cùng, vì dứt bỏ bè cánh mà theo người trên."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "The fifth NINE, undivided, shows its subject perfectly sincere, and linking (others) to him in closest union. There will be no error.",
       "explain": "Vị trí lãnh đạo tối cao — lòng tin thật của người đứng đầu kết nối tất cả mọi thứ lại với nhau.",
       "itExample": "CEO/leader thực sự tin vào tầm nhìn, team cảm nhận được và tự động align — không cần quản lý micro, tất cả tự chỉnh hướng.",
-      "lifeExample": "Một người lãnh đạo với lòng tin chân thành — những người xung quanh tự động tuân theo vì cảm nhận được sự thật."
+      "lifeExample": "Một người lãnh đạo với lòng tin chân thành — những người xung quanh tự động tuân theo vì cảm nhận được sự thật.",
+      "tieuTuong": {
+        "hanzi": "有孚攣如，位正當也。",
+        "hanviet": "Hữu phu luyến như, vị chính đáng dã.",
+        "translation": "Có lòng tin ràng buộc nhau, vì ngôi chính đáng."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "The topmost NINE, undivided, shows its subject in chanticleer (trying to) mount to heaven. Even with firm correctness there will be evil.",
       "explain": "Hào cuối, quá mức — cố gắng 'bay lên trời' (vượt quá bản chất) — dù cố gắng, vẫn sẽ thất bại.",
       "itExample": "Hệ thống quá confidence: overfit model, confidence quá cao → test không qua — sự chân thành bị lạc đường bởi kibitzer.",
-      "lifeExample": "Lòng tin quá cao (arrogance) — dù cố gắng, sẽ gặp thất bại vì vượt quá giới hạn hiện thực."
+      "lifeExample": "Lòng tin quá cao (arrogance) — dù cố gắng, sẽ gặp thất bại vì vượt quá giới hạn hiện thực.",
+      "tieuTuong": {
+        "hanzi": "翰音登于天，何可長也。",
+        "hanviet": "Hàn âm đăng vu thiên, hà khả trường dã.",
+        "translation": "Tiếng gà bay lên trời, làm sao lâu được."
+      }
     }
   ],
 

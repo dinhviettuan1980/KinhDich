@@ -15,6 +15,14 @@
     "english": "Tâ Kwo suggests to us a beam that is weak. There will be advantage in moving (under its conditions) in any direction whatever; there will be success."
   },
 
+  "thoanTruyen": {
+    "hanzi": "大過，大者過也。棟橈，本末弱也。剛過而中，巽而說行，利有攸往，乃亨。大過之時大矣哉！",
+    "hanviet": "Đại Quá, đại giả quá dã. Đống nạo, bản mạt nhược dã. Cương quá nhi trung, tốn nhi duyệt hành, lợi hữu du vãng, nãi hanh. Đại Quá chi thời đại hĩ tai!",
+    "translation": "Đại Quá là cái lớn vượt quá. Cột cái cong oằn, vì gốc và ngọn đều yếu. Cứng quá mà vẫn giữ trung, khiêm nhường mà vui vẻ làm, lợi có chỗ đi, nên hanh thông. Thời của Đại Quá lớn lao thay!",
+    "explain": "Đại Quá là lúc gánh nặng vượt sức chịu của kết cấu, như cây cột cong oằn. Cần hành động phi thường nhưng vẫn giữ trung và mềm mỏng, nếu không sẽ gãy.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "澤滅木，大過。君子以獨立不懼，遯世无悶。",
     "hanviet": "Trạch diệt mộc, Đại Quá; quân tử dĩ độc lập bất cụ, độn thế vô muộn.",
@@ -84,7 +92,12 @@
       "english": "The first SIX, divided, shows one placing mats of the white mao grass under things set on the ground. There will be no error.",
       "explain": "Hào đầu, âm nhu, biết thận trọng chuẩn bị kỹ nền tảng (lót đệm) trước khi đặt vật nặng lên — sự cẩn trọng ban đầu này giúp tránh sai lầm dù tình huống chung của quẻ là quá tải.",
       "itExample": "Trước khi launch 1 tính năng có thể gây tải lớn, chuẩn bị kỹ lưỡng: caching layer, rate limiting, rollback plan — 'lót đệm' cẩn thận trước khi đặt tải lên hệ thống.",
-      "lifeExample": "Trước một quyết định lớn, chuẩn bị kỹ lưỡng từng bước nhỏ (tài chính dự phòng, kế hoạch B) — sự cẩn trọng ban đầu giúp tránh rủi ro khi tình huống trở nên quá sức."
+      "lifeExample": "Trước một quyết định lớn, chuẩn bị kỹ lưỡng từng bước nhỏ (tài chính dự phòng, kế hoạch B) — sự cẩn trọng ban đầu giúp tránh rủi ro khi tình huống trở nên quá sức.",
+      "tieuTuong": {
+        "hanzi": "藉用白茅，柔在下也。",
+        "hanviet": "Tạ dụng bạch mao, nhu tại hạ dã.",
+        "translation": "Lót bằng cỏ tranh trắng, vì mềm ở dưới."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "The second NINE, undivided, shows a decayed willow producing shoots, or an old husband in possession of his young wife. There will be advantage in every way.",
       "explain": "Kết hợp giữa cái cũ/suy yếu (cây khô, ông già) với nguồn sinh khí mới (chồi non, vợ trẻ) tạo ra sự cân bằng bất ngờ giữa dư thừa và thiếu hụt — đây là cách xử lý khôn ngoan tình huống mất cân đối.",
       "itExample": "Kết hợp 1 legacy system cũ (đã 'khô') với 1 module mới nhỏ gọn, linh hoạt — tận dụng cái cũ ổn định kết hợp sinh khí mới thay vì bỏ hẳn hoặc giữ nguyên toàn bộ.",
-      "lifeExample": "Người lớn tuổi giàu kinh nghiệm hợp tác với người trẻ nhiều năng lượng mới — sự kết hợp bù trừ này thường mang lại kết quả tốt hơn cả hai đi riêng."
+      "lifeExample": "Người lớn tuổi giàu kinh nghiệm hợp tác với người trẻ nhiều năng lượng mới — sự kết hợp bù trừ này thường mang lại kết quả tốt hơn cả hai đi riêng.",
+      "tieuTuong": {
+        "hanzi": "老夫女妻，過以相與也。",
+        "hanviet": "Lão phu nữ thê, quá dĩ tương dữ dã.",
+        "translation": "Ông già lấy vợ trẻ, là vượt mức mà vẫn hợp nhau."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "The third NINE, undivided, shows a beam that is weak. There will be evil.",
       "explain": "Ở giữa quẻ, dương cương nhưng quá cứng nhắc, không chịu nhận trợ giúp từ hào âm bên dưới — sức mạnh không được nâng đỡ đúng cách sẽ dẫn tới gãy đổ.",
       "itExample": "Một service quá tải nhưng team cứ cố gánh một mình, không chịu chia sẻ tải qua horizontal scaling hay nhờ team khác hỗ trợ — cứng nhắc dẫn tới sụp đổ (outage).",
-      "lifeExample": "Cố gánh vác mọi việc một mình, không chịu nhờ ai giúp đỡ dù đang quá sức — sự cứng nhắc này dễ dẫn tới kiệt sức hoặc sai lầm nghiêm trọng."
+      "lifeExample": "Cố gánh vác mọi việc một mình, không chịu nhờ ai giúp đỡ dù đang quá sức — sự cứng nhắc này dễ dẫn tới kiệt sức hoặc sai lầm nghiêm trọng.",
+      "tieuTuong": {
+        "hanzi": "棟橈之凶，不可以有輔也。",
+        "hanviet": "Đống nạo chi hung, bất khả dĩ hữu phụ dã.",
+        "translation": "Cái xấu của cột oằn, vì không thể có ai giúp."
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "The fourth NINE, undivided, shows a beam curving upwards. There will be good fortune. If (the subject of it) looks for other (help but that of line one), there will be cause for regret.",
       "explain": "Cùng đối mặt tình huống quá tải như hào 3, nhưng hào này biết dựa vào sự hỗ trợ đúng chỗ (hào Sơ) nên cột được nâng đỡ vững — bài học về việc chấp nhận giúp đỡ từ đúng nguồn, không lan man tìm kiếm nơi khác.",
       "itExample": "Khi hệ thống quá tải, tech lead biết tận dụng đúng resource sẵn có (team đã quen việc) để gia cố kịp thời thay vì phân tán sang tìm giải pháp không liên quan — tập trung đúng chỗ mới cứu được tình thế.",
-      "lifeExample": "Khi gặp khó khăn lớn, chấp nhận sự giúp đỡ từ đúng người thân cận thay vì phân tán tìm kiếm ở nhiều nơi không đáng tin cậy."
+      "lifeExample": "Khi gặp khó khăn lớn, chấp nhận sự giúp đỡ từ đúng người thân cận thay vì phân tán tìm kiếm ở nhiều nơi không đáng tin cậy.",
+      "tieuTuong": {
+        "hanzi": "棟隆之吉，不橈乎下也。",
+        "hanviet": "Đống long chi cát, bất nạo hồ hạ dã.",
+        "translation": "Cái tốt của cột vồng lên, vì không oằn xuống phía dưới."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "The fifth NINE, undivided, shows a decayed willow producing flowers, or an old wife in possession of her young husband. There will be occasion neither for blame nor for praise.",
       "explain": "Hoa nở trên cây khô đẹp nhưng không bền — khác với chồi non ở hào 2 (còn khả năng phát triển lâu dài), đây là sự khởi sắc tạm thời, không tạo ra giá trị bền vững thực sự.",
       "itExample": "Một tính năng 'làm đẹp' vội vàng thêm vào hệ thống cũ để trông có vẻ hiện đại, nhưng không giải quyết vấn đề cốt lõi — trông ổn nhất thời nhưng không tạo giá trị lâu dài.",
-      "lifeExample": "Một mối quan hệ hay dự án tạo ấn tượng đẹp ban đầu nhưng thiếu nền tảng bền vững — cần tỉnh táo phân biệt vẻ ngoài khởi sắc với giá trị thực sự lâu dài."
+      "lifeExample": "Một mối quan hệ hay dự án tạo ấn tượng đẹp ban đầu nhưng thiếu nền tảng bền vững — cần tỉnh táo phân biệt vẻ ngoài khởi sắc với giá trị thực sự lâu dài.",
+      "tieuTuong": {
+        "hanzi": "枯楊生華，何可久也。老婦士夫，亦可醜也。",
+        "hanviet": "Khô dương sinh hoa, hà khả cửu dã. Lão phụ sĩ phu, diệc khả xú dã.",
+        "translation": "Dương khô nở hoa, làm sao lâu được. Bà già lấy chồng trẻ, cũng đáng xấu hổ."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "The topmost SIX, divided, shows its subject with extraordinary (boldness) wading through a stream, till the water hides the crown of his head. There will be evil, but no ground for blame.",
       "explain": "Hào cuối cùng, đẩy tình huống 'quá độ' tới cực điểm — thất bại gần như chắc chắn, nhưng vì đã dám hành động vì nghĩa lớn (không phải vì liều lĩnh vô nghĩa) nên không đáng bị trách cứ.",
       "itExample": "Một quyết định táo bạo cuối cùng để cứu dự án (ví dụ rewrite toàn bộ hệ thống trong thời gian gấp) có thể thất bại, nhưng nếu đã cân nhắc kỹ và hành động vì lý do chính đáng thì thất bại đó không đáng bị đổ lỗi.",
-      "lifeExample": "Đôi khi bạn chấp nhận rủi ro lớn, biết có thể thất bại, nhưng vì đó là điều đúng đắn cần làm — dù kết quả không như ý, hành động vì lẽ phải đó vẫn đáng được tôn trọng."
+      "lifeExample": "Đôi khi bạn chấp nhận rủi ro lớn, biết có thể thất bại, nhưng vì đó là điều đúng đắn cần làm — dù kết quả không như ý, hành động vì lẽ phải đó vẫn đáng được tôn trọng.",
+      "tieuTuong": {
+        "hanzi": "過涉之凶，不可咎也。",
+        "hanviet": "Quá thiệp chi hung, bất khả cữu dã.",
+        "translation": "Cái xấu của việc lội qua quá sâu, không thể trách được."
+      }
     }
   ],
 

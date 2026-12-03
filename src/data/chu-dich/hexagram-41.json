@@ -15,6 +15,14 @@
     "english": "In Sun, if there be sincerity (in him who employs it), there will be great good fortune. Freedom from error; Firmness and correctness that can be maintained; and advantage in every movement that shall be made. What is the use of this (hexagram)? By it are small sacrificial vessels, (which, when broken), can be made whole again. To all (such) use it is advantageous."
   },
 
+  "thoanTruyen": {
+    "hanzi": "損，損下益上，其道上行。損而有孚，元吉，无咎，可貞，利有攸往。曷之用？二簋可用享；二簋應有時。損剛益柔有時，損益盈虛，與時偕行。",
+    "hanviet": "Tổn, Tổn hạ ích thượng, kỳ đạo thượng hành. Tổn nhi hữu phu, nguyên cát, vô cữu, khả trinh, lợi hữu du vãng. Hạt chi dụng? Nhị quỹ khả dụng hưởng; nhị quỹ ứng hữu thời. Tổn cương ích nhu hữu thời, Tổn ích doanh hư, dữ thời giai hành.",
+    "translation": "Tổn: bớt dưới thêm trên, đạo ấy đi lên. Bớt mà có lòng tin, rất tốt, không lỗi, có thể giữ bền, lợi có chỗ đi. Dùng gì đây? Hai bát lễ đơn sơ cũng có thể dâng; hai bát đơn sơ phải hợp thời. Bớt cứng thêm mềm phải hợp thời; bớt và thêm, đầy và vơi, đều phải đi cùng thời.",
+    "explain": "Tổn là giảm bớt. Giảm đúng chỗ, với lòng thành, thì lại là được: lễ mọn mà thật lòng còn hơn lễ to mà giả. Bớt hay thêm đều phải xét thời.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "山下有澤，損；君子以懲忿窒慾。",
     "hanviet": "Sơn hạ hữu trạch, Tổn; quân tử dĩ trừng phẫn tắc dục.",
@@ -74,7 +82,12 @@
       "english": "If one is quick to take action, as soon as his work is done, there will be no error. Let him consider how far he should diminish (his contributions).",
       "explain": "Vị trí đầu tiên — nhanh chóng hoàn thành công việc hiện tại rồi tiến tới (không lần lượa), cân nhắc cắt bớt những gì không cần thiết.",
       "itExample": "Khi một sprint kết thúc, ngay lập tức move vào sprint tiếp, cân nhắc xóa test cases không còn relevant, deprecate API endpoint ít dùng — không delay, cắt bớt ngay.",
-      "lifeExample": "Khi kết thúc một project/giai đoạn, ngay lập tức move on, và cân nhắc xóa những tập quán cũ, chi phí cũ không còn cần thiết."
+      "lifeExample": "Khi kết thúc một project/giai đoạn, ngay lập tức move on, và cân nhắc xóa những tập quán cũ, chi phí cũ không còn cần thiết.",
+      "tieuTuong": {
+        "hanzi": "已事遄往，尚合志也。",
+        "hanviet": "Dĩ sự thuyên vãng, thượng hợp chí dã.",
+        "translation": "Xong việc thì đi nhanh, vì người trên hợp chí."
+      }
     },
     {
       "id": 2,
@@ -85,7 +98,12 @@
       "english": "It will be advantageous to maintain firm correctness. To go forward will be evil. By this decrease, (however), without (him) adding to himself, (his happiness) will be increased.",
       "explain": "Ở vị trí giữa của quẻ Tổn — không nên sáng suốt, không nên nổi loạn; giảm bớt (của mình) để tăng lên (của người khác/tổ chức) sẽ có lợi ích thực sự hơn.",
       "itExample": "Một senior engineer giảm bớt số features deliver để mentoring junior dev nhiều hơn; không phải 'mất' productivity, thực chất cả team giỏi lên, value tăng.",
-      "lifeExample": "Bố mẹ giảm bớt công việc cá nhân để có thời gian dạy dỗ con — là giảm bớt cá nhân nhưng gia đình được lợi nhiều hơn."
+      "lifeExample": "Bố mẹ giảm bớt công việc cá nhân để có thời gian dạy dỗ con — là giảm bớt cá nhân nhưng gia đình được lợi nhiều hơn.",
+      "tieuTuong": {
+        "hanzi": "九二利貞，中以為志也。",
+        "hanviet": "Cửu Nhị lợi trinh, trung dĩ vi chí dã.",
+        "translation": "Cửu Nhị lợi bền, vì lấy trung làm chí."
+      }
     },
     {
       "id": 3,
@@ -96,7 +114,12 @@
       "english": "If three men journey together, they will lose one of their number; if two men journey together, they will gain a friend. It is advantageous (for a man) to be alone.",
       "explain": "Một hào nói về group dynamics — ba người (lẻ loi, cân bằng không tốt) sẽ có xung đột, mất đi một; hai người hoặc một mình sẽ ổn định hơn. Bài học: đôi khi nhỏ hơn là tốt hơn.",
       "itExample": "Team 3 person quá khó quản lý động lực (2 vs 1, ai quyết định?); split thành 2 team nhỏ hoặc 1 person + contractor; kết quả hiệu quả hơn.",
-      "lifeExample": "Ba người đi du lịch sẽ gây xung đột về kế hoạch; hai người (hoặc một mình) sẽ ổn định hơn."
+      "lifeExample": "Ba người đi du lịch sẽ gây xung đột về kế hoạch; hai người (hoặc một mình) sẽ ổn định hơn.",
+      "tieuTuong": {
+        "hanzi": "一人行，三則疑也。",
+        "hanviet": "Nhất nhân hành, tam tắc nghi dã.",
+        "translation": "Một người đi, ba người thì sinh nghi."
+      }
     },
     {
       "id": 4,
@@ -107,18 +130,28 @@
       "english": "If one diminishes his ailment, (the subject of the condition) hastening (to act) will produce happiness. There will be no error.",
       "explain": "Giảm bớt những gì làm bệnh (technical debt, bad habits) mặc dù là 'tổn', nhưng nhanh chóng dẫn đến sự bình lạc.",
       "itExample": "Refactor 1 khó khăn, cutting scope thay vì delay further — nhanh chóng deliver quality baseline, team happy, không phải cố kéo dài.",
-      "lifeExample": "Cắt bỏ thói quen xấu (dù khó) — nhanh chóng cảm thấy đã khỏe hơn, không hối tiếc."
+      "lifeExample": "Cắt bỏ thói quen xấu (dù khó) — nhanh chóng cảm thấy đã khỏe hơn, không hối tiếc.",
+      "tieuTuong": {
+        "hanzi": "損其疾，亦可喜也。",
+        "hanviet": "Tổn kỳ tật, diệc khả hỷ dã.",
+        "translation": "Bớt bệnh của mình, cũng đáng mừng."
+      }
     },
     {
       "id": 5,
       "name": "Lục Ngũ",
       "hanzi": "六五：或益之，十朋之龜弗克違，元吉。",
-      "hanviet": "Lục Ngũ: Hoặc ích chi, thập pêng chi quy phất khả vi, nguyên cát.",
+      "hanviet": "Lục Ngũ: Hoặc ích chi, thập bằng chi quy phất khắc vi, nguyên cát.",
       "translation": "Ai đó (người khác) tăng/bổ sung cho (một mình tổn bớt), mười người bạn (ten yoked) của rùa (priceless) không thể từ chối — rất tốt lành.",
       "english": "Adding to (the stores of) its subject ten pairs of tortoise shells, and not opposing (his) sincerity, — (there will be) great good fortune.",
       "explain": "Hào này nói về sự đội thưởng từ người khác (vì chính trực của mình). Khi bạn 'tổn' bớt cái của mình để cho người khác lợi ích, Universe/karma sẽ bù đắp lại gấp bội.",
       "itExample": "Một engineer mentoring thực tập sinh (tổn bớt time của mình), sau đó được promote/award vì sự đóng góp vào culture — khi 'tổn' từ sự chân thành, lợi ích quay lại.",
-      "lifeExample": "Cha mẹ giảm bớt cho con học (tổn), con học giỏi ra, khi con lớn, con báo đáp lại (益 bù lại) gấp bội."
+      "lifeExample": "Cha mẹ giảm bớt cho con học (tổn), con học giỏi ra, khi con lớn, con báo đáp lại (益 bù lại) gấp bội.",
+      "tieuTuong": {
+        "hanzi": "六五元吉，自上佑也。",
+        "hanviet": "Lục Ngũ nguyên cát, tự thượng hựu dã.",
+        "translation": "Lục Ngũ rất tốt, vì được ở trên giúp."
+      }
     },
     {
       "id": 6,
@@ -129,7 +162,12 @@
       "english": "Adding to (what) he (should) not add to, (the subject of this) without (him) diminishing (what he should), (there will be) no error. With firm correctness there will be good fortune. There will be advantage in every movement that shall be made. He gets (this accomplishment) without (relying on) his country.",
       "explain": "Hào cuối cùng — mặc dù là 'tổn', nhưng khi giảm bớt của mình (tổn) để tăng lên cho tổ chức/đất nước (ích), kết quả là 'không cần nhà' (không dựa vào quyền lực, tự lực) nhưng vẫn được công nhận.",
       "itExample": "Một leader giảm bớt control trực tiếp (tổn) nhưng empower team autonomy (ích) — kết quả là team tự chạy, leader không phải 'ôm hết công việc' mà vẫn được ghi công.",
-      "lifeExample": "Cha mẹ từ bỏ control quá mức (tổn) nhưng trao quyền cho con (ích) — con tự lập, không cần người lớn 'quản' mà vẫn sâu sắc hơn."
+      "lifeExample": "Cha mẹ từ bỏ control quá mức (tổn) nhưng trao quyền cho con (ích) — con tự lập, không cần người lớn 'quản' mà vẫn sâu sắc hơn.",
+      "tieuTuong": {
+        "hanzi": "弗損益之，大得志也。",
+        "hanviet": "Phất tổn ích chi, đại đắc chí dã.",
+        "translation": "Không bớt mà thêm cho, thật đạt chí lớn."
+      }
     }
   ],
 

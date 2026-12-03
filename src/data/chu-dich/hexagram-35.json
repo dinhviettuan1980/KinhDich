@@ -15,6 +15,14 @@
     "english": "In Jin we see a prince who secures the tranquillity of the people, and is on that account presented with numerous horses (by the king), and admitted three times in one day to interviews (with him)."
   },
 
+  "thoanTruyen": {
+    "hanzi": "晉，進也。明出地上，順而麗乎大明，柔進而上行。是以康侯用錫馬蕃庶，晝日三接也。",
+    "hanviet": "Tấn, tiến dã. Minh xuất địa thượng, thuận nhi lệ hồ đại minh, nhu tiến nhi thượng hành. Thị dĩ Khang Hầu dụng tích mã phồn thứ, trú nhật tam tiếp dã.",
+    "translation": "Tấn là tiến lên. Ánh sáng ra khỏi mặt đất, thuận mà bám vào ánh sáng lớn, mềm mà tiến lên. Vì thế bậc hầu yên dân được ban nhiều ngựa, một ngày được tiếp ba lần.",
+    "explain": "Tấn là mặt trời mọc: thời thăng tiến. Tiến lên nhờ sự thuận hoà và gắn bó với điều sáng suốt, được người trên tin dùng.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "明出地上，晉；君子以自昭明德。",
     "hanviet": "Minh xuất địa thượng, Tấn; quân tử dĩ tự chiêu minh đức.",
@@ -74,7 +82,12 @@
       "english": "The first line, divided, shows its subject wishing to advance, but being kept back. Let him be firm and correct, and there will be good fortune. Though as yet he is not believed in, if he is magnanimous there will be no error.",
       "explain": "Vị trí thấp nhất, mới bắt đầu tiến nên chưa được ai tin tưởng hay công nhận — điều cần làm là giữ đúng hướng và kiên nhẫn, không nản lòng hay gượng ép.",
       "itExample": "PR đầu tiên của một dev mới bị reviewer từ chối/yêu cầu sửa nhiều lần — chưa có uy tín trong team; thay vì nản, cứ giữ chất lượng code và kiên nhẫn thì dần sẽ được ghi nhận.",
-      "lifeExample": "Người mới vào một môi trường, ý tưởng ban đầu chưa được ai tin tưởng — thay vì ép buộc người khác chấp nhận, giữ vững chuẩn mực và kiên nhẫn chờ thời cơ."
+      "lifeExample": "Người mới vào một môi trường, ý tưởng ban đầu chưa được ai tin tưởng — thay vì ép buộc người khác chấp nhận, giữ vững chuẩn mực và kiên nhẫn chờ thời cơ.",
+      "tieuTuong": {
+        "hanzi": "晉如，摧如；獨行正也。裕无咎；未受命也。",
+        "hanviet": "Tấn như, tồi như; độc hành chính dã. Dụ vô cữu; vị thụ mệnh dã.",
+        "translation": "Tiến lên rồi bị chặn lại, vẫn một mình làm điều chính. Thong thả thì không lỗi, vì chưa nhận mệnh chức."
+      }
     },
     {
       "id": 2,
@@ -85,7 +98,12 @@
       "english": "The second line, divided, shows the appearance of advancing, and yet of being sorrowful. But if its subject is firm and correct, there will be good fortune. He will receive this great blessing from his (grand-)mother.",
       "explain": "Đang trên đà tiến nhưng vẫn còn tâm lý lo âu, bất an — đây là cảm giác bình thường ở giai đoạn giữa; giữ vững sự đúng đắn sẽ được đền đáp bởi người có uy tín/kinh nghiệm hơn.",
       "itExample": "Đang dẫn dắt 1 dự án lớn đầu tiên, vẫn còn lo lắng dù mọi thứ tiến triển tốt — giữ vững cách làm đúng, cuối cùng nhận được sự hỗ trợ/tài nguyên quan trọng từ sếp lớn (senior sponsor) đúng lúc cần.",
-      "lifeExample": "Đang tiến bộ trong công việc nhưng vẫn hay tự nghi ngờ bản thân — nếu vẫn giữ đúng hướng, sự công nhận và giúp đỡ từ người đi trước sẽ đến."
+      "lifeExample": "Đang tiến bộ trong công việc nhưng vẫn hay tự nghi ngờ bản thân — nếu vẫn giữ đúng hướng, sự công nhận và giúp đỡ từ người đi trước sẽ đến.",
+      "tieuTuong": {
+        "hanzi": "受茲介福，以中正也。",
+        "hanviet": "Thụ tư giới phúc, dĩ trung chính dã.",
+        "translation": "Nhận phúc lớn ấy, vì trung và chính."
+      }
     },
     {
       "id": 3,
@@ -96,7 +114,12 @@
       "english": "The third line, divided, shows its subject trusted by all around him. All occasion for repentance will disappear.",
       "explain": "Đã qua giai đoạn nghi ngờ, giờ được cả tập thể công nhận và tin tưởng — sự đồng thuận của số đông xóa bỏ mọi lo lắng còn sót lại.",
       "itExample": "Một RFC/thiết kế kỹ thuật ban đầu gây tranh cãi, nhưng sau khi trình bày rõ ràng đã được cả team đồng thuận (consensus) — mọi nghi ngại trước đó không còn quan trọng.",
-      "lifeExample": "Sau một thời gian nỗ lực chứng minh bản thân, cuối cùng được đồng nghiệp/bạn bè tin tưởng rộng rãi — cảm giác bất an trước đó không còn nữa."
+      "lifeExample": "Sau một thời gian nỗ lực chứng minh bản thân, cuối cùng được đồng nghiệp/bạn bè tin tưởng rộng rãi — cảm giác bất an trước đó không còn nữa.",
+      "tieuTuong": {
+        "hanzi": "眾允之志，上行也。",
+        "hanviet": "Chúng doãn chi chí, thượng hành dã.",
+        "translation": "Chí của mọi người đều tin, là để cùng đi lên."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "The fourth line, undivided, shows its subject advancing like a marmot. However firm and correct he may try to be, his position is one of peril.",
       "explain": "Hào dương ở vị trí không xứng (âm vị) trong một quẻ đa phần âm — như kẻ chiếm giữ vị trí không thuộc về mình, dù cố gắng đúng mực vẫn tiềm ẩn rủi ro về mặt cấu trúc.",
       "itExample": "Một module/service chiếm quá nhiều tài nguyên chung so với vai trò thực sự của nó (giống con chuột đào hang chiếm chỗ) — dù code chạy đúng, kiến trúc lệch vai trò vẫn là rủi ro tiềm ẩn cần refactor.",
-      "lifeExample": "Giữ một vị trí không thật sự phù hợp với năng lực hay vai trò của mình — dù cố gắng làm đúng, cảm giác bấp bênh vẫn luôn tồn tại cho đến khi vị trí được điều chỉnh lại cho đúng."
+      "lifeExample": "Giữ một vị trí không thật sự phù hợp với năng lực hay vai trò của mình — dù cố gắng làm đúng, cảm giác bấp bênh vẫn luôn tồn tại cho đến khi vị trí được điều chỉnh lại cho đúng.",
+      "tieuTuong": {
+        "hanzi": "鼫鼠貞厲，位不當也。",
+        "hanviet": "Thạc thử trinh lệ, vị bất đáng dã.",
+        "translation": "Chuột đồng giữ bền mà nguy, vì ngôi không xứng."
+      }
     },
     {
       "id": 5,
@@ -118,7 +146,12 @@
       "english": "The fifth line, divided, shows that all occasion for repentance is disappearing. Let its subject not concern himself about loss or gain, and advancing will be fortunate, and in every way advantageous.",
       "explain": "Vị trí lãnh đạo trong quẻ Tấn — mọi lo âu đã qua, giờ chỉ cần tập trung tiến tới mà không tính toán thiệt hơn từng chút, kết quả chung cuộc sẽ tốt.",
       "itExample": "Một sản phẩm đã qua giai đoạn thử nghiệm nhiều rủi ro, giờ leadership quyết định đầu tư mạnh mà không quá lăn tăn từng chi phí nhỏ — hướng đi tổng thể đã rõ ràng và đúng đắn.",
-      "lifeExample": "Ở giai đoạn sự nghiệp đã tương đối vững, không cần tính toán thiệt hơn từng việc nhỏ nữa — cứ tiến về phía trước với sự tự tin đã được minh chứng."
+      "lifeExample": "Ở giai đoạn sự nghiệp đã tương đối vững, không cần tính toán thiệt hơn từng việc nhỏ nữa — cứ tiến về phía trước với sự tự tin đã được minh chứng.",
+      "tieuTuong": {
+        "hanzi": "失得勿恤，往有慶也。",
+        "hanviet": "Thất đắc vật tuất, vãng hữu khánh dã.",
+        "translation": "Mất hay được đừng lo, đi thì có phúc."
+      }
     },
     {
       "id": 6,
@@ -129,7 +162,12 @@
       "english": "The sixth line, undivided, shows its subject advancing his horns (only fit) to punish the rebellious in his own city. There will be peril, but there will also be good fortune, and no error, though he be firm and correct, there will be occasion for regret.",
       "explain": "Đỉnh cao nhất của quẻ Tấn — sức mạnh và vị thế đã đạt tới cực điểm, chỉ nên dùng để chấn chỉnh nội bộ chính mình, không nên vươn ra bên ngoài; dùng đúng mức thì không sai, nhưng nếu lạm dụng lâu dài sẽ hối tiếc.",
       "itExample": "Đã có đủ quyền hạn/uy tín để 'dọn dẹp' chính team hay codebase của mình (siết lại coding standard, xử lý nợ kỹ thuật nội bộ) — làm đúng phạm vi thì tốt, nhưng lạm dụng quyền lực để kiểm soát quá mức sẽ gây phản tác dụng lâu dài.",
-      "lifeExample": "Đạt được vị thế đủ mạnh để 'chỉnh đốn' người thân cận, đồng đội của mình — làm ở mức cần thiết thì ổn, nhưng nếu biến thành thói quen dùng quyền lực với người gần mình, sẽ để lại rạn nứt về sau."
+      "lifeExample": "Đạt được vị thế đủ mạnh để 'chỉnh đốn' người thân cận, đồng đội của mình — làm ở mức cần thiết thì ổn, nhưng nếu biến thành thói quen dùng quyền lực với người gần mình, sẽ để lại rạn nứt về sau.",
+      "tieuTuong": {
+        "hanzi": "維用伐邑，道未光也。",
+        "hanviet": "Duy dụng phạt ấp, đạo vị quang dã.",
+        "translation": "Chỉ dùng để đánh ấp của mình, vì đạo chưa sáng tỏ."
+      }
     }
   ],
 

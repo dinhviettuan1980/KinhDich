@@ -15,6 +15,14 @@
     "english": "Jie intimates that (under its conditions) there will be progress and attainment. (But) if the regulations (which it prescribes) be severe and difficult, they cannot be permanent."
   },
 
+  "thoanTruyen": {
+    "hanzi": "節，亨，剛柔分，而剛得中。苦節不可貞，其道窮也。說以行險，當位以節，中正以通。天地節而四時成，節以制度，不傷財，不害民。",
+    "hanviet": "Tiết, hanh, cương nhu phân, nhi cương đắc trung. Khổ Tiết bất khả trinh, kỳ đạo cùng dã. Duyệt dĩ hành hiểm, đáng vị dĩ Tiết, trung chính dĩ thông. Thiên địa Tiết nhi tứ thời thành, Tiết dĩ chế độ, bất thương tài, bất hại dân.",
+    "translation": "Tiết hanh thông, vì cứng mềm phân chia mà cứng được giữa. Tiết chế quá khắt khe thì không thể giữ bền, vì đường đã cùng. Vui mà đi qua hiểm, ở đúng ngôi để tiết chế, trung chính để thông suốt. Trời đất có tiết độ mà bốn mùa thành; tiết chế bằng chế độ, thì không hại của, không hại dân.",
+    "explain": "Tiết là chừng mực, như các đốt tre. Giới hạn hợp lý tạo ra sự thông suốt; giới hạn quá khắt khe thì không ai theo được lâu.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "澤上有水，節；君子以制數度，議德行。",
     "hanviet": "Trạch thượng hữu thủy, Tiết; quân tử dĩ chế số độ, nghị đức hành.",
@@ -74,7 +82,12 @@
       "english": "Its subject not quitting the courtyard outside his door. There will be no error.",
       "explain": "Hào đầu, vị trí thấp — giữ kỷ luật tự nguyện ở chỗ mình, không tham vọng vượt quá — đây là cách đúng đắn để bắt đầu.",
       "itExample": "Một junior dev biết giới hạn của mình (scope đúng, không mạo hiểm vượt quá), chỉ làm việc gán cho — đây là sự hiểu biết tốt, không lỗi.",
-      "lifeExample": "Một người mới vào tổ chức biết giữ kỷ luật, không vội chạy theo mọi cơ hội, chỉ focus vào việc của mình — đây là khôn ngoan."
+      "lifeExample": "Một người mới vào tổ chức biết giữ kỷ luật, không vội chạy theo mọi cơ hội, chỉ focus vào việc của mình — đây là khôn ngoan.",
+      "tieuTuong": {
+        "hanzi": "不出戶庭，知通塞也。",
+        "hanviet": "Bất xuất hộ đình, tri thông tắc dã.",
+        "translation": "Không ra khỏi sân trong, vì biết lúc thông lúc tắc."
+      }
     },
     {
       "id": 2,
@@ -85,7 +98,12 @@
       "english": "Its subject not quitting the courtyard inside his gate. There will be evil.",
       "explain": "Hào cơ quan, năng lực đã có nhưng vẫn bị giới hạn tự tạo — không dám bước ra, dẫn tới bị kẹt, không tiến bộ.",
       "itExample": "Engineer giỏi vẫn chỉ làm trong team của mình, không dám tham gia cross-team project hay mentoring — năng lực bị lãng phí, stagnate.",
-      "lifeExample": "Một người có năng lực nhưng tự giới hạn trong comfort zone, không dám bước ra thử thách mới — cuối cùng sự nghiệp bị kẹt."
+      "lifeExample": "Một người có năng lực nhưng tự giới hạn trong comfort zone, không dám bước ra thử thách mới — cuối cùng sự nghiệp bị kẹt.",
+      "tieuTuong": {
+        "hanzi": "不出門庭，失時極也。",
+        "hanviet": "Bất xuất môn đình, thất thời cực dã.",
+        "translation": "Không ra khỏi sân ngoài, vì lỡ mất thời cơ đúng lúc."
+      }
     },
     {
       "id": 3,
@@ -96,7 +114,12 @@
       "english": "With no appearance of observing proper regulations, we shall see him lamenting. But there will be no one to blame (but himself).",
       "explain": "Hào giữa, khó tính — hoặc tuân thủ giới hạn (dù khó chịu) hoặc vi phạm rồi sẽ hối hận; không có đường lùi.",
       "itExample": "Deadline chặt: hoặc scope down (tuân giới hạn, nhưng deadline vẫn chặt) hoặc delay => project fail (vi phạm deadline, nhưng tự chịu)",
-      "lifeExample": "Khi bị ép (deadline, budget, scope), hoặc tuân theo (khổ nhưng không lỗi) hoặc vi phạm (cuối cùng tự chịu hậu quả)."
+      "lifeExample": "Khi bị ép (deadline, budget, scope), hoặc tuân theo (khổ nhưng không lỗi) hoặc vi phạm (cuối cùng tự chịu hậu quả).",
+      "tieuTuong": {
+        "hanzi": "不節之嗟，又誰咎也。",
+        "hanviet": "Bất tiết chi ta, hựu thùy cữu dã.",
+        "translation": "Cái than thở vì không biết tiết chế, còn trách ai."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "Quietly and naturally (attentive to all) regulations. There will be progress and success.",
       "explain": "Gần vị trí lãnh đạo, tìm được giới hạn 'tự nhiên' mà không cảm thấy khó chịu — đây là điểm cân bằng lý tưởng.",
       "itExample": "Hệ thống đã ổn định với những giới hạn hợp lý (rate limit phù hợp, timeout sensible) — operate normally mà không tension.",
-      "lifeExample": "Một tổ chức tìm được quy tắc/quy trình mà team hài lòng tuân theo — không cảm thấy áp đặt mà thấy tự nhiên."
+      "lifeExample": "Một tổ chức tìm được quy tắc/quy trình mà team hài lòng tuân theo — không cảm thấy áp đặt mà thấy tự nhiên.",
+      "tieuTuong": {
+        "hanzi": "安節之亨，承上道也。",
+        "hanviet": "An tiết chi hanh, thừa thượng đạo dã.",
+        "translation": "Cái hanh thông của sự tiết chế yên ổn, vì theo đạo của người trên."
+      }
     },
     {
       "id": 5,
@@ -118,7 +146,12 @@
       "english": "Sweetly and acceptably enacting his regulations. There will be good fortune. Onward progress will afford ground for admiration.",
       "explain": "Vị trí lãnh đạo tối cao — đưa ra giới hạn mà mọi người sẵn sàng tuân theo (vì công bằng, rõ ràng) — dẫn tới sự tôn kính.",
       "itExample": "CEO công bố policy (remote work, budget per team, code review standard) mà engineer/team hài lòng vì rõ ràng, công bằng — công ty được kính trọng.",
-      "lifeExample": "Một leader đưa ra luật lệ mà mọi người sẵn sàng tuân theo vì thấy công bằng — leader đó được kính trọng lâu dài."
+      "lifeExample": "Một leader đưa ra luật lệ mà mọi người sẵn sàng tuân theo vì thấy công bằng — leader đó được kính trọng lâu dài.",
+      "tieuTuong": {
+        "hanzi": "甘節之吉，居位中也。",
+        "hanviet": "Cam tiết chi cát, cư vị trung dã.",
+        "translation": "Cái tốt của sự tiết chế ngọt ngào, vì ở ngôi giữa."
+      }
     },
     {
       "id": 6,
@@ -129,7 +162,12 @@
       "english": "Enacting regulations severe and difficult. Even with firmness and correctness there will be evil. But cause for repentance will (by and by) disappear.",
       "explain": "Hào cuối, quá khốc liệt — dù cố gắng kiên định, vẫn sẽ gặp xấu, nhưng khi hối tiếc rồi sẽ qua được (vì học được bài học).",
       "itExample": "Team quá khốc liệt về standards (coverage 100%, zero defect), dẫn tới burnout, lỗi tăng => dự án thất bại — nhưng từ đó học được cân bằng.",
-      "lifeExample": "Một người quá chặt chẽ với bản thân/người khác → conflict, burnout → cuối cùng học được cân bằng lý tưởng."
+      "lifeExample": "Một người quá chặt chẽ với bản thân/người khác → conflict, burnout → cuối cùng học được cân bằng lý tưởng.",
+      "tieuTuong": {
+        "hanzi": "苦節貞凶，其道窮也。",
+        "hanviet": "Khổ tiết trinh hung, kỳ đạo cùng dã.",
+        "translation": "Tiết chế khắc khổ, giữ bền thì xấu, vì đường đã cùng."
+      }
     }
   ],
 

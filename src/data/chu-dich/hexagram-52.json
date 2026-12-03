@@ -15,6 +15,14 @@
     "english": "When his repose is like the back, and he loses all consciousness of self; when he walks in his courtyard and does not see the people, there will be no error."
   },
 
+  "thoanTruyen": {
+    "hanzi": "艮，止也。時止則止，時行則行，動靜不失其時，其道光明。艮其止，止其所也。上下敵應，不相與也。是以不獲其身，行其庭不見其人，无咎也。",
+    "hanviet": "Cấn, chỉ dã. Thời chỉ tắc chỉ, thời hành tắc hành, động tĩnh bất thất kỳ thời, kỳ đạo quang minh. Cấn kỳ chỉ, chỉ kỳ sở dã. Thượng hạ địch ứng, bất tương dữ dã. Thị dĩ bất hoạch kỳ thân, hành kỳ đình bất kiến kỳ nhân, vô cữu dã.",
+    "translation": "Cấn là dừng. Lúc nên dừng thì dừng, lúc nên đi thì đi, động hay tĩnh đều không sai thời, đạo ấy sáng tỏ. Dừng ở chỗ dừng, là dừng đúng chỗ của nó. Trên dưới đối nhau mà không ứng, không cùng nhau. Vì thế không thấy thân mình, đi trong sân mà không thấy người, không lỗi.",
+    "explain": "Cấn là núi, là sự dừng lại. Dừng đúng lúc khó hơn đi: biết khi nào nên ngừng hành động, ngừng ham muốn, để tâm được tĩnh, đây là gốc của tu dưỡng.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "兼山，艮；君子以思不出其位。",
     "hanviet": "Kiêm sơn, Cấn; quân tử dĩ tư bất xuất kỳ vị.",
@@ -84,7 +92,12 @@
       "english": "The first line, magnetic, shows its subject keeping her toes at rest. There will be no error, but it will be advantageous for her to be persistently firm and correct.",
       "explain": "Dừng đúng lúc ngay từ bước đầu tiên là dễ nhất và an toàn nhất — ngăn chặn sai lầm trước khi nó kịp bắt đầu.",
       "itExample": "Chặn một thay đổi/feature request ngay từ giai đoạn đề xuất, trước khi bắt tay viết code, khi thấy nó không phù hợp — rẻ và an toàn hơn nhiều so với việc dừng giữa chừng.",
-      "lifeExample": "Từ chối một lời mời hay một quyết định sai ngay từ đầu, trước khi dấn thân vào — dễ dàng hơn nhiều so với việc phải rút lui giữa chừng."
+      "lifeExample": "Từ chối một lời mời hay một quyết định sai ngay từ đầu, trước khi dấn thân vào — dễ dàng hơn nhiều so với việc phải rút lui giữa chừng.",
+      "tieuTuong": {
+        "hanzi": "艮其趾，未失正也。",
+        "hanviet": "Cấn kỳ chỉ, vị thất chính dã.",
+        "translation": "Dừng ở ngón chân, chưa mất điều chính."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "The second line, magnetic, shows its subject keeping the calves of her legs at rest. She cannot help the subject of the line above whom she follows, and is dissatisfied in her mind.",
       "explain": "Muốn dừng lại nhưng vị trí phụ thuộc (bắp chân đi theo đùi) khiến không tự chủ được — đành bất lực nhìn người ở trên hành động sai mà không ngăn được.",
       "itExample": "Một kỹ sư biết một quyết định kiến trúc là sai nhưng không có quyền quyết định, chỉ là người thực thi theo cấp trên — đành bất lực, ấm ức trong lòng.",
-      "lifeExample": "Biết người mình đi cùng (sếp, đối tác) đang đi sai hướng nhưng vị trí của mình không đủ ảnh hưởng để ngăn lại — đành chịu đựng trong không thoải mái."
+      "lifeExample": "Biết người mình đi cùng (sếp, đối tác) đang đi sai hướng nhưng vị trí của mình không đủ ảnh hưởng để ngăn lại — đành chịu đựng trong không thoải mái.",
+      "tieuTuong": {
+        "hanzi": "不拯其隨，未退聽也。",
+        "hanviet": "Bất chửng kỳ tùy, vị thoái thính dã.",
+        "translation": "Không cứu được người mình theo, vì người ấy chưa chịu lui lại mà nghe."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "The third line, dynamic, shows its subject keeping his loins at rest, and separating the ribs from the body below. The situation is perilous, and the heart glows with suppressed excitement.",
       "explain": "Cưỡng ép dừng đúng ngay điểm nối quan trọng nhất (giữa trên và dưới) gây chia cắt, tổn thương nghiêm trọng — dừng sai chỗ cũng nguy hiểm chẳng kém không dừng.",
       "itExample": "Buộc dừng (freeze) một hệ thống ngay tại điểm kết nối giữa 2 module lõi đang phụ thuộc chặt vào nhau — gây đứt gãy dữ liệu nghiêm trọng, để lại rủi ro âm ỉ.",
-      "lifeExample": "Cắt đứt đột ngột một mối quan hệ hay hợp tác đúng vào lúc hai bên đang gắn bó sâu sắc nhất — gây tổn thương nặng nề, để lại nỗi day dứt kéo dài."
+      "lifeExample": "Cắt đứt đột ngột một mối quan hệ hay hợp tác đúng vào lúc hai bên đang gắn bó sâu sắc nhất — gây tổn thương nặng nề, để lại nỗi day dứt kéo dài.",
+      "tieuTuong": {
+        "hanzi": "艮其限，危薰心也。",
+        "hanviet": "Cấn kỳ hạn, nguy huân tâm dã.",
+        "translation": "Dừng ở eo lưng, nguy hiểm như lửa đốt lòng."
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "The fourth line, magnetic, shows its subject keeping her trunk at rest. There will be no error.",
       "explain": "Dừng đúng lúc, đúng phạm vi, dừng toàn bộ chứ không phải nửa vời một phần — hành động chín chắn, không gây ra lỗi.",
       "itExample": "Tạm dừng hoàn toàn một service/module theo đúng chuẩn graceful shutdown, thay vì chỉ tắt nửa vời — an toàn, không để lại lỗi ẩn.",
-      "lifeExample": "Biết dừng lại hoàn toàn một công việc không còn phù hợp, thay vì cố duy trì nửa vời — quyết định dứt khoát mà không gây hậu quả xấu."
+      "lifeExample": "Biết dừng lại hoàn toàn một công việc không còn phù hợp, thay vì cố duy trì nửa vời — quyết định dứt khoát mà không gây hậu quả xấu.",
+      "tieuTuong": {
+        "hanzi": "艮其身，止諸躬也。",
+        "hanviet": "Cấn kỳ thân, chỉ chư cung dã.",
+        "translation": "Dừng ở thân, là dừng lại ở chính mình."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "The fifth line, magnetic, shows its subject keeping her jawbones at rest, so that her words are all orderly. Occasion for repentance will disappear.",
       "explain": "Kiểm soát được lời nói — biết dừng đúng lúc khi nói — là mức độ tinh tế cao của việc 'dừng', giúp tránh được hối tiếc vì lỡ lời.",
       "itExample": "Biết dừng đúng lúc trong code review/giao tiếp nhóm — chỉ góp ý có trật tự, đúng trọng tâm, tránh những bình luận thừa gây hiểu lầm hoặc mất lòng.",
-      "lifeExample": "Học được cách kiểm soát lời nói, chỉ nói đúng lúc đúng chỗ và có trật tự — tránh được nhiều hối tiếc vì lỡ lời trong giao tiếp hàng ngày."
+      "lifeExample": "Học được cách kiểm soát lời nói, chỉ nói đúng lúc đúng chỗ và có trật tự — tránh được nhiều hối tiếc vì lỡ lời trong giao tiếp hàng ngày.",
+      "tieuTuong": {
+        "hanzi": "艮其輔，以中正也。",
+        "hanviet": "Cấn kỳ phụ, dĩ trung chính dã.",
+        "translation": "Dừng ở miệng, vì trung và chính."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "The sixth line, dynamic, shows its subject devotedly maintaining his restfulness. There will be good fortune.",
       "explain": "Mức độ cao nhất của việc 'dừng' — không phải dừng gượng ép mà dừng một cách tự nhiên, sâu sắc, thành tâm. Đây là hào tốt nhất trong cả quẻ.",
       "itExample": "Một tổ chức đạt tới văn hoá 'biết dừng đúng lúc' một cách tự nhiên (feature freeze, code freeze, sleep-on-it trước quyết định lớn) đã trở thành thói quen bền vững, không cần ép buộc — kết quả luôn tốt.",
-      "lifeExample": "Đạt tới mức độ tĩnh tâm sâu sắc, tự nhiên biết buông bỏ và dừng lại đúng lúc trong mọi việc — đây là trí tuệ trưởng thành nhất, mang lại an lành lâu dài."
+      "lifeExample": "Đạt tới mức độ tĩnh tâm sâu sắc, tự nhiên biết buông bỏ và dừng lại đúng lúc trong mọi việc — đây là trí tuệ trưởng thành nhất, mang lại an lành lâu dài.",
+      "tieuTuong": {
+        "hanzi": "敦艮之吉，以厚終也。",
+        "hanviet": "Đôn cấn chi cát, dĩ hậu chung dã.",
+        "translation": "Cái tốt của sự dừng dày dặn, vì kết thúc bằng sự thuần hậu."
+      }
     }
   ],
 

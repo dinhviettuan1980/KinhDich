@@ -15,6 +15,14 @@
     "english": "Lî indicates that, (in regard to what it denotes), it will be advantageous to be firm and correct, and that thus there will be free course and success. Let (its subject) also nourish (a docility like that of) the cow, and there will be good fortune."
   },
 
+  "thoanTruyen": {
+    "hanzi": "離，麗也；日月麗乎天，百穀草木麗乎土，重明以麗乎正，乃化成天下。柔麗乎中正，故亨；是以畜牝牛吉也。",
+    "hanviet": "Ly, lệ dã; nhật nguyệt lệ hồ thiên, bách cốc thảo mộc lệ hồ thổ, trùng minh dĩ lệ hồ chính, nãi hóa thành thiên hạ. Nhu lệ hồ trung chính, cố hanh; thị dĩ súc tẫn ngưu cát dã.",
+    "translation": "Ly là bám vào: mặt trời mặt trăng bám vào trời, trăm thứ lúa, cỏ cây bám vào đất; sáng lại thêm sáng mà bám vào lẽ chính, thì giáo hoá được thiên hạ. Hào mềm bám vào chỗ trung chính, nên hanh thông; vì thế nuôi trâu cái thì tốt.",
+    "explain": "Ly là lửa, là ánh sáng; lửa phải bám vào vật mới cháy. Con người cũng vậy: sáng suốt phải dựa trên một điều chính đáng, và phải nuôi đức nhu thuận như con trâu cái.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "明兩作離，大人以繼明照于四方。",
     "hanviet": "Minh lưỡng tác Ly, đại nhân dĩ kế minh chiếu vu tứ phương.",
@@ -84,7 +92,12 @@
       "english": "The first NINE, undivided, shows one ready to move with confused steps. But he treads at the same time reverently, and there will be no mistake.",
       "explain": "Khởi đầu ngày mới (ánh sáng vừa lên) dễ vội vàng, lộn xộn — nhưng nếu giữ được sự cẩn trọng, tôn trọng quy trình thì vẫn tránh được sai lầm.",
       "itExample": "Buổi sáng đầu ca trực, nhiều việc dồn dập dễ khiến thao tác luống cuống — nhưng nếu tuân thủ đúng checklist/runbook (thái độ cung kính với quy trình) thì vẫn tránh được sai sót.",
-      "lifeExample": "Ngày đầu nhận việc mới, dù bỡ ngỡ vội vàng nhưng giữ thái độ cẩn trọng, tôn trọng quy tắc sẽ giúp bạn không mắc sai lầm đáng tiếc."
+      "lifeExample": "Ngày đầu nhận việc mới, dù bỡ ngỡ vội vàng nhưng giữ thái độ cẩn trọng, tôn trọng quy tắc sẽ giúp bạn không mắc sai lầm đáng tiếc.",
+      "tieuTuong": {
+        "hanzi": "履錯之敬，以辟咎也。",
+        "hanviet": "Lý thác chi kính, dĩ tị cữu dã.",
+        "translation": "Kính cẩn khi bước chân còn lộn xộn, để tránh lỗi."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "The second SIX, divided, shows its subject in his place in yellow. There will be great good fortune.",
       "explain": "Hào đẹp nhất của quẻ — vị trí trung chính (màu vàng tượng trưng cho trung đạo), ánh sáng ở đúng chỗ của nó, ổn định và bền vững nhất.",
       "itExample": "Một dashboard/metric hệ thống hiển thị đúng chỉ số cốt lõi, đúng ngưỡng cảnh báo hợp lý (không quá nhạy, không quá chậm) — đây là trạng thái observability lý tưởng.",
-      "lifeExample": "Tìm được đúng vị trí, đúng vai trò phù hợp với năng lực và tính cách của mình — đây là trạng thái ổn định và tốt đẹp nhất trong sự nghiệp."
+      "lifeExample": "Tìm được đúng vị trí, đúng vai trò phù hợp với năng lực và tính cách của mình — đây là trạng thái ổn định và tốt đẹp nhất trong sự nghiệp.",
+      "tieuTuong": {
+        "hanzi": "黃離元吉，得中道也。",
+        "hanviet": "Hoàng ly nguyên cát, đắc trung đạo dã.",
+        "translation": "Màu vàng bám vào, rất tốt, vì được đạo trung."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "The third NINE, undivided, shows its subject in a position like that of the declining sun. Instead of playing on his instrument of earthenware, and singing to it, he utters the groans of an old man of eighty. There will be evil.",
       "explain": "Ánh sáng đã qua đỉnh, đang xế bóng — nếu không chấp nhận được quy luật tự nhiên này (biết tận hưởng giai đoạn cuối một cách bình thản) mà chỉ than vãn tiếc nuối, kết quả sẽ xấu.",
       "itExample": "Một hệ thống/công nghệ đã qua thời hoàng kim (legacy nhưng vẫn còn dùng được) — nếu team không chấp nhận thực tế mà cứ than vãn, không lên kế hoạch sunset hợp lý, sẽ chỉ tạo thêm rắc rối.",
-      "lifeExample": "Ở giai đoạn cuối sự nghiệp hay 1 giai đoạn cuộc đời, chấp nhận quy luật tự nhiên và tìm niềm vui phù hợp tốt hơn nhiều so với than vãn tiếc nuối thời hoàng kim đã qua."
+      "lifeExample": "Ở giai đoạn cuối sự nghiệp hay 1 giai đoạn cuộc đời, chấp nhận quy luật tự nhiên và tìm niềm vui phù hợp tốt hơn nhiều so với than vãn tiếc nuối thời hoàng kim đã qua.",
+      "tieuTuong": {
+        "hanzi": "日昃之離，何可久也。",
+        "hanviet": "Nhật trắc chi ly, hà khả cửu dã.",
+        "translation": "Ánh sáng lúc mặt trời xế, làm sao lâu được."
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "The fourth NINE, undivided, shows the manner of its subject's coming. How abrupt it is, as with fire, with death, to be rejected (by all)!",
       "explain": "Hào cảnh báo mạnh nhất trong quẻ — ánh sáng/năng lượng bùng lên đột ngột, dữ dội, thiếu kiểm soát và thiếu nền tảng sẽ nhanh chóng tự hủy và bị loại bỏ.",
       "itExample": "Một chiến dịch viral marketing hoặc traffic spike đột ngột không có hạ tầng chuẩn bị trước — bùng nổ dữ dội rồi sập hệ thống, cuối cùng bị người dùng quay lưng hoàn toàn.",
-      "lifeExample": "Thành công đến quá đột ngột, quá nhanh mà không có nền tảng vững chắc thường tàn lụi nhanh chóng và để lại hậu quả nặng nề."
+      "lifeExample": "Thành công đến quá đột ngột, quá nhanh mà không có nền tảng vững chắc thường tàn lụi nhanh chóng và để lại hậu quả nặng nề.",
+      "tieuTuong": {
+        "hanzi": "突如其來如，无所容也。",
+        "hanviet": "Đột như kỳ lai như, vô sở dung dã.",
+        "translation": "Bất thình lình xông đến, không chỗ nào dung được."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "The fifth SIX, divided, shows its subject as one with tears flowing in torrents, and groaning in sorrow. There will be good fortune.",
       "explain": "Vị trí lãnh đạo nhưng âm nhu, ý thức được trách nhiệm nặng nề và hiểm nguy xung quanh nên lo lắng, thậm chí đau buồn — chính sự ý thức và cẩn trọng này (không chủ quan) lại dẫn tới kết quả tốt.",
       "itExample": "Một người quản lý ý thức sâu sắc và lo lắng thực sự về rủi ro hệ thống (không xem nhẹ), từ đó thúc đẩy đầu tư đúng mức vào giám sát và phòng ngừa — sự lo lắng có cơ sở này giúp tránh được thảm họa.",
-      "lifeExample": "Sự lo lắng, trăn trở chân thành về trách nhiệm mình gánh vác — dù mang lại cảm giác nặng nề — thường dẫn tới hành động cẩn trọng và kết quả tốt hơn sự chủ quan."
+      "lifeExample": "Sự lo lắng, trăn trở chân thành về trách nhiệm mình gánh vác — dù mang lại cảm giác nặng nề — thường dẫn tới hành động cẩn trọng và kết quả tốt hơn sự chủ quan.",
+      "tieuTuong": {
+        "hanzi": "六五之吉，離王公也。",
+        "hanviet": "Lục Ngũ chi cát, ly vương công dã.",
+        "translation": "Cái tốt của Lục Ngũ, vì bám vào bậc vương công."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "The topmost NINE, undivided, shows the king employing its subject in his punitive expeditions. In such a case what is most admirable is the cutting off the chief evildoers, and making captives of their followers is not an evil. There will be no error.",
       "explain": "Hào cuối, ánh sáng đã đạt độ chín muồi, đủ sức phán đoán chính xác để xử lý vấn đề đúng trọng tâm — nhắm đúng gốc rễ (kẻ đầu sỏ) và khoan dung với phần còn lại, đây là cách dùng sức mạnh sáng suốt nhất.",
       "itExample": "Khi xử lý một vấn đề hệ thống nghiêm trọng (ví dụ security breach), nhắm chính xác vào root cause thay vì phản ứng thái quá, ảnh hưởng tới toàn bộ users/services không liên quan — độ chính xác này thể hiện sự trưởng thành trong xử lý sự cố.",
-      "lifeExample": "Khi cần đối mặt và giải quyết một vấn đề nghiêm trọng, tập trung đúng vào cốt lõi vấn đề và khoan dung với những gì không thực sự đáng trách — đây là sự sáng suốt trưởng thành."
+      "lifeExample": "Khi cần đối mặt và giải quyết một vấn đề nghiêm trọng, tập trung đúng vào cốt lõi vấn đề và khoan dung với những gì không thực sự đáng trách — đây là sự sáng suốt trưởng thành.",
+      "tieuTuong": {
+        "hanzi": "王用出征，以正邦也。",
+        "hanviet": "Vương dụng xuất chinh, dĩ chính bang dã.",
+        "translation": "Vua dùng để ra quân, là để làm cho nước ngay chính."
+      }
     }
   ],
 

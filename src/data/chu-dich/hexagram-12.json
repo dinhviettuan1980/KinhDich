@@ -15,6 +15,14 @@
     "english": "In Phî (Standstill) there is the want of good understanding between the (different classes of) men, and its indication is unfavourable to the firm and correct course of the superior man. We see in it the great gone and the little come."
   },
 
+  "thoanTruyen": {
+    "hanzi": "否之匪人，不利君子貞，大往小來。則是天地不交而萬物不通也，上下不交而天下无邦也。內陰而外陽，內柔而外剛，內小人而外君子，小人道長，君子道消也。",
+    "hanviet": "Bĩ chi phỉ nhân, bất lợi quân tử trinh, đại vãng tiểu lai. Tắc thị thiên địa bất giao nhi vạn vật bất thông dã, thượng hạ bất giao nhi thiên hạ vô bang dã. Nội âm nhi ngoại dương, nội nhu nhi ngoại cương, nội tiểu nhân nhi ngoại quân tử, tiểu nhân đạo trưởng, quân tử đạo tiêu dã.",
+    "translation": "Bĩ là lúc không có đạo người, không lợi cho người quân tử giữ chính, lớn đi nhỏ đến. Ấy là trời đất không giao nhau mà muôn vật không thông, trên dưới không giao nhau mà thiên hạ như không có nước. Trong âm ngoài dương, trong mềm ngoài cứng, trong tiểu nhân ngoài quân tử; đạo tiểu nhân lớn lên, đạo quân tử tiêu đi.",
+    "explain": "Bĩ là mặt trái của Thái: khi các bên đóng cửa với nhau thì mọi thứ tắc nghẽn. Trong thời bĩ, người tử tế nên giữ mình, tránh khoe tài, chờ vận chuyển.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "天地不交，否；君子以儉德辟難，不可榮以祿。",
     "hanviet": "Thiên địa bất giao, Bĩ; quân tử dĩ kiệm đức tị nạn, bất khả vinh dĩ lộc.",
@@ -84,7 +92,12 @@
       "english": "The first line, divided, suggests the idea of grass pulled up, and bringing with it other stalks with whose roots it is connected. With firm correctness (on the part of its subject), there will be good fortune and progress.",
       "explain": "Cùng hình ảnh 'nhổ cỏ liền rễ' như quẻ Thái, nhưng ở đây là ba hào Âm cùng chí hướng lùi lại — trong thời bế tắc, biết rút lui đúng lúc, giữ vững nguyên tắc mới là điều tốt.",
       "itExample": "Khi dự án gặp bế tắc toàn diện, cả team đồng lòng tạm dừng, không cố gắng ép chạy demo lỗi — cùng nhau rút về vị trí an toàn để đánh giá lại là quyết định đúng.",
-      "lifeExample": "Khi một nhóm bạn/đồng đội nhận ra hoàn cảnh đang bế tắc, cùng nhau rút lui có tổ chức thay vì mỗi người một hướng — sự đồng lòng đó chính là điều giữ cho mọi người an toàn."
+      "lifeExample": "Khi một nhóm bạn/đồng đội nhận ra hoàn cảnh đang bế tắc, cùng nhau rút lui có tổ chức thay vì mỗi người một hướng — sự đồng lòng đó chính là điều giữ cho mọi người an toàn.",
+      "tieuTuong": {
+        "hanzi": "拔茅貞吉，志在君也。",
+        "hanviet": "Bạt mao trinh cát, chí tại quân dã.",
+        "translation": "Nhổ cỏ tranh, giữ bền thì tốt, vì chí hướng về vua."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "The second line, divided, shows its subject patient and obedient. To the small man (comporting himself so) there will be good fortune. If the great man (comport himself) as the distress and obstruction require, he will have success.",
       "explain": "Người có bản lĩnh (đại nhân) phải chủ động chấp nhận chịu thiệt, hành xử đúng với hoàn cảnh bế tắc — không phải cầu lợi trước mắt — mới có thể hanh thông về sau.",
       "itExample": "Senior engineer chấp nhận lùi bước, không tranh công trong giai đoạn khủng hoảng của dự án, âm thầm xử lý vấn đề cốt lõi — về lâu dài mới tạo ra kết quả bền vững.",
-      "lifeExample": "Người có bản lĩnh chấp nhận thiệt thòi trước mắt trong giai đoạn khó khăn chung, không tranh giành lợi ích cá nhân — đó là cách hành xử đúng để vượt qua bế tắc."
+      "lifeExample": "Người có bản lĩnh chấp nhận thiệt thòi trước mắt trong giai đoạn khó khăn chung, không tranh giành lợi ích cá nhân — đó là cách hành xử đúng để vượt qua bế tắc.",
+      "tieuTuong": {
+        "hanzi": "大人否，亨。不亂羣也。",
+        "hanviet": "Đại nhân bĩ, hanh. Bất loạn quần dã.",
+        "translation": "Đại nhân giữ mình trong thời bĩ mà hanh thông, vì không lẫn vào bầy đàn."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "The third line, divided, shows its subject ashamed of the purpose folded (in his breast).",
       "explain": "Vị trí bất chính, ở đỉnh điểm bế tắc — nhận ra mưu tính hay hoàn cảnh của mình không chính đáng nhưng chưa thể thoát ra, đành ôm lấy sự xấu hổ.",
       "itExample": "Nhận ra một quyết định kỹ thuật sai lầm đã ăn sâu vào hệ thống (tech debt nghiêm trọng) nhưng chưa đủ nguồn lực để sửa ngay — phải tạm sống chung với sự khó chịu đó.",
-      "lifeExample": "Nhận ra mình đang mắc kẹt trong một tình huống không chính đáng nhưng chưa đủ điều kiện thoát ra ngay — đây là giai đoạn khó chịu nhất của bế tắc, cần bình tĩnh tìm lối ra dần dần."
+      "lifeExample": "Nhận ra mình đang mắc kẹt trong một tình huống không chính đáng nhưng chưa đủ điều kiện thoát ra ngay — đây là giai đoạn khó chịu nhất của bế tắc, cần bình tĩnh tìm lối ra dần dần.",
+      "tieuTuong": {
+        "hanzi": "包羞，位不當也。",
+        "hanviet": "Bao tu, vị bất đáng dã.",
+        "translation": "Ôm lấy nỗi hổ thẹn, vì ngôi không xứng."
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "The fourth line, undivided, shows its subject acting in accordance with the ordination (of Heaven), and committing no error. His companions will come and share in his happiness.",
       "explain": "Bắt đầu bước sang quẻ trên, thời bế tắc bắt đầu có dấu hiệu chuyển biến — hành động đúng theo đạo lý, đúng thời điểm sẽ không gặp lỗi, và mang lại lợi ích cho cả tập thể.",
       "itExample": "Khi có tín hiệu rõ ràng (chỉ đạo từ ban lãnh đạo, thay đổi chiến lược) cho phép khởi động lại dự án đang đình trệ, hành động đúng lúc theo tín hiệu đó sẽ mang lại lợi ích cho cả team.",
-      "lifeExample": "Khi có một cơ hội/tín hiệu rõ ràng cho phép bạn hành động để thoát khỏi bế tắc, hãy nắm bắt đúng lúc — thành quả sẽ không chỉ cho riêng bạn mà cho cả những người xung quanh."
+      "lifeExample": "Khi có một cơ hội/tín hiệu rõ ràng cho phép bạn hành động để thoát khỏi bế tắc, hãy nắm bắt đúng lúc — thành quả sẽ không chỉ cho riêng bạn mà cho cả những người xung quanh.",
+      "tieuTuong": {
+        "hanzi": "有命无咎，志行也。",
+        "hanviet": "Hữu mệnh vô cữu, chí hành dã.",
+        "translation": "Có mệnh mà không lỗi, vì chí được thi hành."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "In the fifth line, undivided, we see him who brings the distress and obstruction to a close,—the great man and fortunate. (But let him say), 'We may perish! We may perish!' (so shall the state of things become firm, as if) bound to a clump of bushy mulberry trees.",
       "explain": "Ở ngôi vua, có đủ năng lực để chấm dứt bế tắc — nhưng câu nói nổi tiếng ở hào này là bài học lớn nhất: thành công phải luôn đi kèm cảnh giác thường trực ('sẽ mất, sẽ mất') mới bền vững lâu dài.",
       "itExample": "Sau khi giải quyết xong sự cố hệ thống lớn, đội ngũ vẫn duy trì tâm thế cảnh giác cao độ (luôn giả định 'điều tệ có thể xảy ra lần nữa') thay vì chủ quan — đó là cách xây dựng hệ thống thực sự bền vững (resilience).",
-      "lifeExample": "Khi vượt qua được giai đoạn khó khăn lớn, đừng chủ quan ăn mừng quá mức — luôn giữ tâm thế cảnh giác 'thành quả này có thể mất đi bất cứ lúc nào' chính là cách giữ vững nó lâu dài."
+      "lifeExample": "Khi vượt qua được giai đoạn khó khăn lớn, đừng chủ quan ăn mừng quá mức — luôn giữ tâm thế cảnh giác 'thành quả này có thể mất đi bất cứ lúc nào' chính là cách giữ vững nó lâu dài.",
+      "tieuTuong": {
+        "hanzi": "大人之吉，位正當也。",
+        "hanviet": "Đại nhân chi cát, vị chính đáng dã.",
+        "translation": "Cái tốt của đại nhân, vì ngôi chính đáng."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "The sixth line, undivided, shows the overthrow (and removal of) the condition of distress and obstruction. Before this there was that condition. Hereafter there will be joy.",
       "explain": "Hào cuối cùng — bế tắc đã đến cực điểm và bắt đầu đảo chiều hoàn toàn thành thông suốt, đúng quy luật 'vật cực tất phản' của Kinh Dịch.",
       "itExample": "Sau một thời gian dài hệ thống trì trệ, cuối cùng cuộc tái cấu trúc lớn (re-architecture) hoàn tất và mọi thứ vận hành trơn tru trở lại — giai đoạn khó khăn nhất đã qua.",
-      "lifeExample": "Sau một giai đoạn bế tắc kéo dài, mọi thứ cuối cùng cũng được khai thông hoàn toàn — đây là quy luật tự nhiên: cực khó sẽ chuyển thành thuận lợi nếu kiên trì đúng cách đến cùng."
+      "lifeExample": "Sau một giai đoạn bế tắc kéo dài, mọi thứ cuối cùng cũng được khai thông hoàn toàn — đây là quy luật tự nhiên: cực khó sẽ chuyển thành thuận lợi nếu kiên trì đúng cách đến cùng.",
+      "tieuTuong": {
+        "hanzi": "否終則傾，何可長也。",
+        "hanviet": "Bĩ chung tắc khuynh, hà khả trường dã.",
+        "translation": "Bĩ đến cùng thì đổ, làm sao kéo dài được."
+      }
     }
   ],
 

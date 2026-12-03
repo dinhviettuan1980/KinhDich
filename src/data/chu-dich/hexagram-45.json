@@ -15,9 +15,17 @@
     "english": "In (the state denoted by) Cui, the king will repair to his ancestral temple. It will be advantageous (also) to meet with the great man; and then there will be progress and success, though the advantage must come through firm correctness. The use of great victims will conduce to good fortune; and in whatever direction movement is made, it will be advantageous."
   },
 
+  "thoanTruyen": {
+    "hanzi": "萃，聚也；順以說，剛中而應，故聚也。王假有廟，致孝享也。利見大人亨，聚以正也。用大牲吉，利有攸往，順天命也。觀其所聚，而天地萬物之情可見矣。",
+    "hanviet": "Tụy, tụ dã; thuận dĩ duyệt, cương trung nhi ứng, cố tụ dã. Vương cách hữu miếu, trí hiếu hưởng dã. Lợi kiến đại nhân hanh, tụ dĩ chính dã. Dụng đại sinh cát, lợi hữu du vãng, thuận thiên mệnh dã. Quan kỳ sở tụ, nhi thiên địa vạn vật chi tình khả kiến hĩ.",
+    "translation": "Tụy là tụ họp; thuận mà vui, cứng giữ trung lại có ứng, nên tụ họp. Vua đến nhà miếu, là dâng lòng hiếu. Lợi gặp đại nhân, hanh thông, vì tụ họp bằng lẽ chính. Dùng lễ vật lớn thì tốt, lợi có chỗ đi, vì thuận theo mệnh trời. Nhìn chỗ tụ họp mà thấy được tình của trời đất muôn vật.",
+    "explain": "Tụy là quy tụ người và nguồn lực. Muốn tụ được người cần ba thứ: một niềm tin chung (nhà miếu), một người lãnh đạo xứng đáng, và mục đích chính đáng.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "澤上於地，萃；君子以除戎器，戒不虞。",
-    "hanviet": "Trạch thượng vu địa, tụy; quân tử dĩ trừ quân khí, giới bất ngu.",
+    "hanviet": "Trạch thượng vu địa, tụy; quân tử dĩ trừ nhung khí, giới bất ngu.",
     "translation": "Hồ nước tập hợp lên trên đất, tạo nên quẻ Tụy; người quân tử noi theo đó mà loại bỏ vũ khí chiến tranh, cảnh báo chống lại sự bất ngờ.",
     "english": "The superior man, in accordance with this, has his weapons of war put in good repair, to be prepared against unforeseen contingencies.",
     "note": "Đại Tượng truyện (大象傳) — thuộc Thập Dực, lời bình về hình tượng quẻ, không phải Thoán từ gốc."
@@ -69,12 +77,17 @@
       "id": 1,
       "name": "Sơ Lục",
       "hanzi": "初六：有孚不終，乃亂乃萃，若號一握為笑，勿恤，往无咎。",
-      "hanviet": "Sơ Lục: Hữu phu bất chung, nãi loạn nãi tụy, nhược hào nhất ác vi tiếu, vật hưởng, vãng vô cữu.",
+      "hanviet": "Sơ Lục: Hữu phu bất chung, nãi loạn nãi tụy, nhược hào nhất ác vi tiếu, vật tuất, vãng vô cữu.",
       "translation": "Có lòng thành nhưng không bền, nên hỗn loạn rồi tập hợp, như kêu gọi rồi bỗng cười, đừng lo, tiến tới không có lỗi.",
       "english": "with a sincere desire (for union), but unable to carry it out, so that disorder is brought into the sphere of his union... there will be no error.",
       "explain": "Vị trí thấp, lòng thành tập hợp nhưng không đủ mạnh — dẫn đến hỗn loạn nhưng cuối cùng lại tập hợp được; nếu không lo thì không có lỗi.",
       "itExample": "Sprint planning ban đầu lộn xộn, sự rõ ràng thiếu — nhưng nếu team cứ kêu gọi, rồi bỗng dưng sync được (planning meeting nó kỳ quặc nhưng hiệu quả), không nên lo quá.",
-      "lifeExample": "Gia đình khi họp mặt lúc đầu hơi lộn xộn, có chút xích mích — nhưng nếu cứ tụi mình kêu gọi nhau, cuối cùng mọi thứ sẽ kết tụ lại tốt."
+      "lifeExample": "Gia đình khi họp mặt lúc đầu hơi lộn xộn, có chút xích mích — nhưng nếu cứ tụi mình kêu gọi nhau, cuối cùng mọi thứ sẽ kết tụ lại tốt.",
+      "tieuTuong": {
+        "hanzi": "乃亂乃萃，其志亂也。",
+        "hanviet": "Nãi loạn nãi tụy, kỳ chí loạn dã.",
+        "translation": "Khi rối loạn khi tụ họp, vì chí bị rối."
+      }
     },
     {
       "id": 2,
@@ -85,18 +98,28 @@
       "english": "led forward (by his correlate). There will be good fortune, and freedom from error... the small offerings of the vernal sacrifice are acceptable.",
       "explain": "Vị trí thứ hai, được kéo theo từ trên — chỉ cần giữ lòng chân thật là được, thậm chí tế lễ nhỏ cũng được chấp nhận.",
       "itExample": "Junior dev được senior kéo vào project lớn, kỳ vọng không quá cao, chỉ cần chân thật, đóng góp những gì nhỏ cũng được công nhận.",
-      "lifeExample": "Người trẻ được người lớn kéo vào công việc gia đình, không cần làm lớn, chỉ cần chân thật là được cảm ơn."
+      "lifeExample": "Người trẻ được người lớn kéo vào công việc gia đình, không cần làm lớn, chỉ cần chân thật là được cảm ơn.",
+      "tieuTuong": {
+        "hanzi": "引吉无咎，中未變也。",
+        "hanviet": "Dẫn cát vô cữu, trung vị biến dã.",
+        "translation": "Được dẫn dắt mà tốt, không lỗi, vì giữ trung không đổi."
+      }
     },
     {
       "id": 3,
       "name": "Lục Tam",
       "hanzi": "六三：萃如，嗟如，无攸利，往无咎，小吝。",
-      "hanviet": "Lục Tam: Tụy như, ta như, vô du lợi, vãng vô cữu, tiểu lạp.",
+      "hanviet": "Lục Tam: Tụy như, ta như, vô du lợi, vãng vô cữu, tiểu lận.",
       "translation": "Tập hợp hình như thở dài, không nơi nào thuận lợi, tiến tới không lỗi nhưng có chút tiếc.",
       "english": "striving after union and seeming to sigh, yet nowhere finding any advantage. If he go forward, he will not err.",
       "explain": "Cố tập hợp nhưng thở dài lo sợ, không tìm được lợi ích gì — tiến tới vẫn không lỗi nhưng có chút tiếc.",
       "itExample": "Team tập hợp vội vã cho release, thở dài vì chưa ready tất cả, không có lợi ích ngay — nhưng nếu cứ push thì không sai, chỉ tiếc rằng có thể tốt hơn.",
-      "lifeExample": "Gia đình tập hợp cho sự kiện lớn, ai cũng thở dài vì áp lực — không có lợi ích rõ ràng, nhưng nếu vẫn tham gia thì không bị trách, chỉ tiếc rằng không vui hơn."
+      "lifeExample": "Gia đình tập hợp cho sự kiện lớn, ai cũng thở dài vì áp lực — không có lợi ích rõ ràng, nhưng nếu vẫn tham gia thì không bị trách, chỉ tiếc rằng không vui hơn.",
+      "tieuTuong": {
+        "hanzi": "往无咎，上巽也。",
+        "hanviet": "Vãng vô cữu, thượng tốn dã.",
+        "translation": "Đi thì không lỗi, vì người trên khiêm."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "if he be greatly fortunate, he will receive no blame.",
       "explain": "Vị trí gần vua, nếu tập hợp được thì đại cát — tất cả sẽ ổn.",
       "itExample": "Leadership decide dồn resource tập trung cho một release lớn — nếu tập hợp được từ tất cả department thì sẽ đại cát, không ai bị chỉ trích.",
-      "lifeExample": "Gia đình quyết định dồn sức cho một sự kiện lớn, tất cả tập hợp — sẽ thành công tốt đẹp."
+      "lifeExample": "Gia đình quyết định dồn sức cho một sự kiện lớn, tất cả tập hợp — sẽ thành công tốt đẹp.",
+      "tieuTuong": {
+        "hanzi": "大吉无咎，位不當也。",
+        "hanviet": "Đại cát vô cữu, vị bất đáng dã.",
+        "translation": "Rất tốt mới không lỗi, vì ngôi không xứng."
+      }
     },
     {
       "id": 5,
@@ -118,7 +146,12 @@
       "english": "the union (of all) under its subject in the place of dignity. There will be no error... all occasion for repentance will disappear.",
       "explain": "Vị vua, tập hợp mọi thứ dưới sự chỉ huy của mình — không có lỗi nếu giữ đúng nguyên tắc lâu dài.",
       "itExample": "CEO dồn tất cả team lại cho phát triển chiến lược chung — không sai nếu giữ vision rõ ràng và nhất quán lâu dài, hối tiếc sẽ mất.",
-      "lifeExample": "Người lớn trong gia đình tập hợp mọi người — không sai nếu giữ nguyên tắc công bằng, yêu thương lâu dài, sẽ không có hối tiếc."
+      "lifeExample": "Người lớn trong gia đình tập hợp mọi người — không sai nếu giữ nguyên tắc công bằng, yêu thương lâu dài, sẽ không có hối tiếc.",
+      "tieuTuong": {
+        "hanzi": "萃有位，志未光也。",
+        "hanviet": "Tụy hữu vị, chí vị quang dã.",
+        "translation": "Tụ họp mà có ngôi, nhưng chí chưa sáng tỏ."
+      }
     },
     {
       "id": 6,
@@ -129,7 +162,12 @@
       "english": "sighing amidst bitter tears but there will be no error.",
       "explain": "Hào cuối, tập hợp kết thúc bằng nước mắt, không có lỗi — chỉ là kết thúc buồn của một kỳ kết tụ.",
       "itExample": "Release lớn kết thúc nhưng team mệt nhoài, ai cũng khóc mếu — không ai có lỗi, chỉ là cái giá của việc dồn sức.",
-      "lifeExample": "Sự kiện gia đình lớn kết thúc bằng nước mắt tiếc nuối — không ai bị trách, chỉ là nỗi tiếc rằng không kéo dài mãi được."
+      "lifeExample": "Sự kiện gia đình lớn kết thúc bằng nước mắt tiếc nuối — không ai bị trách, chỉ là nỗi tiếc rằng không kéo dài mãi được.",
+      "tieuTuong": {
+        "hanzi": "齎咨涕洟，未安上也。",
+        "hanviet": "Tê tư thế di, vị an thượng dã.",
+        "translation": "Than thở nước mắt nước mũi, vì chưa yên ở trên."
+      }
     }
   ],
 

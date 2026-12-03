@@ -15,6 +15,14 @@
     "english": "Qian represents what is great and originating, penetrating, advantageous, correct and firm."
   },
 
+  "thoanTruyen": {
+    "hanzi": "大哉乾元，萬物資始，乃統天。雲行雨施，品物流形，大明終始，六位時成。時乘六龍以御天，乾道變化，各正性命，保合大和，乃利貞。首出庶物，萬國咸寧。",
+    "hanviet": "Đại tai Càn nguyên, vạn vật tư thủy, nãi thống thiên. Vân hành vũ thi, phẩm vật lưu hình, đại minh chung thủy, lục vị thời thành. Thời thừa lục long dĩ ngự thiên, Càn đạo biến hóa, các chính tính mệnh, bảo hợp thái hòa, nãi lợi trinh. Thủ xuất thứ vật, vạn quốc hàm ninh.",
+    "translation": "Lớn lao thay đức khởi đầu của Càn! Muôn vật nhờ đó mà bắt đầu, nên Càn bao trùm cả trời. Mây bay mưa rải, muôn loài thành hình. Hiểu rõ trọn vòng đầu–cuối thì sáu hào đúng lúc mà thành; đúng thời thì như cưỡi sáu rồng mà vận hành trời. Đạo Càn biến hoá, mỗi vật giữ đúng bản tính và số mệnh của mình, gìn giữ sự hài hoà lớn, như thế mới lợi và bền. Đứng đầu muôn vật thì muôn nước đều yên.",
+    "explain": "Thoán truyện giải thích bốn chữ Nguyên–Hanh–Lợi–Trinh như một chu trình sống: khởi đầu, lớn lên, thành hình, giữ bền. Điểm mấu chốt là \"lục vị thời thành\": cùng một sức mạnh, đặt đúng thời điểm thì thành công, sai thời thì hỏng.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "天行健，君子以自強不息。",
     "hanviet": "Thiên hành kiện, quân tử dĩ tự cường bất tức.",
@@ -84,7 +92,12 @@
       "english": "The dragon lying hid in the deep. It is not the time for active doing.",
       "explain": "Vị trí thấp nhất, nội lực còn non — đây là giai đoạn tích luỹ âm thầm, chưa đủ điều kiện để lộ diện hay hành động lớn.",
       "itExample": "Sprint 0 / giai đoạn thiết kế: chưa có dòng code nào chạy production, mọi thứ còn ở bản nháp — chưa nên demo hay commit ra roadmap công khai.",
-      "lifeExample": "Người mới ra trường, còn đang học nghề — chưa nên vội nhận dự án lớn hay khẳng định bản thân trước đám đông."
+      "lifeExample": "Người mới ra trường, còn đang học nghề — chưa nên vội nhận dự án lớn hay khẳng định bản thân trước đám đông.",
+      "tieuTuong": {
+        "hanzi": "潛龍勿用，陽在下也。",
+        "hanviet": "Tiềm long vật dụng, dương tại hạ dã.",
+        "translation": "Rồng ẩn chưa dùng, vì khí dương còn ở dưới thấp."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "The dragon appearing in the field. It will be advantageous to meet with the great man.",
       "explain": "Đã bắt đầu lộ diện, có năng lực thấy được — đây là lúc nên tìm thầy giỏi, tìm mentor để dẫn dắt thay vì tự mày mò.",
       "itExample": "Đã có MVP chạy được, đây là lúc tìm senior/mentor review kiến trúc trước khi đi xa hơn — feedback sớm rẻ hơn refactor muộn.",
-      "lifeExample": "Đã có chút kinh nghiệm, năng lực bắt đầu được công nhận — chủ động tìm người giỏi hơn để học hỏi sẽ tiến nhanh hơn tự thân vận động."
+      "lifeExample": "Đã có chút kinh nghiệm, năng lực bắt đầu được công nhận — chủ động tìm người giỏi hơn để học hỏi sẽ tiến nhanh hơn tự thân vận động.",
+      "tieuTuong": {
+        "hanzi": "見龍在田，德施普也。",
+        "hanviet": "Kiến long tại điền, đức thi phổ dã.",
+        "translation": "Rồng hiện ở ruộng, vì đức đã bắt đầu lan toả rộng."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "The superior man is active and vigilant all the day, and in the evening he still maintains his careful apprehensiveness. The position is dangerous, but there will be no mistake.",
       "explain": "Vị trí chuyển tiếp, chông chênh nhất trong 6 hào — chỉ có nỗ lực liên tục kèm sự thận trọng mới giữ được an toàn.",
       "itExample": "Giai đoạn scale-up: tăng trưởng nhanh nhưng hệ thống chưa ổn định hẳn. Deploy nhiều, monitor kỹ, on-call sát sao — chủ quan lúc này rất dễ gây outage lớn.",
-      "lifeExample": "Giai đoạn giữa sự nghiệp, gánh trách nhiệm lớn hơn nhưng chưa hoàn toàn vững vàng — cần vừa nỗ lực vừa tự kiểm soát rủi ro, không được chủ quan."
+      "lifeExample": "Giai đoạn giữa sự nghiệp, gánh trách nhiệm lớn hơn nhưng chưa hoàn toàn vững vàng — cần vừa nỗ lực vừa tự kiểm soát rủi ro, không được chủ quan.",
+      "tieuTuong": {
+        "hanzi": "終日乾乾，反復道也。",
+        "hanviet": "Chung nhật Càn Càn, phản phục đạo dã.",
+        "translation": "Suốt ngày gắng gỏi, vì cứ đi đi lại lại đúng đường."
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "The dragon looking as if he were leaping up, but still in the deep. There will be no mistake.",
       "explain": "Đã đủ sức để 'nhảy' nhưng vẫn giữ được đường lui — thử sức có tính toán, không liều lĩnh mù quáng.",
       "itExample": "Canary release / feature flag: bung tính năng mới cho 1 nhóm nhỏ user trước, sẵn sàng rollback — thử nghiệm táo bạo nhưng có lưới an toàn.",
-      "lifeExample": "Cân nhắc bước ngoặt lớn (đổi nghề, khởi nghiệp) nhưng vẫn giữ phương án dự phòng — dám thử nhưng không đốt hết đường lui."
+      "lifeExample": "Cân nhắc bước ngoặt lớn (đổi nghề, khởi nghiệp) nhưng vẫn giữ phương án dự phòng — dám thử nhưng không đốt hết đường lui.",
+      "tieuTuong": {
+        "hanzi": "或躍在淵，進无咎也。",
+        "hanviet": "Hoặc dược tại uyên, tiến vô cữu dã.",
+        "translation": "Hoặc nhảy lên hoặc ở vực, tiến lên thì không lỗi."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "The dragon on the wing in the sky. It will be advantageous to meet with the great man.",
       "explain": "Đỉnh cao của quẻ — vị trí vua/lãnh đạo, năng lực và vị thế đều đã chín muồi. Đây là hào tốt nhất trong 6 hào.",
       "itExample": "Hệ thống ở trạng thái production ổn định, được tin dùng rộng rãi, trở thành nền tảng cho người khác xây dựng lên — đúng nghĩa 'platform trưởng thành'.",
-      "lifeExample": "Sự nghiệp ở đỉnh cao, có ảnh hưởng thật sự — lúc này càng cần tìm người đồng cấp/cố vấn giỏi để giữ tỉnh táo, tránh ảo tưởng quyền lực."
+      "lifeExample": "Sự nghiệp ở đỉnh cao, có ảnh hưởng thật sự — lúc này càng cần tìm người đồng cấp/cố vấn giỏi để giữ tỉnh táo, tránh ảo tưởng quyền lực.",
+      "tieuTuong": {
+        "hanzi": "飛龍在天，大人造也。",
+        "hanviet": "Phi long tại thiên, đại nhân tạo dã.",
+        "translation": "Rồng bay trên trời, vì bậc đại nhân đã làm nên việc."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "The dragon exceeding the proper limits. There will be occasion for repentance.",
       "explain": "Hào cuối cùng, vượt quá đỉnh — cảnh báo kinh điển của cả quẻ Càn: mọi thứ lên đến cực điểm mà không dừng lại sẽ đảo chiều thành hối tiếc.",
       "itExample": "Over-engineering sau khi đã ổn định: thêm quá nhiều abstraction, microservice hoá quá mức cần thiết — biến hệ thống đơn giản thành phức tạp không cần thiết, tạo nợ kỹ thuật mới.",
-      "lifeExample": "Cố giữ quyền lực/vị trí quá lâu, không chịu nhường lại hay lùi bước đúng lúc — thành công kéo dài quá giới hạn tự nhiên thường kết thúc trong tiếc nuối."
+      "lifeExample": "Cố giữ quyền lực/vị trí quá lâu, không chịu nhường lại hay lùi bước đúng lúc — thành công kéo dài quá giới hạn tự nhiên thường kết thúc trong tiếc nuối.",
+      "tieuTuong": {
+        "hanzi": "亢龍有悔，盈不可久也。",
+        "hanviet": "Kháng long hữu hối, doanh bất khả cửu dã.",
+        "translation": "Rồng lên quá cao thì hối, vì đầy quá thì không giữ lâu được."
+      }
     },
     {
       "id": 7,
@@ -150,7 +188,12 @@
       "english": "The lines of this hexagram are all strong and undivided — a flight of dragons without heads (displayed): there will be good fortune.",
       "explain": "Hào đặc biệt chỉ Càn và Khôn mới có — chỉ xuất hiện khi cả 6 hào đều động (biến hết thành Âm). Ý nghĩa: sức mạnh tột đỉnh mà không tranh giành ngôi vị đứng đầu mới là cát tường thật sự — bài học về khiêm nhường ở đỉnh cao.",
       "itExample": "Kiến trúc microservice/team tự trị thật sự tốt: không service/thành viên nào 'làm bá chủ' hệ thống, mọi thành phần hợp tác ngang hàng — decentralized nhưng vẫn vận hành trơn tru.",
-      "lifeExample": "Một tập thể mạnh mà không ai tranh làm 'người đứng đầu' — mỗi người đóng góp đúng vai trò, đó là trạng thái lý tưởng của 1 đội ngũ giỏi."
+      "lifeExample": "Một tập thể mạnh mà không ai tranh làm 'người đứng đầu' — mỗi người đóng góp đúng vai trò, đó là trạng thái lý tưởng của 1 đội ngũ giỏi.",
+      "tieuTuong": {
+        "hanzi": "用九，天德不可為首也。",
+        "hanviet": "Dụng Cửu, thiên đức bất khả vi thủ dã.",
+        "translation": "Dùng hào Cửu: đức của trời không thể tranh làm đầu."
+      }
     }
   ],
 
@@ -159,7 +202,7 @@
   "references": [
     { "source": "James Legge, The Yî King (1899), Sacred Books of the East vol. 16", "url": "https://ctext.org/book-of-changes/qian", "note": "Bản dịch tiếng Anh public domain, đối chiếu nguyên văn chữ Hán từng hào." },
     { "source": "Chinese Text Project — 周易 Zhouyi / Book of Changes", "url": "https://ctext.org/book-of-changes", "note": "Nguồn học thuật công khai lưu trữ Chu Dịch nguyên văn." },
-    { "source": "維基文庫 Wikisource — 周易/乾", "url": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E4%B9%BE", "note": "Đối chiếu chéo nguyên văn chữ Hán (卦辭, 爻辭)." }
+    { "source": "維基文庫 Wikisource — 周易/乾", "url": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E4%B9%BE", "note": "Đối chiếu chéo nguyên văn chữ Hán (卦辭, 爻辭); nguồn Thoán truyện (彖傳) và Tiểu Tượng (小象)." }
   ],
 
   "relatedLessons": [

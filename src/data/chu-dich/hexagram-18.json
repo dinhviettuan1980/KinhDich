@@ -15,6 +15,14 @@
     "english": "Gu indicates great progress and success (to him who deals properly with the condition represented by it). There will be advantage in (efforts like that of) crossing the great stream. (He should weigh well, however, the events of) three days before the turning point, and those (to be done) three days after it."
   },
 
+  "thoanTruyen": {
+    "hanzi": "蠱，剛上而柔下，巽而止，蠱。蠱，元亨，而天下治也。利涉大川，往有事也。先甲三日，後甲三日，終則有始，天行也。",
+    "hanviet": "Cổ, cương thượng nhi nhu hạ, tốn nhi chỉ, Cổ. Cổ, nguyên hanh, nhi thiên hạ trị dã. Lợi thiệp đại xuyên, vãng hữu sự dã. Tiên giáp tam nhật, hậu giáp tam nhật, chung tắc hữu thủy, thiên hành dã.",
+    "translation": "Cổ: cứng ở trên mà mềm ở dưới, khiêm nhường mà dừng, gọi là Cổ. Cổ rất hanh thông, rồi thiên hạ được trị. Lợi qua sông lớn, vì đi thì có việc phải làm. Trước ngày giáp ba ngày, sau ngày giáp ba ngày: kết thúc thì lại có khởi đầu, đó là sự vận hành của trời.",
+    "explain": "Cổ là đồ ăn để lâu sinh sâu: những hư hỏng tích tụ cần được sửa. Sửa sai phải tính trước (ba ngày trước) và lo sau (ba ngày sau); mỗi kết thúc mở ra một khởi đầu mới.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "山下有風，蠱；君子以振民育德。",
     "hanviet": "Sơn hạ hữu phong, Cổ; quân tử dĩ chấn dân dục đức.",
@@ -74,7 +82,12 @@
       "english": "The first SIX, divided, shows (a son) dealing with the troubles caused by his father. If he be an (able) son, the father will escape the blame of having erred. The position is perilous, but there will be good fortune in the end.",
       "explain": "Hào đầu, vị trí thấp nhưng có chí — bắt tay sửa chữa lỗi lầm cũ do người đi trước để lại, cần bản lĩnh vì dễ đụng chạm nhưng làm tốt sẽ tốt lành.",
       "itExample": "Dev mới join, được giao dọn dẹp legacy code do người tiền nhiệm để lại — nếu làm tốt, người tiền nhiệm không bị đổ lỗi ngược, dù rủi ro và áp lực ban đầu cao.",
-      "lifeExample": "Con cái tiếp quản và sửa chữa sai lầm, di sản dở dang cha mẹ để lại — làm tốt thì danh dự gia đình được giữ vững."
+      "lifeExample": "Con cái tiếp quản và sửa chữa sai lầm, di sản dở dang cha mẹ để lại — làm tốt thì danh dự gia đình được giữ vững.",
+      "tieuTuong": {
+        "hanzi": "幹父之蠱，意承考也。",
+        "hanviet": "Cán phụ chi cổ, ý thừa khảo dã.",
+        "translation": "Sửa việc hỏng của cha, là có ý nối chí người trước."
+      }
     },
     {
       "id": 2,
@@ -85,7 +98,12 @@
       "english": "The second NINE, undivided, shows (a son) dealing with the troubles caused by his mother. He should not (carry) his firm correctness (to the utmost).",
       "explain": "Sửa lỗi liên quan tới người thân gần gũi cần mềm mỏng, khéo léo hơn là áp đặt nguyên tắc cứng nhắc như với người ngoài.",
       "itExample": "Sửa lỗi trong code của đồng nghiệp thân thiết hoặc cấp trên — cần góp ý tế nhị, không nên chỉ trích thẳng thừng dù mình đúng về kỹ thuật.",
-      "lifeExample": "Góp ý sửa sai cho người thân trong gia đình cần sự mềm mỏng, không thể áp dụng nguyên tắc cứng nhắc như với người ngoài."
+      "lifeExample": "Góp ý sửa sai cho người thân trong gia đình cần sự mềm mỏng, không thể áp dụng nguyên tắc cứng nhắc như với người ngoài.",
+      "tieuTuong": {
+        "hanzi": "幹母之蠱，得中道也。",
+        "hanviet": "Cán mẫu chi cổ, đắc trung đạo dã.",
+        "translation": "Sửa việc hỏng của mẹ, được đạo trung."
+      }
     },
     {
       "id": 3,
@@ -96,7 +114,12 @@
       "english": "The third NINE, undivided, shows (a son) dealing with the troubles caused by his father. There may be some small occasion for repentance, but there will not be any great error.",
       "explain": "Có phần nóng vội, cách làm chưa hoàn hảo nên có chút tiếc nuối nhỏ, nhưng về đại thể không sai.",
       "itExample": "Refactor gấp một phần hệ thống, cách làm chưa tối ưu hoàn toàn gây vài phàn nàn nhỏ, nhưng tổng thể không gây sự cố nghiêm trọng.",
-      "lifeExample": "Sửa sai lầm cũ nhưng cách thực hiện còn vài điểm chưa khéo — chấp nhận sai sót nhỏ đó, quan trọng là không gây hậu quả lớn."
+      "lifeExample": "Sửa sai lầm cũ nhưng cách thực hiện còn vài điểm chưa khéo — chấp nhận sai sót nhỏ đó, quan trọng là không gây hậu quả lớn.",
+      "tieuTuong": {
+        "hanzi": "幹父之蠱，終无咎也。",
+        "hanviet": "Cán phụ chi cổ, chung vô cữu dã.",
+        "translation": "Sửa việc hỏng của cha, cuối cùng không lỗi."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "The fourth SIX, divided, shows (a son) viewing indulgently the troubles caused by his father. If he go forward, he will find cause to regret it.",
       "explain": "Thái độ dễ dãi, trì hoãn không quyết đoán sửa chữa hư hỏng — nếu cứ giữ cách này sẽ gặp rắc rối lớn hơn.",
       "itExample": "Biết rõ có bug hoặc nợ kỹ thuật nghiêm trọng nhưng cứ để đó 'để sau tính' — càng trì hoãn xử lý càng khó kiểm soát hậu quả.",
-      "lifeExample": "Biết vấn đề gia đình hoặc tài chính đang xấu đi nhưng chọn né tránh, không đối mặt — sẽ càng khó xử lý về sau."
+      "lifeExample": "Biết vấn đề gia đình hoặc tài chính đang xấu đi nhưng chọn né tránh, không đối mặt — sẽ càng khó xử lý về sau.",
+      "tieuTuong": {
+        "hanzi": "裕父之蠱，往未得也。",
+        "hanviet": "Dụ phụ chi cổ, vãng vị đắc dã.",
+        "translation": "Dung túng việc hỏng của cha, đi thì chưa được gì."
+      }
     },
     {
       "id": 5,
@@ -118,7 +146,12 @@
       "english": "The fifth SIX, divided, shows (a son) dealing with the troubles caused by his father. He obtains the praise of using (the fit instrument for his work).",
       "explain": "Ở vị trí cao, biết dùng đúng người đúng cách để sửa chữa hư hỏng cũ, nên đạt kết quả tốt và được ghi nhận.",
       "itExample": "Tech lead biết phân công đúng người xử lý đúng mảng nợ kỹ thuật, phối hợp khéo léo — dự án cải tổ thành công và được cấp trên ghi nhận.",
-      "lifeExample": "Người kế thừa biết khéo léo huy động đúng người, đúng nguồn lực để giải quyết vấn đề tồn đọng của gia đình hay tổ chức, được mọi người khen ngợi."
+      "lifeExample": "Người kế thừa biết khéo léo huy động đúng người, đúng nguồn lực để giải quyết vấn đề tồn đọng của gia đình hay tổ chức, được mọi người khen ngợi.",
+      "tieuTuong": {
+        "hanzi": "幹父用譽，承以德也。",
+        "hanviet": "Cán phụ dụng dự, thừa dĩ đức dã.",
+        "translation": "Sửa việc của cha mà được khen, là nối tiếp bằng đức."
+      }
     },
     {
       "id": 6,
@@ -129,7 +162,12 @@
       "english": "The sixth NINE, undivided, shows us one who does not serve either king or feudal lord, but in a lofty spirit prefers (to attend to) his own affairs.",
       "explain": "Hào cuối, đã ra ngoài vòng xoáy sửa chữa và quyền lực — chọn đứng ngoài hệ thống, giữ nguyên tắc và giá trị cá nhân thay vì tham gia guồng máy.",
       "itExample": "Senior engineer rời công ty để làm việc độc lập hoặc đóng góp mã nguồn mở theo giá trị riêng, không còn muốn 'sửa lại hệ thống của người khác' trong một tổ chức nữa.",
-      "lifeExample": "Người chọn sống theo lý tưởng cá nhân, không mưu cầu chức vụ hay phục vụ quyền lực — giữ được sự thanh cao, độc lập."
+      "lifeExample": "Người chọn sống theo lý tưởng cá nhân, không mưu cầu chức vụ hay phục vụ quyền lực — giữ được sự thanh cao, độc lập.",
+      "tieuTuong": {
+        "hanzi": "不事王侯，志可則也。",
+        "hanviet": "Bất sự vương hầu, chí khả tắc dã.",
+        "translation": "Không phụng sự vương hầu, chí ấy đáng để noi theo."
+      }
     }
   ],
 

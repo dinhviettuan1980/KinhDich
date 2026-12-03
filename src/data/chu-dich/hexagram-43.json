@@ -10,9 +10,17 @@
 
   "judgment": {
     "hanzi": "夬：揚于王庭，孚號，有厲，告自邑，不利即戎，利有攸往。",
-    "hanviet": "Quải: Dương vu vương đình, phu hào, hữu lệ, cáo tự ấp, bất lợi tức quân, lợi hữu du vãng.",
+    "hanviet": "Quải: Dương vu vương đình, phu hào, hữu lệ, cáo tự ấp, bất lợi tức nhung, lợi hữu du vãng.",
     "translation": "Quải (Quyết phá): công khai tại tòa vua, kêu gọi chân thật, ý thức nguy hiểm, thông báo cho thị dân, không nên dùng vũ lực liều lĩnh, thuận lợi khi có nơi để tiến tới.",
     "english": "Guai requires (in him who would fulfil its meaning) the exhibition (of the culprit's guilt) in the royal court, and a sincere and earnest appeal (for sympathy and support), with a consciousness of the peril (involved in cutting off the criminal). He should announce in his city and avoid hasty recourse to arms, thereby gaining advantage in his endeavors."
+  },
+
+  "thoanTruyen": {
+    "hanzi": "夬，決也，剛決柔也。健而說，決而和，揚于王庭，柔乘五剛也。孚號有厲，其危乃光也。告自邑，不利即戎，所尚乃窮也。利有攸往，剛長乃終也。",
+    "hanviet": "Quải, quyết dã, cương quyết nhu dã. Kiện nhi duyệt, quyết nhi hòa, dương vu vương đình, nhu thừa ngũ cương dã. Phu hào hữu lệ, kỳ nguy nãi quang dã. Cáo tự ấp, bất lợi tức nhung, sở thượng nãi cùng dã. Lợi hữu du vãng, cương trưởng nãi chung dã.",
+    "translation": "Quải là quyết, cứng quyết đoán với mềm. Mạnh mà vui, quyết đoán mà hoà, tuyên bố nơi sân vua, vì một hào mềm cưỡi lên năm hào cứng. Thành thật kêu gọi mà vẫn biết nguy, thì sự nguy ấy lại sáng tỏ. Báo từ ấp mình, không lợi dùng binh ngay, vì chuộng vũ lực thì cùng đường. Lợi có chỗ đi, vì cứng lớn lên đến cùng thì xong.",
+    "explain": "Quải là lúc phải quyết loại bỏ cái xấu cuối cùng. Quyết mà không nóng: công khai minh bạch, hoà nhã, không dùng vũ lực, và luôn tỉnh táo vì nguy hiểm.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
   },
 
   "daTuong": {
@@ -74,18 +82,28 @@
       "english": "The subject shows strength in his toes advancing forward but cannot succeed, resulting in blame.",
       "explain": "Vị trí thấp nhất mà sức mạnh dương tập trung — hãy tiến tới nhưng sẽ bất lực nếu chỉ dựa vào sức lực sơ bộ, phải có chuẩn bị kỹ.",
       "itExample": "Bắt đầu thực hiện một breaking change mà chỉ có team core, chưa có ủng hộ rộng từ stakeholder — sẽ bị chống lại, không tấn công được.",
-      "lifeExample": "Muốn cải cách một thứ gì đó trong gia đình mà chỉ có mình ưỡng ào — sẽ bị phản kháng từ những người khác."
+      "lifeExample": "Muốn cải cách một thứ gì đó trong gia đình mà chỉ có mình ưỡng ào — sẽ bị phản kháng từ những người khác.",
+      "tieuTuong": {
+        "hanzi": "不勝而往，咎也。",
+        "hanviet": "Bất thắng nhi vãng, cữu dã.",
+        "translation": "Không thắng được mà vẫn đi, là lỗi."
+      }
     },
     {
       "id": 2,
       "name": "Cửu Nhị",
       "hanzi": "九二：惕號，莫夜有戎，勿恤。",
-      "hanviet": "Cửu Nhị: Dịch hào, mạc dạ hữu quân, vật hưởng.",
+      "hanviet": "Cửu Nhị: Dịch hào, mạc dạ hữu nhung, vật tuất.",
       "translation": "Sợ hãi kêu gọi cảnh báo, đêm tối có người công kích, đừng lo.",
       "english": "Full of apprehension and calling for help, hostile measures may come at night, yet he need not worry.",
       "explain": "Ở vị trí thực thi — sợ sự kháng cự từ cấp dưới, kêu gọi sự hỗ trợ từ trên; có áp lực đêm tối nhưng đừng hoảng — tin vào sự hỗ trợ sẽ vượt qua.",
       "itExample": "Công bố breaking change API, có sợ nguy hiểm từ angry users rồi — nhưng vẫn giữ bình tĩnh, gọi support/PM để giải đáp concern, cuối cùng sẽ ổn.",
-      "lifeExample": "Dám nói chuyện khó khăn với gia đình, sợ bị phản ứng xấu, nhưng kêu gọi sự hỗ trợ từ người khác, cuối cùng mọi thứ sẽ sáng tỏ."
+      "lifeExample": "Dám nói chuyện khó khăn với gia đình, sợ bị phản ứng xấu, nhưng kêu gọi sự hỗ trợ từ người khác, cuối cùng mọi thứ sẽ sáng tỏ.",
+      "tieuTuong": {
+        "hanzi": "莫夜有戎，得中道也。",
+        "hanviet": "Mộ dạ hữu nhung, đắc trung đạo dã.",
+        "translation": "Đêm khuya có giặc, vì được đạo trung."
+      }
     },
     {
       "id": 3,
@@ -96,7 +114,12 @@
       "english": "Strong appearance brings danger, but the superior man walking alone in resolute determination encounters rejection yet incurs no ultimate blame.",
       "explain": "Gương mặt quyết liệt có thể khiến người khác cảm thấy bị dọa — nhưng nếu giữ vững nguyên tắc, đi riêng lẻ trong mưa ướt, vẫn đúng dù bị chỉ trích.",
       "itExample": "Breaking change được announce rõ ràng, chính trực — nhưng một số user vẫn phản ứng giận dữ, cảm thấy bị đối xử bất công; vẫn không có lỗi nếu bạn làm đúng theo quy trình.",
-      "lifeExample": "Nói thẳng về lỗi của người khác, mặc dù sợ bị chỉ trích là gay gắt — nhưng giữ bình tĩnh, đi riêng theo nguyên tắc của mình, cuối cùng sẽ được hiểu."
+      "lifeExample": "Nói thẳng về lỗi của người khác, mặc dù sợ bị chỉ trích là gay gắt — nhưng giữ bình tĩnh, đi riêng theo nguyên tắc của mình, cuối cùng sẽ được hiểu.",
+      "tieuTuong": {
+        "hanzi": "君子夬夬，終无咎也。",
+        "hanviet": "Quân tử quải quải, chung vô cữu dã.",
+        "translation": "Người quân tử quả quyết, cuối cùng không lỗi."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "His condition causes him to walk with difficulty; following guidance would eliminate regret, yet he refuses to believe such counsel.",
       "explain": "Ở vị trí dễ bị tổn thương, bước đi cẩn thận — muốn mạo hiểm theo đuôi người khác thì hối tiếc biến mất, nhưng kiêu ngạo không nghe lời khác.",
       "itExample": "Trong quá trình breaking change, team bị pressure lớn, cần người hướng dẫn; nếu tin lời expert sẽ ổn, nhưng nếu kiên quyết không nghe sẽ bị đau đầu.",
-      "lifeExample": "Khi gặp khó khăn, có người tốt bụng muốn giúp — nếu chịu nghe lời sẽ tránh được hối tiếc, nhưng kiêu ngạo không nghe sẽ phải chịu cơn đau."
+      "lifeExample": "Khi gặp khó khăn, có người tốt bụng muốn giúp — nếu chịu nghe lời sẽ tránh được hối tiếc, nhưng kiêu ngạo không nghe sẽ phải chịu cơn đau.",
+      "tieuTuong": {
+        "hanzi": "其行次且，位不當也。聞言不信，聰不明也。",
+        "hanviet": "Kỳ hành thứ thả, vị bất đáng dã. Văn ngôn bất tín, thông bất minh dã.",
+        "translation": "Đi đứng ngập ngừng, vì ngôi không xứng. Nghe lời mà không tin, vì nghe mà không hiểu."
+      }
     },
     {
       "id": 5,
@@ -118,7 +146,12 @@
       "english": "The subject of the line having such determination, his action, in harmony with his central position, will lead to no error or blame.",
       "explain": "Vị trí vua, quyết liệt nhưng giữ đạo trung — không lệch lạc, quyết phá là chính đạo, không có lỗi.",
       "itExample": "Người lãnh đạo quyết định breaking change, làm một cách quyết liệt mà vẫn giữ nguyên tắc chính (user welfare, testing, documentation) — đó là cách tốt.",
-      "lifeExample": "Người lớn trong gia đình quyết định thay đổi quy tắc, làm một cách rõ ràng, chính trực, không lệch lạc — mọi thứ sẽ ổn."
+      "lifeExample": "Người lớn trong gia đình quyết định thay đổi quy tắc, làm một cách rõ ràng, chính trực, không lệch lạc — mọi thứ sẽ ổn.",
+      "tieuTuong": {
+        "hanzi": "中行无咎，中未光也。",
+        "hanviet": "Trung hành vô cữu, trung vị quang dã.",
+        "translation": "Đi giữa thì không lỗi, nhưng đạo trung chưa sáng tỏ."
+      }
     },
     {
       "id": 6,
@@ -129,7 +162,12 @@
       "english": "Without allies to call upon, his ultimate outcome will be unfortunate and unsustainable.",
       "explain": "Hào cuối, quá cao so với người khác, cô lập, không ai ủng hộ — kết thúc tệ. Bài học: quyết phá mạnh mẽ mà thiếu ủng hộ sẽ bất lợi.",
       "itExample": "Breaking change được áp dụng một cách quá gắt gao, không lắng nghe feedback, cô lập đối tác — cuối cùng sẽ bị ecosystem phản kháng.",
-      "lifeExample": "Áp lực thay đổi mạnh mẽ mà không có bất kỳ sự hỗ trợ từ ai — sẽ bị cô lập, công cuộc sẽ thất bại."
+      "lifeExample": "Áp lực thay đổi mạnh mẽ mà không có bất kỳ sự hỗ trợ từ ai — sẽ bị cô lập, công cuộc sẽ thất bại.",
+      "tieuTuong": {
+        "hanzi": "无號之凶，終不可長也。",
+        "hanviet": "Vô hào chi hung, chung bất khả trường dã.",
+        "translation": "Cái xấu của việc không kêu ai được, cuối cùng không thể lâu dài."
+      }
     }
   ],
 

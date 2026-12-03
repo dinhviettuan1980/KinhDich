@@ -10,9 +10,17 @@
 
   "judgment": {
     "hanzi": "升：元亨，用見大人，勿恤，南征吉。",
-    "hanviet": "Thăng: Nguyên hanh, dụng kiến đại nhân, vật hưởng, nam chinh cát.",
+    "hanviet": "Thăng: Nguyên hanh, dụng kiến đại nhân, vật tuất, nam chinh cát.",
     "translation": "Thăng (Leo lên): khởi nguyên thông suốt, nên gặp bậc đại nhân, đừng lo, chinh phương nam được lành.",
     "english": "Sheng indicates that (under its conditions) there will be great progress and success. Seeking by (the qualities implied in it) to meet with the great man, its subject need have no anxiety. Advance to the south will be fortunate."
+  },
+
+  "thoanTruyen": {
+    "hanzi": "柔以時升，巽而順，剛中而應，是以大亨。用見大人，勿恤；有慶也。南征吉，志行也。",
+    "hanviet": "Nhu dĩ thời Thăng, tốn nhi thuận, cương trung nhi ứng, thị dĩ đại hanh. Dụng kiến đại nhân, vật tuất; hữu khánh dã. Nam chinh cát, chí hành dã.",
+    "translation": "Mềm theo thời mà đi lên, khiêm mà thuận, cứng giữ trung lại có ứng, nên rất hanh thông. Nên gặp đại nhân, đừng lo, vì có phúc. Đi về phía nam thì tốt, vì chí được thi hành.",
+    "explain": "Thăng là cây mọc từ lòng đất lên: lên cao từng bước, nhờ khiêm tốn và thuận thời, không nhảy cóc. Tìm người dẫn dắt và cứ đi về phía sáng.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
   },
 
   "daTuong": {
@@ -74,7 +82,12 @@
       "english": "The first SIX, divided, shows its subject advancing upwards with the welcome (of those above him). There will be great good fortune.",
       "explain": "Vị trí thấp nhất, được chấp nhận leo lên — không gây sốc, mọi người đều ủng hộ, đại cát.",
       "itExample": "Junior dev chuẩn bị lên senior, được mentors ủng hộp, không có chỉ trích nào — đó là dấu hiệu chuẩn bị tốt.",
-      "lifeExample": "Người trẻ muốn lên vị trí cao hơn, được người lớn chứng thực 'em sẵn sàng rồi' — ước mơ sẽ thành hiện thực."
+      "lifeExample": "Người trẻ muốn lên vị trí cao hơn, được người lớn chứng thực 'em sẵn sàng rồi' — ước mơ sẽ thành hiện thực.",
+      "tieuTuong": {
+        "hanzi": "允升大吉，上合志也。",
+        "hanviet": "Doãn thăng đại cát, thượng hợp chí dã.",
+        "translation": "Được tin mà đi lên, rất tốt, vì người trên hợp chí."
+      }
     },
     {
       "id": 2,
@@ -85,7 +98,12 @@
       "english": "The second NINE, undivided, shows its subject with that sincerity which will make even the (small) offerings of the vernal sacrifice acceptable. There will be no error.",
       "explain": "Vị trí thứ hai, có lòng chân thật — ngay cả lễ vật nhỏ cũng được chấp nhận, tất cả đều ổn.",
       "itExample": "Có lòng chân thật làm việc, đầu vào chất lượng có thể còn nhỏ — nhưng được team chấp nhận, không có lỗi.",
-      "lifeExample": "Muốn leo lên nhưng thực lực còn nhỏ, tuy nhiên lòng chân thật — sẽ được mọi người ủng hộ."
+      "lifeExample": "Muốn leo lên nhưng thực lực còn nhỏ, tuy nhiên lòng chân thật — sẽ được mọi người ủng hộ.",
+      "tieuTuong": {
+        "hanzi": "九二之孚，有喜也。",
+        "hanviet": "Cửu Nhị chi phu, hữu hỷ dã.",
+        "translation": "Lòng tin của Cửu Nhị, có điều mừng."
+      }
     },
     {
       "id": 3,
@@ -96,7 +114,12 @@
       "english": "The third NINE, undivided, shows its subject advancing upwards (as into) an empty city.",
       "explain": "Lên tiếp, nhập vào một nơi chưa có ai chiếm lĩnh — cơ hội khai phá mới.",
       "itExample": "Được giao quản lý một codebase cũ, không ai chăm sóc tốt — đó là cơ hội refactor, chuẩn hóa.",
-      "lifeExample": "Được giao một phòng ban hay dự án trống, không ai đã làm tốt nó — đó là cơ hội xây dựng từ đầu theo ý mình."
+      "lifeExample": "Được giao một phòng ban hay dự án trống, không ai đã làm tốt nó — đó là cơ hội xây dựng từ đầu theo ý mình.",
+      "tieuTuong": {
+        "hanzi": "升虛邑，无所疑也。",
+        "hanviet": "Thăng hư ấp, vô sở nghi dã.",
+        "translation": "Đi lên ấp trống, không có gì phải nghi ngại."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "The fourth SIX, divided, shows its subject employed by the king to present his offerings on mount Kh?. There will be good fortune; there will be no mistake.",
       "explain": "Vị trí lên tới gần vua, được dùng cho lễ tế lớn — danh dự, không lỗi.",
       "itExample": "Được lãnh đạo công ty chọn để lead một dự án chiến lược — đó là lúc thể hiện, được tin tưởng.",
-      "lifeExample": "Được chọn vào vị trí danh dự, đại diện cho tổ chức — cơ hội thể hiện năng lực thực sự."
+      "lifeExample": "Được chọn vào vị trí danh dự, đại diện cho tổ chức — cơ hội thể hiện năng lực thực sự.",
+      "tieuTuong": {
+        "hanzi": "王用亨于岐山，順事也。",
+        "hanviet": "Vương dụng hanh vu Kỳ Sơn, thuận sự dã.",
+        "translation": "Vua dâng lễ ở núi Kỳ, là thuận việc."
+      }
     },
     {
       "id": 5,
@@ -118,7 +146,12 @@
       "english": "The fifth six, divided, shows its subject firmly correct, and therefore enjoying good fortune. He ascends the stairs (with all due ceremony).",
       "explain": "Vị trí vua, giữ đúng đường lối — từng bậc một leo, thanh lịch, tốt lành.",
       "itExample": "CEO giữ vững nguyên tắc, từng quarter một tăng revenue — không vội vã, không cheat, phát triển bền vững.",
-      "lifeExample": "Người lớn đạo lãnh đạo từng bước, không bao giờ vội — mọi người tôn trọng, thành công lâu dài."
+      "lifeExample": "Người lớn đạo lãnh đạo từng bước, không bao giờ vội — mọi người tôn trọng, thành công lâu dài.",
+      "tieuTuong": {
+        "hanzi": "貞吉升階，大得志也。",
+        "hanviet": "Trinh cát thăng giai, đại đắc chí dã.",
+        "translation": "Bền thì tốt, bước lên bậc thềm, thật đạt chí lớn."
+      }
     },
     {
       "id": 6,
@@ -129,7 +162,12 @@
       "english": "The sixth six, divided, shows its subject advancing upwards blindly. Advantage will be found in a ceaseless maintenance of firm correctness.",
       "explain": "Hào cuối, leo lên cao nhất, không thấy gì nữa (bóng tối) — nhưng vẫn tiếp tục, không ngừng theo đúng con đường.",
       "itExample": "System đã xây dựng đến độ cao, không còn biết có bao nhiêu complexity — nhưng vẫn phải giữ testing/monitoring/stability liên tục.",
-      "lifeExample": "Đạt tới đỉnh cao nhưng không biết đã đủ chưa — cần giữ liên tục cải thiện, không dừng lại."
+      "lifeExample": "Đạt tới đỉnh cao nhưng không biết đã đủ chưa — cần giữ liên tục cải thiện, không dừng lại.",
+      "tieuTuong": {
+        "hanzi": "冥升在上，消不富也。",
+        "hanviet": "Minh thăng tại thượng, tiêu bất phú dã.",
+        "translation": "Mê muội mà đi lên ở trên cùng, vì suy tiêu chứ không giàu thêm."
+      }
     }
   ],
 

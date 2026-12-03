@@ -15,6 +15,14 @@
     "english": "Fu indicates that there will be free course and progress (in what it denotes). (The subject of it) finds no one to distress him in his exits and entrances; friends come to him, and no error is committed. He will return and repeat his (proper) course. In seven days comes his return. There will be advantage in whatever direction movement is made."
   },
 
+  "thoanTruyen": {
+    "hanzi": "復亨；剛反，動而以順行，是以出入无疾，朋來无咎。反復其道，七日來復，天行也。利有攸往，剛長也。復其見天地之心乎？",
+    "hanviet": "Phục hanh; cương phản, động nhi dĩ thuận hành, thị dĩ xuất nhập vô tật, bằng lai vô cữu. Phản Phục kỳ đạo, thất nhật lai Phục, thiên hành dã. Lợi hữu du vãng, cương trưởng dã. Phục kỳ kiến thiên địa chi tâm hồ?",
+    "translation": "Phục hanh thông: hào cứng trở lại, động mà theo thuận mà đi, nên ra vào không bệnh, bạn đến không lỗi. Trở đi trở lại theo đường của nó, bảy ngày thì trở lại, đó là sự vận hành của trời. Lợi có chỗ đi, vì cứng đang lớn lên. Ở quẻ Phục, có thể thấy được lòng của trời đất chăng?",
+    "explain": "Phục là sự trở lại: sau thời suy (Bác), dương khí trở về từ dưới cùng. \"Thấy lòng trời đất\" ở đây là sức sống luôn tự hồi phục, như ngày đông chí là lúc mặt trời bắt đầu quay lại.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "雷在地中，復；先王以至日閉關，商旅不行，後不省方。",
     "hanviet": "Lôi tại địa trung, Phục; tiên vương dĩ chí nhật bế quan, thương lữ bất hành, hậu bất tỉnh phương.",
@@ -74,7 +82,12 @@
       "english": "The first NINE, undivided, shows its subject returning (from an error) of no great extent, which would not proceed to anything requiring repentance. There will be great good fortune.",
       "explain": "Nhận thức sai lầm ngay sớm, trở lại đúng đạo trước khi đi quá xa — đó là trí tuệ, kết quả rất tốt.",
       "itExample": "Debug sớm khi phát hiện dấu hiệu lỗi, rollback dễ dàng trước khi dữ liệu bị ô nhiễm quá sâu — khôi phục nhanh, ít rủi ro.",
-      "lifeExample": "Nhận ra sai lầm sớm và quay trở lại đúng đạo — càng sớm nhận ra càng ít hối tiếc, càng dễ sửa chữa."
+      "lifeExample": "Nhận ra sai lầm sớm và quay trở lại đúng đạo — càng sớm nhận ra càng ít hối tiếc, càng dễ sửa chữa.",
+      "tieuTuong": {
+        "hanzi": "不遠之復，以修身也。",
+        "hanviet": "Bất viễn chi phục, dĩ tu thân dã.",
+        "translation": "Trở lại khi chưa đi xa, là để tu sửa bản thân."
+      }
     },
     {
       "id": 2,
@@ -85,7 +98,12 @@
       "english": "The second SIX, divided, shows the admirable return (of its subject). There will be good fortune.",
       "explain": "Không vội vã, yên tĩnh quay trở lại — đó là cách trở lại đúng đắn, tốt lành hơn là quay trở lại nóng vội.",
       "itExample": "Sau một failed migration, không patch vá gấp mà tạm dừng, phân tích kỹ nguyên nhân, rồi từ từ migrate lại một cách cẩn trọng — kết quả tốt hơn.",
-      "lifeExample": "Sau một thất bại, chọn yên tĩnh suy ngẫm thay vì lao vào hành động gấp — sự phục hồi sâu sắc hơn."
+      "lifeExample": "Sau một thất bại, chọn yên tĩnh suy ngẫm thay vì lao vào hành động gấp — sự phục hồi sâu sắc hơn.",
+      "tieuTuong": {
+        "hanzi": "休復之吉，以下仁也。",
+        "hanviet": "Hưu phục chi cát, dĩ hạ nhân dã.",
+        "translation": "Cái tốt của sự trở về tốt đẹp, là biết hạ mình theo người nhân."
+      }
     },
     {
       "id": 3,
@@ -96,7 +114,12 @@
       "english": "The third SIX, divided, shows one who has made repeated returns. The position is perilous, but there will be no error.",
       "explain": "Lặp lại sai lầm cũ, trở lại liên tục — tình huống nguy hiểm, nhưng nếu biết nhận thức và giữ canh thận thì vẫn tránh được lỗi lớn.",
       "itExample": "Hệ thống bị một loại lỗi tương tự xảy ra lặp lần — vẫn còn nguy hiểm, nhưng nếu có monitoring và alert tốt thì vẫn có thể chặn ngay.",
-      "lifeExample": "Tình huống tương tự cứ tái diễn, có vẻ bất lực — nhưng nếu cẩn trọng từng lần, có thể học được cách tránh lâu dài."
+      "lifeExample": "Tình huống tương tự cứ tái diễn, có vẻ bất lực — nhưng nếu cẩn trọng từng lần, có thể học được cách tránh lâu dài.",
+      "tieuTuong": {
+        "hanzi": "頻復之厲，義无咎也。",
+        "hanviet": "Tần phục chi lệ, nghĩa vô cữu dã.",
+        "translation": "Cái nguy của sự trở lại nhiều lần, nhưng theo lẽ thì không lỗi."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "The fourth SIX, divided, shows its subject moving right in the centre (among those represented by the other divided lines), and yet returning alone (to his proper path).",
       "explain": "Giữa đám đông nhưng biết giữ nguyên tắc riêng, quay trở lại theo con đường đúng của chính mình — sự tự lập và kiên định.",
       "itExample": "Giữa áp lực deploy gấp từ quản lý, dev vẫn kiên định với best practice của mình, rollback nếu thấy không đúng — sự professional và kiên định.",
-      "lifeExample": "Giữa đám đông, giữa áp lực từ bạn bè, vẫn quay trở lại theo nguyên tắc của chính mình — đó là sự kiên định thực sự."
+      "lifeExample": "Giữa đám đông, giữa áp lực từ bạn bè, vẫn quay trở lại theo nguyên tắc của chính mình — đó là sự kiên định thực sự.",
+      "tieuTuong": {
+        "hanzi": "中行獨復，以從道也。",
+        "hanviet": "Trung hành độc phục, dĩ tòng đạo dã.",
+        "translation": "Đi giữa mà trở về một mình, là để theo đạo."
+      }
     },
     {
       "id": 5,
@@ -118,18 +146,28 @@
       "english": "The fifth SIX, divided, shows the noble return of its subject. There will be no ground for repentance.",
       "explain": "Ở vị trí lãnh đạo, trở lại bằng cách chân thành, đôn hậu, hậu đãi mọi người — kết quả tốt, không hối tiếc.",
       "itExample": "Quản lý sau một sai lầm lãnh đạo, chân thành thừa nhận lỗi trước toàn đội, commit vào kế hoạch khôi phục cụ thể — đội ngũ tin tưởng trở lại.",
-      "lifeExample": "Cha mẹ hay người lãnh đạo, sau khi có sai lầm, chân thành thừa nhận trước mọi người — kích phục được niềm tin và sự tôn trọng."
+      "lifeExample": "Cha mẹ hay người lãnh đạo, sau khi có sai lầm, chân thành thừa nhận trước mọi người — kích phục được niềm tin và sự tôn trọng.",
+      "tieuTuong": {
+        "hanzi": "敦復无悔，中以自考也。",
+        "hanviet": "Đôn phục vô hối, trung dĩ tự khảo dã.",
+        "translation": "Trở về với lòng dày dặn thì không hối, vì giữ trung mà tự xét mình."
+      }
     },
     {
       "id": 6,
       "name": "Thượng Lục",
       "hanzi": "上六：迷復，凶，有災眚。用行師，終有大敗，以其國君，凶；至于十年，不克征。",
-      "hanviet": "Thượng Lục: Mê phục, hung, hữu tai sao. Dụng hành sư, chung hữu đại bại, dĩ kỳ quốc quân, hung; chí vu thập niên, bất khắc chinh.",
+      "hanviet": "Thượng Lục: Mê phục, hung, hữu tai sảnh. Dụng hành sư, chung hữu đại bại, dĩ kỳ quốc quân, hung; chí vu thập niên, bất khắc chinh.",
       "translation": "Trở lại trong trạng thái mê muội, không nhận thức được lỗi — xấu, gặp tai họa. Nếu cứ dùng đội quân bước vào với tâm trạng đó, cuối cùng sẽ bại trận lớn, kéo cả quốc gia vào thảm họa — xấu; ngay cả mười năm cũng không thể khôi phục.",
       "english": "The sixth SIX, divided, shows its subject all astray on the subject of returning. There will be evil. There will be calamities and errors. If with his views he put the hosts in motion, the end will be a great defeat, whose issues will extend to the ruler of the state. Even in ten years he will not be able to repair the disaster.",
       "explain": "Hào cuối, vẫn còn mê muội sai lầm của mình, không nhận thức được — nếu cứ hành động theo trạng thái đó sẽ gây thảm họa lớn, mất rất lâu mới khôi phục được.",
       "itExample": "Sau một incident lớn, team không hiểu rõ nguyên nhân gốc rễ mà vội deploy lại hệ thống tương tự — sẽ gây incident khác, nghiêm trọng hơn, mất nhiều thời gian khôi phục.",
-      "lifeExample": "Sau một thất bại lớn, vẫn còn mê muội, không nhận thức được sai lầm của mình — nếu cứ làm tiếp sẽ dẫn đến thảm họa lớn hơn, khó khôi phục."
+      "lifeExample": "Sau một thất bại lớn, vẫn còn mê muội, không nhận thức được sai lầm của mình — nếu cứ làm tiếp sẽ dẫn đến thảm họa lớn hơn, khó khôi phục.",
+      "tieuTuong": {
+        "hanzi": "迷復之凶，反君道也。",
+        "hanviet": "Mê phục chi hung, phản quân đạo dã.",
+        "translation": "Cái xấu của sự mê muội không trở lại, vì trái đạo làm vua."
+      }
     }
   ],
 

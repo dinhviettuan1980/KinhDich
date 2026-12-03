@@ -15,6 +15,14 @@
     "english": "Hsien indicates that, (on the fulfilment of the conditions implied in it), there will be free course and success. Its advantageousness will depend on the being firm and correct, (as in) the connexion with marrying a young lady. There will be good fortune."
   },
 
+  "thoanTruyen": {
+    "hanzi": "咸，感也。柔上而剛下，二氣感應以相與，止而說，男下女，是以亨利貞，取女吉也。天地感而萬物化生，聖人感人心而天下和平；觀其所感，而天地萬物之情可見矣！",
+    "hanviet": "Hàm, cảm dã. Nhu thượng nhi cương hạ, nhị khí cảm ứng dĩ tương dữ, chỉ nhi duyệt, nam hạ nữ, thị dĩ hanh lợi trinh, thủ nữ cát dã. Thiên địa cảm nhi vạn vật hóa sinh, thánh nhân cảm nhân tâm nhi thiên hạ hòa bình; quan kỳ sở cảm, nhi thiên địa vạn vật chi tình khả kiến hĩ!",
+    "translation": "Hàm là cảm. Mềm ở trên mà cứng ở dưới, hai khí cảm ứng để cùng hoà hợp; dừng mà vui, con trai hạ mình trước con gái, nên hanh thông, lợi bền, lấy vợ thì tốt. Trời đất cảm nhau mà muôn vật hoá sinh, thánh nhân cảm lòng người mà thiên hạ hoà bình; nhìn chỗ cảm ứng mà thấy được tình của trời đất muôn vật!",
+    "explain": "Hàm (cảm) là sự rung động qua lại giữa hai bên, khởi đầu của mọi quan hệ. Muốn cảm được người, phải tĩnh tâm và hạ mình trước, không phải ép buộc.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "山上有澤，咸；君子以虛受人。",
     "hanviet": "Sơn thượng hữu trạch, Hàm; quân tử dĩ hư thụ nhân.",
@@ -84,7 +92,12 @@
       "english": "The first SIX, divided, shows one moving his great toes.",
       "explain": "Tín hiệu cảm ứng vừa mới xuất hiện, còn rất nhỏ và nông cạn (chỉ ở ngón chân) — chưa đủ để tạo ra hành động thực sự, chỉ là dấu hiệu ban đầu.",
       "itExample": "Một event nhỏ (log warning đầu tiên) xuất hiện — chưa đủ để trigger alert hay hành động gì, chỉ là tín hiệu ở 'tầng thấp nhất' cần được ghi nhận.",
-      "lifeExample": "Cảm nhận đầu tiên, thoáng qua về một người hay một cơ hội — còn quá sớm để hành động, chỉ nên ghi nhận và quan sát thêm."
+      "lifeExample": "Cảm nhận đầu tiên, thoáng qua về một người hay một cơ hội — còn quá sớm để hành động, chỉ nên ghi nhận và quan sát thêm.",
+      "tieuTuong": {
+        "hanzi": "咸其拇，志在外也。",
+        "hanviet": "Hàm kỳ mẫu, chí tại ngoại dã.",
+        "translation": "Cảm ở ngón chân, chí hướng ra ngoài."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "The second SIX, divided, shows one moving the calves of his leg. There will be evil. If he abide (quiet in his place), there will be good fortune.",
       "explain": "Tín hiệu đã rõ hơn nhưng vẫn còn quá sớm để hành động chủ động — kiên nhẫn giữ nguyên vị trí tốt hơn là vội vàng phản ứng.",
       "itExample": "Một cảnh báo hệ thống mới xuất hiện lần đầu — thay vì vội vàng thay đổi cấu hình production ngay, tốt hơn nên theo dõi thêm (giữ nguyên trạng) để xác nhận đây có phải vấn đề thật hay không.",
-      "lifeExample": "Cảm thấy có dấu hiệu bất ổn trong 1 mối quan hệ hay công việc — đôi khi kiên nhẫn quan sát thêm tốt hơn là phản ứng vội vàng."
+      "lifeExample": "Cảm thấy có dấu hiệu bất ổn trong 1 mối quan hệ hay công việc — đôi khi kiên nhẫn quan sát thêm tốt hơn là phản ứng vội vàng.",
+      "tieuTuong": {
+        "hanzi": "雖凶，居吉，順不害也。",
+        "hanviet": "Tuy hung, cư cát, thuận bất hại dã.",
+        "translation": "Tuy xấu, ở yên thì tốt, vì thuận thì không bị hại."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "The third NINE, undivided, shows one moving his thighs, and keeping close hold of those whom he follows. Going forward (in this way) will cause regret.",
       "explain": "Đùi di chuyển theo chân, không có chủ kiến riêng — cảm ứng ở mức này chỉ là bám theo người khác một cách thụ động, thiếu suy xét độc lập, nên hành động sẽ dẫn tới hối tiếc.",
       "itExample": "Một team chỉ chạy theo trend công nghệ mới (vì thấy công ty khác dùng) mà không tự đánh giá xem có phù hợp với bài toán của mình hay không — quyết định thiếu chủ kiến này dễ dẫn tới hối tiếc.",
-      "lifeExample": "Làm theo đám đông chỉ vì thấy người khác làm vậy, thiếu suy xét riêng — quyết định này thường dẫn tới hối tiếc về sau."
+      "lifeExample": "Làm theo đám đông chỉ vì thấy người khác làm vậy, thiếu suy xét riêng — quyết định này thường dẫn tới hối tiếc về sau.",
+      "tieuTuong": {
+        "hanzi": "咸其股，亦不處也。志在隨人，所執下也。",
+        "hanviet": "Hàm kỳ cổ, diệc bất xử dã. Chí tại tùy nhân, sở chấp hạ dã.",
+        "translation": "Cảm ở bắp đùi, cũng không chịu ở yên. Chí ở chỗ theo người, điều mình giữ là thấp kém."
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "The fourth NINE, undivided, shows that firm correctness which will lead to good fortune, and prevent all occasion for repentance. If (its subject is) unsettled in his movements, (only) his friends will follow his purpose.",
       "explain": "Vị trí trung tâm của quẻ, gần trái tim — cảm ứng chân thành, vững vàng thì tốt; nhưng nếu để tâm trí dao động, phân vân liên tục thì chỉ thu hút được nhóm nhỏ cùng tần số, không tạo được ảnh hưởng rộng.",
       "itExample": "Một tầm nhìn sản phẩm rõ ràng, nhất quán (không dao động liên tục) thu hút được sự đồng thuận rộng rãi trong team; ngược lại, direction thay đổi xoành xoạch chỉ giữ được nhóm nhỏ trung thành nhất theo kịp.",
-      "lifeExample": "Một người có lập trường vững vàng, chân thành thu hút được nhiều mối quan hệ tốt; còn nếu cứ dao động, thiếu nhất quán thì chỉ những người thân thiết nhất mới hiểu và theo kịp."
+      "lifeExample": "Một người có lập trường vững vàng, chân thành thu hút được nhiều mối quan hệ tốt; còn nếu cứ dao động, thiếu nhất quán thì chỉ những người thân thiết nhất mới hiểu và theo kịp.",
+      "tieuTuong": {
+        "hanzi": "貞吉悔亡，未感害也。憧憧往來，未光大也。",
+        "hanviet": "Trinh cát hối vong, vị cảm hại dã. Sung sung vãng lai, vị quang đại dã.",
+        "translation": "Bền thì tốt, hối hận mất, vì chưa cảm điều hại. Đi lại bồn chồn, vì cảm ứng chưa sáng tỏ rộng lớn."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "The fifth NINE, undivided, shows one moving the flesh along the spine above the heart. There will be no occasion for repentance.",
       "explain": "Vị trí lãnh đạo, cảm ứng đã đạt tới mức sâu sắc, ổn định (ở lưng — không dễ bị kích động như đùi hay bắp chân) — đây là sự cảm ứng chín chắn, không hời hợt, nên không có gì phải hối tiếc.",
       "itExample": "Một mối quan hệ đối tác/khách hàng được xây dựng trên sự thấu hiểu sâu sắc, ổn định (không chỉ là phản ứng cảm tính nhất thời) — nền tảng vững chắc này không tạo ra rủi ro hối tiếc về sau.",
-      "lifeExample": "Một mối quan hệ hay quyết định dựa trên sự thấu hiểu sâu sắc, ổn định, không phải cảm xúc nhất thời — loại cảm ứng chín chắn này hiếm khi khiến ta hối tiếc."
+      "lifeExample": "Một mối quan hệ hay quyết định dựa trên sự thấu hiểu sâu sắc, ổn định, không phải cảm xúc nhất thời — loại cảm ứng chín chắn này hiếm khi khiến ta hối tiếc.",
+      "tieuTuong": {
+        "hanzi": "咸其脢，志末也。",
+        "hanviet": "Hàm kỳ mỗi, chí mạt dã.",
+        "translation": "Cảm ở lưng, chí hời hợt."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "The sixth SIX, divided, shows one moving his jaws and tongue.",
       "explain": "Hào cuối cùng, cảm ứng đã lên tới miệng lưỡi — chỉ còn là lời nói, không còn hành động thực chất; đây là lời cảnh báo về sự cảm ứng hời hợt, chỉ dừng ở ngôn từ.",
       "itExample": "Một buổi họp toàn 'lời nói hay' (hứa hẹn, cam kết bằng miệng) nhưng không có hành động cụ thể theo sau — cảm ứng chỉ dừng ở tầng bề mặt, không tạo ra giá trị thực.",
-      "lifeExample": "Những lời hứa hẹn, tán tỉnh chỉ dừng ở ngôn từ mà không đi kèm hành động thực chất — đây là dấu hiệu cảm ứng nông cạn, không nên đặt nhiều niềm tin."
+      "lifeExample": "Những lời hứa hẹn, tán tỉnh chỉ dừng ở ngôn từ mà không đi kèm hành động thực chất — đây là dấu hiệu cảm ứng nông cạn, không nên đặt nhiều niềm tin.",
+      "tieuTuong": {
+        "hanzi": "咸其輔，頰，舌，滕口說也。",
+        "hanviet": "Hàm kỳ phụ, giáp, thiệt, đằng khẩu thuyết dã.",
+        "translation": "Cảm ở má, mép, lưỡi, chỉ là mở miệng nói suông."
+      }
     }
   ],
 

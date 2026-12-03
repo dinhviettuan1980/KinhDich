@@ -15,6 +15,14 @@
     "english": "Expansion of Awareness means progress and development. When the king is enlightened there is no need to fear a change. Let him be as the sun at noon."
   },
 
+  "thoanTruyen": {
+    "hanzi": "豐，大也。明以動，故豐。王假之，尚大也。勿憂宜日中，宜照天下也。日中則昃，月盈則食，天地盈虛，與時消息，而況于人乎？況于鬼神乎？",
+    "hanviet": "Phong, đại dã. Minh dĩ động, cố Phong. Vương cách chi, thượng đại dã. Vật ưu nghi nhật trung, nghi chiếu thiên hạ dã. Nhật trung tắc trắc, nguyệt doanh tắc thực, thiên địa doanh hư, dữ thời tiêu tức, nhi huống vu nhân hồ? Huống vu quỷ thần hồ?",
+    "translation": "Phong là lớn. Sáng mà động, nên thịnh lớn. Vua đến được đây, vì chuộng điều lớn. Đừng lo, nên như mặt trời giữa trưa, vì nên chiếu khắp thiên hạ. Mặt trời đến giữa trưa thì xế, mặt trăng đầy thì khuyết; trời đất đầy vơi, theo thời mà tiêu trưởng, huống chi là người? Huống chi là quỷ thần?",
+    "explain": "Phong là thời thịnh nhất, như mặt trời đứng bóng. Nhưng chính lúc ấy đã bắt đầu xế; hãy tận dụng lúc sáng để soi khắp, và đừng ảo tưởng sự thịnh vượng là mãi mãi.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "雷電皆至，豐；君子以折獄致刑。",
     "hanviet": "Lôi điện giai chí, Phong; quân tử dĩ chiết ngục trí hình.",
@@ -74,18 +82,28 @@
       "english": "The first line, dynamic, shows its subject meeting with his mate. Though they are both of the same character, there will be no error. Advance will call forth approval.",
       "explain": "Giai đoạn đầu của Phong — tìm được đối tác/người cùng chí hướng là điều cơ bản để bắt đầu phong phú lớn lao.",
       "itExample": "Hai cofounder tìm được nhau, cùng vision, cùng khả năng complementary — từ đó startup bắt đầu explosive growth.",
-      "lifeExample": "Tìm được người bạn/mentor đúng đắn ngay từ đầu — đó là nền tảng để vươn lên một mức cao hơn."
+      "lifeExample": "Tìm được người bạn/mentor đúng đắn ngay từ đầu — đó là nền tảng để vươn lên một mức cao hơn.",
+      "tieuTuong": {
+        "hanzi": "雖旬无咎，過旬災也。",
+        "hanviet": "Tuy tuần vô cữu, quá tuần tai dã.",
+        "translation": "Tuy ngang nhau mà không lỗi, nhưng quá mức ngang nhau thì có tai vạ."
+      }
     },
     {
       "id": 2,
       "name": "Lục Nhị",
       "hanzi": "六二：豐其蔀，日中見斗，往得疑疾，有孚發若，吉。",
-      "hanviet": "Lục Nhị: Phong kỳ bao, nhật trung kiến đẩu, vãng đắc nghi tật, hữu thất phát nhược, cát.",
+      "hanviet": "Lục Nhị: Phong kỳ bao, nhật trung kiến đẩu, vãng đắc nghi tật, hữu phu phát nhược, cát.",
       "translation": "Mở rộng với những màn che phủ (đôi khi che mất ánh sáng) — khi trưa gắt gao mặt trời vẫn nhìn thấy sao Đẩu (bình thường không thấy được) — nếu đi tiếp sẽ gặp nghi ngờ/mệt mỏi, nhưng nếu có tâm nguyên chân thật thì sẽ phát tỏa như lửa — tốt lành.",
       "english": "The second line, magnetic, shows its subject surrounded by screens so large and thick that at midday she can see from them the constellation of the Bushel. If she goes and tries to enlighten her ruler who is thus emblemed, she will make herself to be viewed with suspicion and dislike. Let her cherish her feeling of sincere devotion that she may thereby move her ruler's mind, and there will be good fortune.",
       "explain": "Mở rộng quá nhanh khiến có những lớp màn che phủ, khó nhìn thấu được bên ngoài — nhưng nếu có lòng chân thành, cuối cùng sẽ xuyên thủng những màn che phủ đó.",
       "itExample": "Công ty phồng lên quá nhanh, nhiều layer management, khó để message từ CEO xuống tới engineer thực tế — nhưng nếu vẫn có culture of transparency + sync-up regular, vẫn có thể maintain alignment.",
-      "lifeExample": "Tăng trưởng sự nghiệp quá nhanh, quanh mình bây giờ toàn là người khác thay vì những người cũ — nhưng nếu vẫn giữ được lòng chân thành, tạo dựng trust, vẫn có thể duy trì được sự ủng hộ."
+      "lifeExample": "Tăng trưởng sự nghiệp quá nhanh, quanh mình bây giờ toàn là người khác thay vì những người cũ — nhưng nếu vẫn giữ được lòng chân thành, tạo dựng trust, vẫn có thể duy trì được sự ủng hộ.",
+      "tieuTuong": {
+        "hanzi": "有孚發若，信以發志也。",
+        "hanviet": "Hữu phu phát nhược, tín dĩ phát chí dã.",
+        "translation": "Có lòng tin mà khơi ra, là lấy chữ tín mà khơi chí người."
+      }
     },
     {
       "id": 3,
@@ -96,7 +114,12 @@
       "english": "The third line, dynamic, shows its subject with an additional screen of a large and thick banner, through which at midday he can see the small Mei star. In the darkness he breaks his right arm; but there will be no error.",
       "explain": "Sự mở rộng ngoài kiểm soát — có những tác hại xảy ra (gập gãy cánh tay phải — mất đi tay chính) — nhưng nếu chịu tổn thất để giữ được sự sống, vẫn không có lỗi.",
       "itExample": "Startup scale quá nhanh, không kịp xây dựng foundation đúng cách — bị forced refactor (gập gãy cánh tay phải = mất productivity tạm thời), nhưng đó là bước cần thiết để tồn tại lâu dài.",
-      "lifeExample": "Thành công quá nhanh khiến gặp phải sai lầm lớn (tổn thất, thất bại cục bộ) — chịu tổn thất để học bài học, sẽ không thất bại hoàn toàn."
+      "lifeExample": "Thành công quá nhanh khiến gặp phải sai lầm lớn (tổn thất, thất bại cục bộ) — chịu tổn thất để học bài học, sẽ không thất bại hoàn toàn.",
+      "tieuTuong": {
+        "hanzi": "豐其沛，不可大事也。折其右肱，終不可用也。",
+        "hanviet": "Phong kỳ bái, bất khả đại sự dã. Chiết kỳ hữu quăng, chung bất khả dụng dã.",
+        "translation": "Che lấp bằng màn dày, không thể làm việc lớn. Gãy cánh tay phải, cuối cùng không dùng được."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "The fourth line, dynamic, shows its subject in a tent so large and thick that at midday he can see from it the constellation of the Bushel. But he meets with the subject of the first line, undivided like himself. There will be good fortune.",
       "explain": "Mở rộng vẫn còn rất dày, nhưng may mắn gặp được người bạn cùng chí (như Sơ Cửu) để chia sẻ gánh nặng.",
       "itExample": "Series C, công ty phồng lên, layer management tăng — nhưng đáng mừng là tìm được một partner/CTO khác cùng vision để chia sẻ việc lãnh đạo.",
-      "lifeExample": "Gánh nặng công việc tăng, nhưng tìm được một người cộng sự/mentor hiểu rõ tầm nhìn của bạn để cùng chịu trách nhiệm."
+      "lifeExample": "Gánh nặng công việc tăng, nhưng tìm được một người cộng sự/mentor hiểu rõ tầm nhìn của bạn để cùng chịu trách nhiệm.",
+      "tieuTuong": {
+        "hanzi": "豐其蔀，位不當也。日中見斗，幽不明也。遇其夷主，吉；行也。",
+        "hanviet": "Phong kỳ bộ, vị bất đáng dã. Nhật trung kiến đẩu, u bất minh dã. Ngộ kỳ di chủ, cát; hành dã.",
+        "translation": "Che lấp bằng chiếu, vì ngôi không xứng. Giữa trưa thấy sao Đẩu, vì tối tăm không sáng. Gặp người chủ ngang hàng, tốt, vì nên đi."
+      }
     },
     {
       "id": 5,
@@ -118,18 +146,28 @@
       "english": "The fifth line, magnetic, shows its subject bringing around her the men of brilliant ability. There will be occasion for congratulation and praise. There will be good fortune.",
       "explain": "Ở vị trí cao nhất có thể của Phong — nhận lấy những người tài năng, được tôn vinh và lời khen ngợi.",
       "itExample": "Product ở vị trí dẫn đầu thị trường — tuyển được những engineer hàng đầu, được công nhận rộng rãi như market leader.",
-      "lifeExample": "Ở đỉnh cao của sự nghiệp — được công nhận, có influence, tuyển được những người giỏi nhất."
+      "lifeExample": "Ở đỉnh cao của sự nghiệp — được công nhận, có influence, tuyển được những người giỏi nhất.",
+      "tieuTuong": {
+        "hanzi": "六五之吉，有慶也。",
+        "hanviet": "Lục Ngũ chi cát, hữu khánh dã.",
+        "translation": "Cái tốt của Lục Ngũ, vì có phúc."
+      }
     },
     {
       "id": 6,
       "name": "Thượng Lục",
       "hanzi": "上六：豐其屋，蔀其家，窺其戶，闃其无人，三歲不覿，凶。",
-      "hanviet": "Thượng Lục: Phong kỳ ốc, bao kỳ gia, khuy kỳ hộ, khuất kỳ vô nhân, tam tuế bất phát, hung.",
+      "hanviet": "Thượng Lục: Phong kỳ ốc, bao kỳ gia, khuy kỳ hộ, khuất kỳ vô nhân, tam tuế bất địch, hung.",
       "translation": "Nhà cửa quá to, lắp đặt những màn che che kín hoàn toàn — nhìn qua cửa mà thấy ngơ ngác, không người — ba năm không gặp được ai — xấu.",
       "english": "The sixth line, magnetic, shows its subject with her house made large, but only serving as a screen to her household. When she looks at her door, it is still, and there is nobody about it. For three years no one is to be seen. There will be evil.",
       "explain": "Điểm cuối cùng của Phong — quá mở rộng, quá che phủ khiến mất đi tính kết nối, cô đơn hoàn toàn. Đây là cảnh báo: phong phú vô tổ chức chỉ dẫn đến sụp đổ.",
       "itExample": "Công ty quá lớn, layer quá nhiều, không ai giao tiếp được với ai — mặc dù có GDP cao nhưng người người chán nản, chảy máu nhân sự không ngừng, không ai còn biết công ty đang làm gì.",
-      "lifeExample": "Phong phú vật chất nhưng suy đồi tinh thần — bị cô lập, mất đi những người thân tốt, ba năm chẳng thấy mặt ai tốt — trở thành cô đơn giàu có."
+      "lifeExample": "Phong phú vật chất nhưng suy đồi tinh thần — bị cô lập, mất đi những người thân tốt, ba năm chẳng thấy mặt ai tốt — trở thành cô đơn giàu có.",
+      "tieuTuong": {
+        "hanzi": "豐其屋，天際翔也。窺其戶，闃其无人，自藏也。",
+        "hanviet": "Phong kỳ ốc, thiên tế tường dã. Khuy kỳ hộ, khuých kỳ vô nhân, tự tàng dã.",
+        "translation": "Nhà cửa to lớn, như bay ngang trời. Nhìn vào cửa, vắng lặng không người, là tự giấu mình."
+      }
     }
   ],
 

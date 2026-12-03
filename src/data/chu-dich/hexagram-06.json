@@ -15,6 +15,14 @@
     "english": "Sung intimates how, though there is sincerity in one's contention, he will yet meet with opposition and obstruction; but if he cherish an apprehensive caution, there will be good fortune, while, if he must prosecute the contention to the (bitter) end, there will be evil. It will be advantageous to see the great man; it will not be advantageous to cross the great stream."
   },
 
+  "thoanTruyen": {
+    "hanzi": "訟，上剛下險，險而健，訟。訟，有孚，窒，惕，中吉，剛來而得中也。終凶，訟不可成也。利見大人，尚中正也。不利涉大川，入于淵也。",
+    "hanviet": "Tụng, thượng cương hạ hiểm, hiểm nhi kiện, Tụng. Tụng, hữu phu, trất, dịch, trung cát, cương lai nhi đắc trung dã. Chung hung, Tụng bất khả thành dã. Lợi kiến đại nhân, thượng trung chính dã. Bất lợi thiệp đại xuyên, nhập vu uyên dã.",
+    "translation": "Tụng: trên cứng dưới hiểm, hiểm mà lại mạnh, nên sinh kiện tụng. Kiện có lòng tin mà bị ngăn trở, biết sợ, giữ trung thì tốt, vì hào cứng đến mà được ngôi giữa. Theo đến cùng thì xấu, vì kiện tụng không nên để thành. Nên gặp đại nhân, vì quý ở chỗ trung chính. Không lợi qua sông lớn, vì sẽ sa xuống vực.",
+    "explain": "Tranh chấp sinh ra khi người trên cứng rắn, kẻ dưới hiểm hóc. Lời khuyên: dừng ở giữa chừng, tìm người phân xử công tâm, đừng theo kiện đến cùng.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "天與水違行，訟；君子以作事謀始。",
     "hanviet": "Thiên dữ thủy vi hành, Tụng; quân tử dĩ tác sự mưu thủy.",
@@ -84,7 +92,12 @@
       "english": "The first line, divided, shows its subject not perpetuating the matter about which (the contention is). He will suffer the small (injury) of being spoken against, but the end will be fortunate.",
       "explain": "Ngay từ đầu tranh chấp, biết dừng sớm, không kéo dài — đây là cách xử lý xung đột khôn ngoan nhất trong cả quẻ Tụng.",
       "itExample": "Bất đồng nhỏ về code style giữa hai dev — dừng tranh luận sớm, chấp nhận convention chung thay vì kéo dài thành war ý kiến nhiều tuần trên PR.",
-      "lifeExample": "Một bất đồng nhỏ với đồng nghiệp/người thân — dừng lại sớm, không để nó kéo dài thành mâu thuẫn lớn, là cách xử lý khôn ngoan nhất."
+      "lifeExample": "Một bất đồng nhỏ với đồng nghiệp/người thân — dừng lại sớm, không để nó kéo dài thành mâu thuẫn lớn, là cách xử lý khôn ngoan nhất.",
+      "tieuTuong": {
+        "hanzi": "不永所事，訟不可長也。雖小有言，其辯明也。",
+        "hanviet": "Bất vĩnh sở sự, tụng bất khả trường dã. Tuy tiểu hữu ngôn, kỳ biện minh dã.",
+        "translation": "Không theo đuổi việc mãi, vì kiện tụng không nên kéo dài. Tuy có chút lời qua tiếng lại, lẽ phải vẫn sáng tỏ."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "The second line, undivided, shows its subject unequal to the contention. If he retire and keep concealed (where) the inhabitants of his city are (only) three hundred families, he will fall into no mistake.",
       "explain": "Biết mình ở thế yếu (đối đầu hào Cửu Ngũ mạnh hơn) nên chủ động rút lui, bảo toàn phạm vi nhỏ của mình — khôn ngoan hơn cố đấu tranh vượt sức.",
       "itExample": "Một startup nhỏ tránh đối đầu trực diện với đại gia công nghệ về một thị trường lớn, thay vào đó rút về giữ vững thị trường ngách của mình — chiến lược khôn ngoan hơn cạnh tranh vượt sức.",
-      "lifeExample": "Biết mình không đủ sức thắng trong một cuộc tranh chấp lớn, chủ động lui về giữ vững phạm vi nhỏ của bản thân thay vì cố gắng đến cùng — đây là sự khôn ngoan, không phải yếu đuối."
+      "lifeExample": "Biết mình không đủ sức thắng trong một cuộc tranh chấp lớn, chủ động lui về giữ vững phạm vi nhỏ của bản thân thay vì cố gắng đến cùng — đây là sự khôn ngoan, không phải yếu đuối.",
+      "tieuTuong": {
+        "hanzi": "不克訟，歸逋竄也。自下訟上，患至掇也。",
+        "hanviet": "Bất khắc tụng, quy bô thoán dã. Tự hạ tụng thượng, hoạn chí xuyết dã.",
+        "translation": "Kiện không thắng, nên quay về lánh đi. Từ dưới kiện người trên, tai hoạ đến như nhặt lấy."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "The third line, divided, shows its subject keeping in the old place assigned for his support, and firmly correct. Perilous as the position is, there will be good fortune in the end. Should he perchance engage in the king's service, he will not (claim the merit of) achievement.",
       "explain": "An phận với những gì mình đang có, không tranh giành thêm, không nhận công về mình — thái độ khiêm nhường giúp tránh được rủi ro từ tranh chấp.",
       "itExample": "Một thành viên team không tranh công dù đóng góp lớn vào một dự án chung, chỉ tập trung hoàn thành đúng phần việc được giao — tránh được các drama nội bộ tranh giành credit.",
-      "lifeExample": "An phận với vị trí, thành quả đang có, không tranh giành thêm dù có cơ hội, và không nhận công khi hợp tác — thái độ này giúp tránh được nhiều rắc rối không đáng có."
+      "lifeExample": "An phận với vị trí, thành quả đang có, không tranh giành thêm dù có cơ hội, và không nhận công khi hợp tác — thái độ này giúp tránh được nhiều rắc rối không đáng có.",
+      "tieuTuong": {
+        "hanzi": "食舊德，從上吉也。",
+        "hanviet": "Thực cựu đức, tòng thượng cát dã.",
+        "translation": "Sống nhờ đức cũ, theo người trên thì tốt."
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "The fourth line, undivided, shows its subject unequal to the contention. He returns to (the study of Heaven's) ordinances, changes (his wish to contend), and rests in being firm and correct. There will be good fortune.",
       "explain": "Chủ động từ bỏ ý định tranh chấp, quay về với nguyên tắc đúng đắn — đây là bước ngoặt tích cực: nhận ra sai lầm và sửa đổi kịp thời.",
       "itExample": "Sau khi nhận ra cuộc tranh luận kiến trúc đang đi vào ngõ cụt, team chủ động dừng lại, quay về nguyên tắc thiết kế đã thống nhất trước đó thay vì cố bảo vệ quan điểm cá nhân — kết quả tốt hơn nhiều.",
-      "lifeExample": "Nhận ra mình đang sai trong một cuộc tranh cãi và chủ động thay đổi thái độ, quay về với lẽ phải — đây là dấu hiệu của sự trưởng thành, không phải yếu thế."
+      "lifeExample": "Nhận ra mình đang sai trong một cuộc tranh cãi và chủ động thay đổi thái độ, quay về với lẽ phải — đây là dấu hiệu của sự trưởng thành, không phải yếu thế.",
+      "tieuTuong": {
+        "hanzi": "復即命渝，安貞，不失也。",
+        "hanviet": "Phục tức mệnh du, an trinh, bất thất dã.",
+        "translation": "Quay lại theo mệnh, thay đổi, yên lòng giữ bền, thì không mất gì."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "The fifth line, undivided, shows its subject contending;—and with great good fortune.",
       "explain": "Vị trí trung chính, tôn quý nhất — đây là hào duy nhất mang ý nghĩa tốt hoàn toàn trong quẻ Tụng, vì ở vị trí người phân xử công minh chứ không phải bên tranh chấp.",
       "itExample": "Vai trò một kiến trúc sư trưởng công tâm đứng ra phân xử bất đồng kỹ thuật giữa các team — vị trí này mang lại giá trị tốt nhất cho toàn hệ thống.",
-      "lifeExample": "Trở thành người phân xử công tâm, đáng tin cậy giữa các bên tranh chấp, thay vì là một bên trong đó — đây là vị trí mang lại giá trị và sự tôn trọng lớn nhất."
+      "lifeExample": "Trở thành người phân xử công tâm, đáng tin cậy giữa các bên tranh chấp, thay vì là một bên trong đó — đây là vị trí mang lại giá trị và sự tôn trọng lớn nhất.",
+      "tieuTuong": {
+        "hanzi": "訟，元吉，以中正也。",
+        "hanviet": "Tụng, nguyên cát, dĩ trung chính dã.",
+        "translation": "Kiện mà rất tốt, vì trung và chính."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "The topmost line, undivided, shows how its subject may have the leathern belt conferred on him (by the sovereign), and thrice it shall be taken from him in a morning.",
       "explain": "Hào cuối, cảnh báo kinh điển của cả quẻ Tụng: thắng tranh chấp đến cùng bằng mọi giá có thể mang lại vinh dự nhất thời, nhưng thành quả đó không bền, sẽ nhanh chóng mất đi — đúng như lời quẻ dặn ngay từ đầu 'theo đuổi đến cùng thì xấu'.",
       "itExample": "Thắng một cuộc tranh cãi kiến trúc bằng cách áp đặt quyền lực thay vì thuyết phục — 'chiến thắng' đó nhanh chóng bị đảo ngược khi team mất niềm tin và quyết định bị revert nhiều lần sau đó.",
-      "lifeExample": "Thắng một cuộc tranh chấp bằng mọi giá, kể cả gây tổn hại quan hệ — chiến thắng đó thường không bền, danh dự đạt được cũng nhanh chóng mất đi."
+      "lifeExample": "Thắng một cuộc tranh chấp bằng mọi giá, kể cả gây tổn hại quan hệ — chiến thắng đó thường không bền, danh dự đạt được cũng nhanh chóng mất đi.",
+      "tieuTuong": {
+        "hanzi": "以訟受服，亦不足敬也。",
+        "hanviet": "Dĩ tụng thụ phục, diệc bất túc kính dã.",
+        "translation": "Nhờ kiện mà được ban đai áo, cũng chẳng đáng kính trọng."
+      }
     }
   ],
 

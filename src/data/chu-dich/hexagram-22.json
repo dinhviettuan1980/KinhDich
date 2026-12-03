@@ -15,6 +15,14 @@
     "english": "Pi indicates that there should be free course (in what it denotes). There will be little advantage (however) if it be allowed to advance (and take the lead)."
   },
 
+  "thoanTruyen": {
+    "hanzi": "賁，亨；柔來而文剛，故亨。分剛上而文柔，故小利有攸往。剛柔交錯，天文也；文明以止，人文也。觀乎天文，以察時變；觀乎人文，以化成天下。",
+    "hanviet": "Bí, hanh; nhu lai nhi văn cương, cố hanh. Phân cương thượng nhi văn nhu, cố tiểu lợi hữu du vãng. Cương nhu giao thác, thiên văn dã; văn minh dĩ chỉ, nhân văn dã. Quan hồ thiên văn, dĩ sát thời biến; quan hồ nhân văn, dĩ hóa thành thiên hạ.",
+    "translation": "Bí hanh thông: mềm đến tô điểm cho cứng, nên hanh thông. Chia phần cứng lên trên tô điểm cho mềm, nên có chút lợi khi đi. Cứng mềm đan xen, đó là vẻ đẹp của trời; văn minh mà dừng đúng chỗ, đó là vẻ đẹp của người. Nhìn vẻ đẹp của trời để biết sự đổi thay của thời; nhìn vẻ đẹp của người để giáo hoá thiên hạ.",
+    "explain": "Bí là trang sức, vẻ ngoài. Hình thức có giá trị khi nó tôn lên thực chất và biết dừng đúng chỗ; chữ \"nhân văn\" trong tiếng Việt đến từ chính câu này.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "山下有火，賁；君子以明庶政，无敢折獄。",
     "hanviet": "Sơn hạ hữu hỏa, Bí; quân tử dĩ minh thứ chính, vô cảm chiết ngục.",
@@ -74,7 +82,12 @@
       "english": "The first NINE, undivided, shows one adorning (the way of) his feet. He can discard a carriage and walk on foot.",
       "explain": "Ở vị trí thấp, biết giữ khí tiết, chọn con đường giản dị, tự lực thay vì phô trương — vẻ đẹp thực chất từ trong ra.",
       "itExample": "Dev mới chọn tự tay viết từng dòng code để hiểu sâu hệ thống, thay vì dùng ngay công cụ auto-generate hào nhoáng nhưng hời hợt — nền tảng vững chắc hơn.",
-      "lifeExample": "Người trẻ chọn con đường tự lập, giản dị dù có điều kiện dựa dẫm — sự tự trọng và bản lĩnh đó chính là vẻ đẹp thật."
+      "lifeExample": "Người trẻ chọn con đường tự lập, giản dị dù có điều kiện dựa dẫm — sự tự trọng và bản lĩnh đó chính là vẻ đẹp thật.",
+      "tieuTuong": {
+        "hanzi": "舍車而徒，義弗乘也。",
+        "hanviet": "Xả xa nhi đồ, nghĩa phất thừa dã.",
+        "translation": "Bỏ xe mà đi bộ, vì theo lẽ không nên ngồi xe."
+      }
     },
     {
       "id": 2,
@@ -85,7 +98,12 @@
       "english": "The second SIX, divided, shows one adorning his beard.",
       "explain": "Râu mọc theo cằm, phụ thuộc vào phần khác — hào này nói về việc tô điểm phải gắn liền, đi theo đúng với thực chất, không tách rời.",
       "itExample": "Đội thiết kế chỉ nên tinh chỉnh giao diện dựa theo đúng logic nghiệp vụ đã có sẵn, không tự ý thêm tính năng — giống râu mọc theo cằm chứ không tách biệt.",
-      "lifeExample": "Sự hỗ trợ hay tô điểm cho người khác cần bám sát và phù hợp với hoàn cảnh thực của họ, không áp đặt ý muốn riêng."
+      "lifeExample": "Sự hỗ trợ hay tô điểm cho người khác cần bám sát và phù hợp với hoàn cảnh thực của họ, không áp đặt ý muốn riêng.",
+      "tieuTuong": {
+        "hanzi": "賁其須，與上興也。",
+        "hanviet": "Bí kỳ tu, dữ thượng hưng dã.",
+        "translation": "Tô điểm cho râu, là cùng người trên mà dấy lên."
+      }
     },
     {
       "id": 3,
@@ -96,7 +114,12 @@
       "english": "The third NINE, undivided, shows its subject with the appearance of being adorned and bedewed (with rich favours). But let him ever maintain his firm correctness, and there will be good fortune.",
       "explain": "Đang ở giai đoạn rực rỡ, được nhiều ưu ái — nhưng phải giữ vững nguyên tắc lâu dài mới bền, không để vẻ hào nhoáng nhất thời làm lung lay gốc rễ.",
       "itExample": "Sản phẩm đang được khen ngợi, truyền thông tốt — nhưng team cần giữ vững chất lượng cốt lõi lâu dài, không ngủ quên trên vinh quang.",
-      "lifeExample": "Đang ở giai đoạn được yêu mến, thành công rực rỡ — càng cần giữ vững phẩm chất và nguyên tắc sống để duy trì lâu dài."
+      "lifeExample": "Đang ở giai đoạn được yêu mến, thành công rực rỡ — càng cần giữ vững phẩm chất và nguyên tắc sống để duy trì lâu dài.",
+      "tieuTuong": {
+        "hanzi": "永貞之吉，終莫之陵也。",
+        "hanviet": "Vĩnh trinh chi cát, chung mạc chi lăng dã.",
+        "translation": "Cái tốt của sự bền lâu, cuối cùng không ai lấn được."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "The fourth SIX, divided, shows one looking as if adorned, but only in white. As if (mounted on) a white horse, and furnished with wings, (he seeks union with the subject of the first line), while (the intervening third pursues), not as a robber, but intent on a matrimonial alliance.",
       "explain": "Bên ngoài trông đáng ngờ như giặc cướp phi ngựa đến, nhưng thực chất là thiện ý — đừng vội đánh giá qua vẻ ngoài gây hiểu lầm.",
       "itExample": "Một breaking change lớn ban đầu gây hoang mang trong team, tưởng là rủi ro phá hoại, nhưng thực chất là bước cần thiết để hệ thống tốt hơn về sau.",
-      "lifeExample": "Một người hay sự việc ban đầu trông đáng nghi ngờ hoặc gây xáo trộn, nhưng thực chất lại mang thiện ý — cần tìm hiểu kỹ trước khi kết luận."
+      "lifeExample": "Một người hay sự việc ban đầu trông đáng nghi ngờ hoặc gây xáo trộn, nhưng thực chất lại mang thiện ý — cần tìm hiểu kỹ trước khi kết luận.",
+      "tieuTuong": {
+        "hanzi": "六四，當位疑也。匪寇婚媾，終无尤也。",
+        "hanviet": "Lục Tứ, đáng vị nghi dã. Phỉ khấu hôn cấu, chung vô vưu dã.",
+        "translation": "Lục Tứ ở đúng ngôi mà nghi ngại. Không phải giặc mà là cầu hôn, cuối cùng không có gì oán trách."
+      }
     },
     {
       "id": 5,
@@ -118,7 +146,12 @@
       "english": "The fifth SIX, divided, shows its subject adorned by (the occupants of) the heights and gardens. He bears his roll of silk, small and slight. He may appear stingy; but there will be good fortune in the end.",
       "explain": "Chọn sự giản dị, tiết kiệm thay vì phô trương xa hoa — ban đầu có vẻ hơi kém sang nhưng về lâu dài đó là lựa chọn khôn ngoan.",
       "itExample": "Startup chọn dùng công cụ và hạ tầng đơn giản, tiết kiệm chi phí thay vì mua giải pháp đắt tiền hào nhoáng — ban đầu trông kém sang nhưng bền vững và hiệu quả hơn về sau.",
-      "lifeExample": "Sống giản dị, chi tiêu tiết kiệm dù đôi khi bị chê là keo kiệt — nhưng về lâu dài mang lại sự ổn định và an toàn tài chính."
+      "lifeExample": "Sống giản dị, chi tiêu tiết kiệm dù đôi khi bị chê là keo kiệt — nhưng về lâu dài mang lại sự ổn định và an toàn tài chính.",
+      "tieuTuong": {
+        "hanzi": "六五之吉，有喜也。",
+        "hanviet": "Lục Ngũ chi cát, hữu hỷ dã.",
+        "translation": "Cái tốt của Lục Ngũ, là có điều mừng."
+      }
     },
     {
       "id": 6,
@@ -129,7 +162,12 @@
       "english": "The sixth NINE, undivided, shows one with white as his (only) ornament. There will be no error.",
       "explain": "Đỉnh cao của sự trang sức là quay về với sự mộc mạc, không tô vẽ gì thêm — vẻ đẹp chân thực nhất là sự giản dị tự nhiên.",
       "itExample": "Kiến trúc hệ thống trưởng thành nhất thường là kiến trúc đơn giản nhất — bỏ hết những trang trí và abstraction thừa, chỉ giữ lại những gì thực sự cần thiết.",
-      "lifeExample": "Đến một độ tuổi hay trải nghiệm nhất định, người ta nhận ra vẻ đẹp thật sự nằm ở sự giản dị, chân thực, không cần phô trương gì thêm."
+      "lifeExample": "Đến một độ tuổi hay trải nghiệm nhất định, người ta nhận ra vẻ đẹp thật sự nằm ở sự giản dị, chân thực, không cần phô trương gì thêm.",
+      "tieuTuong": {
+        "hanzi": "白賁无咎，上得志也。",
+        "hanviet": "Bạch bí vô cữu, thượng đắc chí dã.",
+        "translation": "Tô điểm bằng màu trắng thì không lỗi, vì ở trên mà đạt chí."
+      }
     }
   ],
 

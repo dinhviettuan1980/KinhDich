@@ -15,6 +15,14 @@
     "english": "Khien indicates progress and success. The superior man, being humble as it implies, will have a good issue to his undertakings."
   },
 
+  "thoanTruyen": {
+    "hanzi": "謙，亨，天道下濟而光明，地道卑而上行。天道虧盈而益謙，地道變盈而流謙，鬼神害盈而福謙，人道惡盈而好謙。謙尊而光，卑而不可逾，君子之終也。",
+    "hanviet": "Khiêm, hanh, thiên đạo hạ tế nhi quang minh, địa đạo ti nhi thượng hành. Thiên đạo khuy doanh nhi ích Khiêm, địa đạo biến doanh nhi lưu Khiêm, quỷ thần hại doanh nhi phúc Khiêm, nhân đạo ố doanh nhi hiếu Khiêm. Khiêm tôn nhi quang, ti nhi bất khả du, quân tử chi chung dã.",
+    "translation": "Khiêm thì hanh thông. Đạo trời đi xuống mà sáng sủa, đạo đất thấp mà đi lên. Đạo trời bớt chỗ đầy mà thêm cho chỗ khiêm; đạo đất làm đổi chỗ đầy mà chảy về chỗ khiêm; quỷ thần hại kẻ đầy mà ban phúc cho kẻ khiêm; đạo người ghét kẻ đầy mà ưa kẻ khiêm. Khiêm thì ở ngôi cao mà càng sáng, ở chỗ thấp mà không ai vượt qua được, đó là chỗ kết cục của người quân tử.",
+    "explain": "Khiêm là quẻ duy nhất mà sáu hào đều tốt. Quy luật chung của trời, đất, người: cái gì quá đầy sẽ bị bớt đi, cái gì khiêm nhường sẽ được bù đắp.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "地中有山，謙；君子以裒多益寡，稱物平施。",
     "hanviet": "Địa trung hữu sơn, Khiêm; quân tử dĩ bao đa ích quả, xứng vật bình thí.",
@@ -84,7 +92,12 @@
       "english": "The first line, divided, shows the superior man who adds humility to humility. Even the great stream may be crossed with this, and there will be good fortune.",
       "explain": "Khởi đầu khiêm tốn đôi lần — không chỉ ở hành động mà cả ở tâm thế. Sự khiêm tốn này cho phép vượt qua những thử thách lớn.",
       "itExample": "Một engineer mới vào team lớn chỉ nói 'tôi chưa biết cách làm điều này, có thể ai giúp được không?' thay vì giả vờ hiểu — sự khiêm tốn này giúp họ học nhanh, gặp được mentor tốt.",
-      "lifeExample": "Người bước vào giai đoạn mới của cuộc sống, chấp nhận rằng mình là người mới, sẵn sàng học hỏi — điều này không làm họ yếu đi mà giúp họ vượt qua thử thách tốt."
+      "lifeExample": "Người bước vào giai đoạn mới của cuộc sống, chấp nhận rằng mình là người mới, sẵn sàng học hỏi — điều này không làm họ yếu đi mà giúp họ vượt qua thử thách tốt.",
+      "tieuTuong": {
+        "hanzi": "謙謙君子，卑以自牧也。",
+        "hanviet": "Khiêm khiêm quân tử, ti dĩ tự mục dã.",
+        "translation": "Khiêm lại càng khiêm, người quân tử lấy sự thấp mình để tự rèn."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "The second line, divided, shows humility that has made itself recognised. With firm correctness there will be good fortune.",
       "explain": "Khiêm tốn không phải im lặng hoàn toàn — sự chân thực của khiêm tốn tự nhiên được mọi người nhận ra. Tính chân thực này là 'tiếng động' của khiêm tốn.",
       "itExample": "Một leader không cần tự tuyên bố 'tôi khiêm tốn', mà khi mọi người nhìn thấy họ lắng nghe, chịu lỗi, giúp người khác tỏa sáng — khiêm tốn của họ tự nói lên tiếng nói.",
-      "lifeExample": "Sự khiêm tốn chân thực không cần khoe khoang — mọi người sẽ tự nhận ra bạn là người khiêm tốn thục sự vì cách bạn hành động, không phải vì lời nói."
+      "lifeExample": "Sự khiêm tốn chân thực không cần khoe khoang — mọi người sẽ tự nhận ra bạn là người khiêm tốn thục sự vì cách bạn hành động, không phải vì lời nói.",
+      "tieuTuong": {
+        "hanzi": "鳴謙貞吉，中心得也。",
+        "hanviet": "Minh khiêm trinh cát, trung tâm đắc dã.",
+        "translation": "Tiếng khiêm vang ra mà giữ bền thì tốt, vì đó là điều có từ trong lòng."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "The third line, undivided, shows the superior man of (acknowledged) merit. He will maintain his success to the end, and have good fortune.",
       "explain": "Ở vị trí chuyển tiếp, người này đã được công nhân cơ năng lực nhưng vẫn làm việc cần cùng và giữ khiêm tốn — đó là cách bền vững thành công.",
       "itExample": "Một architect hoặc tech lead được công nhân là giỏi nhưng vẫn tham gia pair programming, review code của junior dev, không cách lập — khiêm tốn này giữ cho họ relevant, respected.",
-      "lifeExample": "Người được công nhận có tài năng nhưng vẫn chịu khó, không ngủ quên trên thành tựu — đó là cách giữ thành công lâu dài."
+      "lifeExample": "Người được công nhận có tài năng nhưng vẫn chịu khó, không ngủ quên trên thành tựu — đó là cách giữ thành công lâu dài.",
+      "tieuTuong": {
+        "hanzi": "勞謙君子，萬民服也。",
+        "hanviet": "Lao khiêm quân tử, vạn dân phục dã.",
+        "translation": "Có công lao mà vẫn khiêm, muôn dân đều phục."
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "The fourth line, divided, shows one, whose action would be in every way advantageous, stirring up the more his humility.",
       "explain": "Ở vị trí gần quyền lực, một người khiêm tốn sẽ được hỗ trợ trong mọi hành động.",
       "itExample": "Một engineering manager có quyền quyết định ngân sách, tuyển dụng, nhưng làm điều này với khiêm tốn — hỏi ý kiến team trước — mọi quyết định đều được hưởng ứng.",
-      "lifeExample": "Khi có quyền lực hay ảnh hưởng, giữ tâm thế khiêm tốn — đối xử tất cả mọi người như bình đẳng, lắng nghe ý kiến — mọi thứ sẽ thuận lợi."
+      "lifeExample": "Khi có quyền lực hay ảnh hưởng, giữ tâm thế khiêm tốn — đối xử tất cả mọi người như bình đẳng, lắng nghe ý kiến — mọi thứ sẽ thuận lợi.",
+      "tieuTuong": {
+        "hanzi": "无不利撝謙；不違則也。",
+        "hanviet": "Vô bất lợi huy khiêm; bất vi tắc dã.",
+        "translation": "Không gì không lợi khi bày tỏ sự khiêm, vì không trái phép tắc."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "The fifth line, divided, shows one who, without being rich, is able to employ his neighbours. He may advantageously use the force of arms. All his movements will be advantageous.",
       "explain": "Ở ngôi vua, không dựa vào tài nguyên cá nhân mà hợp tác với mọi người — giữ khiêm tốn này cho phép mọi hành động đạt hiệu quả.",
       "itExample": "Một CEO không tự cho là công ty của họ đủ mạnh mà không cần partner, thay vào đó tích cực xây dựng ecosystem, hợp tác chiến lược — kết quả là tất cả mọi bước tiến đều thành công.",
-      "lifeExample": "Khi ở vị trí cao nhất, không tự cậy mà chủ động liên kết với mọi người, tôn trọng ý kiến — cách này cho phép bạn hoàn thành mọi mục tiêu."
+      "lifeExample": "Khi ở vị trí cao nhất, không tự cậy mà chủ động liên kết với mọi người, tôn trọng ý kiến — cách này cho phép bạn hoàn thành mọi mục tiêu.",
+      "tieuTuong": {
+        "hanzi": "利用侵伐，征不服也。",
+        "hanviet": "Lợi dụng xâm phạt, chinh bất phục dã.",
+        "translation": "Nên dùng đến chinh phạt, là để đánh kẻ không phục."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "The sixth line, divided, shows its subject with darkened mind devoted to the pleasure and satisfaction; but if he change his course even when (it may be considered as) completed, there will be no error. [Note: This translation seems inconsistent with other sources which reference humility/modesty continuing. The standard translation is: 'The topmost line, divided, shows humility that has made itself recognised. The subject of it will with advantage put his hosts in motion; but (he will only) punish his own towns and state.' ]",
       "explain": "Hào cuối cùng — khiêm tốn được công nhân rộng rãi, và thậm chí khi cần dùng quân đội (hành động quyết liệt), vẫn giữ được khiêm tốn, chỉ dùng để bảo vệ cộng đồng của mình, không xâm chiếm xa xôi.",
       "itExample": "Một platform hay movement đạt được ảnh hưởng lớn nhưng vẫn giữ khiêm tốn — thậm chí khi cần 'hành động quyết liệt' (như shutdown service, migrate, enforce breaking change), vẫn làm điều này với trách nhiệm, không lợi dụng ảnh hưởng để áp đặt độc đoán.",
-      "lifeExample": "Ở đỉnh cao của sự nghiệp, khiêm tốn vẫn được công nhận — khi cần ra quyết định cứng rắn, bạn vẫn làm điều đó với trách nhiệm, không dùng ảnh hưởng để bao che hành động sai lầm."
+      "lifeExample": "Ở đỉnh cao của sự nghiệp, khiêm tốn vẫn được công nhận — khi cần ra quyết định cứng rắn, bạn vẫn làm điều đó với trách nhiệm, không dùng ảnh hưởng để bao che hành động sai lầm.",
+      "tieuTuong": {
+        "hanzi": "鳴謙，志未得也。可用行師，征邑國也。",
+        "hanviet": "Minh khiêm, chí vị đắc dã. Khả dụng hành sư, chinh ấp quốc dã.",
+        "translation": "Tiếng khiêm vang ra, vì chí chưa đạt. Có thể dùng quân, để dẹp trong ấp, trong nước mình."
+      }
     }
   ],
 

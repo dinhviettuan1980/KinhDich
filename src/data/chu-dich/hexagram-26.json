@@ -15,6 +15,14 @@
     "english": "Under the conditions of Tâ Khû it will be advantageous to be firm and correct. (If its subject do not seek to) enjoy his revenues in his own family (without taking service at court), there will be good fortune. It will be advantageous for him to cross the great stream."
   },
 
+  "thoanTruyen": {
+    "hanzi": "大畜，剛健篤實輝光，日新其德，剛上而尚賢。能止健，大正也。不家食吉，養賢也。利涉大川，應乎天也。",
+    "hanviet": "Đại Súc, cương kiện đốc thực huy quang, nhật tân kỳ đức, cương thượng nhi thượng hiền. Năng chỉ kiện, đại chính dã. Bất gia thực cát, dưỡng hiền dã. Lợi thiệp đại xuyên, ứng hồ thiên dã.",
+    "translation": "Đại Súc: cứng mạnh, thành thực, rực rỡ, mỗi ngày làm mới đức của mình; hào cứng ở trên mà chuộng người hiền. Ngăn được cái mạnh, đó là đại chính. Không ăn ở nhà thì tốt, vì nuôi người hiền. Lợi qua sông lớn, vì ứng với trời.",
+    "explain": "Đại Súc là tích chứa lớn: tích đức, tích tài, nuôi người giỏi. \"Nhật tân kỳ đức\", mỗi ngày tự đổi mới, là cách tích luỹ bền vững nhất.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "天在山中，大畜；君子以多識前言往行，以畜其德。",
     "hanviet": "Thiên tại sơn trung, Đại Súc; quân tử dĩ đa thức tiền ngôn vãng hành, dĩ súc kỳ đức.",
@@ -84,7 +92,12 @@
       "english": "The first NINE, undivided, shows its subject in a position of peril. It will be advantageous for him to stop his advance.",
       "explain": "Hào thấp nhất, sức mạnh thuần Dương mới khởi phát nhưng gặp trở lực từ trên — đây chưa phải lúc xông lên, biết dừng đúng lúc mới tránh được nguy hiểm.",
       "itExample": "Muốn ship 1 tính năng lớn ngay sprint đầu tiên khi hạ tầng chưa vững — dấu hiệu cảnh báo (CI đỏ liên tục, thiếu test) cho biết nên dừng lại, đừng cố merge.",
-      "lifeExample": "Vừa có ý tưởng lớn nhưng chưa đủ nguồn lực/kiến thức — nhận ra rủi ro sớm và tạm dừng để chuẩn bị thêm là khôn ngoan, không phải yếu đuối."
+      "lifeExample": "Vừa có ý tưởng lớn nhưng chưa đủ nguồn lực/kiến thức — nhận ra rủi ro sớm và tạm dừng để chuẩn bị thêm là khôn ngoan, không phải yếu đuối.",
+      "tieuTuong": {
+        "hanzi": "有厲利已，不犯災也。",
+        "hanviet": "Hữu lệ lợi dĩ, bất phạm tai dã.",
+        "translation": "Có nguy, nên dừng, để không phạm vào tai vạ."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "The second NINE, undivided, shows a carriage with the strap under it removed.",
       "explain": "Hào giữa quẻ dưới, có nội lực nhưng chủ động 'tháo bánh xe' — tự kiềm chế mình lại thay vì bị hoàn cảnh ép buộc, đây là sự tự chủ khôn ngoan.",
       "itExample": "Chủ động tắt (feature flag off) 1 module mới dù đã code xong, vì nhận ra dependency chưa sẵn sàng — tự dừng còn tốt hơn để nó chạy lỗi rồi mới rollback gấp.",
-      "lifeExample": "Tự nguyện hoãn một kế hoạch lớn (mua nhà, đổi việc) khi nhận thấy điều kiện chưa chín muồi, thay vì để hoàn cảnh xấu buộc mình phải dừng giữa chừng."
+      "lifeExample": "Tự nguyện hoãn một kế hoạch lớn (mua nhà, đổi việc) khi nhận thấy điều kiện chưa chín muồi, thay vì để hoàn cảnh xấu buộc mình phải dừng giữa chừng.",
+      "tieuTuong": {
+        "hanzi": "輿說輹，中无尤也。",
+        "hanviet": "Dư thoát phúc, trung vô vưu dã.",
+        "translation": "Xe tháo trục, vì giữ trung nên không có gì oán trách."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "The third NINE, undivided, shows its subject urging his way with good horses. It will be advantageous for him to realise the difficulty (of his course), and to be firm and correct, exercising himself daily in his charioteering and methods of defence; then there will be advantage in whatever direction he may advance.",
       "explain": "Đã có đà tiến (ngựa tốt) nhưng vẫn còn trong giai đoạn tích lũy — chỉ có luyện tập nghiêm túc, ý thức rõ khó khăn phía trước mới biến đà tiến thành năng lực thật sự.",
       "itExample": "Team đã có momentum tốt (velocity cao) nhưng vẫn cần daily practice: code review kỹ, viết test đều đặn, diễn tập incident response — chuẩn bị kỹ trước khi đối mặt production thật.",
-      "lifeExample": "Đang trên đà tiến bộ nhanh (học hành, sự nghiệp) — đừng chủ quan, tiếp tục rèn luyện kỷ luật mỗi ngày sẽ giúp đà tiến đó bền vững."
+      "lifeExample": "Đang trên đà tiến bộ nhanh (học hành, sự nghiệp) — đừng chủ quan, tiếp tục rèn luyện kỷ luật mỗi ngày sẽ giúp đà tiến đó bền vững.",
+      "tieuTuong": {
+        "hanzi": "利有攸往，上合志也。",
+        "hanviet": "Lợi hữu du vãng, thượng hợp chí dã.",
+        "translation": "Lợi có chỗ đi, vì người trên hợp chí."
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "The fourth SIX, divided, shows the young bull, (and yet) having the piece of wood over his horns. There will be great good fortune.",
       "explain": "Ngăn chặn rủi ro từ khi nó còn nhỏ (bò non chưa kịp húc ai) là cách phòng ngừa khôn ngoan nhất — dễ dàng và ít tốn kém hơn nhiều so với xử lý khi đã lớn.",
       "itExample": "Thêm input validation và type-check ngay từ lúc thiết kế API (khi hệ thống còn 'non'), thay vì để lỗi dữ liệu lan tràn rồi mới vá — phòng bệnh hơn chữa bệnh.",
-      "lifeExample": "Uốn nắn một thói quen xấu của con/của bản thân ngay từ khi mới hình thành, dễ hơn rất nhiều so với sửa khi nó đã ăn sâu."
+      "lifeExample": "Uốn nắn một thói quen xấu của con/của bản thân ngay từ khi mới hình thành, dễ hơn rất nhiều so với sửa khi nó đã ăn sâu.",
+      "tieuTuong": {
+        "hanzi": "六四元吉，有喜也。",
+        "hanviet": "Lục Tứ nguyên cát, hữu hỷ dã.",
+        "translation": "Lục Tứ rất tốt, vì có điều mừng."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "The fifth SIX, divided, shows the teeth of a castrated hog. There will be good fortune.",
       "explain": "Cùng là ngăn chặn rủi ro, nhưng ở vị trí lãnh đạo (hào 5) cách làm là triệt tiêu gốc rễ của nguy hiểm (bản năng hung hãn) thay vì chỉ đối phó biểu hiện (răng nanh) — xử lý nguyên nhân, không chỉ triệu chứng.",
       "itExample": "Thay vì liên tục vá từng lỗi bảo mật xuất hiện (triệu chứng), refactor lại cơ chế xác thực từ gốc (nguyên nhân) — 1 lần sửa đúng chỗ giải quyết cả lớp bug tương lai.",
-      "lifeExample": "Giải quyết tận gốc nguyên nhân gây stress (thay đổi môi trường làm việc) thay vì chỉ tìm cách 'chịu đựng' triệu chứng mỗi ngày."
+      "lifeExample": "Giải quyết tận gốc nguyên nhân gây stress (thay đổi môi trường làm việc) thay vì chỉ tìm cách 'chịu đựng' triệu chứng mỗi ngày.",
+      "tieuTuong": {
+        "hanzi": "六五之吉，有慶也。",
+        "hanviet": "Lục Ngũ chi cát, hữu khánh dã.",
+        "translation": "Cái tốt của Lục Ngũ, vì có phúc."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "The sixth NINE, undivided, shows its subject (as) in command of the firmament of heaven. There will be progress.",
       "explain": "Sau cả quá trình kiềm chế và tích lũy đủ lâu, hào cuối cùng mở ra: sức mạnh đã được thuần hóa đúng cách giờ đây được tự do phát huy trên con đường rộng mở — đây là thành quả xứng đáng của sự kiên nhẫn.",
       "itExample": "Sau nhiều sprint xây nền tảng vững chắc (test coverage cao, kiến trúc rõ ràng), giờ đây team có thể ship feature mới với tốc độ rất nhanh mà không sợ vỡ trận — nền tảng tốt mở ra 'đường cao tốc' phát triển.",
-      "lifeExample": "Sau nhiều năm tích lũy kiến thức và kinh nghiệm âm thầm, cơ hội lớn đến và bạn có đủ năng lực nắm bắt ngay — không phải may mắn, mà là kết quả của sự chuẩn bị."
+      "lifeExample": "Sau nhiều năm tích lũy kiến thức và kinh nghiệm âm thầm, cơ hội lớn đến và bạn có đủ năng lực nắm bắt ngay — không phải may mắn, mà là kết quả của sự chuẩn bị.",
+      "tieuTuong": {
+        "hanzi": "何天之衢，道大行也。",
+        "hanviet": "Hà thiên chi cù, đạo đại hành dã.",
+        "translation": "Thông suốt như đường lớn của trời, đạo được thi hành rộng."
+      }
     }
   ],
 

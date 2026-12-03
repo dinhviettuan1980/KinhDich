@@ -15,6 +15,14 @@
     "english": "Shock intimates ease and development. When the time of movement which it indicates comes, the subject of the hexagram will be found looking out with apprehension, and yet smiling and talking cheerfully. When the movement like a crash of thunder terrifies all within a hundred miles, he will be like the sincere worshipper who is not startled into dropping his ladle and cup of sacrificial spirits."
   },
 
+  "thoanTruyen": {
+    "hanzi": "震，亨。震來虩虩，恐致福也。笑言啞啞，後有則也。震驚百里，驚遠而懼邇也。出可以守宗廟社稷，以為祭主也。",
+    "hanviet": "Chấn, hanh. Chấn lai hích hích, khủng trí phúc dã. Tiếu ngôn ách ách, hậu hữu tắc dã. Chấn kinh bách lý, kinh viễn nhi cụ nhĩ dã. Xuất khả dĩ thủ tông miếu xã tắc, dĩ vi tế chủ dã.",
+    "translation": "Chấn hanh thông. Sấm đến mà sợ hãi, nhờ biết sợ mà được phúc. Rồi cười nói vui vẻ, vì sau đó có phép tắc. Sấm làm kinh động trăm dặm, kẻ xa thì kinh, kẻ gần thì sợ. Ra ngoài có thể giữ được tông miếu xã tắc, để làm người chủ việc tế lễ.",
+    "explain": "Chấn là sấm, là cú sốc. Biết sợ đúng lúc khiến người ta tự xét mình và lập lại trật tự; người giữ được bình tĩnh trong cơn chấn động mới đủ sức gánh việc lớn.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "洊雷，震；君子以恐懼修省。",
     "hanviet": "Tiến lôi, Chấn; quân tử dĩ khủng cụ tu tỉnh.",
@@ -84,7 +92,12 @@
       "english": "The first line, dynamic, shows its subject, when the movement approaches, looking out and around with apprehension, and afterwards smiling and talking cheerfully. There will be good fortune.",
       "explain": "Vị trí thấp nhất nhưng là hào dương mạnh — cú sốc đầu tiên khiến hoảng hốt là phản ứng tự nhiên, nhưng nhờ xử lý đúng nên nhanh chóng quay lại trạng thái bình thường.",
       "itExample": "Alert đầu tiên (page giữa đêm) khiến on-call giật mình, nhưng sau khi xử lý xong incident thì mọi thứ trở lại bình thường — phản ứng đúng chuẩn với một cảnh báo sớm.",
-      "lifeExample": "Nhận tin bất ngờ khiến hoảng sợ lúc đầu, nhưng nhờ phản ứng đúng đắn mà mọi việc ổn thoả, tâm trạng nhanh chóng trở lại vui vẻ."
+      "lifeExample": "Nhận tin bất ngờ khiến hoảng sợ lúc đầu, nhưng nhờ phản ứng đúng đắn mà mọi việc ổn thoả, tâm trạng nhanh chóng trở lại vui vẻ.",
+      "tieuTuong": {
+        "hanzi": "震來虩虩，恐致福也。笑言啞啞，後有則也。",
+        "hanviet": "Chấn lai hích hích, khủng trí phúc dã. Tiếu ngôn ách ách, hậu hữu tắc dã.",
+        "translation": "Sấm đến mà sợ hãi, nhờ biết sợ mà được phúc. Rồi cười nói vui vẻ, vì sau đó có phép tắc."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "The second line, magnetic, shows its subject, when the movement approaches in a position of peril. She judges it better to let go the articles in her possession, and to ascend to a very lofty height. There is no occasion for her to pursue after the things she has let go; in seven days she will find them.",
       "explain": "Khi nguy hiểm quá lớn, biết lánh nạn đúng lúc quan trọng hơn cố giữ tài sản trước mắt — sự việc sẽ tự ổn định trở lại sau một chu kỳ đủ dài nếu không hành động vội vàng.",
       "itExample": "Khi hệ thống gặp sự cố nghiêm trọng, ưu tiên rollback/ngắt kết nối an toàn thay vì cố cứu vãn ngay dữ liệu đang mất — dữ liệu backup rồi sẽ khôi phục được sau một khoảng thời gian hợp lý.",
-      "lifeExample": "Khi gặp mất mát lớn bất ngờ (tài chính, công việc), tạm lánh và ổn định bản thân trước, đừng cố đuổi theo giành lại ngay — theo thời gian mọi thứ sẽ dần trở lại."
+      "lifeExample": "Khi gặp mất mát lớn bất ngờ (tài chính, công việc), tạm lánh và ổn định bản thân trước, đừng cố đuổi theo giành lại ngay — theo thời gian mọi thứ sẽ dần trở lại.",
+      "tieuTuong": {
+        "hanzi": "震來厲，乘剛也。",
+        "hanviet": "Chấn lai lệ, thừa cương dã.",
+        "translation": "Sấm đến nguy hiểm, vì ở trên hào cứng."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "The third line, magnetic, shows its subject distraught amid the startling movements going on. If those movements excite her to right action, there will be no mistake.",
       "explain": "Vị trí không chính đáng (âm ở hào lẻ) nên choáng váng, mất phương hướng tạm thời — nhưng nếu biến cú sốc thành động lực để hành động đúng, sẽ tránh được hậu quả xấu.",
       "itExample": "Một cảnh báo khiến cả team hoảng loạn nhất thời; nhưng nếu biến cơn hoảng loạn đó thành hành động khắc phục kịp thời (hotfix, incident response nhanh) thì tránh được hậu quả nghiêm trọng hơn.",
-      "lifeExample": "Một tin xấu khiến bạn mất phương hướng tạm thời — nhưng nếu biến sự hoảng loạn đó thành hành động sửa sai ngay lập tức, bạn sẽ tránh được hậu quả lớn hơn."
+      "lifeExample": "Một tin xấu khiến bạn mất phương hướng tạm thời — nhưng nếu biến sự hoảng loạn đó thành hành động sửa sai ngay lập tức, bạn sẽ tránh được hậu quả lớn hơn.",
+      "tieuTuong": {
+        "hanzi": "震蘇蘇，位不當也。",
+        "hanviet": "Chấn tô tô, vị bất đáng dã.",
+        "translation": "Sấm làm bàng hoàng, vì ngôi không xứng."
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "The fourth line, dynamic, shows its subject, amid the startling movements, supinely sinking deeper in the mud.",
       "explain": "Tuy là hào dương mạnh nhưng bị kẹt giữa các hào âm bao quanh, mất đà và không có chỗ dựa đúng — nỗ lực hành động giữa biến động lại khiến lún sâu hơn.",
       "itExample": "Một bản fix được deploy giữa cơn khủng hoảng nhưng thiếu sự hỗ trợ/context từ hệ thống xung quanh nên bị kẹt lại, không giải quyết được gì thêm — giống module bị bao vây bởi legacy code không tương thích.",
-      "lifeExample": "Cố gắng hành động giữa khủng hoảng nhưng thiếu sự hỗ trợ đúng lúc từ xung quanh khiến bạn càng lún sâu vào bế tắc thay vì thoát ra."
+      "lifeExample": "Cố gắng hành động giữa khủng hoảng nhưng thiếu sự hỗ trợ đúng lúc từ xung quanh khiến bạn càng lún sâu vào bế tắc thay vì thoát ra.",
+      "tieuTuong": {
+        "hanzi": "震遂泥，未光也。",
+        "hanviet": "Chấn toại nê, vị quang dã.",
+        "translation": "Sấm sa vào bùn, vì chưa sáng tỏ."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "The fifth line, magnetic, shows its subject going and coming amidst the startling movements of the time, and always in peril; but perhaps she will not incur loss, and find business which she can accomplish.",
       "explain": "Vị trí trung tâm (dù là âm ở ngôi vua) giúp giữ được sự cân bằng dù nguy hiểm lặp đi lặp lại — không mất mát nghiêm trọng vì luôn ở vị trí kiểm soát được tình hình.",
       "itExample": "Hệ thống liên tục hứng chịu các đợt traffic bất thường, nhưng nhờ ở vị trí điều phối trung tâm (load balancer/orchestrator) nên vẫn xử lý được, không mất dữ liệu quan trọng.",
-      "lifeExample": "Đối mặt với chuỗi biến cố liên tiếp trong công việc, nhưng nhờ giữ vững vai trò điều phối trung tâm, bạn vẫn xoay sở ổn thoả qua từng đợt."
+      "lifeExample": "Đối mặt với chuỗi biến cố liên tiếp trong công việc, nhưng nhờ giữ vững vai trò điều phối trung tâm, bạn vẫn xoay sở ổn thoả qua từng đợt.",
+      "tieuTuong": {
+        "hanzi": "震往來厲，危行也。其事在中，大无喪也。",
+        "hanviet": "Chấn vãng lai lệ, nguy hành dã. Kỳ sự tại trung, đại vô táng dã.",
+        "translation": "Sấm đi lại đều nguy, là đi trong nguy hiểm. Việc của mình ở chỗ giữa, nên không mất gì lớn."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "The sixth line, magnetic, shows its subject, amidst the startling movements of the time, in breathless dismay and looking around her with trembling apprehension. If she takes action, there will be evil. If, while the startling movements have not reached her own person and her neighbourhood, she were to take precautions, there would be no error, though her relatives might still speak against her.",
       "explain": "Hào cuối, cực độ hoảng loạn — hành động vội vàng lúc này dễ gặp xấu; nhưng nếu biết rút bài học phòng bị từ biến cố xảy đến với người khác trước khi nó chạm tới mình, sẽ tránh được lỗi.",
       "itExample": "Một sự cố lớn xảy ra ở hệ thống của công ty khác (chưa phải của mình) — bài học khôn ngoan là chủ động rà soát và phòng ngừa trước, dù có thể bị đồng nghiệp cho là 'quá cẩn thận, lo xa'.",
-      "lifeExample": "Chứng kiến biến cố xảy đến với người xung quanh (chưa phải chính mình) — khôn ngoan là rút kinh nghiệm và phòng bị trước, dù có thể bị người khác bàn tán."
+      "lifeExample": "Chứng kiến biến cố xảy đến với người xung quanh (chưa phải chính mình) — khôn ngoan là rút kinh nghiệm và phòng bị trước, dù có thể bị người khác bàn tán.",
+      "tieuTuong": {
+        "hanzi": "震索索，中未得也。雖凶无咎，畏鄰戒也。",
+        "hanviet": "Chấn tác tác, trung vị đắc dã. Tuy hung vô cữu, úy lân giới dã.",
+        "translation": "Sấm làm run rẩy, vì chưa được đạo trung. Tuy xấu mà không lỗi, vì sợ cái răn từ hàng xóm."
+      }
     }
   ],
 

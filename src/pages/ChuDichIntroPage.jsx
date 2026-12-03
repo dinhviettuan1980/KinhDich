@@ -29,6 +29,21 @@ export default function ChuDichIntroPage() {
         </p>
       </div>
 
+      <div className="card p-5">
+        <h2 className="text-xs font-bold uppercase tracking-wider text-gray-400 dark:text-gray-500 mb-3">📚 Mỗi quẻ gồm những gì?</h2>
+        <ul className="text-sm text-gray-700 dark:text-gray-300 space-y-2 leading-relaxed">
+          <li><strong>Kinh (經)</strong>: phần gốc thời Tây Chu, gồm <em>Thoán từ</em> (lời quẻ) và <em>Hào từ</em> (lời 6 hào).</li>
+          <li>
+            <strong>Truyện (傳)</strong>: phần giải thích về sau, gọi là <em>Thập Dực</em> (mười cánh), tương truyền của Khổng Tử và học trò:
+            <ul className="mt-1 ml-4 list-disc space-y-0.5 text-gray-600 dark:text-gray-400">
+              <li><em>Thoán truyện</em> giải thích lời quẻ: vì sao quẻ được gọi như vậy, vì sao tốt hay xấu.</li>
+              <li><em>Đại Tượng</em> rút từ hình tượng hai quái ra bài học cho người quân tử.</li>
+              <li><em>Tiểu Tượng</em> giải thích từng hào, thường bằng vị trí (trung, chính, đáng vị).</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+
       <div className="card p-4 text-center">
         <span className="text-sm text-gray-500 dark:text-gray-400">
           Đã hoàn thiện <span className="font-bold text-primary">{readyCount}</span>/64 quẻ — đang triển khai dần

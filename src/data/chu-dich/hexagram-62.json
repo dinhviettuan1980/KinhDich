@@ -15,6 +15,14 @@
     "english": "Xiao Guo indicates that there will be progress and attainment. But it will be advantageous to be firm and correct. (It may be used) for small matters, but not for great matters. We have the symbol of a bird on the wing, and of the notes that come down from such a bird, for which it is better to descend than to ascend, thereby leading to great good fortune."
   },
 
+  "thoanTruyen": {
+    "hanzi": "小過，小者過而亨也。過以利貞，與時行也。柔得中，是以小事吉也。剛失位而不中，是以不可大事也。有飛鳥之象焉，有飛鳥遺之音，不宜上宜下，大吉；上逆而下順也。",
+    "hanviet": "Tiểu Quá, tiểu giả quá nhi hanh dã. Quá dĩ lợi trinh, dữ thời hành dã. Nhu đắc trung, thị dĩ tiểu sự cát dã. Cương thất vị nhi bất trung, thị dĩ bất khả đại sự dã. Hữu phi điểu chi tượng yên, hữu phi điểu di chi âm, bất nghi thượng nghi hạ, đại cát; thượng nghịch nhi hạ thuận dã.",
+    "translation": "Tiểu Quá là cái nhỏ vượt quá mà hanh thông. Vượt quá mà lợi bền, là đi cùng thời. Mềm được giữa, nên việc nhỏ thì tốt. Cứng mất ngôi mà không giữ trung, nên không thể làm việc lớn. Có hình tượng chim bay, chim bay để lại tiếng, không nên lên mà nên xuống, rất tốt, vì đi lên thì nghịch mà đi xuống thì thuận.",
+    "explain": "Tiểu Quá là lúc nên làm hơi quá một chút trong việc nhỏ (cung kính hơn, tiết kiệm hơn), nhưng đừng mạo hiểm việc lớn. Như chim non: bay thấp thì an toàn, bay cao thì gặp hoạ.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "山上有雷，小過；君子以行過乎恭，喪過乎哀，用過乎儉。",
     "hanviet": "Sơn thượng hữu lôi, Tiểu Quá; quân tử dĩ hành quá hồ cung, tang quá hồ ai, dụng quá hồ kiệm.",
@@ -84,7 +92,12 @@
       "english": "The first SIX, divided, suggests (the idea of) a bird flying, (and ascending) till the issue is evil.",
       "explain": "Hào đầu, quá sớm bay — chưa sẵn sàng mà cố bay → xấu.",
       "itExample": "Ship feature quá sớm, chưa test đầy đủ — bug trong production, xấu.",
-      "lifeExample": "Vội vàng bước vào đại sự chưa sẵn sàng — thất bại."
+      "lifeExample": "Vội vàng bước vào đại sự chưa sẵn sàng — thất bại.",
+      "tieuTuong": {
+        "hanzi": "飛鳥以凶，不可如何也。",
+        "hanviet": "Phi điểu dĩ hung, bất khả như hà dã.",
+        "translation": "Chim bay lên nên xấu, không thể làm gì được."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "The second SIX, divided, shows its subject passing by his grandfather, and meeting with his grandmother; not attempting anything against his ruler, but meeting him as his minister. There will be no error.",
       "explain": "Vượt qua người cao tuổi hơn, gặp được người thấp hơn — biết giữ khoảng cách, tôn trọng quyền lực, không chống lại — vẫn an toàn.",
       "itExample": "Refactor: vượt quá legacy pattern cũ, gặp được architectural style mới — không cố chống lại pattern cao hơn, chỉ work với phần của mình — OK.",
-      "lifeExample": "Thay đổi công việc: vượt qua mentor cũ, gặp được leader mới — biết giữ vị trí của mình, không chống lại — không lỗi."
+      "lifeExample": "Thay đổi công việc: vượt qua mentor cũ, gặp được leader mới — biết giữ vị trí của mình, không chống lại — không lỗi.",
+      "tieuTuong": {
+        "hanzi": "不及其君，臣不可過也。",
+        "hanviet": "Bất cập kỳ quân, thần bất khả quá dã.",
+        "translation": "Không vượt qua vua, vì bề tôi không thể vượt quá."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "The third NINE, undivided, shows its subject taking no extraordinary precautions against danger; and some in consequence finding opportunity to assail and injure him. There will be evil.",
       "explain": "Không cẩn thận/phòng vệ, để lộ lỗ hổng → người khác tấn công → xấu.",
       "itExample": "Refactor: không cẩn thận xóa logging cũ, để lộ security issue, attacker tận dụng → xấu.",
-      "lifeExample": "Khi thay đổi, lơ là phòng vệ, bị người khác tấn công lợi dụng — thất bại."
+      "lifeExample": "Khi thay đổi, lơ là phòng vệ, bị người khác tấn công lợi dụng — thất bại.",
+      "tieuTuong": {
+        "hanzi": "從或戕之，凶如何也。",
+        "hanviet": "Tòng hoặc tường chi, hung như hà dã.",
+        "translation": "Kẻ theo mình có khi hại mình, xấu biết bao."
+      }
     },
     {
       "id": 4,
@@ -117,29 +140,44 @@
       "english": "The fourth NINE, undivided, shows its subject falling into no error, but meeting (the exigency of his situation), without exceeding (in his natural course).",
       "explain": "Gặp tình huống khó, nhưng không vượt quá phạm vi của mình — cảnh báo trước nguy hiểm phía trước, không cố kiên định quá lâu.",
       "itExample": "Patch: cần sửa vấn đề nhưng không vượt qua scope fix, cảnh báo user có breaking change, không giữ compatibility quá lâu.",
-      "lifeExample": "Khi gặp khó khăn, hành động cẩn thận không vượt quá năng lực, báo động trước, không cố chặn lâu dài."
+      "lifeExample": "Khi gặp khó khăn, hành động cẩn thận không vượt quá năng lực, báo động trước, không cố chặn lâu dài.",
+      "tieuTuong": {
+        "hanzi": "弗過遇之，位不當也。往厲必戒，終不可長也。",
+        "hanviet": "Phất quá ngộ chi, vị bất đáng dã. Vãng lệ tất giới, chung bất khả trường dã.",
+        "translation": "Không vượt quá mà gặp được, vì ngôi không xứng. Đi thì nguy phải răn, cuối cùng không thể lâu."
+      }
     },
     {
       "id": 5,
       "name": "Lục Ngũ",
       "hanzi": "六五：密雲不雨，自我西郊，公弋取彼在穴。",
-      "hanviet": "Lục Ngũ: Mật vân bất vũ, tự ngã tây kiều, công dực thủ bỉ tại huyệt.",
+      "hanviet": "Lục Ngũ: Mật vân bất vũ, tự ngã tây giao, công dực thủ bỉ tại huyệt.",
       "translation": "Mây mù dày đặc nhưng không mưa, từ phía tây viễn (của mình); công chúa bắn để lấy cái ở trong lỗ.",
       "english": "The fifth SIX, divided, (suggests the idea) of dense clouds, but no rain, coming from our borders in the west.",
       "explain": "Trạng thái treo lơ — có triệu chứng (mây) nhưng không hành động (không mưa) — chẳng giải quyết được gì.",
       "itExample": "Monitoring alert: có báo cáo (mây) nhưng không hành động (không mưa) — vấn đề vẫn nằm im.",
-      "lifeExample": "Nhận thấy vấn đề (mây) nhưng không làm gì (không mưa) — vấn đề nằm im lâu dài."
+      "lifeExample": "Nhận thấy vấn đề (mây) nhưng không làm gì (không mưa) — vấn đề nằm im lâu dài.",
+      "tieuTuong": {
+        "hanzi": "密雲不雨，已上也。",
+        "hanviet": "Mật vân bất vũ, dĩ thượng dã.",
+        "translation": "Mây dày mà chưa mưa, vì đã lên quá cao."
+      }
     },
     {
       "id": 6,
       "name": "Thượng Lục",
       "hanzi": "上六：弗遇過之，飛鳥離之，凶，是謂災眚。",
-      "hanviet": "Thượng Lục: Phất ngộ quá chi, phi điểu ly chi, hung, thị vị tai tinh.",
+      "hanviet": "Thượng Lục: Phất ngộ quá chi, phi điểu ly chi, hung, thị vị tai sảnh.",
       "translation": "Không gặp lại hành động vượt quá, chim bay từ bỏ — xấu, gọi là thảm họa.",
       "english": "The sixth SIX, divided, shows its subject not meeting (the exigency of his situation), and exceeding (his proper course)...There will be evil. (What is denoted) is called 'Exceeding in flying aloft.' (All is) evil.",
       "explain": "Vượt quá quá mức, không thể quay lại — chim bay khỏi, kết thúc là thảm họa.",
       "itExample": "Refactor quá lớn không thể rollback, bug không thể sửa — production disaster, catastrophe.",
-      "lifeExample": "Vượt quá quá xa mà không cách nào quay lại — cuối cùng thảm họa."
+      "lifeExample": "Vượt quá quá xa mà không cách nào quay lại — cuối cùng thảm họa.",
+      "tieuTuong": {
+        "hanzi": "弗遇過之，已亢也。",
+        "hanviet": "Phất ngộ quá chi, dĩ kháng dã.",
+        "translation": "Không gặp mà vượt quá, vì đã lên quá cao."
+      }
     }
   ],
 

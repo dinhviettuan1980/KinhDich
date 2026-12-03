@@ -15,6 +15,14 @@
     "english": "Ji Ji intimates progress and success in small matters. There will be advantage in being firm and correct. There has been good fortune in the beginning; there may be disorder in the end."
   },
 
+  "thoanTruyen": {
+    "hanzi": "既濟，亨，小者亨也。利貞，剛柔正而位當也。初吉，柔得中也。終止則亂，其道窮也。",
+    "hanviet": "Ký Tế, hanh, tiểu giả hanh dã. Lợi trinh, cương nhu chính nhi vị đáng dã. Sơ cát, nhu đắc trung dã. Chung chỉ tắc loạn, kỳ đạo cùng dã.",
+    "translation": "Ký Tế hanh thông, là cái nhỏ được hanh thông. Lợi bền, vì cứng mềm đều chính mà ngôi đều xứng. Đầu thì tốt, vì mềm được giữa. Cuối mà dừng thì loạn, vì đường đã cùng.",
+    "explain": "Ký Tế là \"đã qua sông\": mọi hào đều đúng chỗ, việc đã thành. Nhưng chính lúc hoàn hảo là lúc dễ sinh lơi lỏng; nếu dừng lại tự mãn thì sẽ loạn.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "水在火上，既濟；君子以思患而預防之。",
     "hanviet": "Thủy tại hỏa thượng, Ký Tế; quân tử dĩ tư hoạn nhi dự phòng chi.",
@@ -23,7 +31,7 @@
     "note": "Đại Tượng truyện (大象傳) — thuộc Thập Dực, lời bình về hình tượng quẻ, không phải Thoán từ gốc."
   },
 
-  "meaning": "Ký Tế là hình ảnh của việc đã 'qua được' — nước trên lửa (nước làm lửa tắt, lửa làm nước nóng) chỉ một trạng thái cân bằng tạm thời. Nhưng cảnh báo rõ: 'ban đầu tốt, cuối cùng lại loạn' — đây là lệnh cảnh báo kinh điển của quẻ cuối cùng thứ 63 trong 64 quẻ. Vì sao? Vì mọi thứ 'xong rồi' dễ làm người sơ suất, buông lỏng cảnh báo. Sáu hào kể: kéo lại bánh xe/bị ướt đuôi, an toàn (Cửu Sơ) → vợ mất cái tranh gối, không cần đuổi, 7 ngày tìm được (Lục Nhị, những thứ mất sẽ quay lại) → Cao Tông đánh bại vùng quỷ, 3 năm chinh phục, không dùng người nhỏ (Cửu Tam, chiến thắng lớn cần tự chế) → áo quần có lỗ, cảnh báo suốt ngày (Lục Tứ) → láng giềng phía đông giết bò lễ tế, không bằng láng giềng phía tây dâng lễ, thực sự được phúc (Cửu Ngũ) → nhúng cả đầu vào (Thượng Lục, tham lam hết).",
+  "meaning": "Ký Tế là hình ảnh của việc đã 'qua được' — nước trên lửa (nước làm lửa tắt, lửa làm nước nóng) chỉ một trạng thái cân bằng tạm thời. Nhưng cảnh báo rõ: 'ban đầu tốt, cuối cùng lại loạn' — đây là lệnh cảnh báo kinh điển của quẻ cuối cùng thứ 63 trong 64 quẻ. Vì sao? Vì mọi thứ 'xong rồi' dễ làm người sơ suất, buông lỏng cảnh báo. Sáu hào kể: kéo lại bánh xe/bị ướt đuôi, an toàn (Sơ Cửu) → vợ mất cái tranh gối, không cần đuổi, 7 ngày tìm được (Lục Nhị, những thứ mất sẽ quay lại) → Cao Tông đánh bại vùng quỷ, 3 năm chinh phục, không dùng người nhỏ (Cửu Tam, chiến thắng lớn cần tự chế) → áo quần có lỗ, cảnh báo suốt ngày (Lục Tứ) → láng giềng phía đông giết bò lễ tế, không bằng láng giềng phía tây dâng lễ, thực sự được phúc (Cửu Ngũ) → nhúng cả đầu vào (Thượng Lục, tham lam hết).",
 
   "computer_science": "Ký Tế giống khi 1 project đã ship/launch — team dễ slack off, CI/CD dễ bị ngó lơ, monitoring dễ bị quên. Nhưng quẻ nhắc: 'sau khi qua được, phải chuẩn bị trước cho tai họa kế tiếp' — tức là phải tối ưu observability, incident response, chaos engineering. Hệ thống sống được chỉ vì team không xem mục đích là 'ship' mà là 'vận hành bền vững'.",
 
@@ -57,25 +65,35 @@
   "yao": [
     {
       "id": 1,
-      "name": "Cửu Sơ",
+      "name": "Sơ Cửu",
       "hanzi": "初九：曳其輪，濡其尾，无咎。",
-      "hanviet": "Cửu Sơ: Duệ kỳ luân, nhuận kỳ vĩ, vô cữu.",
+      "hanviet": "Sơ Cửu: Duệ kỳ luân, nhu kỳ vĩ, vô cữu.",
       "translation": "Kéo lại bánh xe (để kiểm soát), vùi hẹp đuôi nước — không có lỗi.",
       "english": "The first NINE, undivided, (shows its subject as a driver) who drags back his wheel, (or as a fox) which has wet his tail. There will be no error.",
       "explain": "Bước đầu sau khi qua được — cần kiểm soát lại, không vội chạy nhanh, những gì 'ướt' (còn yếu) phải chặn lại.",
       "itExample": "Sau launch: monitoring chặt, feature flag ready, rollback plan sẵn sàng — không vội scale mà kiểm soát trước.",
-      "lifeExample": "Sau khi đạt được 1 mục tiêu, không vội tiến tới mục tiêu kế tiếp mà dừng kiểm soát, ổn định trước."
+      "lifeExample": "Sau khi đạt được 1 mục tiêu, không vội tiến tới mục tiêu kế tiếp mà dừng kiểm soát, ổn định trước.",
+      "tieuTuong": {
+        "hanzi": "曳其輪，義无咎也。",
+        "hanviet": "Duệ kỳ luân, nghĩa vô cữu dã.",
+        "translation": "Kéo bánh xe lại, theo lẽ không lỗi."
+      }
     },
     {
       "id": 2,
       "name": "Lục Nhị",
       "hanzi": "六二：婦喪其茀，勿逐，七日得。",
-      "hanviet": "Lục Nhị: Phụ tang kỳ phất, vật trục, thất nhật đắc.",
+      "hanviet": "Lục Nhị: Phụ táng kỳ phất, vật trục, thất nhật đắc.",
       "translation": "Vợ mất chiếc tranh gối (screen), đừng đuổi theo, 7 ngày sẽ tìm được.",
       "english": "The second SIX, divided, (shows its subject as) a wife who has lost her (carriage-)screen. There is no occasion to go in pursuit of it. In seven days she will find it.",
       "explain": "Những thứ đã mất trong quá trình sẽ tự quay lại — đừng áp lực, chỉ cần chờ đợi có kiên nhẫn.",
       "itExample": "Data thất lạc tạm thời: không cần rollback ngay, chỉ cần monitor, 1 vài ngày self-heal (cache rebuild, sync lại)",
-      "lifeExample": "Mất mát tạm thời sau thành công: không cần vội vàng nhưng nhạy cảm, tự nhiên quay lại."
+      "lifeExample": "Mất mát tạm thời sau thành công: không cần vội vàng nhưng nhạy cảm, tự nhiên quay lại.",
+      "tieuTuong": {
+        "hanzi": "七日得，以中道也。",
+        "hanviet": "Thất nhật đắc, dĩ trung đạo dã.",
+        "translation": "Bảy ngày thì được, vì theo đạo trung."
+      }
     },
     {
       "id": 3,
@@ -86,7 +104,12 @@
       "english": "The third NINE, undivided, (suggests the case of) Kao Tsung, who attacked the Demon region, but was three years in subduing it. Small men should not be employed (in such enterprises).",
       "explain": "Chiến thắng lớn sau khi qua được cần chuẩn bị dài hạn, cần người giỏi, không dùng người sơ sài.",
       "itExample": "Mở rộng platform sang region mới: cần 3-5 năm setup, cần kiến trúc giỏi, không dùng junior dev vô kinh nghiệm.",
-      "lifeExample": "Có thành công nhỏ, muốn mở rộng: cần người giỏi, preparation dài, không vội vàng với lao động có ít kinh nghiệm."
+      "lifeExample": "Có thành công nhỏ, muốn mở rộng: cần người giỏi, preparation dài, không vội vàng với lao động có ít kinh nghiệm.",
+      "tieuTuong": {
+        "hanzi": "三年克之，憊也。",
+        "hanviet": "Tam niên khắc chi, bị dã.",
+        "translation": "Ba năm mới thắng, thật mệt mỏi."
+      }
     },
     {
       "id": 4,
@@ -97,29 +120,44 @@
       "english": "The fourth SIX, divided, shows its subject with rags provided against any leak (in his boat), and on his guard all day long.",
       "explain": "Dù đã qua được, vẫn phải chuẩn bị sẵn để vá những lỗ rò, luôn cảnh báo.",
       "itExample": "Dù hệ thống production chạy ổn, vẫn phải có runbook cho incident, PagerDuty sẵn sàng, on-call liên tục.",
-      "lifeExample": "Dù công sự ổn định, vẫn phải sẵn sàng cho unexpected, luôn tỉnh táo."
+      "lifeExample": "Dù công sự ổn định, vẫn phải sẵn sàng cho unexpected, luôn tỉnh táo.",
+      "tieuTuong": {
+        "hanzi": "終日戒，有所疑也。",
+        "hanviet": "Chung nhật giới, hữu sở nghi dã.",
+        "translation": "Suốt ngày răn giữ, vì có điều đáng ngờ."
+      }
     },
     {
       "id": 5,
       "name": "Cửu Ngũ",
       "hanzi": "九五：東鄰殺牛，不如西鄰之禴祭，實受其福。",
-      "hanviet": "Cửu Ngũ: Đông lân sát ngưu, bất như tây lân chi tích tế, thực thụ kỳ phúc.",
+      "hanviet": "Cửu Ngũ: Đông lân sát ngưu, bất như tây lân chi thược tế, thực thụ kỳ phúc.",
       "translation": "Láng giềng phía đông giết bò để lễ tế lớn, không bằng láng giềng phía tây dâng lễ tế nhỏ chân thành, thực sự cái nào nhận được phúc lành.",
       "english": "The fifth NINE, undivided, shows its subject (as) the neighbour in the east who slaughters an ox (for his sacrifice); but this is not equal to the (small) spring sacrifice of the neighbour in the west, whose sincerity receives the blessing.",
       "explain": "Không phải lớn/nhiều mới tốt — lòng chân thành mới được phúc, dù cái nhỏ.",
       "itExample": "Một team nhỏ viết minimal viable monitoring nhưng chân thành, hơn team lớn có complex monitoring nhưng không dùng.",
-      "lifeExample": "Nước rút, focused vào những gì thực sự cần thiết + chân thành, hơn hơn việc làm lớn nhưng không chân thành."
+      "lifeExample": "Nước rút, focused vào những gì thực sự cần thiết + chân thành, hơn hơn việc làm lớn nhưng không chân thành.",
+      "tieuTuong": {
+        "hanzi": "東鄰殺牛，不如西鄰之時也；實受其福，吉大來也。",
+        "hanviet": "Đông lân sát ngưu, bất như tây lân chi thời dã; thực thụ kỳ phúc, cát đại lai dã.",
+        "translation": "Hàng xóm phía đông giết trâu tế, không bằng hàng xóm phía tây đúng thời; thật sự nhận được phúc, điều tốt lớn sẽ đến."
+      }
     },
     {
       "id": 6,
       "name": "Thượng Lục",
       "hanzi": "上六：濡其首，厲。",
-      "hanviet": "Thượng Lục: Nhuận kỳ thủ, lệ.",
+      "hanviet": "Thượng Lục: Nhu kỳ thủ, lệ.",
       "translation": "Nhúng cả đầu vào, nguy hiểm.",
       "english": "The topmost SIX, divided, shows its subject with (even) his head immersed. The position is perilous.",
       "explain": "Vượt quá, tham lam hết — đầu cũng bị nhúng, ở vị trí cực kỳ nguy hiểm.",
       "itExample": "Đạt được thành công, cố tham thêm sự vụ ngoài scope -> overwhelm team -> chaos.",
-      "lifeExample": "Sau thành công, cố gắng mở rộng quá mức năng lực -> cuối cùng thất bại cảm tượng thành công."
+      "lifeExample": "Sau thành công, cố gắng mở rộng quá mức năng lực -> cuối cùng thất bại cảm tượng thành công.",
+      "tieuTuong": {
+        "hanzi": "濡其首厲，何可久也。",
+        "hanviet": "Nhu kỳ thủ lệ, hà khả cửu dã.",
+        "translation": "Ướt đầu mà nguy, làm sao lâu được."
+      }
     }
   ],
 

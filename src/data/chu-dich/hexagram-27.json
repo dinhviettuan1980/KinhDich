@@ -15,6 +15,14 @@
     "english": "Î indicates that, with firm correctness, there will be good fortune. We must look at what we are seeking to nourish, and by the exercise of our thoughts seek for the proper aliment."
   },
 
+  "thoanTruyen": {
+    "hanzi": "頤貞吉，養正則吉也。觀頤，觀其所養也；自求口實，觀其自養也。天地養萬物，聖人養賢，以及萬民；頤之時大矣哉！",
+    "hanviet": "Di trinh cát, dưỡng chính tắc cát dã. Quan Di, quan kỳ sở dưỡng dã; tự cầu khẩu thực, quan kỳ tự dưỡng dã. Thiên địa dưỡng vạn vật, thánh nhân dưỡng hiền, dĩ cập vạn dân; Di chi thời đại hĩ tai!",
+    "translation": "Di: bền thì tốt, nuôi dưỡng đúng đắn thì tốt. Xem quẻ Di, là xem cách người ta nuôi người khác; tự tìm thức ăn, là xem cách người ta tự nuôi mình. Trời đất nuôi muôn vật, thánh nhân nuôi người hiền để đến muôn dân; thời của Di lớn lao thay!",
+    "explain": "Di là cái miệng, là sự nuôi dưỡng: nuôi thân và nuôi đức. Muốn biết một người, hãy xem họ nuôi ai và tự nuôi mình bằng gì.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "山下有雷，頤；君子以慎言語，節飲食。",
     "hanviet": "Sơn hạ hữu lôi, Di; quân tử dĩ thận ngôn ngữ, tiết ẩm thực.",
@@ -84,7 +92,12 @@
       "english": "You leave your efficacious tortoise, and look at me till your lower jaw hangs down. There will be evil.",
       "explain": "Có sẵn năng lực tự lập (rùa thiêng — biết nhịn ăn sống lâu, biểu tượng tự túc) nhưng lại từ bỏ để trông chờ, ỷ lại người khác — đây là khởi đầu xấu của sự nuôi dưỡng.",
       "itExample": "Một dev có đủ tài liệu và khả năng tự debug nhưng liên tục hỏi lại đồng nghiệp thay vì tự tra cứu — lãng phí năng lực sẵn có, tạo thói quen ỷ lại không tốt.",
-      "lifeExample": "Có đủ khả năng tự lo cho bản thân nhưng lại chọn dựa dẫm vào người khác một cách không cần thiết — đánh mất sự tự chủ."
+      "lifeExample": "Có đủ khả năng tự lo cho bản thân nhưng lại chọn dựa dẫm vào người khác một cách không cần thiết — đánh mất sự tự chủ.",
+      "tieuTuong": {
+        "hanzi": "觀我朵頤，亦不足貴也。",
+        "hanviet": "Quan ngã đóa di, diệc bất túc quý dã.",
+        "translation": "Nhìn ta mà trễ hàm thèm thuồng, cũng chẳng đáng quý."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "shows one looking downwards for nourishment, which is contrary to what is proper; or seeking it from the height (above), advance towards which will lead to evil.",
       "explain": "Nuôi dưỡng bị lệch — không tự lực mà cũng không tìm đúng người để dựa vào — hào này cảnh báo về sự phụ thuộc sai chỗ.",
       "itExample": "Team liên tục trông chờ 'ai đó cấp trên' quyết định thay vì tự đưa ra giải pháp kỹ thuật trong phạm vi mình phụ trách — dựa dẫm sai chỗ khiến tiến độ đi xuống.",
-      "lifeExample": "Tìm kiếm sự hỗ trợ từ những nguồn không phù hợp (vay mượn sai người, xin lời khuyên sai chuyên môn) sẽ dẫn tới kết quả không như ý."
+      "lifeExample": "Tìm kiếm sự hỗ trợ từ những nguồn không phù hợp (vay mượn sai người, xin lời khuyên sai chuyên môn) sẽ dẫn tới kết quả không như ý.",
+      "tieuTuong": {
+        "hanzi": "六二征凶，行失類也。",
+        "hanviet": "Lục Nhị chinh hung, hành thất loại dã.",
+        "translation": "Lục Nhị tiến lên thì xấu, vì đi thì mất đồng loại."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "shows one acting contrary to the method of nourishing. However firm he may be, there will be evil. For ten years let him not take any action. There will be no advantage in any way.",
       "explain": "Vị trí bất chính, nuôi dưỡng hoàn toàn sai cách — đây là cảnh báo mạnh nhất trong quẻ: sai từ gốc thì càng cố gắng càng xấu, cần dừng hẳn thời gian dài để sửa lại từ đầu.",
       "itExample": "Một kiến trúc hệ thống sai nền tảng ngay từ đầu (ví dụ chọn sai database model) — càng cố vá càng tệ; đôi khi giải pháp đúng là dừng hẳn, viết lại từ đầu chứ không phải kiên trì với hướng sai.",
-      "lifeExample": "Theo đuổi một con đường sự nghiệp hoàn toàn không phù hợp với bản thân — càng cố gắng theo hướng sai càng tổn hại nhiều hơn, cần dừng lại và định hướng lại hoàn toàn."
+      "lifeExample": "Theo đuổi một con đường sự nghiệp hoàn toàn không phù hợp với bản thân — càng cố gắng theo hướng sai càng tổn hại nhiều hơn, cần dừng lại và định hướng lại hoàn toàn.",
+      "tieuTuong": {
+        "hanzi": "十年勿用，道大悖也。",
+        "hanviet": "Thập niên vật dụng, đạo đại bội dã.",
+        "translation": "Mười năm không dùng được, vì quá trái đạo."
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "shows one looking downwards for (the power to) nourish. There will be good fortune. Looking with a tiger's downward unwavering glare, and with his desire to pursue in perpetual succession, he will fall into no error.",
       "explain": "Cùng là 'nuôi dưỡng ngược' như hào 2 nhưng ở vị trí này lại tốt — vì là bề trên chủ động nuôi dưỡng người dưới với sự tập trung, quyết liệt như hổ rình mồi, đây là trách nhiệm đúng đắn chứ không phải ỷ lại.",
       "itExample": "Senior engineer chủ động và tập trung cao độ (như hổ rình mồi) trong việc mentor, review kỹ từng dòng code của junior — đầu tư nghiêm túc vào việc 'nuôi dưỡng' năng lực đội nhóm.",
-      "lifeExample": "Cha mẹ hoặc người quản lý tập trung cao độ, kiên trì chăm lo bồi dưỡng cho người mình có trách nhiệm — sự chú tâm quyết liệt đó là điều tốt, không phải áp lực thừa."
+      "lifeExample": "Cha mẹ hoặc người quản lý tập trung cao độ, kiên trì chăm lo bồi dưỡng cho người mình có trách nhiệm — sự chú tâm quyết liệt đó là điều tốt, không phải áp lực thừa.",
+      "tieuTuong": {
+        "hanzi": "顛頤之吉，上施光也。",
+        "hanviet": "Điên di chi cát, thượng thi quang dã.",
+        "translation": "Cái tốt của sự nuôi ngược từ trên xuống, vì người trên ban phát sáng sủa."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "shows one acting contrary to what is regular and proper; but if he abide in firmness, there will be good fortune. He should not, however, try to cross the great stream.",
       "explain": "Vị vua/lãnh đạo (hào 5) nhưng lại thiếu năng lực tự nuôi mình, phải dựa vào hào 6 bên dưới trợ giúp — chấp nhận sự thật này và giữ vững vị trí thì ổn, nhưng chưa đủ sức để làm việc lớn (vượt sông).",
       "itExample": "Một product manager không rành kỹ thuật sâu, biết dựa vào tech lead giỏi để ra quyết định đúng — chấp nhận giới hạn của mình là khôn ngoan, nhưng chưa nên tự mình lao vào 1 dự án kỹ thuật quá lớn.",
-      "lifeExample": "Người lãnh đạo biết mình có điểm yếu và chủ động dựa vào cố vấn giỏi hơn trong lĩnh vực đó — đây là sự khôn ngoan, miễn là không mạo hiểm vào việc vượt quá khả năng."
+      "lifeExample": "Người lãnh đạo biết mình có điểm yếu và chủ động dựa vào cố vấn giỏi hơn trong lĩnh vực đó — đây là sự khôn ngoan, miễn là không mạo hiểm vào việc vượt quá khả năng.",
+      "tieuTuong": {
+        "hanzi": "居貞之吉，順以從上也。",
+        "hanviet": "Cư trinh chi cát, thuận dĩ tòng thượng dã.",
+        "translation": "Cái tốt của việc ở yên giữ bền, vì thuận mà theo người trên."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "shows him from whom comes the nourishing (of all). His position is perilous, but there will be good fortune. It will be advantageous to cross the great stream.",
       "explain": "Hào cuối, dương cương, là nguồn lực thực sự nuôi dưỡng toàn bộ hệ thống (kể cả vị vua ở hào 5) — trách nhiệm lớn đi kèm rủi ro lớn, nhưng chính vì gánh vác trách nhiệm ấy mà đủ sức làm việc lớn.",
       "itExample": "Một senior/tech lead thực sự là 'nguồn nuôi dưỡng' năng lực kỹ thuật cho cả tổ chức (kể cả cấp quản lý dựa vào họ) — trách nhiệm nặng nhưng chính họ mới đủ năng lực dẫn dắt dự án lớn, rủi ro cao.",
-      "lifeExample": "Người gánh vác trách nhiệm nuôi dưỡng cả gia đình/tập thể dù áp lực lớn, nhưng chính sự gánh vác đó tạo ra năng lực để vượt qua thử thách lớn trong đời."
+      "lifeExample": "Người gánh vác trách nhiệm nuôi dưỡng cả gia đình/tập thể dù áp lực lớn, nhưng chính sự gánh vác đó tạo ra năng lực để vượt qua thử thách lớn trong đời.",
+      "tieuTuong": {
+        "hanzi": "由頤厲吉，大有慶也。",
+        "hanviet": "Do di lệ cát, đại hữu khánh dã.",
+        "translation": "Nhờ đó mà được nuôi, nguy mà tốt, có nhiều phúc lớn."
+      }
     }
   ],
 

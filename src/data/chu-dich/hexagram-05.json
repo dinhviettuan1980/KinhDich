@@ -15,6 +15,14 @@
     "english": "Hsü intimates that, with the sincerity which is declared in it, there will be brilliant success. With firmness there will be good fortune; and it will be advantageous to cross the great stream."
   },
 
+  "thoanTruyen": {
+    "hanzi": "需，須也，險在前也；剛健而不陷，其義不困窮矣。需，有孚，光亨，貞吉，位乎天位，以正中也。利涉大川，往有功也。",
+    "hanviet": "Nhu, tu dã, hiểm tại tiền dã; cương kiện nhi bất hãm, kỳ nghĩa bất khốn cùng hĩ. Nhu, hữu phu, quang hanh, trinh cát, vị hồ thiên vị, dĩ chính trung dã. Lợi thiệp đại xuyên, vãng hữu công dã.",
+    "translation": "Nhu là chờ đợi, vì hiểm nguy ở phía trước. Cứng mạnh mà không sa vào hiểm, nghĩa là không bị khốn cùng. Nhu có lòng tin, sáng sủa hanh thông, chính bền thì tốt, vì ở ngôi trời, chính và trung. Lợi qua sông lớn, vì đi thì có công.",
+    "explain": "Chờ đợi không phải là thụ động: người mạnh biết chờ khi nguy hiểm ở phía trước, giữ niềm tin và vị trí đúng, để khi đi thì thành công.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "雲上於天，需；君子以飲食宴樂。",
     "hanviet": "Vân thướng ư thiên, Nhu; quân tử dĩ ẩm thực yến lạc.",
@@ -84,7 +92,12 @@
       "english": "The first line, undivided, shows its subject waiting in the distant border. It will be well for him constantly to maintain (the purpose thus shown), in which case there will be no error.",
       "explain": "Vị trí xa nhất khỏi hiểm nguy — chờ đợi trong an toàn, chỉ cần giữ vững thói quen tốt, kiên nhẫn, không vội vàng.",
       "itExample": "Giai đoạn đầu chờ một dependency bên ngoài (API đối tác) hoàn thiện — hệ thống của mình còn cách xa điểm rủi ro, chỉ cần duy trì lịch trình retry đều đặn, chưa có gì đáng lo.",
-      "lifeExample": "Khi mục tiêu còn xa, cứ giữ thói quen tốt đều đặn mỗi ngày mà không cần vội vã — an toàn và bền vững."
+      "lifeExample": "Khi mục tiêu còn xa, cứ giữ thói quen tốt đều đặn mỗi ngày mà không cần vội vã — an toàn và bền vững.",
+      "tieuTuong": {
+        "hanzi": "需于郊，不犯難行也。利用恆，无咎，未失常也。",
+        "hanviet": "Nhu vu giao, bất phạm nạn hành dã. Lợi dụng hằng, vô cữu, vị thất thường dã.",
+        "translation": "Chờ ở ngoài đồng, không xông vào chỗ khó mà đi. Nên giữ bền thì không lỗi, vì chưa mất lẽ thường."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "The second line, undivided, shows its subject waiting on the sand (of the mountain stream). He will (suffer) the small (injury of) being spoken (against), but in the end there will be good fortune.",
       "explain": "Tiến gần hơn tới vùng nguy hiểm, sẽ có lời đàm tiếu, phiền toái nhỏ, nhưng vì vẫn giữ đúng thái độ chờ đợi nên kết quả cuối cùng vẫn tốt.",
       "itExample": "Khi dự án tiệm cận giai đoạn go-live, sẽ có vài ý kiến trái chiều/lo ngại nhỏ từ stakeholder — không đáng ngại nếu team vẫn kiên định đúng kế hoạch, kết quả cuối cùng vẫn tốt.",
-      "lifeExample": "Càng gần một quyết định lớn, càng dễ gặp lời ra tiếng vào từ xung quanh — không cần quá bận tâm nếu bản thân vẫn giữ vững hướng đi đúng."
+      "lifeExample": "Càng gần một quyết định lớn, càng dễ gặp lời ra tiếng vào từ xung quanh — không cần quá bận tâm nếu bản thân vẫn giữ vững hướng đi đúng.",
+      "tieuTuong": {
+        "hanzi": "需于沙，衍在中也。雖小有言，以吉終也。",
+        "hanviet": "Nhu vu sa, diễn tại trung dã. Tuy tiểu hữu ngôn, dĩ cát chung dã.",
+        "translation": "Chờ ở bãi cát, lòng rộng rãi giữ trung. Tuy có chút lời ra tiếng vào, cuối cùng vẫn tốt."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "The third line, undivided, shows its subject in the mud (close by the stream). He thereby invites the approach of injury.",
       "explain": "Đứng quá sát ranh giới nguy hiểm trong lúc chờ đợi — sự thiếu thận trọng này tự tạo ra rủi ro, mời gọi tai họa đến gần.",
       "itExample": "Deploy code chưa test kỹ ngay sát deadline production, đứng quá gần rủi ro — dễ tự tạo ra sự cố mà lẽ ra có thể tránh nếu giữ khoảng cách an toàn hơn.",
-      "lifeExample": "Trì hoãn quyết định quan trọng đến sát giới hạn cuối cùng, tạo áp lực và rủi ro không cần thiết cho chính mình — lẽ ra nên hành động sớm hơn, giữ khoảng cách an toàn."
+      "lifeExample": "Trì hoãn quyết định quan trọng đến sát giới hạn cuối cùng, tạo áp lực và rủi ro không cần thiết cho chính mình — lẽ ra nên hành động sớm hơn, giữ khoảng cách an toàn.",
+      "tieuTuong": {
+        "hanzi": "需于泥，災在外也。自我致寇，敬慎不敗也。",
+        "hanviet": "Nhu vu nê, tai tại ngoại dã. Tự ngã trí khấu, kính thận bất bại dã.",
+        "translation": "Chờ ở bùn, tai hoạ đã ở ngay bên ngoài. Tự mình chuốc giặc đến, nên phải kính cẩn thận trọng thì không bại."
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "The fourth line, divided, shows its subject waiting in (the place of) blood. But he will get out of the cavern.",
       "explain": "Đã lâm vào hiểm cảnh thực sự — nhưng nhờ biết mềm mỏng, thuận theo hoàn cảnh (hào Âm) nên vẫn tìm được đường thoát.",
       "itExample": "Sự cố production đã thực sự xảy ra, không còn là nguy cơ — team bình tĩnh xử lý theo đúng quy trình incident response và thoát khỏi khủng hoảng thay vì hoảng loạn.",
-      "lifeExample": "Khi khủng hoảng thực sự đã xảy đến, việc giữ bình tĩnh và thuận theo diễn biến để tìm đường thoát quan trọng hơn là hoảng loạn chống cự."
+      "lifeExample": "Khi khủng hoảng thực sự đã xảy đến, việc giữ bình tĩnh và thuận theo diễn biến để tìm đường thoát quan trọng hơn là hoảng loạn chống cự.",
+      "tieuTuong": {
+        "hanzi": "需于血，順以聽也。",
+        "hanviet": "Nhu vu huyết, thuận dĩ thính dã.",
+        "translation": "Chờ ở chỗ máu, phải thuận mà lắng nghe."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "The fifth line, undivided, shows its subject waiting amidst the appliances of a feast. Through his firmness and correctness there will be good fortune.",
       "explain": "Vị trí trung chính, tôn quý nhất — chờ đợi trong tư thế ung dung, đầy đủ, không lo lắng; đây là hình mẫu lý tưởng của sự chờ đợi chủ động, chuẩn bị sẵn sàng nguồn lực.",
       "itExample": "Team đã chuẩn bị đầy đủ mọi thứ (infra, test, rollback plan) và chỉ còn chờ đúng thời điểm launch — tâm thế ung dung, tự tin vì đã chuẩn bị kỹ, không phải vội vã lo lắng.",
-      "lifeExample": "Chuẩn bị đầy đủ cho một sự kiện quan trọng đến mức có thể ung dung chờ đợi ngày diễn ra mà không hoảng loạn — đây là trạng thái chờ đợi lý tưởng."
+      "lifeExample": "Chuẩn bị đầy đủ cho một sự kiện quan trọng đến mức có thể ung dung chờ đợi ngày diễn ra mà không hoảng loạn — đây là trạng thái chờ đợi lý tưởng.",
+      "tieuTuong": {
+        "hanzi": "酒食，貞吉，以中正也。",
+        "hanviet": "Tửu thực, trinh cát, dĩ trung chính dã.",
+        "translation": "Rượu và thức ăn, chính bền thì tốt, vì trung và chính."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "The topmost line, divided, shows its subject entered into the cavern. (But) there are three guests coming, without being urged, (to his help). If he receive them respectfully, there will be good fortune in the end.",
       "explain": "Hào cuối, thời kỳ chờ đợi đã qua — sự giúp đỡ bất ngờ xuất hiện; thái độ đón nhận cởi mở, tôn trọng quyết định kết quả có tốt đẹp hay không.",
       "itExample": "Sau thời gian dài chờ đợi, có ba bên đối tác/contributor bất ngờ đề nghị hỗ trợ dự án — biết đón nhận và hợp tác cởi mở thay vì nghi ngại, cố chấp làm một mình, sẽ mang lại kết quả tốt.",
-      "lifeExample": "Sự giúp đỡ bất ngờ từ người khác đôi khi đến đúng lúc mình cần nhất — biết đón nhận với lòng biết ơn, tôn trọng thay vì nghi ngờ, cảnh giác quá mức sẽ mang lại điều tốt đẹp."
+      "lifeExample": "Sự giúp đỡ bất ngờ từ người khác đôi khi đến đúng lúc mình cần nhất — biết đón nhận với lòng biết ơn, tôn trọng thay vì nghi ngờ, cảnh giác quá mức sẽ mang lại điều tốt đẹp.",
+      "tieuTuong": {
+        "hanzi": "不速之客來，敬之終吉。雖不當位，未大失也。",
+        "hanviet": "Bất tốc chi khách lai, kính chi chung cát. Tuy bất đáng vị, vị đại thất dã.",
+        "translation": "Khách không mời mà đến, kính trọng họ thì cuối cùng tốt. Tuy không đúng ngôi, nhưng chưa mất mát lớn."
+      }
     }
   ],
 

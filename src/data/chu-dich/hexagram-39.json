@@ -15,6 +15,14 @@
     "english": "Jian indicates that, in the circumstances which it denotes, advantage will be found in the south-west, and the contrary in the north-east. It will be advantageous to meet with the great man. With firmness and correctness there will be good fortune."
   },
 
+  "thoanTruyen": {
+    "hanzi": "蹇，難也，險在前也。見險而能止，知矣哉！蹇利西南，往得中也；不利東北，其道窮也。利見大人，往有功也。當位貞吉，以正邦也。蹇之時用大矣哉！",
+    "hanviet": "Kiển, nạn dã, hiểm tại tiền dã. Kiến hiểm nhi năng chỉ, trí hĩ tai! Kiển lợi tây nam, vãng đắc trung dã; bất lợi đông bắc, kỳ đạo cùng dã. Lợi kiến đại nhân, vãng hữu công dã. Đáng vị trinh cát, dĩ chính bang dã. Kiển chi thời dụng đại hĩ tai!",
+    "translation": "Kiển là khó khăn, vì hiểm ở phía trước. Thấy hiểm mà biết dừng, khôn ngoan thay! Kiển lợi Tây Nam, vì đi được chỗ giữa; không lợi Đông Bắc, vì đường đã cùng. Lợi gặp đại nhân, vì đi thì có công. Đúng ngôi mà bền thì tốt, để làm cho nước ngay chính. Cái dùng của thời Kiển lớn lao thay!",
+    "explain": "Kiển là bước chân khó nhọc trước hiểm trở. Khôn ngoan là biết dừng lại, chọn con đường dễ hơn, tìm người giỏi giúp đỡ, và tự sửa mình.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "山上有水，蹇；君子以反身修德。",
     "hanviet": "Sơn thượng hữu thủy, Kiển; quân tử dĩ phản thân tu đức.",
@@ -76,7 +84,12 @@
       "english": "Advancing leads to greater difficulties; remaining stationary brings praise.",
       "explain": "Vị trí thấp nhất của quẻ — nhận thức được rõ ràng rằng đi tới là bất khả thi, nên chọn dừng lại là quyết định khôn ngoan.",
       "itExample": "Một junior dev nhận ra feature này sẽ phá vỡ integration test, thay vì cố push qua (vì áp lực deadline), dừng lại báo cáo vấn đề — được appreciation từ tech lead vì proactive thinking.",
-      "lifeExample": "Nhận ra con đường này (đi Đông Bắc) không khả thi, chọn dừng lại thay vì lao vào — được khen ngợi vì sự khôn ngoan."
+      "lifeExample": "Nhận ra con đường này (đi Đông Bắc) không khả thi, chọn dừng lại thay vì lao vào — được khen ngợi vì sự khôn ngoan.",
+      "tieuTuong": {
+        "hanzi": "往蹇來譽，宜待也。",
+        "hanviet": "Vãng kiển lai dự, nghi đãi dã.",
+        "translation": "Đi thì khó, đến thì được khen, nên chờ đợi."
+      }
     },
     {
       "id": 2,
@@ -87,7 +100,12 @@
       "english": "The king's minister (too) struggles through difficulty, not for personal gain.",
       "explain": "Dù ở vị trí cao, vẫn phải gặp trở ngại — điều đặc biệt là vẫn giữ được sự chính trực, không xích mích lợi ích cá nhân.",
       "itExample": "Tech lead phải deal với organization friction (budget, stakeholder misalignment) để bảo vệ team — còn khi gặp khó mà vẫn ưu tiên team's interest chứ không qua mặt team để self-serve.",
-      "lifeExample": "Cha mẹ phải gặp khó khăn để nuôi con, cung cấp tài nguyên cho con em — vẫn làm vì trách nhiệm, không phải vì lợi ích cá nhân."
+      "lifeExample": "Cha mẹ phải gặp khó khăn để nuôi con, cung cấp tài nguyên cho con em — vẫn làm vì trách nhiệm, không phải vì lợi ích cá nhân.",
+      "tieuTuong": {
+        "hanzi": "王臣蹇蹇，終无尤也。",
+        "hanviet": "Vương thần kiển kiển, chung vô vưu dã.",
+        "translation": "Bề tôi của vua gian nan chồng chất, cuối cùng không có gì oán trách."
+      }
     },
     {
       "id": 3,
@@ -98,7 +116,12 @@
       "english": "Advancing encounters difficulty; remaining still, he returns (to his associates).",
       "explain": "Nhận ra con đường này không khả thi, quyết định quay lại — điều này không phải thất bại mà là sự phán đoán đúng và linh hoạt.",
       "itExample": "Cố gắng integrate external library nhưng dependencies xung đột quá phức tạp; quyết định quay lại, dùng workaround khác — một team review cảnh báo 'đi không được, quay về để tìm cách khác'.",
-      "lifeExample": "Cố theo đuổi một con đường sự nghiệp nhưng thấy rõ nó không phù hợp; quay lại, thay đổi hướng — là sự khôn ngoan, không phải bỏ cuộc."
+      "lifeExample": "Cố theo đuổi một con đường sự nghiệp nhưng thấy rõ nó không phù hợp; quay lại, thay đổi hướng — là sự khôn ngoan, không phải bỏ cuộc.",
+      "tieuTuong": {
+        "hanzi": "往蹇來反，內喜之也。",
+        "hanviet": "Vãng kiển lai phản, nội hỷ chi dã.",
+        "translation": "Đi thì khó, đến thì trở lại, vì người trong vui mừng."
+      }
     },
     {
       "id": 4,
@@ -109,18 +132,28 @@
       "english": "Advancing meets difficulty; remaining still, he unites with those above.",
       "explain": "Không cố đi tiếp, mà quay lại kết nối với người phía trên (leader, mentor) — điều này mở ra cơ hội được hỗ trợ.",
       "itExample": "Stuck ở một vấn đề, thay vì cứ mà debug một mình (往蹇), khi báo cáo tới senior/lead (來連), ngay lập tức được guidance hoặc resource để unblock.",
-      "lifeExample": "Gặp khó khăn và chọn nhìn lên tìm sự hỗ trợ từ mentor/sếp, thay vì cố một mình — kết nối này giải quyết vấn đề."
+      "lifeExample": "Gặp khó khăn và chọn nhìn lên tìm sự hỗ trợ từ mentor/sếp, thay vì cố một mình — kết nối này giải quyết vấn đề.",
+      "tieuTuong": {
+        "hanzi": "往蹇來連，當位實也。",
+        "hanviet": "Vãng kiển lai liên, đáng vị thực dã.",
+        "translation": "Đi thì khó, đến thì liên kết, vì ở đúng ngôi mà thực."
+      }
     },
     {
       "id": 5,
       "name": "Cửu Ngũ",
       "hanzi": "九五：大蹇朋來。",
-      "hanviet": "Cửu Ngũ: Đại kiển pêng lai.",
+      "hanviet": "Cửu Ngũ: Đại kiển bằng lai.",
       "translation": "Trở ngại lớn; nhưng bạn bè sẽ đến giúp.",
       "english": "Greatest difficulty: (yet) friends arrive to offer assistance.",
       "explain": "Đỉnh cao của khó khăn — nhưng chính lúc này, những người bạn/đồng minh thực sự xuất hiện để hỗ trợ.",
       "itExample": "Một project critical gặp disaster (major bug on production); nhưng ngay lập tức cả org/nhiều team volun jump in để giúp dọn — sự hợp tác này là bài học giá trị.",
-      "lifeExample": "Gặp khó khăn lớn (bệnh tật, mất việc); nhưng chính lúc này, bạn bè cũ/gia đình gần nhất xuất hiện mạnh mẽ — sự hỗ trợ này quý hơn bao giờ hết."
+      "lifeExample": "Gặp khó khăn lớn (bệnh tật, mất việc); nhưng chính lúc này, bạn bè cũ/gia đình gần nhất xuất hiện mạnh mẽ — sự hỗ trợ này quý hơn bao giờ hết.",
+      "tieuTuong": {
+        "hanzi": "大蹇朋來，以中節也。",
+        "hanviet": "Đại kiển bằng lai, dĩ trung tiết dã.",
+        "translation": "Khó khăn lớn mà bạn đến, vì giữ trung tiết."
+      }
     },
     {
       "id": 6,
@@ -131,7 +164,12 @@
       "english": "Advancing increases difficulty; stillness yields great merit and good fortune; it will be advantageous to meet the great man.",
       "explain": "Hào cuối cùng của quẻ Kiển — sau khi nhận ra trở ngại không thể vượt qua, dừng lại và quay lại, sẽ đạt được thứ gì đó lớn hơn. Và quan trọng là đi gặp 'đại nhân' (người có ảnh hưởng).",
       "itExample": "Một 'rewrite from scratch' project khó nhất khi còn cố force cách cũ; khi chịu pivot strategy + escalate tới CTO/architecture board để reframe problem, mới thấy giải pháp lớn hơn ban đầu.",
-      "lifeExample": "Sau cùng nhận ra bộ bộ cố chấp với con đường cũ là chủ yếu, khi buông bỏ nó và tìm mentor/coach từ bên ngoài, giải pháp toàn cảnh lớn hơn mới hiển lộ."
+      "lifeExample": "Sau cùng nhận ra bộ bộ cố chấp với con đường cũ là chủ yếu, khi buông bỏ nó và tìm mentor/coach từ bên ngoài, giải pháp toàn cảnh lớn hơn mới hiển lộ.",
+      "tieuTuong": {
+        "hanzi": "往蹇來碩，志在內也。利見大人，以從貴也。",
+        "hanviet": "Vãng kiển lai thạc, chí tại nội dã. Lợi kiến đại nhân, dĩ tòng quý dã.",
+        "translation": "Đi thì khó, đến thì lớn lao, vì chí ở bên trong. Lợi gặp đại nhân, là để theo người quý."
+      }
     }
   ],
 

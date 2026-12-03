@@ -15,6 +15,14 @@
     "english": "The Sacrificial Vessel means great progress and success."
   },
 
+  "thoanTruyen": {
+    "hanzi": "鼎，象也。以木巽火，亨飪也。聖人亨以享上帝，而大亨以養聖賢。巽而耳目聰明，柔進而上行，得中而應乎剛，是以元亨。",
+    "hanviet": "Đỉnh, tượng dã. Dĩ mộc tốn hỏa, phanh nhẫm dã. Thánh nhân phanh dĩ hưởng Thượng Đế, nhi đại phanh dĩ dưỡng thánh hiền. Tốn nhi nhĩ mục thông minh, nhu tiến nhi thượng hành, đắc trung nhi ứng hồ cương, thị dĩ nguyên hanh.",
+    "translation": "Đỉnh là hình tượng cái vạc. Lấy gỗ đưa vào lửa, để nấu chín thức ăn. Thánh nhân nấu để dâng Thượng Đế, và nấu lớn để nuôi thánh hiền. Khiêm mà tai mắt sáng suốt, mềm tiến mà đi lên, được giữa mà ứng với cứng, nên rất hanh thông.",
+    "explain": "Đỉnh (cái vạc) là biểu tượng của việc biến đổi nguyên liệu sống thành thức ăn chín, tức là xây dựng nền nếp mới sau cải cách (Cách). Cái vạc còn là biểu tượng quyền lực chính đáng và việc nuôi dưỡng người tài.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "木上有火，鼎；君子以正位凝命。",
     "hanviet": "Mộc thượng hữu hỏa, Đỉnh; quân tử dĩ chính vị ngưng mệnh.",
@@ -74,7 +82,12 @@
       "english": "The first line, magnetic, shows the cauldron overthrown and its feet turned up. But there will be advantage in getting rid of what was bad in it.",
       "explain": "Hào thấp nhất, vạc còn trống rỗng — lật úp để đổ hết cặn bã cũ là hành động cần thiết trước khi dùng vào việc mới, dù nhìn bề ngoài có vẻ như hỗn loạn hay phá huỷ.",
       "itExample": "Xoá sạch cache và artifact lỗi, wipe database staging trước khi chạy migration mới — trông như phá huỷ nhưng là bước dọn dẹp bắt buộc để dữ liệu rác không lẫn vào hệ thống mới.",
-      "lifeExample": "Dọn dẹp triệt để một thói quen xấu hay một mối quan hệ độc hại trước khi bắt đầu giai đoạn mới — trông có vẻ mất mát nhưng thực chất là dọn chỗ cho điều tốt hơn."
+      "lifeExample": "Dọn dẹp triệt để một thói quen xấu hay một mối quan hệ độc hại trước khi bắt đầu giai đoạn mới — trông có vẻ mất mát nhưng thực chất là dọn chỗ cho điều tốt hơn.",
+      "tieuTuong": {
+        "hanzi": "鼎顛趾，未悖也。利出否，以從貴也。",
+        "hanviet": "Đỉnh điên chỉ, vị bội dã. Lợi xuất bĩ, dĩ tòng quý dã.",
+        "translation": "Vạc lật chân, chưa phải trái lẽ. Lợi đổ cái xấu ra, là để theo người quý."
+      }
     },
     {
       "id": 2,
@@ -85,7 +98,12 @@
       "english": "The second line, dynamic, shows the cauldron with the things to be cooked in it. If he can say, 'My enemy dislikes me, but he cannot approach me,' there will be good fortune.",
       "explain": "Vạc đã đầy — năng lực và tài nguyên đã đủ vững. Khi thực lực đã chắc chắn, những lời ghen ghét từ bên ngoài không còn ảnh hưởng được.",
       "itExample": "Service đã có dữ liệu và logic vận hành đầy đủ, ổn định; đối thủ cạnh tranh hay lời chê bai không thể can thiệp được vào vì kiến trúc đã đủ vững chắc.",
-      "lifeExample": "Khi năng lực bản thân đã 'đầy' — đủ kỹ năng, kinh nghiệm — những lời gièm pha của người ghen ghét không còn làm lung lay được bạn."
+      "lifeExample": "Khi năng lực bản thân đã 'đầy' — đủ kỹ năng, kinh nghiệm — những lời gièm pha của người ghen ghét không còn làm lung lay được bạn.",
+      "tieuTuong": {
+        "hanzi": "鼎有實，慎所之也。我仇有疾，終无尤也。",
+        "hanviet": "Đỉnh hữu thực, thận sở chi dã. Ngã cừu hữu tật, chung vô vưu dã.",
+        "translation": "Vạc có đồ ăn, phải cẩn thận nơi mình đến. Kẻ thù của ta có bệnh, cuối cùng không có gì oán trách."
+      }
     },
     {
       "id": 3,
@@ -96,7 +114,12 @@
       "english": "The third line, dynamic, shows the cauldron with the places of its ears changed. The progress of its subject is thus stopped, and the good meat which it contains is thus not eaten... But the genial rain will come, and the grounds for repentance will disappear. There will be good fortune in the end.",
       "explain": "Giai đoạn giữa gặp trục trặc kỹ thuật (tai vạc lung lay khiến không nhấc lên được) khiến tạm thời bế tắc dù bên trong đã có sẵn giá trị tốt — nhưng đây chỉ là vấn đề nhất thời, sẽ được giải quyết.",
       "itExample": "Một sự cố tích hợp (integration bug) khiến pipeline tạm thời không xuất được kết quả dù dữ liệu tốt đã sẵn sàng — nhưng bản hotfix ('mưa xuống') sẽ sớm giải quyết, kết quả cuối cùng vẫn tốt.",
-      "lifeExample": "Một dự án tốt bị tắc nghẽn bởi vấn đề thủ tục hay giao tiếp tạm thời — đừng bỏ cuộc, giải pháp thường đến đúng lúc nếu kiên nhẫn chờ."
+      "lifeExample": "Một dự án tốt bị tắc nghẽn bởi vấn đề thủ tục hay giao tiếp tạm thời — đừng bỏ cuộc, giải pháp thường đến đúng lúc nếu kiên nhẫn chờ.",
+      "tieuTuong": {
+        "hanzi": "鼎耳革，失其義也。",
+        "hanviet": "Đỉnh nhĩ cách, thất kỳ nghĩa dã.",
+        "translation": "Quai vạc bị đổi, mất ý nghĩa của nó."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "The fourth line, dynamic, shows the sacrificial vessel with its feet broken, and its contents, designed for the ruler's use, overturned and spilled, while the figure of the actor appears in a position of shame. There will be evil.",
       "explain": "Cảnh báo nghiêm trọng nhất của quẻ: gánh vác trách nhiệm vượt quá năng lực hay tài nguyên thực có khiến sụp đổ hoàn toàn, làm hỏng cả thành quả lẽ ra thuộc về người khác.",
       "itExample": "Một service nhận traffic vượt xa capacity đã kiểm thử, dẫn đến crash toàn bộ và mất dữ liệu quan trọng — hậu quả của việc thiếu capacity planning.",
-      "lifeExample": "Nhận trách nhiệm lớn hơn năng lực thực tế của mình (ôm đồm quá nhiều việc) dẫn đến thất bại, ảnh hưởng tới cả những người đang trông cậy vào mình."
+      "lifeExample": "Nhận trách nhiệm lớn hơn năng lực thực tế của mình (ôm đồm quá nhiều việc) dẫn đến thất bại, ảnh hưởng tới cả những người đang trông cậy vào mình.",
+      "tieuTuong": {
+        "hanzi": "覆公餗，信如何也。",
+        "hanviet": "Phúc công tốc, tín như hà dã.",
+        "translation": "Đổ thức ăn của bậc công, còn tin cậy gì được."
+      }
     },
     {
       "id": 5,
@@ -118,7 +146,12 @@
       "english": "The fifth line, magnetic, shows the cauldron with yellow ears and rings of metal in them. There will be advantage in being firm and correct.",
       "explain": "Cấu trúc đã trở nên vững chắc, đáng tin cậy — vị trí trung tâm, mềm mỏng nhưng ổn định. Đây là trạng thái đáng mong đợi của một hệ thống hay một người lãnh đạo.",
       "itExample": "Hệ thống đã có cấu hình production ổn định, dùng đúng loại kết nối đáng tin cậy (metal handle) — sẵn sàng cho vận hành lâu dài mà không lo gãy đổ.",
-      "lifeExample": "Một vị trí lãnh đạo mềm dẻo nhưng vững vàng, biết lắng nghe (tai vàng) và giữ đúng nguyên tắc — tạo được sự tin cậy bền vững từ mọi người."
+      "lifeExample": "Một vị trí lãnh đạo mềm dẻo nhưng vững vàng, biết lắng nghe (tai vàng) và giữ đúng nguyên tắc — tạo được sự tin cậy bền vững từ mọi người.",
+      "tieuTuong": {
+        "hanzi": "鼎黃耳，中以為實也。",
+        "hanviet": "Đỉnh hoàng nhĩ, trung dĩ vi thực dã.",
+        "translation": "Vạc có quai vàng, vì lấy trung làm thực chất."
+      }
     },
     {
       "id": 6,
@@ -129,7 +162,12 @@
       "english": "The sixth line, dynamic, shows the cauldron with rings of jade. There will be great good fortune, and all action taken will be in every way advantageous.",
       "explain": "Đỉnh cao nhất của quẻ — vạc có quai bằng ngọc, biểu tượng của sự hoàn thiện tối đa. Đây là hào tốt nhất trong quẻ, đạt mức 'đại cát, vô bất lợi'.",
       "itExample": "Phiên bản production được đánh bóng ở mức cao nhất: performance tối ưu, documentation đầy đủ, kiến trúc gọn gàng — trở thành reference implementation cho các hệ thống khác noi theo.",
-      "lifeExample": "Đạt tới trạng thái trưởng thành và tinh tế nhất trong công việc hay sự nghiệp — không chỉ hoàn thành mục tiêu mà còn trở thành hình mẫu cho người khác học hỏi."
+      "lifeExample": "Đạt tới trạng thái trưởng thành và tinh tế nhất trong công việc hay sự nghiệp — không chỉ hoàn thành mục tiêu mà còn trở thành hình mẫu cho người khác học hỏi.",
+      "tieuTuong": {
+        "hanzi": "玉鉉在上，剛柔節也。",
+        "hanviet": "Ngọc huyễn tại thượng, cương nhu tiết dã.",
+        "translation": "Đòn khiêng bằng ngọc ở trên, vì cứng mềm điều độ."
+      }
     }
   ],
 

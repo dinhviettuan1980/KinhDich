@@ -15,6 +15,14 @@
     "english": "Sui indicates that, under its conditions, there will be great progress and success. It will be advantageous to be firm and correct."
   },
 
+  "thoanTruyen": {
+    "hanzi": "隨，剛來而下柔，動而說，隨。大亨貞，无咎，而天下隨時，隨時之義大矣哉！",
+    "hanviet": "Tùy, cương lai nhi hạ nhu, động nhi duyệt, Tùy. Đại hanh trinh, vô cữu, nhi thiên hạ Tùy thời, Tùy thời chi nghĩa đại hĩ tai!",
+    "translation": "Tùy: hào cứng đến mà ở dưới hào mềm, động mà vui, gọi là Tùy. Rất hanh thông, bền, không lỗi, và thiên hạ theo thời. Ý nghĩa của sự theo thời lớn lao thay!",
+    "explain": "Muốn người khác theo mình, người mạnh phải biết hạ mình trước. Và chính ta cũng phải biết theo thời: đổi cách làm khi hoàn cảnh đổi.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "澤中有雷，隨；君子以嚮晦入宴息。",
     "hanviet": "Trạch trung hữu lôi, Tùy; quân tử dĩ hướng hối nhập yến tức.",
@@ -94,7 +102,12 @@
       "english": "The first line, undivided, shows one changing the object of his pursuit; but if he be firm and correct, there will be good fortune. To go beyond his own gate in search of fellowship will be fortunate.",
       "explain": "Khởi đầu của sự theo dõi, tùy nghi — vai trò/mục tiêu sẽ có thay đổi, nhưng nếu giữ vững nguyên tắc, kết nối với mọi người sẽ mang lại thành công.",
       "itExample": "Khi join một team hay project mới, vai trò bạn sẽ evolve — nhưng nếu giữ vững quality standard, actively kết nối với team — mọi thứ sẽ thành công.",
-      "lifeExample": "Bước vào một giai đoạn mới, vai trò thay đổi, nhưng nếu mở lòng, chủ động kết nối — sẽ tìm được chỗ đứng mới tốt."
+      "lifeExample": "Bước vào một giai đoạn mới, vai trò thay đổi, nhưng nếu mở lòng, chủ động kết nối — sẽ tìm được chỗ đứng mới tốt.",
+      "tieuTuong": {
+        "hanzi": "官有渝，從正吉也。出門交有功，不失也。",
+        "hanviet": "Quan hữu du, tòng chính cát dã. Xuất môn giao hữu công, bất thất dã.",
+        "translation": "Chức vị có thay đổi, theo lẽ chính thì tốt. Ra cửa giao thiệp thì có công, vì không mất gì."
+      }
     },
     {
       "id": 2,
@@ -105,7 +118,12 @@
       "english": "The second line, divided, shows one who cleaves to the little boy, and lets go the man of age and experience.",
       "explain": "Chọn theo một người, mất theo một người khác — đây là mối nguy của sự 'theo dõi': thường dễ theo cái sai hoặc theo người sai.",
       "itExample": "Một engineer theo mentor trẻ có năng lực kỹ thuật cao nhưng chưa trưởng thành, bỏ lỡ cơ hội học từ seniors có kinh nghiệm công nghệ + đạo đức tốt.",
-      "lifeExample": "Theo một người bạn trẻ, vui vẻ, nhưng thiếu trí tuệ cuộc sống; bỏ lỡ cơ hội học từ người lớn tuổi có kinh nghiệm."
+      "lifeExample": "Theo một người bạn trẻ, vui vẻ, nhưng thiếu trí tuệ cuộc sống; bỏ lỡ cơ hội học từ người lớn tuổi có kinh nghiệm.",
+      "tieuTuong": {
+        "hanzi": "係小子，弗兼與也。",
+        "hanviet": "Hệ tiểu tử, phất kiêm dữ dã.",
+        "translation": "Ràng buộc với đứa nhỏ, thì không thể theo cả hai."
+      }
     },
     {
       "id": 3,
@@ -116,7 +134,12 @@
       "english": "The third line, divided, shows one who cleaves to the man of age and experience, and lets go the little boy. He obtains that for which he sought. It is advantageous to adhere to what is right.",
       "explain": "Chọn theo những người đúng, người có kinh nghiệm, giá trị — sẽ đạt được mục tiêu.",
       "itExample": "Một junior dev lựa chọn theo senior engineers có mindset tốt, architecture sound — học được cách làm việc chất lượng, career sẽ vững chắc.",
-      "lifeExample": "Chọn theo các người lớn tuổi, có đạo đức, kinh nghiệm sâu — sẽ đạt được mục tiêu lâu dài cao hơn."
+      "lifeExample": "Chọn theo các người lớn tuổi, có đạo đức, kinh nghiệm sâu — sẽ đạt được mục tiêu lâu dài cao hơn.",
+      "tieuTuong": {
+        "hanzi": "係丈夫，志舍下也。",
+        "hanviet": "Hệ trượng phu, chí xả hạ dã.",
+        "translation": "Ràng buộc với người lớn, là chí đã bỏ kẻ dưới."
+      }
     },
     {
       "id": 4,
@@ -127,7 +150,12 @@
       "english": "The fourth line, undivided, shows its subject followed and obtaining adherents. Though he be firm and correct, there will be evil. If, however, in his following he be sincere, and in his path accord with what is right, what error can there be?",
       "explain": "Ở vị trí cao, người này có sức ảnh hưởng lớn — nhiều người theo. Nhưng nếu cứ 'giữ chính' nghĩa là cứng nhắc thì sẽ gây xấu. Thay vào đó, nếu tuân theo con đường đúng (the way) với lòng tin chân thực — sẽ không có lỗi.",
       "itExample": "Một tech lead có ảnh hưởng lớn — nếu cứng nhắc giữ personal style hoặc decision mà không lắng nghe team, sẽ gây xấu. Nhưng nếu follow team feedback với lòng tin, adapt khi cần — perfect alignment.",
-      "lifeExample": "Khi có ảnh hưởng, nếu cứ giữ quan điểm riêng mà không adapt sẽ gây xấu; nhưng nếu vừa lắng nghe vừa giữ nguyên tắc cốt lõi — không có lỗi."
+      "lifeExample": "Khi có ảnh hưởng, nếu cứ giữ quan điểm riêng mà không adapt sẽ gây xấu; nhưng nếu vừa lắng nghe vừa giữ nguyên tắc cốt lõi — không có lỗi.",
+      "tieuTuong": {
+        "hanzi": "隨有獲，其義凶也。有孚在道，明功也。",
+        "hanviet": "Tùy hữu hoạch, kỳ nghĩa hung dã. Hữu phu tại đạo, minh công dã.",
+        "translation": "Theo mà thu được, nghĩa là xấu. Có lòng tin ở đường chính, đó là công của sự sáng suốt."
+      }
     },
     {
       "id": 5,
@@ -138,7 +166,12 @@
       "english": "The fifth line, undivided, shows the sincerity of the subject in adhering to what is good. There will be good fortune.",
       "explain": "Ở ngôi vua, người này có lòng tin chân thành vào những điều tốt lành — kết quả là tốt lành.",
       "itExample": "Một CEO theo sát các best practice (testing, code review, transparency) không phải vì pressure mà vì belief trong chất lượng — tổ chức trở nên strong, stable.",
-      "lifeExample": "Khi ở vị trí cao, tin tưởng vào những điều tốt lành và hành động theo — kết quả là tất cả tốt đẹp."
+      "lifeExample": "Khi ở vị trí cao, tin tưởng vào những điều tốt lành và hành động theo — kết quả là tất cả tốt đẹp.",
+      "tieuTuong": {
+        "hanzi": "孚于嘉，吉；位正中也。",
+        "hanviet": "Phu vu gia, cát; vị chính trung dã.",
+        "translation": "Tin ở điều tốt đẹp, tốt, vì ngôi chính giữa."
+      }
     },
     {
       "id": 6,
@@ -149,7 +182,12 @@
       "english": "The topmost line, divided, shows how he is held fast by the object of his pursuit. He is firm and correct, and (ultimately) there will be good fortune.",
       "explain": "Hào cuối cùng — sự theo dõi đã đạt đến đỉnh: 'buộc chặt' người hay nguyên tắc mà mình tin tưởng, không buông ra. Kết quả là tốt lành, thậm chí được cúng tế (acknowledged lớn).",
       "itExample": "Một engineer hoặc leader tuân theo commit trong long-term project, không bỏ dở khi gặp khó — cuối cùng tạo ra legacy lớn, được công nhân.",
-      "lifeExample": "Bạn bám víu vào những nguyên tắc, người bạn tin tưởng — không buông ra dù khó khăn — cuối cùng sẽ được thành công và công nhân lớn."
+      "lifeExample": "Bạn bám víu vào những nguyên tắc, người bạn tin tưởng — không buông ra dù khó khăn — cuối cùng sẽ được thành công và công nhân lớn.",
+      "tieuTuong": {
+        "hanzi": "拘係之，上窮也。",
+        "hanviet": "Câu hệ chi, thượng cùng dã.",
+        "translation": "Trói buộc lấy, vì ở trên đã cùng."
+      }
     }
   ],
 

@@ -72,6 +72,16 @@ export default function ChuDichHexagramPage() {
             <TextBlock {...hex.judgment} />
           </Section>
 
+          {hex.thoanTruyen && (
+            <Section title="📜 Thoán Truyện (彖傳) — Thập Dực">
+              <TextBlock {...hex.thoanTruyen} />
+              <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed mt-3 pt-3 border-t border-gray-100 dark:border-gray-800">
+                💡 {hex.thoanTruyen.explain}
+              </p>
+              <p className="text-[11px] text-gray-400 dark:text-gray-500 italic mt-2">{hex.thoanTruyen.note}</p>
+            </Section>
+          )}
+
           <Section title="🌤️ Đại Tượng (大象傳) — Thập Dực">
             <TextBlock {...hex.daTuong} />
             <p className="text-[11px] text-gray-400 dark:text-gray-500 italic mt-2">{hex.daTuong.note}</p>
@@ -112,6 +122,16 @@ export default function ChuDichHexagramPage() {
                 <div key={y.id} className="card p-4 space-y-2">
                   <div className="text-sm font-bold text-primary">{y.name}</div>
                   <TextBlock hanzi={y.hanzi} hanviet={y.hanviet} translation={y.translation} english={y.english} />
+                  {y.tieuTuong && (
+                    <div className="pl-3 border-l-2 border-amber-300 dark:border-amber-700 space-y-0.5">
+                      <div className="text-[11px] font-semibold uppercase tracking-wider text-amber-700 dark:text-amber-400">
+                        Tiểu Tượng (小象) — lời giải hào
+                      </div>
+                      <div className="text-sm font-display text-gray-800 dark:text-gray-200">{y.tieuTuong.hanzi}</div>
+                      <div className="text-xs font-semibold text-primary">{y.tieuTuong.hanviet}</div>
+                      <div className="text-xs text-gray-600 dark:text-gray-300">{y.tieuTuong.translation}</div>
+                    </div>
+                  )}
                   <p className="text-xs text-gray-500 dark:text-gray-400">{y.explain}</p>
                   <div className="grid sm:grid-cols-2 gap-2 pt-1">
                     <div className="text-xs p-2 rounded-lg bg-gray-50 dark:bg-dark-card/50">

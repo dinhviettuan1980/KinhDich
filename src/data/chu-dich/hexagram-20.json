@@ -15,6 +15,14 @@
     "english": "Kwan shows (how he whom it represents should be like) the worshipper who has washed his hands, but not (yet) presented his offerings;—with sincerity and an appearance of dignity (commanding reverent regard)."
   },
 
+  "thoanTruyen": {
+    "hanzi": "大觀在上，順而巽，中正以觀天下。觀，盥而不薦，有孚顒若，下觀而化也。觀天之神道，而四時不忒，聖人以神道設教，而天下服矣。",
+    "hanviet": "Đại Quan tại thượng, thuận nhi tốn, trung chính dĩ Quan thiên hạ. Quan, quán nhi bất tiến, hữu phu ngung nhược, hạ Quan nhi hóa dã. Quan thiên chi thần đạo, nhi tứ thời bất thắc, thánh nhân dĩ thần đạo thiết giáo, nhi thiên hạ phục hĩ.",
+    "translation": "Cái lớn được nhìn ngắm ở trên, thuận mà khiêm, trung chính để thiên hạ nhìn vào. Quan: rửa tay rồi mà chưa dâng lễ, lòng thành kính tôn nghiêm, kẻ dưới nhìn vào mà được cảm hoá. Nhìn đạo thần diệu của trời mà bốn mùa không sai, thánh nhân dùng đạo thần diệu ấy mà dạy, nên thiên hạ phục.",
+    "explain": "Quan là quan sát và làm gương. Người ở trên được người khác nhìn vào, nên sức cảm hoá đến từ sự thành kính trong cách làm, không phải từ lời nói.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "風行地上，觀；先王以省方，觀民設教。",
     "hanviet": "Phong hành địa thượng, Quan; tiên vương dĩ tỉnh phương, quan dân thiết giáo.",
@@ -74,7 +82,12 @@
       "english": "The first SIX, divided, shows the looking of a lad;—not blamable in men of inferior rank, but matter for regret in superior men.",
       "explain": "Vị trí thấp nhất, tầm nhìn còn hạn hẹp, nông cạn — chấp nhận được ở người mới bắt đầu nhưng người có trách nhiệm cao hơn cần nhìn xa hơn.",
       "itExample": "Junior dev chỉ nhìn vào một dòng code lỗi mà không hiểu bối cảnh hệ thống — bình thường với người mới, nhưng senior mà vẫn nhìn nông cạn như vậy thì đáng lo.",
-      "lifeExample": "Người trẻ nhìn sự việc hời hợt là điều dễ hiểu, nhưng người đã trưởng thành, có trách nhiệm mà vẫn suy nghĩ nông cạn thì cần xem lại."
+      "lifeExample": "Người trẻ nhìn sự việc hời hợt là điều dễ hiểu, nhưng người đã trưởng thành, có trách nhiệm mà vẫn suy nghĩ nông cạn thì cần xem lại.",
+      "tieuTuong": {
+        "hanzi": "初六童觀，小人道也。",
+        "hanviet": "Sơ Lục đồng quan, tiểu nhân đạo dã.",
+        "translation": "Hào Sơ Lục nhìn như trẻ con, đó là đạo của kẻ tầm thường."
+      }
     },
     {
       "id": 2,
@@ -85,7 +98,12 @@
       "english": "The second SIX, divided, shows one peeping out from a door. It would be advantageous if it were (merely) the firm correctness of a female.",
       "explain": "Quan sát từ góc nhìn hẹp, kín đáo — phù hợp với vai trò thụ động, dè dặt nhưng không đủ nếu cần tầm nhìn chiến lược rộng.",
       "itExample": "Nhân viên chỉ nắm thông tin qua một kênh nội bộ hẹp, không chủ động tìm hiểu toàn cảnh dự án — tạm ổn ở vai trò hỗ trợ nhưng không đủ cho vai trò ra quyết định.",
-      "lifeExample": "Chỉ nhìn nhận vấn đề qua góc nhìn hạn hẹp của riêng mình mà không tìm hiểu toàn cảnh — dễ gây hiểu lầm hoặc quyết định thiếu sáng suốt."
+      "lifeExample": "Chỉ nhìn nhận vấn đề qua góc nhìn hạn hẹp của riêng mình mà không tìm hiểu toàn cảnh — dễ gây hiểu lầm hoặc quyết định thiếu sáng suốt.",
+      "tieuTuong": {
+        "hanzi": "窺觀女貞，亦可醜也。",
+        "hanviet": "Khuy quan nữ trinh, diệc khả xú dã.",
+        "translation": "Nhìn trộm qua khe cửa, dù là con gái giữ nết, cũng đáng xấu hổ."
+      }
     },
     {
       "id": 3,
@@ -96,7 +114,12 @@
       "english": "The third SIX, divided, shows one looking at (the course of) his own life, to advance or recede (accordingly).",
       "explain": "Biết tự nhìn lại chính mình để đưa ra quyết định tiến hay lùi đúng lúc, không mù quáng lao theo hoàn cảnh.",
       "itExample": "Trước khi quyết định nhận thêm dự án lớn, tự đánh giá lại năng lực và khối lượng công việc hiện tại của mình để quyết định nhận hay từ chối.",
-      "lifeExample": "Định kỳ nhìn lại chính bản thân, sự nghiệp, sức khỏe để quyết định nên tiến tới hay tạm lùi lại — đó là sự tự nhận thức cần thiết."
+      "lifeExample": "Định kỳ nhìn lại chính bản thân, sự nghiệp, sức khỏe để quyết định nên tiến tới hay tạm lùi lại — đó là sự tự nhận thức cần thiết.",
+      "tieuTuong": {
+        "hanzi": "觀我生，進退；未失道也。",
+        "hanviet": "Quan ngã sinh, tiến thoái; vị thất đạo dã.",
+        "translation": "Xem xét đời mình mà tiến hay lui, vì chưa mất đường."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "The fourth SIX, divided, shows one contemplating the glory of the kingdom. It will be advantageous for him, being such as he is, (to seek) to be a guest of the king.",
       "explain": "Ở vị trí gần trung tâm quyền lực, có cơ hội quan sát và tham gia vào những việc lớn, được trọng dụng như một cố vấn thân cận.",
       "itExample": "Kỹ sư giỏi được mời tham gia ban cố vấn kỹ thuật cấp cao của công ty, có cơ hội quan sát và góp ý cho chiến lược lớn.",
-      "lifeExample": "Được mời tham gia vào những sự kiện hay quyết định quan trọng của tổ chức nhờ tầm nhìn và uy tín đã gây dựng — đây là cơ hội tốt để đóng góp."
+      "lifeExample": "Được mời tham gia vào những sự kiện hay quyết định quan trọng của tổ chức nhờ tầm nhìn và uy tín đã gây dựng — đây là cơ hội tốt để đóng góp.",
+      "tieuTuong": {
+        "hanzi": "觀國之光，尚賓也。",
+        "hanviet": "Quan quốc chi quang, thượng tân dã.",
+        "translation": "Nhìn vẻ sáng của nước, là được trọng như khách quý."
+      }
     },
     {
       "id": 5,
@@ -118,7 +146,12 @@
       "english": "The fifth NINE, undivided, shows its subject contemplating his own life(-course). A superior man, he will (thus) fall into no error.",
       "explain": "Ở vị trí lãnh đạo cao nhất, càng cần soi xét lại chính hành vi và ảnh hưởng của mình lên người khác, vì cả hệ thống đang 'quan sát' mình.",
       "itExample": "CEO hay tech lead thường xuyên tự đánh giá quyết định và hành vi lãnh đạo của mình, vì cả đội ngũ đang nhìn vào đó làm chuẩn mực — giữ được uy tín.",
-      "lifeExample": "Người đứng đầu gia đình hay tổ chức càng cần gương mẫu, tự xét lại hành vi bản thân vì người khác luôn noi theo."
+      "lifeExample": "Người đứng đầu gia đình hay tổ chức càng cần gương mẫu, tự xét lại hành vi bản thân vì người khác luôn noi theo.",
+      "tieuTuong": {
+        "hanzi": "觀我生，觀民也。",
+        "hanviet": "Quan ngã sinh, quan dân dã.",
+        "translation": "Xem đời mình, tức là xem dân."
+      }
     },
     {
       "id": 6,
@@ -129,7 +162,12 @@
       "english": "The sixth NINE, undivided, shows its subject contemplating his character to see if it be indeed that of a superior man. He will not fall into error.",
       "explain": "Hào cuối, đã ra ngoài vị trí quyền lực trực tiếp nhưng vẫn là hình mẫu được người đời soi vào — cần giữ phẩm cách đến cùng.",
       "itExample": "Người sáng lập đã rời công ty nhưng văn hóa và di sản họ để lại vẫn được cả tổ chức noi theo — cần đảm bảo di sản đó vẫn đúng đắn.",
-      "lifeExample": "Người đã nghỉ hưu hay không còn ở vị trí lãnh đạo trực tiếp vẫn là tấm gương cho hậu bối — cần giữ gìn phẩm giá đến cuối đời."
+      "lifeExample": "Người đã nghỉ hưu hay không còn ở vị trí lãnh đạo trực tiếp vẫn là tấm gương cho hậu bối — cần giữ gìn phẩm giá đến cuối đời.",
+      "tieuTuong": {
+        "hanzi": "觀其生，志未平也。",
+        "hanviet": "Quan kỳ sinh, chí vị bình dã.",
+        "translation": "Xem đời người khác, vì chí chưa yên."
+      }
     }
   ],
 

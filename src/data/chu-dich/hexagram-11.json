@@ -15,6 +15,14 @@
     "english": "In Thâi (Peace) we see the little gone and the great come. There will be good fortune, with progress and success."
   },
 
+  "thoanTruyen": {
+    "hanzi": "泰，小往大來，吉亨。則是天地交而萬物通也，上下交而其志同也。內陽而外陰，內健而外順，內君子而外小人，君子道長，小人道消也。",
+    "hanviet": "Thái, tiểu vãng đại lai, cát hanh. Tắc thị thiên địa giao nhi vạn vật thông dã, thượng hạ giao nhi kỳ chí đồng dã. Nội dương nhi ngoại âm, nội kiện nhi ngoại thuận, nội quân tử nhi ngoại tiểu nhân, quân tử đạo trưởng, tiểu nhân đạo tiêu dã.",
+    "translation": "Thái: nhỏ đi lớn đến, tốt lành hanh thông. Ấy là trời đất giao nhau mà muôn vật thông suốt, trên dưới giao nhau mà chí hướng giống nhau. Trong dương ngoài âm, trong mạnh ngoài thuận, trong quân tử ngoài tiểu nhân; đạo quân tử lớn lên, đạo tiểu nhân tiêu đi.",
+    "explain": "Thái là thời thông suốt, khi các bên chịu giao tiếp với nhau: trời đất, trên dưới, người với người. Điều kiện của thịnh vượng là sự lưu thông, không phải sự cô lập.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "天地交，泰；後以財成天地之道，輔相天地之宜，以左右民。",
     "hanviet": "Thiên địa giao, Thái; hậu dĩ tài thành thiên địa chi đạo, phụ tướng thiên địa chi nghi, dĩ tả hữu dân.",
@@ -84,7 +92,12 @@
       "english": "The first line, undivided, suggests the idea of grass pulled up, and bringing with it other stalks with whose roots it is connected. Advance (on the part of its subject) will be fortunate.",
       "explain": "Ba hào dương ở dưới cùng một chí hướng, gắn kết như rễ cỏ liền nhau — khởi đầu thời thịnh, tiến lên cùng đồng đội thì tốt.",
       "itExample": "Khi team bắt đầu một sprint thuận lợi, mọi thành viên cùng chung mục tiêu và hỗ trợ nhau — chỉ cần bắt đầu hành động, cả nhóm sẽ cùng tiến.",
-      "lifeExample": "Khi có một nhóm bạn/đồng nghiệp cùng chí hướng, hãy mạnh dạn rủ nhau cùng hành động — sức mạnh tập thể kéo theo nhau tiến lên."
+      "lifeExample": "Khi có một nhóm bạn/đồng nghiệp cùng chí hướng, hãy mạnh dạn rủ nhau cùng hành động — sức mạnh tập thể kéo theo nhau tiến lên.",
+      "tieuTuong": {
+        "hanzi": "拔茅征吉，志在外也。",
+        "hanviet": "Bạt mao chinh cát, chí tại ngoại dã.",
+        "translation": "Nhổ cỏ tranh, tiến lên thì tốt, vì chí hướng ra bên ngoài."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "The second line, undivided, shows one who can bear with the uncultivated, will cross the Ho without a boat, does not forget the distant, and has no (selfish) friendships.",
       "explain": "Ở vị trí trung tâm của quẻ dưới, người này có đủ độ lượng để bao dung, đủ can đảm để hành động quyết liệt khi cần, và đủ công bằng để không thiên vị.",
       "itExample": "Tech lead giỏi chấp nhận cả code chưa hoàn hảo của người mới (bao dung), dám đưa ra quyết định táo bạo khi cần (lội sông không thuyền), và đối xử công bằng với mọi thành viên, không chỉ ưu ái nhóm thân cận.",
-      "lifeExample": "Người lãnh đạo tốt biết bao dung với khiếm khuyết của người khác, dám hành động quyết đoán khi cần, và đối xử công bằng, không chỉ thiên vị người quen biết."
+      "lifeExample": "Người lãnh đạo tốt biết bao dung với khiếm khuyết của người khác, dám hành động quyết đoán khi cần, và đối xử công bằng, không chỉ thiên vị người quen biết.",
+      "tieuTuong": {
+        "hanzi": "包荒，得尚于中行，以光大也。",
+        "hanviet": "Bao hoang, đắc thượng vu trung hành, dĩ quang đại dã.",
+        "translation": "Bao dung cả kẻ hoang dã, hợp với đạo trung, vì sáng suốt rộng lớn."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "The third line, undivided, shows that, while there is no state of peace that is not liable to be disturbed, and no departure (of evil men) so that they shall not return, yet when one is firm and correct, as he realises the distresses that may arise, he will commit no error.",
       "explain": "Cuối quẻ dưới, cảnh báo quy luật tuần hoàn: thịnh rồi sẽ có lúc khó khăn xen vào. Biết trước điều này và giữ vững chính đạo thì không gặp lỗi.",
       "itExample": "Hệ thống đang chạy ổn định (peace) không có nghĩa sẽ ổn định mãi — luôn có lúc traffic tăng đột biến hay bug xuất hiện; chuẩn bị tinh thần và quy trình ứng phó trước thì không bị động.",
-      "lifeExample": "Giai đoạn thuận lợi trong sự nghiệp hay cuộc sống không kéo dài vĩnh viễn — hiểu quy luật lên xuống và giữ vững nguyên tắc sống sẽ giúp bạn vượt qua khi khó khăn quay lại."
+      "lifeExample": "Giai đoạn thuận lợi trong sự nghiệp hay cuộc sống không kéo dài vĩnh viễn — hiểu quy luật lên xuống và giữ vững nguyên tắc sống sẽ giúp bạn vượt qua khi khó khăn quay lại.",
+      "tieuTuong": {
+        "hanzi": "无往不復，天地際也。",
+        "hanviet": "Vô vãng bất phục, thiên địa tế dã.",
+        "translation": "Không có đi mà không trở lại, đó là chỗ giao nhau của trời đất."
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "The fourth line, divided, shows its subject fluttering (down);—not relying on his own rich resources, but calling in his neighbours.",
       "explain": "Bước sang quẻ trên (Khôn), hào Âm này khiêm nhường, không cậy vào ưu thế sẵn có mà chủ động liên kết với người xung quanh bằng sự chân thành.",
       "itExample": "Team lead có nhiều tài nguyên (ngân sách, nhân lực) nhưng không dùng quyền lực áp đặt, mà chủ động mời các team khác cùng hợp tác — xây dựng lòng tin tự nhiên, không cần ép buộc.",
-      "lifeExample": "Người có điều kiện tốt hơn nhưng không phô trương, mà chủ động chia sẻ, kết nối chân thành với người xung quanh — được quý mến mà không cần răn đe hay áp đặt."
+      "lifeExample": "Người có điều kiện tốt hơn nhưng không phô trương, mà chủ động chia sẻ, kết nối chân thành với người xung quanh — được quý mến mà không cần răn đe hay áp đặt.",
+      "tieuTuong": {
+        "hanzi": "翩翩不富，皆失實也。不戒以孚，中心願也。",
+        "hanviet": "Phiên phiên bất phú, giai thất thực dã. Bất giới dĩ phu, trung tâm nguyện dã.",
+        "translation": "Bay nhẹ nhàng không giàu, vì đều mất cái thực chất. Không răn mà vẫn tin, vì đó là mong muốn từ trong lòng."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "The fifth line, divided, reminds us of (king) Tî-yî's (rule about the) marriage of his younger sister. By such a course there is happiness and there will be great good fortune.",
       "explain": "Ở ngôi cao nhưng là hào Âm (mềm), người lãnh đạo hạ mình, gả gắm/kết hợp với người dưới bằng sự khiêm nhường chân thành thay vì áp đặt địa vị — đây là cách trị vì tốt nhất trong thời thịnh.",
       "itExample": "Lãnh đạo cấp cao chủ động xuống làm việc trực tiếp với đội ngũ kỹ thuật, lắng nghe thay vì chỉ ra lệnh từ xa — sự khiêm nhường của người ở vị trí cao tạo ra kết quả tốt đẹp cho cả tổ chức.",
-      "lifeExample": "Người có địa vị cao nhưng biết hạ mình, kết giao chân thành với người ở vị trí thấp hơn mà không phân biệt đẳng cấp — đây là phẩm chất tạo nên phúc lành lâu dài."
+      "lifeExample": "Người có địa vị cao nhưng biết hạ mình, kết giao chân thành với người ở vị trí thấp hơn mà không phân biệt đẳng cấp — đây là phẩm chất tạo nên phúc lành lâu dài.",
+      "tieuTuong": {
+        "hanzi": "以祉，元吉。中以行願也。",
+        "hanviet": "Dĩ chỉ, nguyên cát. Trung dĩ hành nguyện dã.",
+        "translation": "Được phúc, rất tốt, vì giữ trung mà làm điều mình mong."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "The sixth line, divided, shows us the city wall returned into the moat. It is not the time to use the army.",
       "explain": "Hào cuối cùng của quẻ Thái — thời thịnh đã đến giới hạn, bắt đầu đảo chiều (báo hiệu quẻ Bĩ kế tiếp). Đây không phải lúc để mở rộng hay dùng vũ lực, chỉ nên thu mình lại và quản lý phạm vi nhỏ trước mắt.",
       "itExample": "Khi hệ thống bắt đầu có dấu hiệu quá tải sau thời gian dài tăng trưởng, đây không phải lúc mở rộng thêm tính năng mới (dùng quân đội), mà nên tập trung ổn định lại phạm vi hiện tại trước.",
-      "lifeExample": "Khi một giai đoạn thuận lợi bắt đầu có dấu hiệu chững lại, đừng cố mở rộng thêm hay tranh đấu — hãy thu hẹp phạm vi, củng cố những gì đang có, chấp nhận có chút tiếc nuối để chuẩn bị cho chu kỳ mới."
+      "lifeExample": "Khi một giai đoạn thuận lợi bắt đầu có dấu hiệu chững lại, đừng cố mở rộng thêm hay tranh đấu — hãy thu hẹp phạm vi, củng cố những gì đang có, chấp nhận có chút tiếc nuối để chuẩn bị cho chu kỳ mới.",
+      "tieuTuong": {
+        "hanzi": "城復于隍，其命亂也。",
+        "hanviet": "Thành phục vu hoàng, kỳ mệnh loạn dã.",
+        "translation": "Tường thành đổ xuống hào, vì mệnh lệnh đã rối loạn."
+      }
     }
   ],
 

@@ -15,6 +15,14 @@
     "english": "What takes place as indicated by Ge is believed in only after it has been accomplished. There will be great progress and success. Advantage will come from being firm and correct. (In that case) occasion for repentance will disappear."
   },
 
+  "thoanTruyen": {
+    "hanzi": "革，水火相息，二女同居，其志不相得，曰革。已日乃孚；革而信也。文明以說，大亨以正，革而當，其悔乃亡。天地革而四時成，湯武革命，順乎天而應乎人，革之時義大矣哉！",
+    "hanviet": "Cách, thủy hỏa tương tức, nhị nữ đồng cư, kỳ chí bất tương đắc, viết Cách. Dĩ nhật nãi phu; Cách nhi tín dã. Văn minh dĩ duyệt, đại hanh dĩ chính, Cách nhi đáng, kỳ hối nãi vong. Thiên địa Cách nhi tứ thời thành, Thang Vũ Cách mệnh, thuận hồ thiên nhi ứng hồ nhân, Cách chi thời nghĩa đại hĩ tai!",
+    "translation": "Cách: nước và lửa diệt nhau, hai người con gái ở chung mà chí không hợp nhau, gọi là Cách. Đến ngày đã định mới được tin, vì thay đổi phải làm cho người ta tin. Văn minh mà vui, rất hanh thông nhờ chính đáng; thay đổi mà thích đáng thì hối hận mất. Trời đất thay đổi mà bốn mùa thành; Thang và Vũ thay mệnh, thuận với trời mà ứng với người. Ý nghĩa của thời Cách lớn lao thay!",
+    "explain": "Cách là cải cách, cách mạng (chữ \"cách mạng\" ra đời từ chính câu này). Thay đổi chỉ thành công khi đúng thời, có lý do chính đáng, được lòng người, và mọi người tin rằng nó cần thiết.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "澤中有火，革；君子以治歷明時。",
     "hanviet": "Trạch trung hữu hỏa, cách; quân tử dĩ trị lịch minh thời.",
@@ -74,7 +82,12 @@
       "english": "The first NINE, undivided, shows its subject (as if he were) bound with the skin of a yellow ox.",
       "explain": "Vị trí thấp nhất, bó buộc bằng da bò (truyền thống) — không nên hành động lúc này, cần kiên nhẫn.",
       "itExample": "Startup muốn breaking change API lúc mới khởi động, nhưng bò vàng (investor) nói 'không nên' — phải giữ backward compat trước.",
-      "lifeExample": "Muốn thay đổi lớn nhưng bị cấu trúc cũ ràng buộc (gia đình, xã hội) — phải kiên nhẫn đợi thời điểm."
+      "lifeExample": "Muốn thay đổi lớn nhưng bị cấu trúc cũ ràng buộc (gia đình, xã hội) — phải kiên nhẫn đợi thời điểm.",
+      "tieuTuong": {
+        "hanzi": "鞏用黃牛，不可以有為也。",
+        "hanviet": "Củng dụng hoàng ngưu, bất khả dĩ hữu vi dã.",
+        "translation": "Buộc chặt bằng da trâu vàng, vì chưa thể làm gì."
+      }
     },
     {
       "id": 2,
@@ -85,7 +98,12 @@
       "english": "The second SIX, divided, shows its subject making his changes after some time has passed. Action taken will be fortunate.",
       "explain": "Đợi được lúc thích hợp, rồi quyết định cách mạng — tiến tới không sợ.",
       "itExample": "Sau khi có đủ user adoption, chuẩn bị 3 tháng, rồi announce breaking change API version 2.0 — timing đúng, tiến tới tốt.",
-      "lifeExample": "Chờ được timing, gia đình đã chuẩn bị, rồi announce thay đổi lớn (đổi nghề, dời nhà) — không ai phản đối."
+      "lifeExample": "Chờ được timing, gia đình đã chuẩn bị, rồi announce thay đổi lớn (đổi nghề, dời nhà) — không ai phản đối.",
+      "tieuTuong": {
+        "hanzi": "已日革之，行有嘉也。",
+        "hanviet": "Dĩ nhật cách chi, hành hữu gia dã.",
+        "translation": "Đến ngày đã định thì thay đổi, đi thì có điều tốt đẹp."
+      }
     },
     {
       "id": 3,
@@ -96,7 +114,12 @@
       "english": "The third NINE, undivided, shows that action taken by its subject will be evil... If the change (he contemplates) have been three times fully discussed, he will be believed in.",
       "explain": "Tiến tới nhanh sẽ xấu — nhưng nếu thảo luận kỹ ba lần (confirm consensus), rồi mới được tin tưởng.",
       "itExample": "Breaking change RFC phải discuss ba lần (RFC, implementation review, final review) trước khi merge — không vội, mọi người được nghe tiếng nói.",
-      "lifeExample": "Cách mạng gia đình/sự nghiệp cần thảo luận ba lần với mọi người liên quan — rồi mới được ủng hộ thực sự."
+      "lifeExample": "Cách mạng gia đình/sự nghiệp cần thảo luận ba lần với mọi người liên quan — rồi mới được ủng hộ thực sự.",
+      "tieuTuong": {
+        "hanzi": "革言三就，又何之矣。",
+        "hanviet": "Cách ngôn tam tựu, hựu hà chi hĩ.",
+        "translation": "Lời bàn thay đổi đã ba lần đúng, còn đi đâu nữa."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "The fourth NINE, undivided, shows occasion for repentance disappearing... Though he change (existing) ordinances, there will be good fortune.",
       "explain": "Quyền lực để thay đổi, nếu chân thành sẽ không hối tiếc, tốt lành.",
       "itExample": "CTO quyết định thay đổi tech stack (Node → Go), được team tin tưởng, không ai hối tiếc — tốt lành.",
-      "lifeExample": "Người lớn quyết định thay đổi quy tắc gia đình, nếu chân thành sẽ được chấp nhận."
+      "lifeExample": "Người lớn quyết định thay đổi quy tắc gia đình, nếu chân thành sẽ được chấp nhận.",
+      "tieuTuong": {
+        "hanzi": "改命之吉，信志也。",
+        "hanviet": "Cải mệnh chi cát, tín chí dã.",
+        "translation": "Cái tốt của việc đổi mệnh, vì người ta tin chí của mình."
+      }
     },
     {
       "id": 5,
@@ -118,7 +146,12 @@
       "english": "The fifth NINE, undivided, shows the great man (producing his changes) as the tiger (does when he) changes (his stripes). Even before asking, it will be believed in.",
       "explain": "Vị vua, thay đổi mạnh mẽ, người lớn làm đúng — mọi người tin ngay, không cần hỏi.",
       "itExample": "CEO cạnh tranh của Apple dùng innovative approach hoàn toàn mới — market tin ngay, không cần proof.",
-      "lifeExample": "Người có năng lực thực sự, thay đổi lớn sẽ được mọi người tin tưởng tức thì."
+      "lifeExample": "Người có năng lực thực sự, thay đổi lớn sẽ được mọi người tin tưởng tức thì.",
+      "tieuTuong": {
+        "hanzi": "大人虎變，其文炳也。",
+        "hanviet": "Đại nhân hổ biến, kỳ văn bỉnh dã.",
+        "translation": "Đại nhân biến đổi như cọp, vẻ đẹp rực rỡ."
+      }
     },
     {
       "id": 6,
@@ -129,7 +162,12 @@
       "english": "The superior man producing his changes as the leopard (does when he) changes (his spots)... To go forward (now) would lead to evil, but there will be good fortune in abiding firm and correct.",
       "explain": "Hào cuối, cách mạng hoàn tất — quân tử thay đổi sâu (tế nhị), tiểu nhân thay đổi bề ngoài thôi; không nên tiến tới nữa, chỉ cần giữ vững.",
       "itExample": "Refactor xong, codebase hoàn toàn khác, team thay đổi cách làm việc; không nên thêm feature mới, chỉ cần giữ stability.",
-      "lifeExample": "Đã hoàn thành cách mạng lớn, mọi người đều thay đổi — không nên tiếp tục thay đổi nữa, chỉ cần giữ vững thành quả."
+      "lifeExample": "Đã hoàn thành cách mạng lớn, mọi người đều thay đổi — không nên tiếp tục thay đổi nữa, chỉ cần giữ vững thành quả.",
+      "tieuTuong": {
+        "hanzi": "君子豹變，其文蔚也。小人革面，順以從君也。",
+        "hanviet": "Quân tử báo biến, kỳ văn úy dã. Tiểu nhân cách diện, thuận dĩ tòng quân dã.",
+        "translation": "Người quân tử biến đổi như báo, vẻ đẹp tươi tốt. Kẻ tiểu nhân đổi mặt, thuận mà theo vua."
+      }
     }
   ],
 

@@ -15,6 +15,14 @@
     "english": "Propriety indicates that action will be evil, and in no wise advantageous."
   },
 
+  "thoanTruyen": {
+    "hanzi": "歸妹，天地之大義也。天地不交，而萬物不興，歸妹人之終始也。說以動，所歸妹也。征凶，位不當也。无攸利，柔乘剛也。",
+    "hanviet": "Quy Muội, thiên địa chi đại nghĩa dã. Thiên địa bất giao, nhi vạn vật bất hưng, Quy Muội nhân chi chung thủy dã. Duyệt dĩ động, sở Quy Muội dã. Chinh hung, vị bất đáng dã. Vô du lợi, nhu thừa cương dã.",
+    "translation": "Quy Muội là nghĩa lớn của trời đất. Trời đất không giao nhau thì muôn vật không sinh sôi; gả con gái là sự kết thúc và khởi đầu của con người. Vui mà động, là người con gái được gả. Đi thì xấu, vì ngôi không xứng. Không có gì lợi, vì mềm cưỡi lên cứng.",
+    "explain": "Quy Muội là người con gái về nhà chồng ở vị trí thứ yếu. Bài học: trong quan hệ không cân xứng, phải giữ phận, đừng vì cảm xúc mà vượt quyền, và nhìn vào cái lâu dài.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "澤上有雷，歸妹；君子以永終知敝。",
     "hanviet": "Trạch thượng hữu lôi, Quy Muội; quân tử dĩ vĩnh chung tri tì.",
@@ -69,12 +77,17 @@
       "id": 1,
       "name": "Sơ Cửu",
       "hanzi": "初九：歸妹以娣，跛能履，征吉。",
-      "hanviet": "Sơ Cửu: Quy Muội dĩ đệ, bả năng lã, chinh cát.",
+      "hanviet": "Sơ Cửu: Quy Muội dĩ đệ, bả năng lý, chinh cát.",
       "translation": "Nàng gái đi lấy chồng với tư cách là phu nhân phụ (chỉ có địa vị em gái) — dù bị tàn tật (chân đi ngập ngừng) mà vẫn bước được, nếu hành động thì tốt lành.",
       "english": "The first line, dynamic, shows the young woman married off in a position ancillary to the real wife. It suggests the idea of a person lame in one leg who yet manages to tramp along. Going forward will be fortunate.",
       "explain": "Tuy ở vị trí thấp, tuy bị khuyết tật, nhưng nếu biết nỗ lực tiến tới không quên hành động, sẽ tốt. Đây là hào duy nhất ở Quy Muội mà 'chinh' lại có lợi.",
       "itExample": "Một contractor tham gia project lớn không phải như full-time employee, vị trí thấp — nhưng nếu cứ cầu thị, nỗ lực đóng góp được cái mình được phân công, cuối cùng sẽ nhận được đánh giá tốt.",
-      "lifeExample": "Bắt đầu một công việc ở vị trí thấp hay bị chê bai (tàn tật) — nhưng miễn là kiên trì nỗ lực, vẫn có thể thành công."
+      "lifeExample": "Bắt đầu một công việc ở vị trí thấp hay bị chê bai (tàn tật) — nhưng miễn là kiên trì nỗ lực, vẫn có thể thành công.",
+      "tieuTuong": {
+        "hanzi": "歸妹以娣，以恆也。跛能履吉，相承也。",
+        "hanviet": "Quy muội dĩ đệ, dĩ hằng dã. Bả năng lý cát, tương thừa dã.",
+        "translation": "Gả em gái theo làm vợ thứ, vì giữ lâu dài. Chân què mà đi được thì tốt, vì nâng đỡ nhau."
+      }
     },
     {
       "id": 2,
@@ -85,7 +98,12 @@
       "english": "The second line, dynamic, shows her blind of one eye, and yet able to see. There will be advantage in her maintaining the firm correctness of a solitary widow.",
       "explain": "Tự nhận biết được hạn chế của mình, nhưng vẫn cố gắng làm lợi ích cho người khác — dù bị khuyết tật, vẫn có giá trị.",
       "itExample": "Một junior developer không phải expert trong tất cả, nhưng tập trung vào góc nhìn riêng của mình và giúp ích cho team — sẽ được quý mến dù không phải top performer.",
-      "lifeExample": "Tự nhận biết mình không phải người tốt nhất, nhưng tập trung vào sức mạnh riêng và giúp đỡ những người xung quanh — sẽ được tôn trọng."
+      "lifeExample": "Tự nhận biết mình không phải người tốt nhất, nhưng tập trung vào sức mạnh riêng và giúp đỡ những người xung quanh — sẽ được tôn trọng.",
+      "tieuTuong": {
+        "hanzi": "利幽人之貞，未變常也。",
+        "hanviet": "Lợi u nhân chi trinh, vị biến thường dã.",
+        "translation": "Lợi cho sự bền của người ẩn dật, vì chưa đổi lẽ thường."
+      }
     },
     {
       "id": 3,
@@ -96,7 +114,12 @@
       "english": "The third line, magnetic, shows the young woman who was to be married off in a mean position. She returns and accepts an ancillary position.",
       "explain": "Cố gắng vươn lên nhưng cuối cùng phải chấp nhận vị trí thấp hơn — nhận biết được thực tế rồi quay lại.",
       "itExample": "Một engineer cố gắng phỏng vấn lên senior position nhưng không pass — chấp nhận quay lại vị trí junior để tiếp tục học, sau này sẽ vươn lên khi đủ kỹ năng.",
-      "lifeExample": "Cố gắng vươn lên nhưng nhận ra mình chưa sẵn sàng — chấp nhận quay lại vị trí thấp hơn để học hỏi thêm."
+      "lifeExample": "Cố gắng vươn lên nhưng nhận ra mình chưa sẵn sàng — chấp nhận quay lại vị trí thấp hơn để học hỏi thêm.",
+      "tieuTuong": {
+        "hanzi": "歸妹以須，未當也。",
+        "hanviet": "Quy muội dĩ tu, vị đáng dã.",
+        "translation": "Gả em gái mà phải chờ đợi, vì chưa thích đáng."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "The fourth line, dynamic, shows the young woman who is to be married off protracting the time. She may be late in being married, but the time will come.",
       "explain": "Thời điểm không phù hợp ngay lúc này — nhưng nếu kiên nhẫn chờ đợi, thời điểm sẽ đến.",
       "itExample": "Một startup muốn tuyển engineer nhất định nhưng hiện tại chưa có position phù hợp — cơ hội sẽ đến nếu tiếp tục tìm kiếm đúng người.",
-      "lifeExample": "Cơ hội lý tưởng chưa đến lúc ngay bây giờ — nhưng nếu kiên nhẫn chờ, nó sẽ đến đúng lúc."
+      "lifeExample": "Cơ hội lý tưởng chưa đến lúc ngay bây giờ — nhưng nếu kiên nhẫn chờ, nó sẽ đến đúng lúc.",
+      "tieuTuong": {
+        "hanzi": "愆期之志，有待而行也。",
+        "hanviet": "Khiên kỳ chi chí, hữu đãi nhi hành dã.",
+        "translation": "Chí của việc lỡ hẹn, là có chờ đợi rồi mới đi."
+      }
     },
     {
       "id": 5,
@@ -118,7 +146,12 @@
       "english": "[The fifth line] reminds us of the marrying of the younger sister of King Ti-yi...The case suggests the thought of the moon almost full. There will be good fortune.",
       "explain": "Dù ở vị trí cao (Lục Ngũ) — được vua cưới — nhưng nếu vợ chính không được trọng như người phụ, thì cũng chỉ tốt lành với điều kiện là sự việc được công khai và rõ ràng (trăng gần tròn = sáng rõ).",
       "itExample": "Một cofounder ở position cao nhưng trách nhiệm thực tế không như một engineer khác có ability cao hơn — miễn là công ty công khai về vai trò/contribution của từng người (trăng tròn = transparency), không có gì phẩn nàn.",
-      "lifeExample": "Dù ở vị trí cao nhưng nhìn nhận được rằng mình không vượt trội như đạo hàm khác — miễn là công khai và tôn trọng những người giỏi hơn, vẫn sẽ là tốt lành."
+      "lifeExample": "Dù ở vị trí cao nhưng nhìn nhận được rằng mình không vượt trội như đạo hàm khác — miễn là công khai và tôn trọng những người giỏi hơn, vẫn sẽ là tốt lành.",
+      "tieuTuong": {
+        "hanzi": "帝乙歸妹，不如其娣之袂良也。其位在中，以貴行也。",
+        "hanviet": "Đế Ất quy muội, bất như kỳ đệ chi mế lương dã. Kỳ vị tại trung, dĩ quý hành dã.",
+        "translation": "Vua Đế Ất gả em gái, áo của nàng không đẹp bằng áo của người theo hầu. Ngôi ở giữa, nên đi bằng sự cao quý."
+      }
     },
     {
       "id": 6,
@@ -129,7 +162,12 @@
       "english": "The sixth line, magnetic, shows the young lady bearing the basket, but without anything in it, and the gentleman slaughtering the sheep, but without any blood flowing from it. There will be no advantage in any way.",
       "explain": "Ở hào cuối cùng của Quy Muội — tất cả đã trở nên vô dụng, rỗng tuếch, không còn gì giá trị cả. Bài học: hôn nhân ở vị trí không xứng đáng không bao giờ tốt, chỉ để lại vỏ trống.",
       "itExample": "Một engineer ở vị trí senior nhưng chỉ có danh vị mà không có quyền quyết định hay ảnh hưởng thật sự — trở nên vô dụng, chỉ là trang trí (cái rổ trống).",
-      "lifeExample": "Ở vị trí cao nhưng không có quyền hạn, không được nghe tiếng nói, không thể giúp ích gì — đó là trạng thái tồi tệ nhất, chỉ là vỏ trống, không bao giờ hạnh phúc."
+      "lifeExample": "Ở vị trí cao nhưng không có quyền hạn, không được nghe tiếng nói, không thể giúp ích gì — đó là trạng thái tồi tệ nhất, chỉ là vỏ trống, không bao giờ hạnh phúc.",
+      "tieuTuong": {
+        "hanzi": "上六无實，承虛筐也。",
+        "hanviet": "Thượng Lục vô thực, thừa hư khuông dã.",
+        "translation": "Thượng Lục không có thực chất, là bưng cái giỏ rỗng."
+      }
     }
   ],
 

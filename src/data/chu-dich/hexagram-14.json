@@ -15,6 +15,14 @@
     "english": "Tâ Yû indicates that, (under the circumstances which it implies), there will be great progress and success."
   },
 
+  "thoanTruyen": {
+    "hanzi": "大有，柔得尊位，大中而上下應之，曰大有。其德剛健而文明，應乎天而時行，是以元亨。",
+    "hanviet": "Đại Hữu, nhu đắc tôn vị, đại trung nhi thượng hạ ứng chi, viết Đại Hữu. Kỳ đức cương kiện nhi văn minh, ứng hồ thiên nhi thời hành, thị dĩ nguyên hanh.",
+    "translation": "Đại Hữu: hào mềm được ngôi tôn quý, rất trung mà trên dưới đều ứng, gọi là Đại Hữu. Đức của nó cứng mạnh mà văn minh, ứng với trời mà làm đúng thời, nên rất hanh thông.",
+    "explain": "Có nhiều (thịnh vượng lớn) đến từ một người lãnh đạo mềm mỏng, ở trung tâm, được mọi phía ủng hộ, kết hợp sức mạnh với sự sáng suốt và làm đúng thời.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "火在天上，大有；君子以遏惡揚善，順天休命。",
     "hanviet": "Hỏa tại thiên thượng, Đại Hữu; quân tử dĩ át ác dương thiện, thuận thiên hưu mệnh.",
@@ -94,18 +102,28 @@
       "english": "In the first line, undivided, there is no approach to what is injurious, and there is no error.",
       "explain": "Ở vị trí khởi đầu khi mới có sự sở hữu lớn, giữ đúng nguyên tắc — không lợi dụng vị thế — thì không có lỗi.",
       "itExample": "Khi một tool mới nổi lên trở nên popular, giữ vững những nguyên tắc ban đầu, không bán cho các bên muốn sử dụng vào mục đích lạm dụng.",
-      "lifeExample": "Khi đạt được thành tựu đầu tiên, giữ vững giá trị cốt lõi, không lợi dụng uy tín mới xây dựng để kiếm lợi tức nhanh."
+      "lifeExample": "Khi đạt được thành tựu đầu tiên, giữ vững giá trị cốt lõi, không lợi dụng uy tín mới xây dựng để kiếm lợi tức nhanh.",
+      "tieuTuong": {
+        "hanzi": "大有初九，无交害也。",
+        "hanviet": "Đại hữu Sơ Cửu, vô giao hại dã.",
+        "translation": "Hào Sơ Cửu của Đại Hữu, chưa dính dáng điều hại."
+      }
     },
     {
       "id": 2,
       "name": "Cửu Nhị",
       "hanzi": "九二：大車以載，有攸往，无咎。",
-      "hanviet": "Cửu Nhị: Đại xa dĩ tải, hữu duân vãng, vô cữu.",
+      "hanviet": "Cửu Nhị: Đại xa dĩ tải, hữu du vãng, vô cữu.",
       "translation": "Chiếc xe lớn để chở, có nơi để đi tới, không có lỗi.",
       "english": "In the second line, undivided, we have a large waggon with its load. In whatever direction advance is made, there will be no error.",
       "explain": "Có sức chứa đủ lớn (chiếc xe lớn) để vận chuyển giá trị — hành động đi tới bất kỳ hướng nào cũng không gặp lỗi vì nền tảng vững chắc.",
       "itExample": "Platform đã có infrastructure đủ robust để scale, có khả năng xử lý tăng trưởng nhanh — có thể mở rộng theo bất kỳ hướng nào mà không lo sợ sụp đổ.",
-      "lifeExample": "Khi đã xây dựng đủ nền móng (kinh nghiệm, tiết kiệm, mạng lưới), bạn có tự do để thử các hướng mới mà không sợ thất bại."
+      "lifeExample": "Khi đã xây dựng đủ nền móng (kinh nghiệm, tiết kiệm, mạng lưới), bạn có tự do để thử các hướng mới mà không sợ thất bại.",
+      "tieuTuong": {
+        "hanzi": "大車以載，積中不敗也。",
+        "hanviet": "Đại xa dĩ tải, tích trung bất bại dã.",
+        "translation": "Xe lớn để chở, chứa ở giữa mà không hỏng."
+      }
     },
     {
       "id": 3,
@@ -116,18 +134,28 @@
       "english": "The third line, undivided, shows a feudal prince presenting his offerings to the Son of Heaven.",
       "explain": "Sở hữu lớn mang theo trách nhiệm cống hiến lên — người lãnh đạo thực sự (công) mới có khả năng này; người tiểu nhân chỉ biết tư lợi thôi.",
       "itExample": "Một open source maintainer hoặc platform owner có quyền quyết định cách dùng công nghệ — người có đạo đức sẽ dùng quyền lực này để cống hiến cho cộng đồng; người tiểu nhân dùng để tư lợi.",
-      "lifeExample": "Khi có ảnh hưởng lớn, bạn có cơ hội để cống hiến lên một mục tiêu cao hơn (xã hội, nhân loại) — đó là điều phân biệt người lãnh đạo thực sự với người chỉ tìm lợi."
+      "lifeExample": "Khi có ảnh hưởng lớn, bạn có cơ hội để cống hiến lên một mục tiêu cao hơn (xã hội, nhân loại) — đó là điều phân biệt người lãnh đạo thực sự với người chỉ tìm lợi.",
+      "tieuTuong": {
+        "hanzi": "公用亨于天子，小人害也。",
+        "hanviet": "Công dụng hanh vu thiên tử, tiểu nhân hại dã.",
+        "translation": "Bậc công dâng lễ lên thiên tử; với tiểu nhân thì có hại."
+      }
     },
     {
       "id": 4,
       "name": "Cửu Tứ",
       "hanzi": "九四：匪其彭，无咎。",
-      "hanviet": "Cửu Tứ: Phỉ kỳ bằng, vô cữu.",
+      "hanviet": "Cửu Tứ: Phỉ kỳ bành, vô cữu.",
       "translation": "Không phô trương, không kiêu căng; không có lỗi.",
       "english": "The fourth line, undivided, shows its subject keeping his great resources under restraint. There will be no error.",
       "explain": "Ở vị trí gần quyền lực, biết chế ngự bản thân, không phô bày quá mức — đó là cách giữ ổn định.",
       "itExample": "Một tech lead hoặc architect có ảnh hưởng lớn nhưng không dùng uy tín đó để áp đặt quyết định — giữ quyền hạn trong ranh giới hợp lý.",
-      "lifeExample": "Có thể dùng quyền lực để ép đúng mệnh lệnh, nhưng chọn cách lắng nghe, dân chủ hóa quyết định — cách này duy trì niềm tin lâu dài."
+      "lifeExample": "Có thể dùng quyền lực để ép đúng mệnh lệnh, nhưng chọn cách lắng nghe, dân chủ hóa quyết định — cách này duy trì niềm tin lâu dài.",
+      "tieuTuong": {
+        "hanzi": "匪其彭，无咎；明辨晰也。",
+        "hanviet": "Phỉ kỳ bành, vô cữu; minh biện tích dã.",
+        "translation": "Không cậy sự thịnh của mình thì không lỗi, vì sáng suốt phân biệt rõ ràng."
+      }
     },
     {
       "id": 5,
@@ -138,7 +166,12 @@
       "english": "The fifth line, divided, shows the sincerity of its subject reciprocated by that of all the others (represented in the hexagram). There will be good fortune.",
       "explain": "Ở ngôi vua, có lòng tin từ mọi người — không phải vì bạo lực hay áp lực, mà vì sự chân thật thấm nhuần, dù vẫn giữ uy thế cần thiết.",
       "itExample": "Một CEO hay open source lead được yêu mến vì sự chân thật và tầm nhìn rõ ràng, không phải vì quyền lực — mọi người thực sự tín nhiệm không phải vì bị bắt buộc.",
-      "lifeExample": "Sức mạnh thực sự đến từ sự lòng tin chân thành, không phải từ position hay wealth — khi được lòng tin, bạn có tự do hành động mà không cần áp lực."
+      "lifeExample": "Sức mạnh thực sự đến từ sự lòng tin chân thành, không phải từ position hay wealth — khi được lòng tin, bạn có tự do hành động mà không cần áp lực.",
+      "tieuTuong": {
+        "hanzi": "厥孚交如，信以發志也。威如之吉，易而无備也。",
+        "hanviet": "Quyết phu giao như, tín dĩ phát chí dã. Uy như chi cát, dị nhi vô bị dã.",
+        "translation": "Lòng tin giao nhau, vì lấy chữ tín mà khơi chí người. Cái tốt của sự uy nghiêm, vì dễ dàng mà không cần phòng bị."
+      }
     },
     {
       "id": 6,
@@ -149,7 +182,12 @@
       "english": "The topmost line, undivided, shows its subject with help accorded to him from Heaven. There will be good fortune, advantage in every respect.",
       "explain": "Hào cuối cùng — nếu đi theo con đường chính đạo suốt cả hành trình, mọi thứ sẽ thành công. 'Được trời giúp' không là thần kỳ, mà là quy luật tự nhiên: khi bạn giữ vững nguyên tắc, vũ trụ sẽ hỗ trợ bạn.",
       "itExample": "Một platform hay movement đã xây dựng đủ niềm tin, đạo đức, innovation — nó tự nhiên thu hút nhân tài, tài trợ, sự hỗ trợ từ cộng đồng mà không cần cầu xin.",
-      "lifeExample": "Khi bạn đã đi theo con đường chính đạo đủ lâu, xây dựng được uy tín, bất ngờ cơ hội đến tìm bạn — đó không phải may mắn, mà là kết quả tự nhiên của sự kiên định."
+      "lifeExample": "Khi bạn đã đi theo con đường chính đạo đủ lâu, xây dựng được uy tín, bất ngờ cơ hội đến tìm bạn — đó không phải may mắn, mà là kết quả tự nhiên của sự kiên định.",
+      "tieuTuong": {
+        "hanzi": "大有上吉，自天佑也。",
+        "hanviet": "Đại hữu thượng cát, tự thiên hựu dã.",
+        "translation": "Đại Hữu trên cùng tốt, vì được trời giúp."
+      }
     }
   ],
 

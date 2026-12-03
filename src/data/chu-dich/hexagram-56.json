@@ -15,6 +15,14 @@
     "english": "Transition means that small attainments are possible. If the traveling stranger is firm and correct, there will be good fortune."
   },
 
+  "thoanTruyen": {
+    "hanzi": "旅，小亨，柔得中乎外，而順乎剛，止而麗乎明，是以小亨，旅貞吉也。旅之時義大矣哉！",
+    "hanviet": "Lữ, tiểu hanh, nhu đắc trung hồ ngoại, nhi thuận hồ cương, chỉ nhi lệ hồ minh, thị dĩ tiểu hanh, Lữ trinh cát dã. Lữ chi thời nghĩa đại hĩ tai!",
+    "translation": "Lữ, hanh thông nhỏ: hào mềm được giữa ở quẻ ngoài mà thuận với cứng, dừng mà bám vào sáng suốt, nên hanh thông nhỏ, người đi xa giữ bền thì tốt. Ý nghĩa của thời Lữ lớn lao thay!",
+    "explain": "Lữ là người lữ khách nơi đất lạ. Khi không có chỗ dựa, hãy khiêm nhường, nhã nhặn, giữ mình trong sạch và không tham việc lớn; như thế đi đâu cũng được đón nhận.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "山上有火，旅；君子以明慎用刑，而不留獄。",
     "hanviet": "Sơn thượng hữu hỏa, Lữ; quân tử dĩ minh thận dụng hình, nhi bất lưu ngục.",
@@ -74,7 +82,12 @@
       "english": "The first line, magnetic, shows the stranger mean and meanly occupied. It is thus that she brings on herself further calamity.",
       "explain": "Vị trí thấp nhất của Lữ — người khách không tôn trọng, nhỏ nhen, dễ dùng, tự mình gây ra phiền toái.",
       "itExample": "Một junior contractor vào project mới mà cư xử thiếu tôn trọng, thích 'doa ơi' trước khi hiểu rõ — tự mình tìm thêm phiền toái.",
-      "lifeExample": "Đi khách mà cử xử nhỏ nhen, keo kiệt — sẽ bị ghét, tự mình tạo ra những rắc rối thêm."
+      "lifeExample": "Đi khách mà cử xử nhỏ nhen, keo kiệt — sẽ bị ghét, tự mình tạo ra những rắc rối thêm.",
+      "tieuTuong": {
+        "hanzi": "旅瑣瑣，志窮災也。",
+        "hanviet": "Lữ tỏa tỏa, chí cùng tai dã.",
+        "translation": "Lữ khách nhỏ nhen, vì chí cùng quẫn mà mang tai vạ."
+      }
     },
     {
       "id": 2,
@@ -85,7 +98,12 @@
       "english": "The second line, magnetic, shows the stranger occupying her lodging-house, carrying her means of livelihood, and provided with good and trusty servants.",
       "explain": "Tuy là khách nhưng biết cách tìm được nơi ở ổn định, quản lý tài sản, có được sự giúp đỡ — điều kiện tốt cho khách du.",
       "itExample": "Một contractor join project — vừa được giao task rõ ràng, vừa có junior dev giúp, vừa có resources cần thiết — khá ổn định.",
-      "lifeExample": "Khi phải sống khách ở nơi xa, nhưng tìm được nơi ở tốt, có tiền, có người giúp — đủ để tồn tại ổn định."
+      "lifeExample": "Khi phải sống khách ở nơi xa, nhưng tìm được nơi ở tốt, có tiền, có người giúp — đủ để tồn tại ổn định.",
+      "tieuTuong": {
+        "hanzi": "得童僕貞，終无尤也。",
+        "hanviet": "Đắc đồng bộc trinh, chung vô vưu dã.",
+        "translation": "Có được đầy tớ trung thành, cuối cùng không có gì oán trách."
+      }
     },
     {
       "id": 3,
@@ -96,7 +114,12 @@
       "english": "The third line, dynamic, shows the stranger, burning his lodging-house, and having lost his servants. However firm and correct he tries to be, he will be in peril.",
       "explain": "Khách du gặp thảm họa lớn — nhà bị cháy, mất đi sự hỗ trợ — dù cố gắng sửa sai, vẫn trong tình trạng nguy hiểm.",
       "itExample": "Một sprint quay trở lại, build bị break, ci/cd pipeline fail, mất đi senior dev vì attrition — ngay cả khi cố gắng fix, vẫn nguy hiểm.",
-      "lifeExample": "Thảm họa bất ngờ: nhà cửa, công việc, người mình tin tưởng — mặc dù cố gắng, vẫn phải sống trong hoảng loạn tạm thời."
+      "lifeExample": "Thảm họa bất ngờ: nhà cửa, công việc, người mình tin tưởng — mặc dù cố gắng, vẫn phải sống trong hoảng loạn tạm thời.",
+      "tieuTuong": {
+        "hanzi": "旅焚其次，亦以傷矣。以旅與下，其義喪也。",
+        "hanviet": "Lữ phần kỳ thứ, diệc dĩ thương hĩ. Dĩ lữ dữ hạ, kỳ nghĩa táng dã.",
+        "translation": "Lữ khách bị cháy chỗ trọ, cũng đã tổn thương. Lấy thân phận khách mà đối xử với kẻ dưới như thế, theo lẽ thì mất."
+      }
     },
     {
       "id": 4,
@@ -107,29 +130,44 @@
       "english": "The fourth line, dynamic, shows the traveler in a resting place, having also the means of livelihood and the axe, but still saying: 'I am not at ease in my mind.'",
       "explain": "Vật chất ổn định nhưng tinh thần chưa yên tâm — vẫn là khách, không phải nhà mình.",
       "itExample": "Project ổn định, được cấp resource đủ, nhưng lòng vẫn không thuộc — vì biết đây chỉ là temporary assignment, không long-term future.",
-      "lifeExample": "Sống ở chỗ tạm thời mà có tiền, có việc — nhưng lòng vẫn bận tâm, còn nhớ nhà cũ, không thể yên tâm hoàn toàn."
+      "lifeExample": "Sống ở chỗ tạm thời mà có tiền, có việc — nhưng lòng vẫn bận tâm, còn nhớ nhà cũ, không thể yên tâm hoàn toàn.",
+      "tieuTuong": {
+        "hanzi": "旅于處，未得位也。得其資斧，心未快也。",
+        "hanviet": "Lữ vu xử, vị đắc vị dã. Đắc kỳ tư phủ, tâm vị khoái dã.",
+        "translation": "Lữ khách có chỗ ở, nhưng chưa được ngôi. Có được tiền và rìu, lòng vẫn chưa vui."
+      }
     },
     {
       "id": 5,
       "name": "Lục Ngũ",
       "hanzi": "六五：射雉一矢亡，終以譽命。",
-      "hanviet": "Lục Ngũ: Xạ trĩ nhất tǐ vong, chung dĩ dự mệnh.",
+      "hanviet": "Lục Ngũ: Xạ trĩ nhất thỉ vong, chung dĩ dự mệnh.",
       "translation": "Bắn một con chim trĩ, mất mũi tên — nhưng cuối cùng sẽ được công nhận, được tây phía một vị trí cao.",
       "english": "The fifth line, magnetic, shows its subject shooting a pheasant. She will lose her arrow, but in the end she will obtain praise and a high charge.",
       "explain": "Ở vị trí cao (Lục Ngũ) của Lữ — dù phải hy sinh (mất mũi tên), nhưng cuối cùng sẽ được công nhận và thăng chức.",
       "itExample": "Một consultant project phải sacrifice lợi nhuận ngắn hạn để giữ relationship — cuối cùng được họ hire full-time hoặc reference tới công ty khác lớn hơn.",
-      "lifeExample": "Phải hy sinh cái gì đó (tiền, thời gian, tự ái) khi du khách — nhưng nếu làm tốt, sẽ được công nhận và được mời lại hoặc upgrade vị trí."
+      "lifeExample": "Phải hy sinh cái gì đó (tiền, thời gian, tự ái) khi du khách — nhưng nếu làm tốt, sẽ được công nhận và được mời lại hoặc upgrade vị trí.",
+      "tieuTuong": {
+        "hanzi": "終以譽命，上逮也。",
+        "hanviet": "Chung dĩ dự mệnh, thượng đãi dã.",
+        "translation": "Cuối cùng được tiếng khen và chức mệnh, vì đã đến được với người trên."
+      }
     },
     {
       "id": 6,
       "name": "Thượng Cửu",
       "hanzi": "上九：鳥焚其巢，旅人先笑後號咷。喪牛于易，凶。",
-      "hanviet": "Thượng Cửu: Điểu phấn kỳ tào, Lữ nhân tiên tiếu hậu hao đào. Táng ngưu vu dịch, hung.",
+      "hanviet": "Thượng Cửu: Điểu phấn kỳ tào, Lữ nhân tiên tiếu hậu hào đào. Táng ngưu vu dịch, hung.",
       "translation": "Con chim bị cháy tổ — khách du trước cười sau khóc thét. Mất đi con bò trên đường dễ dàng — xấu.",
       "english": "The sixth line, dynamic, suggests the idea of a bird burning its nest. The stranger, thus represented, first laughs and then cries out. He has lost his ox-like docility too readily and easily. There will be evil.",
       "explain": "Hào cuối cùng của Lữ — khách du hoàn toàn bị phá huỷ, từ vui sắp trở thành khóc — quá ngoài kiểm soát.",
       "itExample": "End of contract bất ngờ, công ty shutdown, mất hết savings — từ vui vẻ mong lương tháng sau sang hoảng loạn tìm việc.",
-      "lifeExample": "Sự cố cuối cùng của du khách: mất nhà, mất tiền, mất tất cả — được khôn ngoan nếu biết rút lui sớm thay vì cố bám víu."
+      "lifeExample": "Sự cố cuối cùng của du khách: mất nhà, mất tiền, mất tất cả — được khôn ngoan nếu biết rút lui sớm thay vì cố bám víu.",
+      "tieuTuong": {
+        "hanzi": "以旅在上，其義焚也。喪牛于易，終莫之聞也。",
+        "hanviet": "Dĩ lữ tại thượng, kỳ nghĩa phần dã. Táng ngưu vu dịch, chung mạc chi văn dã.",
+        "translation": "Lữ khách mà ở trên cao, theo lẽ thì bị cháy. Mất trâu ở chỗ dễ dãi, cuối cùng không ai hay biết."
+      }
     }
   ],
 

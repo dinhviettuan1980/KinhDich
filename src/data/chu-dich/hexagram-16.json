@@ -15,6 +15,14 @@
     "english": "Yü indicates that, in the state which it implies, feudal princes may be set up, and the hosts put in motion, with advantage."
   },
 
+  "thoanTruyen": {
+    "hanzi": "豫，剛應而志行，順以動，豫。豫，順以動，故天地如之，而況建侯行師乎？天地以順動，故日月不過，而四時不忒；聖人以順動，則刑罰清而民服。豫之時義大矣哉！",
+    "hanviet": "Dự, cương ứng nhi chí hành, thuận dĩ động, Dự. Dự, thuận dĩ động, cố thiên địa như chi, nhi huống kiến hầu hành sư hồ? Thiên địa dĩ thuận động, cố nhật nguyệt bất quá, nhi tứ thời bất thắc; thánh nhân dĩ thuận động, tắc hình phạt thanh nhi dân phục. Dự chi thời nghĩa đại hĩ tai!",
+    "translation": "Dự: hào cứng có ứng mà chí được thi hành, thuận theo lẽ mà động, gọi là Dự. Dự thuận theo lẽ mà động, nên trời đất cũng như vậy, huống chi việc dựng người đứng đầu, việc dùng quân. Trời đất thuận lẽ mà động, nên mặt trời mặt trăng không sai, bốn mùa không lệch; thánh nhân thuận lẽ mà động, thì hình phạt trong sạch mà dân phục. Ý nghĩa của thời Dự lớn lao thay!",
+    "explain": "Dự là niềm vui và sự sẵn sàng có được khi hành động thuận theo quy luật. Làm việc gì thuận lẽ thì mọi người tự nguyện theo, không cần ép.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "雷出地奮，豫。先王以作樂崇德，殷薦之上帝，以配祖考。",
     "hanviet": "Lôi xuất địa phấn, Dự. Tiên vương dĩ tác nhạc sùng đức, ân tiến chi thượng đế, dĩ phối tổ khảo.",
@@ -84,7 +92,12 @@
       "english": "The first line, divided, shows one who proclaims his pleasure and satisfaction. There will be evil.",
       "explain": "Ngay từ hào đầu, công bố hứng khởi mà chưa có kế hoạch, chưa có direction — dẫn tới xấu. Cảnh báo: không phải tất cả hứng khởi đều tốt.",
       "itExample": "Một startup announce product launch với fanfare to trước khi thực sự sẵn sàng, chỉ có MVP incomplete — hype sẽ không bù được product-market fit thiếu.",
-      "lifeExample": "Ai cũng hứng khởi với một dự định lớn và nói to về nó, nhưng chưa làm việc nặng công — hứng khởi này sẽ phai mau khi reality tới."
+      "lifeExample": "Ai cũng hứng khởi với một dự định lớn và nói to về nó, nhưng chưa làm việc nặng công — hứng khởi này sẽ phai mau khi reality tới.",
+      "tieuTuong": {
+        "hanzi": "初六鳴豫，志窮凶也。",
+        "hanviet": "Sơ Lục minh dự, chí cùng hung dã.",
+        "translation": "Hào Sơ Lục khoe khoang sự vui, chí đã cùng nên xấu."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "The second line, divided, shows one who is firm as a rock. He sees a thing without waiting till it has come to pass; with his firm correctness there will be good fortune.",
       "explain": "Chống lại cơn sóng hứng khởi bằng cách giữ vững nguyên tắc (như đá, cứng cỏi) — không đợi quá lâu mà sẽ nhìn rõ tình huống, kiên định đúng đạo.",
       "itExample": "Khi cả team hớn hở muốn thêm tính năng mới, một tech lead nói 'chúng ta cần viết test trước', hold firm — điều này dừng chaos trước khi nó lớn ra.",
-      "lifeExample": "Khi mọi người phấn khích về một ý tưởng, bạn calmly nói 'chúng ta cần xem xét kỹ trước', giữ vững nguyên tắc — điều này ngăn cách sai lầm."
+      "lifeExample": "Khi mọi người phấn khích về một ý tưởng, bạn calmly nói 'chúng ta cần xem xét kỹ trước', giữ vững nguyên tắc — điều này ngăn cách sai lầm.",
+      "tieuTuong": {
+        "hanzi": "不終日，貞吉；以中正也。",
+        "hanviet": "Bất chung nhật, trinh cát; dĩ trung chính dã.",
+        "translation": "Không đợi hết ngày, giữ bền thì tốt, vì trung và chính."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "The third line, divided, shows one looking up for favours, while indulging the pleasure and satisfaction within. If he would understand! If he be late in doing so, there will indeed be occasion for repentance.",
       "explain": "Chỉ chờ đợi mà không hành động, hoặc hành động chậm chạp chỉ vì chờ cơ hội — sẽ có tiếc nuối.",
       "itExample": "Một team hứng khởi với cơ hội partnership nhưng lại trì hoãn decision, chờ điều kiện hoàn hảo hơn — partnership đó sẽ đi tới người khác.",
-      "lifeExample": "Khi có cơ hội (công việc mới, mối quan hệ, dự án) nhưng chỉ hứng khởi rồi chờ chút đã — chậm trễ sẽ mất cơ hội."
+      "lifeExample": "Khi có cơ hội (công việc mới, mối quan hệ, dự án) nhưng chỉ hứng khởi rồi chờ chút đã — chậm trễ sẽ mất cơ hội.",
+      "tieuTuong": {
+        "hanzi": "盱豫有悔，位不當也。",
+        "hanviet": "Hu dự hữu hối, vị bất đáng dã.",
+        "translation": "Ngước nhìn mà vui thì có hối, vì ngôi không xứng."
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "The fourth line, undivided, shows him from whom the harmony and satisfaction come. Great is the success which he obtains. Let him not allow suspicions to enter his mind, and thus friends will gather around him.",
       "explain": "Ở vị trí chuyển tiếp, người này là người truyền cảm hứng cho các khác — khi hứng khởi được chuẩn hóa và truyền đi, mọi người cùng tập hợp.",
       "itExample": "Một scrum master hoặc team lead biết cách truyền cảm hứng cho team, set clear goals, facilitate ceremony — kết quả là mọi người đồng lòng, friends và collaborators bốp đồn.",
-      "lifeExample": "Khi bạn là người truyền cảm hứng, người khác cảm nhận được sự chân thực của bạn — không cần nghi ngờ, người đó sẽ tự động tập hợp xung quanh bạn."
+      "lifeExample": "Khi bạn là người truyền cảm hứng, người khác cảm nhận được sự chân thực của bạn — không cần nghi ngờ, người đó sẽ tự động tập hợp xung quanh bạn.",
+      "tieuTuong": {
+        "hanzi": "由豫，大有得；志大行也。",
+        "hanviet": "Do dự, đại hữu đắc; chí đại hành dã.",
+        "translation": "Mọi người nhờ đó mà vui, được nhiều, vì chí được thi hành lớn."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "The fifth line, divided, shows one with a chronic complaint, but who lives on without dying.",
       "explain": "Ở ngôi vua, dù mắc phải một vấn đề lâu dài (tech debt, organizational dysfunction) nhưng vẫn giữ vững nguyên tắc cốt lõi — vẫn tồn tại, vẫn hoạt động.",
       "itExample": "Một organization lâu năm có những vấn đề cấu trúc sâu xa, nhưng vì vẫn giữ vững quality, user focus, ethical practices — vẫn sống sót khi competitor tồi hơn sụp đổ.",
-      "lifeExample": "Dù cuộc sống hay sự nghiệp có những vấn đề lâu dài, miễn là bạn giữ vững integrity — bạn sẽ vượt qua."
+      "lifeExample": "Dù cuộc sống hay sự nghiệp có những vấn đề lâu dài, miễn là bạn giữ vững integrity — bạn sẽ vượt qua.",
+      "tieuTuong": {
+        "hanzi": "六五貞疾，乘剛也。恆不死，中未亡也。",
+        "hanviet": "Lục Ngũ trinh tật, thừa cương dã. Hằng bất tử, trung vị vong dã.",
+        "translation": "Lục Ngũ bền mà có bệnh, vì ở trên hào cứng. Luôn không chết, vì đạo trung chưa mất."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "The sixth line, divided, shows its subject with darkened mind devoted to the pleasure and satisfaction of the time; but if he change his course even when (it may be considered as) completed, there will be no error.",
       "explain": "Hào cuối cùng — sự hứng khởi đã đạt đến đỉnh điểm, nhưng khi cảm thấy cần thay đổi hướng (dù công việc dường như đã hoàn thành), vẫn không có lỗi — đó là sự linh hoạt của một người trí tuệ.",
       "itExample": "Một successful product sau nhiều năm tăng trưởng nhận ra thị trường đã thay đổi, pivot strategy — dù có vẻ 'quay xe' nhưng đó là quyết định đúng không có lỗi.",
-      "lifeExample": "Sau khi hoàn thành một giai đoạn cuộc sống hay sự nghiệp lớn, bạn thấy cần thay đổi hướng — không phải thất bại, mà là sự thích ứng thông minh."
+      "lifeExample": "Sau khi hoàn thành một giai đoạn cuộc sống hay sự nghiệp lớn, bạn thấy cần thay đổi hướng — không phải thất bại, mà là sự thích ứng thông minh.",
+      "tieuTuong": {
+        "hanzi": "冥豫在上，何可長也。",
+        "hanviet": "Minh dự tại thượng, hà khả trường dã.",
+        "translation": "Mê muội trong vui ở trên cùng, làm sao kéo dài được."
+      }
     }
   ],
 

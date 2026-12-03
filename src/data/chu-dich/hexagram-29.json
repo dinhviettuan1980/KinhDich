@@ -15,6 +15,14 @@
     "english": "Khân, here repeated, shows the possession of sincerity, through which the mind is penetrating. Action (in accordance with this) will be of high value."
   },
 
+  "thoanTruyen": {
+    "hanzi": "習坎，重險也。水流而不盈，行險而不失其信。維心亨，乃以剛中也。行有尚，往有功也。天險不可升也，地險山川丘陵也，王公設險以守其國，坎之時用大矣哉！",
+    "hanviet": "Tập Khảm, trùng hiểm dã. Thủy lưu nhi bất doanh, hành hiểm nhi bất thất kỳ tín. Duy tâm hanh, nãi dĩ cương trung dã. Hành hữu thượng, vãng hữu công dã. Thiên hiểm bất khả thăng dã, địa hiểm sơn xuyên khâu lăng dã, vương công thiết hiểm dĩ thủ kỳ quốc, Khảm chi thời dụng đại hĩ tai!",
+    "translation": "Tập Khảm là hiểm chồng lên hiểm. Nước chảy mà không đầy tràn, đi qua hiểm mà không mất lòng tin. Lòng hanh thông, vì cứng mà giữ trung. Đi thì được trọng, đi thì có công. Hiểm của trời là không thể lên tới; hiểm của đất là núi sông gò đống; bậc vương công đặt ra hiểm trở để giữ nước. Cái dùng của thời Khảm lớn lao thay!",
+    "explain": "Khảm là nước, là hiểm nguy chồng chất. Bài học từ nước: chảy qua mọi chỗ trũng mà không mất bản chất. Gặp hiểm thì giữ lòng tin và kiên định; biết dùng hiểm để tự bảo vệ.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "水洊至，習坎；君子以常德行，習教事。",
     "hanviet": "Thủy tấn chí, Tập Khảm; quân tử dĩ thường đức hạnh, tập giáo sự.",
@@ -84,7 +92,12 @@
       "english": "The first SIX, divided, shows its subject in the double defile, and (yet) entering a cavern within it. There will be evil.",
       "explain": "Hào thấp nhất, âm nhu, chưa có kinh nghiệm đối mặt hiểm nguy nên càng lún sâu hơn — cảnh báo về việc thiếu chuẩn bị khi lần đầu gặp khủng hoảng.",
       "itExample": "Gặp lỗi production lần đầu, hoảng loạn debug sai hướng khiến lỗi càng lan rộng (lỗi chồng lỗi) — thiếu kinh nghiệm xử lý incident khiến tình hình xấu thêm.",
-      "lifeExample": "Lần đầu gặp khó khăn lớn, do thiếu kinh nghiệm mà phản ứng sai cách khiến vấn đề càng trầm trọng hơn."
+      "lifeExample": "Lần đầu gặp khó khăn lớn, do thiếu kinh nghiệm mà phản ứng sai cách khiến vấn đề càng trầm trọng hơn.",
+      "tieuTuong": {
+        "hanzi": "習坎入坎，失道凶也。",
+        "hanviet": "Tập khảm nhập khảm, thất đạo hung dã.",
+        "translation": "Hiểm chồng hiểm, lại sa vào hố, vì mất đường nên xấu."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "The second NINE, undivided, shows its subject in all the peril of the defile. He will, however, get a little (of the deliverance) that he seeks.",
       "explain": "Đã có nội lực (Dương) nhưng vẫn đang trong nguy hiểm — chỉ nên đặt mục tiêu nhỏ, từng bước một, không nên kỳ vọng thoát hiểm hoàn toàn ngay lập tức.",
       "itExample": "Giữa 1 outage lớn, không thể fix toàn bộ ngay — team tập trung khôi phục từng phần nhỏ quan trọng nhất trước (mitigate), chấp nhận 'thắng nhỏ' thay vì chờ giải pháp hoàn hảo.",
-      "lifeExample": "Giữa khủng hoảng lớn, đừng kỳ vọng giải quyết hết mọi thứ ngay — tập trung đạt từng tiến bộ nhỏ sẽ giúp bạn dần thoát ra."
+      "lifeExample": "Giữa khủng hoảng lớn, đừng kỳ vọng giải quyết hết mọi thứ ngay — tập trung đạt từng tiến bộ nhỏ sẽ giúp bạn dần thoát ra.",
+      "tieuTuong": {
+        "hanzi": "求小得，未出中也。",
+        "hanviet": "Cầu tiểu đắc, vị xuất trung dã.",
+        "translation": "Cầu được chút ít, vì chưa ra khỏi chỗ giữa hiểm."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "shows its subject, whether he comes or goes, confronted by a defile. All is peril to him and unrest, and (if he try to escape) he will fall into the (further) defile of the cavern. Let him not use (his efforts in this direction).",
       "explain": "Vị trí chông chênh nhất — cả tiến lẫn lui đều nguy hiểm; bài học ở đây là biết dừng hoàn toàn, không cố hành động khi mọi hướng đều là ngõ cụt.",
       "itExample": "Một tình huống mà mọi giải pháp đều có rủi ro cao ngang nhau (rollback cũng lỗi, forward-fix cũng lỗi) — lúc này nên dừng lại, gọi thêm người hỗ trợ thay vì tự ý thử thêm giải pháp mạo hiểm.",
-      "lifeExample": "Khi cả tiến lẫn lùi đều có vẻ sai lầm, đôi khi lựa chọn khôn ngoan nhất là dừng hẳn hành động, tìm kiếm sự trợ giúp thay vì tự mình liều lĩnh thử thêm."
+      "lifeExample": "Khi cả tiến lẫn lùi đều có vẻ sai lầm, đôi khi lựa chọn khôn ngoan nhất là dừng hẳn hành động, tìm kiếm sự trợ giúp thay vì tự mình liều lĩnh thử thêm.",
+      "tieuTuong": {
+        "hanzi": "來之坎坎，終无功也。",
+        "hanviet": "Lai chi khảm khảm, chung vô công dã.",
+        "translation": "Tới lui đều là hiểm, cuối cùng không có công."
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "shows its subject (at a feast), with (simply) a bottle of spirits and a subsidiary basket of rice, (while) the (necessary) vessels (of higher style) are (replaced by) earthenware. He introduces his simple offerings through the window (to the ruler in the fifth place). To the last there will be no error.",
       "explain": "Giữa hiểm nguy, không cần phô trương hình thức — sự giản dị, chân thành và biết tìm đúng 'cửa sổ' (con đường ngắn, đúng chỗ) để tiếp cận người có thể giúp mình mới là cách vượt qua thực sự.",
       "itExample": "Giữa khủng hoảng, một báo cáo tình huống ngắn gọn, trung thực gửi thẳng tới người ra quyết định (không qua nhiều tầng nấc rườm rà) hiệu quả hơn nhiều so với 1 buổi trình bày hoành tráng nhưng chậm trễ.",
-      "lifeExample": "Khi gặp khó khăn, một lời cầu cứu chân thành, giản dị gửi đúng người có thể giúp thường hiệu quả hơn việc cố gắng thể hiện mọi thứ hoàn hảo."
+      "lifeExample": "Khi gặp khó khăn, một lời cầu cứu chân thành, giản dị gửi đúng người có thể giúp thường hiệu quả hơn việc cố gắng thể hiện mọi thứ hoàn hảo.",
+      "tieuTuong": {
+        "hanzi": "樽酒簋貳，剛柔濟也。",
+        "hanviet": "Tôn tửu quỹ nhị, cương nhu tế dã.",
+        "translation": "Một chén rượu, một bát cơm, là cứng mềm giao tiếp nhau."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "The fifth NINE, undivided, shows the water of the defile not yet full, and yet what was in the hollow being already displayed. There will be no error.",
       "explain": "Vị trí lãnh đạo giữa nguy hiểm nhưng đã đạt được sự ổn định tương đối — chưa hoàn toàn thoát hiểm nhưng tình hình đã được kiểm soát, đủ để yên tâm.",
       "itExample": "Hệ thống chưa hoàn toàn hết lỗi nhưng đã ổn định (error rate về mức chấp nhận được, không còn cascading) — đủ để công bố 'đã kiểm soát được tình hình' dù chưa 100% resolved.",
-      "lifeExample": "Khủng hoảng chưa qua hẳn nhưng tình hình đã tạm ổn định — đây là thời điểm hợp lý để thở phào, dù vẫn cần cảnh giác."
+      "lifeExample": "Khủng hoảng chưa qua hẳn nhưng tình hình đã tạm ổn định — đây là thời điểm hợp lý để thở phào, dù vẫn cần cảnh giác.",
+      "tieuTuong": {
+        "hanzi": "坎不盈，中未大也。",
+        "hanviet": "Khảm bất doanh, trung vị đại dã.",
+        "translation": "Nước chưa đầy hố, vì đạo trung chưa lớn."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "The topmost SIX, divided, shows its subject bound with cords of three strands or two strands, and placed in the thicket of thorns. But in three years he does not learn the course (to pursue). There will be evil.",
       "explain": "Hào cuối, sa vào hiểm nguy sâu nhất và không tự thoát ra được trong thời gian dài — cảnh báo về hậu quả của việc để hiểm nguy kéo dài mà không rút ra bài học, không tìm được hướng đi đúng.",
       "itExample": "Một tổ chức mắc kẹt trong vòng lặp sự cố (tech debt tích tụ, không refactor) suốt nhiều năm mà không rút ra bài học hay thay đổi cách làm — cuối cùng bị 'giam' trong chính hệ thống lỗi thời của mình.",
-      "lifeExample": "Mắc kẹt trong một hoàn cảnh khó khăn kéo dài vì không chịu nhìn nhận và thay đổi cách tiếp cận — càng để lâu càng khó thoát ra."
+      "lifeExample": "Mắc kẹt trong một hoàn cảnh khó khăn kéo dài vì không chịu nhìn nhận và thay đổi cách tiếp cận — càng để lâu càng khó thoát ra.",
+      "tieuTuong": {
+        "hanzi": "上六失道，凶三歲也。",
+        "hanviet": "Thượng Lục thất đạo, hung tam tuế dã.",
+        "translation": "Thượng Lục mất đường, xấu ba năm."
+      }
     }
   ],
 

@@ -15,6 +15,14 @@
     "english": "Khwăn (represents) what is great and originating, penetrating, advantageous, correct and having the firmness of a mare. When the superior man (here intended) has to make any movement, if he take the initiative, he will go astray; if he follow, he will find his (proper) lord. The advantageousness will be seen in his getting friends in the south-west, and losing friends in the north-east. If he rest in correctness and firmness, there will be good fortune."
   },
 
+  "thoanTruyen": {
+    "hanzi": "至哉坤元，萬物資生，乃順承天。坤厚載物，德合无疆；含弘光大，品物咸亨。牝馬地類，行地无疆，柔順利貞。君子攸行，先迷失道，後順得常。西南得朋，乃與類行，東北喪朋，乃終有慶。安貞之吉，應地无疆。",
+    "hanviet": "Chí tai Khôn nguyên, vạn vật tư sinh, nãi thuận thừa thiên. Khôn hậu tải vật, đức hợp vô cương; hàm hoằng quang đại, phẩm vật hàm hanh. Tẫn mã địa loại, hành địa vô cương, nhu thuận lợi trinh. Quân tử du hành, tiên mê thất đạo, hậu thuận đắc thường. Tây nam đắc bằng, nãi dữ loại hành, đông bắc táng bằng, nãi chung hữu khánh. An trinh chi cát, ứng địa vô cương.",
+    "translation": "Tột bậc thay đức khởi đầu của Khôn! Muôn vật nhờ đó mà sinh ra, vì Khôn thuận theo trời mà tiếp nhận. Khôn dày, chở được muôn vật, đức hợp với cái vô cùng; bao dung, rộng lớn, sáng tỏ, muôn loài đều hanh thông. Ngựa cái là giống của đất, đi trên đất không cùng, mềm thuận mà lợi bền. Người quân tử có việc đi, đi trước thì lạc đường, theo sau thì được lẽ thường. Tây Nam được bạn, là đi cùng đồng loại; Đông Bắc mất bạn, nhưng cuối cùng có phúc. Cái tốt của sự yên và bền là ứng với đất không cùng.",
+    "explain": "Khôn là sức mạnh của sự đón nhận và nâng đỡ: không dẫn đầu mà làm cho mọi thứ sinh trưởng. Thoán truyện nhấn mạnh biết lúc nào nên theo sau, và đức dày thì chở được nhiều.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "地勢坤，君子以厚德載物。",
     "hanviet": "Địa thế Khôn, quân tử dĩ hậu đức tải vật.",
@@ -94,7 +102,12 @@
       "english": "In the first line, divided, (we see its subject) treading on hoarfrost. The strong ice will come (by and by).",
       "explain": "Hào thấp nhất — dấu hiệu nhỏ báo trước hậu quả lớn; nhìn thấy sương giá đầu mùa phải biết mùa đông băng giá sắp tới, đây là bài học về nhận diện tín hiệu sớm.",
       "itExample": "Log xuất hiện vài warning nhỏ, latency tăng nhẹ chưa gây sự cố — nếu bỏ qua, tín hiệu nhỏ này sẽ tích tụ thành outage lớn; monitoring tốt phải cảnh báo từ 'sương' chứ không đợi tới 'băng'.",
-      "lifeExample": "Những dấu hiệu nhỏ trong một mối quan hệ hay sức khỏe, nếu bị phớt lờ, sẽ tích tụ thành vấn đề nghiêm trọng — nhạy bén với dấu hiệu đầu tiên là khôn ngoan."
+      "lifeExample": "Những dấu hiệu nhỏ trong một mối quan hệ hay sức khỏe, nếu bị phớt lờ, sẽ tích tụ thành vấn đề nghiêm trọng — nhạy bén với dấu hiệu đầu tiên là khôn ngoan.",
+      "tieuTuong": {
+        "hanzi": "履霜堅冰，陰始凝也。馴致其道，至堅冰也。",
+        "hanviet": "Lý sương kiên băng, âm thủy ngưng dã. Tuần trí kỳ đạo, chí kiên băng dã.",
+        "translation": "Dẫm sương biết băng cứng sắp tới, vì khí âm bắt đầu đông lại. Cứ thuận theo đà ấy thì đến băng cứng."
+      }
     },
     {
       "id": 2,
@@ -105,7 +118,12 @@
       "english": "The second line, divided, (shows the attribute of) being straight, square, and great. (Its operation), without repeated efforts, will be in every respect advantageous.",
       "explain": "Vị trí trung chính của quẻ Khôn — đức tính tự nhiên ngay thẳng, quy củ, rộng lớn như chính đất; không cần gắng sức giả tạo, cứ thuận theo bản chất là tốt.",
       "itExample": "Một module thiết kế đúng nguyên lý (single responsibility, interface rõ ràng) hoạt động trơn tru mà không cần workaround liên tục — kiến trúc tốt tự nó đã 'không cần luyện tập vẫn lợi'.",
-      "lifeExample": "Người có nền tảng đạo đức, nguyên tắc sống ngay thẳng từ nhỏ thường không cần gồng mình 'diễn' đúng mực — sự chính trực tự nhiên toát ra và luôn thuận lợi."
+      "lifeExample": "Người có nền tảng đạo đức, nguyên tắc sống ngay thẳng từ nhỏ thường không cần gồng mình 'diễn' đúng mực — sự chính trực tự nhiên toát ra và luôn thuận lợi.",
+      "tieuTuong": {
+        "hanzi": "六二之動，直以方也。不習无不利，地道光也。",
+        "hanviet": "Lục Nhị chi động, trực dĩ phương dã. Bất tập vô bất lợi, địa đạo quang dã.",
+        "translation": "Hào Lục Nhị động thì thẳng và vuông. Không cần tập mà không gì không lợi, vì đạo đất sáng tỏ."
+      }
     },
     {
       "id": 3,
@@ -116,7 +134,12 @@
       "english": "The third line, divided, (shows its subject) keeping his excellence under restraint, but firmly maintaining it. If he should have occasion to engage in the king's service, though he will not claim the success (for himself), he will bring affairs to a good issue.",
       "explain": "Vị trí chuyển tiếp, dễ bất ổn — bài học về sự khiêm nhường có tính toán: có năng lực nhưng không phô trương, hoàn thành việc chung mà không giành công.",
       "itExample": "Một kỹ sư giỏi âm thầm fix bug nền tảng, review giúp đồng nghiệp mà không đứng tên PR chính — không cần credit ngay, hệ thống vẫn tốt lên và uy tín tích lũy dần.",
-      "lifeExample": "Đóng góp thầm lặng trong một dự án nhóm, không tranh công khi thành công, nhưng vẫn đảm bảo công việc hoàn tất tốt đẹp — bản lĩnh thật sự không cần phô diễn."
+      "lifeExample": "Đóng góp thầm lặng trong một dự án nhóm, không tranh công khi thành công, nhưng vẫn đảm bảo công việc hoàn tất tốt đẹp — bản lĩnh thật sự không cần phô diễn.",
+      "tieuTuong": {
+        "hanzi": "含章可貞，以時發也。或從王事，知光大也。",
+        "hanviet": "Hàm chương khả trinh, dĩ thời phát dã. Hoặc tòng vương sự, tri quang đại dã.",
+        "translation": "Giữ vẻ đẹp bên trong mà bền được, đợi đúng thời mới bày ra. Nếu theo việc vua, đó là trí tuệ sáng suốt, rộng lớn."
+      }
     },
     {
       "id": 4,
@@ -127,7 +150,12 @@
       "english": "The fourth line, divided, (shows the symbol of) a sack tied up. There will be no ground for blame or for praise.",
       "explain": "Vị trí gần ngôi vua nhưng nhiều hiềm nghi, nguy hiểm — bài học về sự thận trọng tối đa: giữ kín, không phát biểu thừa để tránh tai vạ trong lúc nhạy cảm, dù không được khen nhưng an toàn.",
       "itExample": "Giai đoạn tổ chức tái cấu trúc, nhạy cảm nội bộ — im lặng, không commit code rủi ro, không phát ngôn thừa, chỉ đảm bảo hệ thống chạy ổn định là chiến lược an toàn nhất.",
-      "lifeExample": "Trong giai đoạn xung đột gia đình/công ty nhạy cảm, đôi khi im lặng và không đứng về phía nào là cách bảo toàn bản thân tốt hơn lên tiếng."
+      "lifeExample": "Trong giai đoạn xung đột gia đình/công ty nhạy cảm, đôi khi im lặng và không đứng về phía nào là cách bảo toàn bản thân tốt hơn lên tiếng.",
+      "tieuTuong": {
+        "hanzi": "括囊无咎，慎不害也。",
+        "hanviet": "Quát nang vô cữu, thận bất hại dã.",
+        "translation": "Thắt miệng túi thì không lỗi, vì thận trọng nên không bị hại."
+      }
     },
     {
       "id": 5,
@@ -138,7 +166,12 @@
       "english": "The fifth line, divided, (shows) the yellow lower garment. There will be great good fortune.",
       "explain": "Vị trí tôn quý nhất nhưng vẫn là hào Âm — màu vàng là màu trung chính, 'thường' là xiêm dưới chứ không phải áo trên: dù ở địa vị cao vẫn giữ đức khiêm nhường, đúng vai trò phụ trợ. Đây là hào tốt đẹp nhất của quẻ Khôn.",
       "itExample": "Một tech lead ở vị trí cao vẫn đóng vai trò 'enabler' — dọn đường, support cho team thay vì áp đặt; quyền lực đi kèm khiêm tốn tạo ra kết quả tốt nhất cho cả hệ thống.",
-      "lifeExample": "Người ở vị trí lãnh đạo cao nhưng vẫn giữ sự khiêm tốn, đúng vai trò, không lấn át người khác — đây là hình mẫu lãnh đạo được kính trọng nhất."
+      "lifeExample": "Người ở vị trí lãnh đạo cao nhưng vẫn giữ sự khiêm tốn, đúng vai trò, không lấn át người khác — đây là hình mẫu lãnh đạo được kính trọng nhất.",
+      "tieuTuong": {
+        "hanzi": "黃裳元吉，文在中也。",
+        "hanviet": "Hoàng thường nguyên cát, văn tại trung dã.",
+        "translation": "Xiêm vàng rất tốt, vì vẻ đẹp nằm ở chỗ giữ trung."
+      }
     },
     {
       "id": 6,
@@ -149,7 +182,12 @@
       "english": "The sixth line, divided, (shows) dragons fighting in the wild. Their blood is purple and yellow.",
       "explain": "Âm đến cực điểm sẽ tranh với Dương — khi vai trò 'theo sau, tiếp nhận' bị đẩy lên tột cùng và cố tranh giành vị trí dẫn đầu, xung đột nổ ra, cả hai bên đều tổn thương.",
       "itExample": "Hai service/node cùng cố giành quyền 'làm leader' (ví dụ 2 node cùng nhận mình là primary trong hệ phân tán) — xung đột kiểu split-brain, cả hai phía đều bị hỏng dữ liệu.",
-      "lifeExample": "Khi cả hai bên trong một mối quan hệ/tổ chức đều cố tranh giành quyền kiểm soát tuyệt đối mà không ai chịu nhường, kết quả thường là cả hai cùng tổn thương."
+      "lifeExample": "Khi cả hai bên trong một mối quan hệ/tổ chức đều cố tranh giành quyền kiểm soát tuyệt đối mà không ai chịu nhường, kết quả thường là cả hai cùng tổn thương.",
+      "tieuTuong": {
+        "hanzi": "龍戰于野，其道窮也。",
+        "hanviet": "Long chiến vu dã, kỳ đạo cùng dã.",
+        "translation": "Rồng đánh nhau ngoài đồng, vì đường đi đã đến chỗ cùng."
+      }
     },
     {
       "id": 7,
@@ -160,7 +198,12 @@
       "english": "(The lines of this hexagram are all weak and divided, as appears from) the use of the number six. If those (who are thus represented) be perpetually correct and firm, advantage will arise.",
       "explain": "Hào đặc biệt song song với Dụng Cửu của quẻ Càn — chỉ xuất hiện khi cả 6 hào đều động. Bài học: sức mềm dẻo, tiếp nhận chỉ thật sự bền vững và có lợi khi đi kèm sự kiên định lâu dài, không dao động.",
       "itExample": "Một hệ thống follower/replica đáng tin cậy nhất là hệ thống giữ vững tính nhất quán lâu dài, không đột ngột đổi hành vi — độ tin cậy đến từ sự ổn định bền bỉ, không phải sự linh hoạt tùy tiện.",
-      "lifeExample": "Đức tính mềm mỏng, biết lắng nghe chỉ thực sự đáng quý khi đi kèm sự kiên định về nguyên tắc sống lâu dài — mềm mỏng không có nghĩa là dễ dao động."
+      "lifeExample": "Đức tính mềm mỏng, biết lắng nghe chỉ thực sự đáng quý khi đi kèm sự kiên định về nguyên tắc sống lâu dài — mềm mỏng không có nghĩa là dễ dao động.",
+      "tieuTuong": {
+        "hanzi": "用六永貞，以大終也。",
+        "hanviet": "Dụng Lục vĩnh trinh, dĩ đại chung dã.",
+        "translation": "Dùng Lục mà bền lâu, vì biết kết thúc bằng điều lớn."
+      }
     }
   ],
 

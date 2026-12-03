@@ -15,6 +15,14 @@
     "english": "Po indicates that (in the state which it symbolises) it will not be advantageous to make a movement in any direction whatever."
   },
 
+  "thoanTruyen": {
+    "hanzi": "剝，剝也，柔變剛也。不利有攸往，小人長也。順而止之，觀象也。君子尚消息盈虛，天行也。",
+    "hanviet": "Bác, Bác dã, nhu biến cương dã. Bất lợi hữu du vãng, tiểu nhân trưởng dã. Thuận nhi chỉ chi, quan tượng dã. Quân tử thượng tiêu tức doanh hư, thiên hành dã.",
+    "translation": "Bác là bóc mòn, mềm làm biến đổi cứng. Không lợi có chỗ đi, vì kẻ tiểu nhân đang lớn. Thuận mà dừng lại, là nhìn vào hình tượng của quẻ. Người quân tử coi trọng lẽ tiêu–trưởng, đầy–vơi, đó là sự vận hành của trời.",
+    "explain": "Bác là thời suy thoái, cái xấu lấn dần cái tốt từ dưới lên. Không phải lúc hành động mạnh, mà là lúc thuận thời, dừng lại, giữ gốc và chờ vận đổi.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "山附地上，剝；上以厚下，安宅。",
     "hanviet": "Sơn phụ địa thượng, Bác; thượng dĩ hậu hạ, an trạch.",
@@ -74,7 +82,12 @@
       "english": "The first SIX, divided, shows one overturning the couch by injuring its legs. (The injury will go on to) the destruction of (all) firm correctness, and there will be evil.",
       "explain": "Suy tàn bắt đầu từ nền tảng thấp nhất — nếu coi thường dấu hiệu ban đầu này, hậu quả sẽ xấu dần lên.",
       "itExample": "Lỗi nhỏ ở tầng hạ tầng như database hay network bị bỏ qua ngay từ đầu — nếu không coi trọng, sẽ dẫn tới sự cố lớn dần lên các tầng trên.",
-      "lifeExample": "Nền tảng của một mối quan hệ hay sự nghiệp bắt đầu lung lay từ những dấu hiệu nhỏ bị xem nhẹ — nếu không chú ý sẽ dẫn tới hậu quả xấu."
+      "lifeExample": "Nền tảng của một mối quan hệ hay sự nghiệp bắt đầu lung lay từ những dấu hiệu nhỏ bị xem nhẹ — nếu không chú ý sẽ dẫn tới hậu quả xấu.",
+      "tieuTuong": {
+        "hanzi": "剝牀以足，以滅下也。",
+        "hanviet": "Bác sàng dĩ túc, dĩ diệt hạ dã.",
+        "translation": "Phá chân giường, là phá từ dưới lên."
+      }
     },
     {
       "id": 2,
@@ -85,7 +98,12 @@
       "english": "The second SIX, divided, shows one overthrowing the couch by injuring its frame. (The injury will go on to) the destruction of (all) firm correctness, and there will be evil.",
       "explain": "Sự suy tàn đã lan rộng hơn, từ nền móng lên đến khung cấu trúc chính — mức độ nghiêm trọng tăng dần.",
       "itExample": "Sự cố lan từ tầng hạ tầng lên tầng logic nghiệp vụ chính — cấu trúc hệ thống bắt đầu bị ảnh hưởng rõ rệt.",
-      "lifeExample": "Vấn đề ban đầu nhỏ nay đã ảnh hưởng tới cấu trúc chính của cuộc sống hay công việc — cần nhìn nhận nghiêm túc hơn."
+      "lifeExample": "Vấn đề ban đầu nhỏ nay đã ảnh hưởng tới cấu trúc chính của cuộc sống hay công việc — cần nhìn nhận nghiêm túc hơn.",
+      "tieuTuong": {
+        "hanzi": "剝牀以辨，未有與也。",
+        "hanviet": "Bác sàng dĩ biện, vị hữu dữ dã.",
+        "translation": "Phá đến thành giường, vì chưa có người giúp."
+      }
     },
     {
       "id": 3,
@@ -96,7 +114,12 @@
       "english": "The third SIX, divided, shows its subject among the overthrowers; but there will be no error.",
       "explain": "Dù ở giữa giai đoạn suy tàn chung, hào này biết hướng về phía chính đạo nên tránh được lỗi lầm — biết chọn đúng giá trị giữa khủng hoảng.",
       "itExample": "Giữa lúc cả team đang mắc kẹt trong vòng xoáy trì trệ, một thành viên vẫn kiên định làm đúng theo best practice — không bị cuốn theo cái sai chung.",
-      "lifeExample": "Giữa hoàn cảnh chung đang xấu đi, vẫn giữ được lập trường và giá trị đúng đắn của riêng mình — không bị cuốn theo đám đông."
+      "lifeExample": "Giữa hoàn cảnh chung đang xấu đi, vẫn giữ được lập trường và giá trị đúng đắn của riêng mình — không bị cuốn theo đám đông.",
+      "tieuTuong": {
+        "hanzi": "剝之无咎，失上下也。",
+        "hanviet": "Bác chi vô cữu, thất thượng hạ dã.",
+        "translation": "Bóc mòn mà không lỗi, vì đã bỏ phe trên dưới."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "The fourth SIX, divided, shows its subject having overthrown the couch, and (going to injure) the skin (of him who lies on it). There will be evil.",
       "explain": "Suy tàn đã chạm tới mức nguy hiểm trực tiếp, không còn là vấn đề cấu trúc mà đã ảnh hưởng tới giá trị cốt lõi — mức cảnh báo cao nhất.",
       "itExample": "Sự cố hệ thống đã ảnh hưởng trực tiếp tới trải nghiệm và dữ liệu người dùng thật, không còn là vấn đề nội bộ — mức độ nghiêm trọng cao.",
-      "lifeExample": "Khủng hoảng đã ảnh hưởng trực tiếp đến bản thân hay gia đình, không còn là chuyện xa xôi — cần hành động khẩn cấp để bảo vệ."
+      "lifeExample": "Khủng hoảng đã ảnh hưởng trực tiếp đến bản thân hay gia đình, không còn là chuyện xa xôi — cần hành động khẩn cấp để bảo vệ.",
+      "tieuTuong": {
+        "hanzi": "剝牀以膚，切近災也。",
+        "hanviet": "Bác sàng dĩ phu, thiết cận tai dã.",
+        "translation": "Phá đến cả da người nằm, tai hoạ đã cận kề."
+      }
     },
     {
       "id": 5,
@@ -118,7 +146,12 @@
       "english": "The fifth SIX, divided, shows (its subject leading on the others like) a string of fishes, and (obtaining for them) the favour that lights on the inmates of the palace. There will be advantage in every way.",
       "explain": "Ở vị trí gần đỉnh, biết dẫn dắt tập thể dù đang suy đi theo trật tự, kỷ luật, hướng về phía chính đạo — nhờ đó chuyển nguy thành lợi.",
       "itExample": "Trưởng nhóm giữa giai đoạn khủng hoảng vẫn tổ chức đội ngũ có kỷ luật, trật tự rõ ràng, giữ được lòng tin của cấp trên — biến nguy thành cơ hội.",
-      "lifeExample": "Giữa hoàn cảnh khó khăn, người biết tổ chức, dẫn dắt gia đình hay nhóm mình có trật tự, đoàn kết sẽ nhận được sự hỗ trợ, giúp đỡ."
+      "lifeExample": "Giữa hoàn cảnh khó khăn, người biết tổ chức, dẫn dắt gia đình hay nhóm mình có trật tự, đoàn kết sẽ nhận được sự hỗ trợ, giúp đỡ.",
+      "tieuTuong": {
+        "hanzi": "以宮人寵，終无尤也。",
+        "hanviet": "Dĩ cung nhân sủng, chung vô vưu dã.",
+        "translation": "Dùng như sự sủng ái cung nhân, cuối cùng không có gì oán trách."
+      }
     },
     {
       "id": 6,
@@ -129,7 +162,12 @@
       "english": "The topmost NINE, undivided, shows its subject (as) a great fruit which has not been eaten. The superior man finds (the people again) as a chariot carrying him. The small men (by their course) overthrow their own dwellings.",
       "explain": "Hào Dương cuối cùng còn sót lại — như hạt giống sống sót qua mùa đông khắc nghiệt, là mầm mống cho chu kỳ mới. Ai biết giữ gìn giá trị cốt lõi này sẽ được nâng đỡ trở lại; ai tiếp tục phá hoại sẽ tự hủy hoại chính mình.",
       "itExample": "Sau đợt cắt giảm hay khủng hoảng lớn, phần lõi hệ thống hoặc nhân sự chủ chốt còn sót lại chính là nền tảng để xây dựng lại — ai bảo vệ được nó sẽ phục hồi nhanh, ai tiếp tục phá sẽ mất tất cả.",
-      "lifeExample": "Sau khủng hoảng, điều cốt lõi còn sót lại — niềm tin, mối quan hệ, giá trị — chính là hạt giống cho sự hồi sinh; ai biết trân trọng và giữ gìn nó sẽ gây dựng lại được, ai tiếp tục phá hoại sẽ mất tất cả."
+      "lifeExample": "Sau khủng hoảng, điều cốt lõi còn sót lại — niềm tin, mối quan hệ, giá trị — chính là hạt giống cho sự hồi sinh; ai biết trân trọng và giữ gìn nó sẽ gây dựng lại được, ai tiếp tục phá hoại sẽ mất tất cả.",
+      "tieuTuong": {
+        "hanzi": "君子得輿，民所載也。小人剝廬，終不可用也。",
+        "hanviet": "Quân tử đắc dư, dân sở tải dã. Tiểu nhân bác lư, chung bất khả dụng dã.",
+        "translation": "Người quân tử được xe, vì dân nâng đỡ. Kẻ tiểu nhân phá nhà, cuối cùng không dùng được."
+      }
     }
   ],
 

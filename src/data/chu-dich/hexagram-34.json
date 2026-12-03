@@ -15,6 +15,14 @@
     "english": "Da Zhuang indicates that, under the conditions which it symbolises, it will be advantageous to be firm and correct."
   },
 
+  "thoanTruyen": {
+    "hanzi": "大壯，大者壯也。剛以動，故壯。大壯利貞；大者正也。正大而天地之情可見矣！",
+    "hanviet": "Đại Tráng, đại giả tráng dã. Cương dĩ động, cố tráng. Đại Tráng lợi trinh; đại giả chính dã. Chính đại nhi thiên địa chi tình khả kiến hĩ!",
+    "translation": "Đại Tráng là cái lớn mạnh. Cứng mà động, nên mạnh. Đại Tráng lợi bền, vì cái lớn phải chính. Chính và lớn thì thấy được tình của trời đất!",
+    "explain": "Đại Tráng là lúc sức mạnh lên cao. Lời răn: mạnh mà phải chính, nếu không sức mạnh sẽ thành liều lĩnh; dùng sức đúng lúc, đúng việc.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "雷在天上，大壯；君子以非禮弗履。",
     "hanviet": "Lôi tại thiên thượng, Đại Tráng; quân tử dĩ phi lễ phất lý.",
@@ -74,7 +82,12 @@
       "english": "The first line, undivided, shows its subject manifesting his strength in his toes. To advance (in this state) will certainly lead to evil.",
       "explain": "Vị trí thấp nhất, mới có chút sức mạnh đã vội muốn tiến — chưa đủ nền tảng, hành động sớm chỉ mang lại rủi ro.",
       "itExample": "Mới có 1 benchmark tốt trên máy dev đã vội scale service lên production traffic lớn, chưa test tải thực tế — dễ sập ngay từ bước đầu.",
-      "lifeExample": "Mới tập gym được vài buổi đã vội nâng mức tạ tối đa — chấn thương gần như chắc chắn xảy ra."
+      "lifeExample": "Mới tập gym được vài buổi đã vội nâng mức tạ tối đa — chấn thương gần như chắc chắn xảy ra.",
+      "tieuTuong": {
+        "hanzi": "壯于趾，其孚窮也。",
+        "hanviet": "Tráng vu chỉ, kỳ phu cùng dã.",
+        "translation": "Mạnh ở ngón chân, lòng tin ấy sẽ cùng quẫn."
+      }
     },
     {
       "id": 2,
@@ -85,7 +98,12 @@
       "english": "The second line, undivided, shows that with firm correctness there will be good fortune.",
       "explain": "Ở vị trí giữa, sức mạnh được tiết chế bởi sự đúng mực — đây là cách dùng sức mạnh bền vững nhất trong cả quẻ.",
       "itExample": "Team có năng lực cao nhưng vẫn tuân thủ quy trình review, testing đầy đủ — năng suất cao đi cùng kỷ luật kỹ thuật, hiếm khi gây sự cố lớn.",
-      "lifeExample": "Người có năng lực nhưng vẫn giữ nguyên tắc làm việc rõ ràng, không ỷ mạnh mà làm ẩu — kết quả bền vững hơn hẳn người chỉ dựa vào tài năng."
+      "lifeExample": "Người có năng lực nhưng vẫn giữ nguyên tắc làm việc rõ ràng, không ỷ mạnh mà làm ẩu — kết quả bền vững hơn hẳn người chỉ dựa vào tài năng.",
+      "tieuTuong": {
+        "hanzi": "九二貞吉，以中也。",
+        "hanviet": "Cửu Nhị trinh cát, dĩ trung dã.",
+        "translation": "Cửu Nhị bền thì tốt, vì giữ trung."
+      }
     },
     {
       "id": 3,
@@ -96,7 +114,12 @@
       "english": "The third line, undivided, shows how a small man uses all his strength, while the superior man does not act so. To persist would be perilous — like a ram butting against a fence, he would only entangle his horns.",
       "explain": "Vị trí cuối hạ quái, sức mạnh sung mãn nhất nhưng cũng dễ bốc đồng nhất — dùng sức mù quáng sẽ tự làm hại mình.",
       "itExample": "Force-push đè code người khác, hoặc tự ý sửa production database không qua approval vì quá tự tin vào năng lực — kết quả thường là tự gây ra sự cố mà chính mình phải dọn.",
-      "lifeExample": "Tranh cãi thắng bằng mọi giá dù biết mình đuối lý, dùng vị thế để áp đảo — cuối cùng chỉ tự làm mất uy tín, như mắc kẹt sừng vào giậu."
+      "lifeExample": "Tranh cãi thắng bằng mọi giá dù biết mình đuối lý, dùng vị thế để áp đảo — cuối cùng chỉ tự làm mất uy tín, như mắc kẹt sừng vào giậu.",
+      "tieuTuong": {
+        "hanzi": "小人用壯，君子罔也。",
+        "hanviet": "Tiểu nhân dụng tráng, quân tử võng dã.",
+        "translation": "Kẻ tiểu nhân thì dùng sức mạnh, người quân tử thì không như vậy."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "The fourth line, undivided, shows that with firm correctness there will be good fortune, and occasion for repentance will disappear — as if the fence were opened without entanglement, his strength being like the strong spokes of a large carriage.",
       "explain": "Đã vượt qua giai đoạn bốc đồng của hào 3, sức mạnh giờ được dẫn dắt đúng hướng — như cỗ xe lớn di chuyển êm, tạo ra tiến bộ thật sự thay vì tự làm hại.",
       "itExample": "Sau giai đoạn 'move fast and break things', team chuyển sang có CI/CD, feature flag, canary release — vẫn tiến nhanh nhưng không còn tự gây outage, giống trục xe chuyển động êm mà không vướng.",
-      "lifeExample": "Đã học được từ những va vấp trước đó, giờ hành động quyết đoán nhưng có tính toán — sức mạnh được dẫn đúng hướng, ít gặp trở ngại hơn hẳn."
+      "lifeExample": "Đã học được từ những va vấp trước đó, giờ hành động quyết đoán nhưng có tính toán — sức mạnh được dẫn đúng hướng, ít gặp trở ngại hơn hẳn.",
+      "tieuTuong": {
+        "hanzi": "藩決不羸，尚往也。",
+        "hanviet": "Phiên quyết bất luy, thượng vãng dã.",
+        "translation": "Hàng rào bị phá mà không vướng sừng, vì còn tiến lên được."
+      }
     },
     {
       "id": 5,
@@ -118,7 +146,12 @@
       "english": "The fifth line, divided, shows its subject losing his ram-like strength, but easily, and without occasion for repentance.",
       "explain": "Ở vị trí lãnh đạo nhưng là hào âm giữa các hào dương — thay vì cố chấp giữ sức mạnh, biết buông bỏ đúng lúc, đúng chỗ lại là điều tốt.",
       "itExample": "Tech lead chủ động giao bớt quyền quyết định kiến trúc cho team thay vì ôm hết — buông bớt kiểm soát đúng lúc giúp hệ thống và tổ chức linh hoạt hơn, không có gì đáng tiếc.",
-      "lifeExample": "Người lãnh đạo biết nhường vị trí, quyền lợi đúng lúc, đúng chỗ thay vì cố bám giữ — nhẹ nhàng buông bỏ thường tốt hơn là bị tước đoạt."
+      "lifeExample": "Người lãnh đạo biết nhường vị trí, quyền lợi đúng lúc, đúng chỗ thay vì cố bám giữ — nhẹ nhàng buông bỏ thường tốt hơn là bị tước đoạt.",
+      "tieuTuong": {
+        "hanzi": "喪羊于易，位不當也。",
+        "hanviet": "Táng dương vu dịch, vị bất đáng dã.",
+        "translation": "Mất dê ở nơi dễ dãi, vì ngôi không xứng."
+      }
     },
     {
       "id": 6,
@@ -129,7 +162,12 @@
       "english": "The sixth line, divided, shows its subject like a ram butting against a fence, unable either to retreat or to advance. There will be no advantage in any way; but if he realises the difficulty of his position, there will be good fortune.",
       "explain": "Hào cuối, sức mạnh đã cạn nhưng vẫn cố chấp — mắc kẹt hoàn toàn. Lối thoát duy nhất không phải cố vùng vẫy thêm, mà là thừa nhận thực tế khó khăn.",
       "itExample": "Một dự án đã đâm lao phải theo lao, sunk-cost fallacy khiến team không dám dừng dù đã rõ thất bại — chỉ khi thừa nhận thẳng thắn 'cái này không work' mới thoát được bế tắc, thay vì đốt thêm resource.",
-      "lifeExample": "Cố chấp theo đuổi một việc đã rõ ràng bế tắc chỉ vì sĩ diện — chỉ khi thành thật thừa nhận khó khăn với chính mình mới tìm được lối ra."
+      "lifeExample": "Cố chấp theo đuổi một việc đã rõ ràng bế tắc chỉ vì sĩ diện — chỉ khi thành thật thừa nhận khó khăn với chính mình mới tìm được lối ra.",
+      "tieuTuong": {
+        "hanzi": "不能退，不能遂，不詳也。艱則吉，咎不長也。",
+        "hanviet": "Bất năng thoái, bất năng toại, bất tường dã. Gian tắc cát, cữu bất trường dã.",
+        "translation": "Không lui được, không tiến được, vì không xét kỹ. Biết khó thì tốt, lỗi không kéo dài."
+      }
     }
   ],
 

@@ -15,6 +15,14 @@
     "english": "Gradual Progress shows the good fortune attending the marriage of a young lady. Firm correctness brings advantage."
   },
 
+  "thoanTruyen": {
+    "hanzi": "漸之進也，女歸吉也。進得位，往有功也。進以正，可以正邦也。其位剛，得中也。止而巽，動不窮也。",
+    "hanviet": "Tiệm chi tiến dã, nữ quy cát dã. Tiến đắc vị, vãng hữu công dã. Tiến dĩ chính, khả dĩ chính bang dã. Kỳ vị cương, đắc trung dã. Chỉ nhi tốn, động bất cùng dã.",
+    "translation": "Tiệm là tiến dần, như con gái về nhà chồng thì tốt. Tiến mà được ngôi, đi thì có công. Tiến bằng lẽ chính, có thể làm cho nước ngay chính. Ngôi của nó cứng, được giữa. Dừng mà khiêm, động thì không cùng.",
+    "explain": "Tiệm là tiến chậm mà chắc, như cây trên núi lớn dần, như lễ cưới phải theo đủ các bước. Thành công bền vững đến từ việc đi từng bước đúng trình tự.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "山上有木，漸；君子以居賢德，善俗。",
     "hanviet": "Sơn thượng hữu mộc, Tiệm; quân tử dĩ cư hiền đức, thiện tục.",
@@ -74,29 +82,44 @@
       "english": "The wild geese gradually approaching the shore. A young officer in similar circumstances will be in a position of danger, and be spoken against; but there will be no error.",
       "explain": "Giai đoạn đầu tiên của hành trình — vị trí thấp, có rủi ro, nhưng miễn là biết lắng nghe và chịu chỉ trích, sẽ không có lỗi lớn.",
       "itExample": "MVP mới deploy trên production — chỉ có một nhóm nhỏ dùng, có lỗi/rủi ro, chắc chắn nhận feedback phê bình; nhưng nếu chịu chỉ trích và cải thiện nhanh thì không có vấn đề gì to tát.",
-      "lifeExample": "Bắt đầu một công việc hoặc dự án mới — vị trí thấp, bé xíu, sẽ bị chỉ trích; nhưng miễn là chịu nghe lời chỉ dẫn, sẽ không thất bại."
+      "lifeExample": "Bắt đầu một công việc hoặc dự án mới — vị trí thấp, bé xíu, sẽ bị chỉ trích; nhưng miễn là chịu nghe lời chỉ dẫn, sẽ không thất bại.",
+      "tieuTuong": {
+        "hanzi": "小子之厲，義无咎也。",
+        "hanviet": "Tiểu tử chi lệ, nghĩa vô cữu dã.",
+        "translation": "Cái nguy của đứa trẻ, theo lẽ không lỗi."
+      }
     },
     {
       "id": 2,
       "name": "Lục Nhị",
       "hanzi": "六二：鴻漸于磐，飲食衎衎，吉。",
-      "hanviet": "Lục Nhị: Hồng tiệm vu bàn, uống thực hãn hãn, cát.",
+      "hanviet": "Lục Nhị: Hồng tiệm vu bàn, ẩm thực hãn hãn, cát.",
       "translation": "Con ngỗng từ từ tiến đến các tảng đá lớn — thưởng thức ăn uống một cách vui vẻ, an toàn — tốt lành.",
       "english": "The geese gradually approaching the large rocks, where they eat and drink joyfully and at ease. There will be good fortune.",
       "explain": "Đã lên một bậc cao hơn, ổn định hơn (tảng đá chắc chắn) — không còn lo lắng, có thể tận hưởng thành quả của giai đoạn trước.",
       "itExample": "Beta release ổn định, nhóm user không quá nhỏ nữa, feedback không phải toàn lỗi nữa — đội phát triển có thể yên tâm, tận hưởng sự ổn định tạm thời trước khi scale tiếp.",
-      "lifeExample": "Đạt đến một mốc ổn định nhất định trong công việc (được bổ nhiệm, dự án ổn định) — không còn lo sợ mất việc, có thể lên kế hoạch dài hạn."
+      "lifeExample": "Đạt đến một mốc ổn định nhất định trong công việc (được bổ nhiệm, dự án ổn định) — không còn lo sợ mất việc, có thể lên kế hoạch dài hạn.",
+      "tieuTuong": {
+        "hanzi": "飲食衎衎，不素飽也。",
+        "hanviet": "Ẩm thực khản khản, bất tố bão dã.",
+        "translation": "Ăn uống vui vẻ, không phải ngồi không mà no."
+      }
     },
     {
       "id": 3,
       "name": "Cửu Tam",
       "hanzi": "九三：鴻漸于陸，夫征不復，婦孕不育，凶；利禦寇。",
-      "hanviet": "Cửu Tam: Hồng tiệm vu lục, phu chinh bất phục, phụ dạ bất dục, hung; lợi ngữ khách.",
+      "hanviet": "Cửu Tam: Hồng tiệm vu lục, phu chinh bất phục, phụ dạ bất dục, hung; lợi ngữ khấu.",
       "translation": "Con ngỗng tiến đến đất bằng phẳng — chồng đi chinh phục mà không quay lại, vợ mang thai mà không thể sinh con — xấu; nhưng có lợi trong việc phòng chống kẻ xâm lược.",
       "english": "The geese gradually advanced to the dry plains...a husband who goes on an expedition from which he does not return, and of a wife who is pregnant, but will not nourish her child. There will be evil.",
       "explain": "Giai đoạn nguy hiểm nhất của Tiệm — có vẻ ổn định (đất bằng) nhưng thực chất chứa ẩn họa (chồng vợ tách rời). Cảnh báo: mở rộng quá mà mất đi sự gắn kết nội bộ sẽ gây thất bại.",
       "itExample": "Product mở rộng tính năng quá nhanh, nhưng infrastructure không theo kịp (server ở châu Á không được support tốt, data consistency bị phá vỡ) — cảnh báo nguy hiểm mặc dù trên bề mặt có vẻ tiếp tục tăng trưởng.",
-      "lifeExample": "Công ty mở rộng quá nhanh, tuyển dụng nhiều nhân viên, nhưng văn hoá công ty bị xáo trộn, người cũ đi đi lại lại, người mới không hòa nhập — bề ngoài tiếp tục tăng trưởng nhưng nội bộ tan rã."
+      "lifeExample": "Công ty mở rộng quá nhanh, tuyển dụng nhiều nhân viên, nhưng văn hoá công ty bị xáo trộn, người cũ đi đi lại lại, người mới không hòa nhập — bề ngoài tiếp tục tăng trưởng nhưng nội bộ tan rã.",
+      "tieuTuong": {
+        "hanzi": "夫征不復，離群醜也。婦孕不育，失其道也。利用禦寇，順相保也。",
+        "hanviet": "Phu chinh bất phục, ly quần xú dã. Phụ dựng bất dục, thất kỳ đạo dã. Lợi dụng ngự khấu, thuận tương bảo dã.",
+        "translation": "Chồng đi không về, là rời bầy mà xấu hổ. Vợ có mang mà không nuôi được, vì mất đạo. Lợi chống giặc, vì thuận mà giữ gìn cho nhau."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "The geese gradually advanced to the trees. They may light on the flat branches. There will be no error.",
       "explain": "Vượt qua giai đoạn nguy hiểm (Cửu Tam), đã tìm được nơi an toàn (cành cây) để nghỉ ngơi — không còn lo sợ gì nữa.",
       "itExample": "Sau khi vượt qua giai đoạn scale lớn đầu tiên, product đã tìm được equilibrium — traffic ổn định, cost có thể kiểm soát được, nhân sự ổn định không còn chảy máu.",
-      "lifeExample": "Sau một giai đoạn chao đảo, đội nhóm/công ty đã tìm được nhịp độ ổn định — người không còn đi, quy trình ổn định, mọi người an tâm."
+      "lifeExample": "Sau một giai đoạn chao đảo, đội nhóm/công ty đã tìm được nhịp độ ổn định — người không còn đi, quy trình ổn định, mọi người an tâm.",
+      "tieuTuong": {
+        "hanzi": "或得其桷，順以巽也。",
+        "hanviet": "Hoặc đắc kỳ giác, thuận dĩ tốn dã.",
+        "translation": "Có khi được cành ngang để đậu, vì thuận mà khiêm."
+      }
     },
     {
       "id": 5,
@@ -118,18 +146,28 @@
       "english": "The geese gradually advanced to the high mound...a wife who for three years does not become pregnant: but in the end the natural issue cannot be prevented. There will be good fortune.",
       "explain": "Ở vị trí cao nhất (Cửu Ngũ), có chút bất toàn (chưa có con) nhưng cuối cùng tự nhiên xảy ra — đây là khoa học của thời gian: cứ kiên tâm theo đúng tiến trình thì tự nhiên sẽ thành công.",
       "itExample": "Product ở vị trí thị trường hàng đầu, nhưng chưa có feature 'X' mà đối thủ có — có vẻ yếu ớt tạm thời, nhưng nếu tiếp tục chiến lược đúng đắn, cuối cùng cũng sẽ có feature đó và vượt qua đối thủ.",
-      "lifeExample": "Ở vị trí cao trong sự nghiệp nhưng vẫn chưa tìm được người bạn đời đúng đắn, tưởng như thất bại — nhưng nếu vẫn giữ vững con đường đúng, cuối cùng sẽ tìm được người xứng đáng."
+      "lifeExample": "Ở vị trí cao trong sự nghiệp nhưng vẫn chưa tìm được người bạn đời đúng đắn, tưởng như thất bại — nhưng nếu vẫn giữ vững con đường đúng, cuối cùng sẽ tìm được người xứng đáng.",
+      "tieuTuong": {
+        "hanzi": "終莫之勝，吉；得所願也。",
+        "hanviet": "Chung mạc chi thắng, cát; đắc sở nguyện dã.",
+        "translation": "Cuối cùng không gì thắng được, tốt, được điều mong muốn."
+      }
     },
     {
       "id": 6,
       "name": "Thượng Cửu",
       "hanzi": "上九：鴻漸于陸，其羽可用為儀，吉。",
-      "hanviet": "Thượng Cửu: Hồng tiệm vu mạch, kỳ vũ khả dụng vi nghi, cát.",
+      "hanviet": "Thượng Cửu: Hồng tiệm vu lục, kỳ vũ khả dụng vi nghi, cát.",
       "translation": "Con ngỗng tiến đến cao ngất ngưỡng — lông cánh của nó có thể dùng làm trang trí nghi lễ — tốt lành.",
       "english": "The geese gradually advanced to the large heights beyond. Their feathers can be used as ornaments. There will be good fortune.",
       "explain": "Đỉnh cao nhất của Tiệm — con ngỗng đã hoàn toàn trưởng thành, lông vũ trở nên quý giá, có thể dùng làm biểu tượng trong nghi lễ. Đây là hoàn thành của quá trình từng bước.",
       "itExample": "Product đã trở thành platform chuẩn, được nhiều công ty khác tích hợp vào quy trình của họ, trở thành tiêu chuẩn công nghiệp — lông vũ (API, documentation) được dùng rộng rãi.",
-      "lifeExample": "Người đã đạt tới đỉnh cao sự nghiệp — không chỉ thành công bản thân mà còn trở thành hình mẫu, cố vấn cho thế hệ tới, những kinh nghiệm/hiểu biết của họ trở thành tài sản quý giá của xã hội."
+      "lifeExample": "Người đã đạt tới đỉnh cao sự nghiệp — không chỉ thành công bản thân mà còn trở thành hình mẫu, cố vấn cho thế hệ tới, những kinh nghiệm/hiểu biết của họ trở thành tài sản quý giá của xã hội.",
+      "tieuTuong": {
+        "hanzi": "其羽可用為儀，吉；不可亂也。",
+        "hanviet": "Kỳ vũ khả dụng vi nghi, cát; bất khả loạn dã.",
+        "translation": "Lông của nó dùng làm đồ nghi lễ được, tốt, vì không thể làm rối loạn."
+      }
     }
   ],
 

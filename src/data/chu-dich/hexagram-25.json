@@ -10,9 +10,17 @@
 
   "judgment": {
     "hanzi": "無妄：元亨。利貞。其匪正有眚，不利有攸往。",
-    "hanviet": "Vô Vọng: Nguyên hanh. Lợi trinh. Kỳ phỉ chính hữu sao, bất lợi hữu du vãng.",
+    "hanviet": "Vô Vọng: Nguyên hanh. Lợi trinh. Kỳ phỉ chính hữu sảnh, bất lợi hữu du vãng.",
     "translation": "Vô Vọng (Chân thực, không toan tính): hanh thông lớn, thuận lợi khi giữ chính đính. Nếu hành động không đúng chính đạo sẽ gặp tai họa, khi đó không thuận lợi khi tiến tới.",
     "english": "Wu Wang indicates great progress and success, while there will be advantage in being firm and correct. If (its subject and his action) be not correct, he will fall into errors, and it will not be advantageous for him to move in any direction."
+  },
+
+  "thoanTruyen": {
+    "hanzi": "无妄，剛自外來，而為主於內。動而健，剛中而應，大亨以正，天之命也。其匪正有眚，不利有攸往。无妄之往，何之矣？天命不佑，行矣哉？",
+    "hanviet": "Vô vọng, cương tự ngoại lai, nhi vi chủ ư nội. Động nhi kiện, cương trung nhi ứng, đại hanh dĩ chính, thiên chi mệnh dã. Kỳ phỉ chính hữu sảnh, bất lợi hữu du vãng. Vô vọng chi vãng, hà chi hĩ? Thiên mệnh bất hựu, hành hĩ tai?",
+    "translation": "Vô Vọng: hào cứng từ ngoài đến mà làm chủ ở bên trong. Động mà mạnh, cứng giữ trung lại có ứng, rất hanh thông nhờ chính đáng, đó là mệnh trời. Nếu không chính thì có tai vạ, không lợi có chỗ đi. Khi đã không còn hy vọng hão mà vẫn đi, thì đi đâu? Mệnh trời không giúp, đi được sao?",
+    "explain": "Vô Vọng là không làm càn, không mưu cầu hão huyền: sống thật, làm thật theo lẽ tự nhiên. Khi làm trái lẽ, dù cố gắng mấy cũng không được trời giúp.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
   },
 
   "daTuong": {
@@ -74,29 +82,44 @@
       "english": "The first NINE, undivided, shows its subject free from all insincerity. His advance will be accompanied with good fortune.",
       "explain": "Ở vị trí thấp nhất nhưng có tâm thực chân thành — bước tới không do toan tính mà do bản tính tự nhiên, nên tốt lành.",
       "itExample": "Dev mới join project, không biết 'xã hội đen', viết code thẳng thắn theo best practice mà không cân nhắc xã giao nội bộ — kết quả code thường sạch lắm và được senior khen.",
-      "lifeExample": "Người trẻ chân thực, không toan tính, hành động theo bản tính tốt — được mọi người yêu mến dù chưa có kinh nghiệm."
+      "lifeExample": "Người trẻ chân thực, không toan tính, hành động theo bản tính tốt — được mọi người yêu mến dù chưa có kinh nghiệm.",
+      "tieuTuong": {
+        "hanzi": "无妄之往，得志也。",
+        "hanviet": "Vô vọng chi vãng, đắc chí dã.",
+        "translation": "Đi với lòng chân thật, thì đạt chí."
+      }
     },
     {
       "id": 2,
       "name": "Lục Nhị",
       "hanzi": "六二：不耕穫，不菑畬，則利有攸往。",
-      "hanviet": "Lục Nhị: Bất cơm hoạch, bất tự thô, tắc lợi hữu du vãng.",
+      "hanviet": "Lục Nhị: Bất canh hoạch, bất tự thô, tắc lợi hữu du vãng.",
       "translation": "Không cần chuẩn bị trước (không cày không gặt), không cần san ủi đất từ trước — khi đó hành động sẽ thuận lợi.",
       "english": "The second SIX, divided, shows one who reaps without having ploughed (that he might reap), and gathers the produce of his third year's fields without having cultivated them the first year for that end. To such a one there will be advantage in whatever direction he may move.",
       "explain": "Không lên kế hoạch quá trước, cứ hành động tự nhiên, tình huống sẽ tự phát triển theo hướng thuận lợi.",
       "itExample": "Không lên kế hoạch chi tiết từ lúc còn non nớt, cứ bắt tay vào dự án mà học hỏi từng bước — thường sẽ đạt kết quả tốt vì cải thích được theo tình huống thực tế.",
-      "lifeExample": "Đừng quá lên kế hoạch chi tiết cho tương lai xa xôi — hãy bắt tay vào việc, học hỏi từng ngày, tự nhiên sẽ đi tới thành công."
+      "lifeExample": "Đừng quá lên kế hoạch chi tiết cho tương lai xa xôi — hãy bắt tay vào việc, học hỏi từng ngày, tự nhiên sẽ đi tới thành công.",
+      "tieuTuong": {
+        "hanzi": "不耕穫，未富也。",
+        "hanviet": "Bất canh hoạch, vị phú dã.",
+        "translation": "Không cày mà gặt, vì chưa nghĩ đến giàu."
+      }
     },
     {
       "id": 3,
       "name": "Lục Tam",
       "hanzi": "六三：無妄之災，或繫之牛，行人之得，邑人之災。",
-      "hanviet": "Lục Tam: Vô vọng chi tai, hoặc hệ chi ngưu, hành nhân chi đắc, ích nhân chi tai.",
+      "hanviet": "Lục Tam: Vô vọng chi tai, hoặc hệ chi ngưu, hành nhân chi đắc, ấp nhân chi tai.",
       "translation": "Tai họa của sự vô vọng: con trâu bị buộc cơ duyên trở thành của người đi đường nhưng lại trở thành tai họa cho người dân trong thị trấn — một sự kiện đột ngột, không ai toan tính được.",
       "english": "The third SIX, divided, shows calamity happening to one who is free from insincerity;—as in the case of an ox that has been tied up. A passer by finds it (and carries it off), while the people in the neighbourhood have the calamity (of being accused and apprehended).",
       "explain": "Dù chân thực nhưng vẫn gặp tai họa từ bên ngoài, không phải do lỗi của chính mình — bộc lộ rằng 'vô vọng' không bảo vệ trước mọi rủi ro từ ngoài.",
       "itExample": "Dù code của bạn viết rất sạch, chân thực, lỗi lại xảy ra do dependency bên ngoài hoặc infrastructure có vấn đề — không phải lỗi của bạn nhưng vẫn cần fix.",
-      "lifeExample": "Dù hành động chân thực, không toan tính, vẫn có lúc gặp tai họa từ bên ngoài do hoàn cảnh — không phải lỗi của mình nhưng vẫn phải chịu hậu quả."
+      "lifeExample": "Dù hành động chân thực, không toan tính, vẫn có lúc gặp tai họa từ bên ngoài do hoàn cảnh — không phải lỗi của mình nhưng vẫn phải chịu hậu quả.",
+      "tieuTuong": {
+        "hanzi": "行人得牛，邑人災也。",
+        "hanviet": "Hành nhân đắc ngưu, ấp nhân tai dã.",
+        "translation": "Người qua đường được trâu, người trong ấp chịu tai vạ."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "The fourth NINE, undivided, shows (a case) in which, if its subject can remain firm and correct, there will be no error.",
       "explain": "Ở vị trí gần trung tâm, cần chủ động duy trì sự chân thực, không bị chi phối bởi toan tính bên ngoài.",
       "itExample": "Quản lý vẫn giữ được tiêu chuẩn chân thực, đơn giản trong kiến trúc dù bị áp lực từ bên ngoài để add tính năng phức tạp — chủ động bảo vệ cái đơn giản, chân thực.",
-      "lifeExample": "Giữa áp lực xã hội, vẫn kiên định với giá trị chân thực của riêng mình — không bị cuốn theo toan tính của đám đông."
+      "lifeExample": "Giữa áp lực xã hội, vẫn kiên định với giá trị chân thực của riêng mình — không bị cuốn theo toan tính của đám đông.",
+      "tieuTuong": {
+        "hanzi": "可貞无咎，固有之也。",
+        "hanviet": "Khả trinh vô cữu, cố hữu chi dã.",
+        "translation": "Có thể giữ bền mà không lỗi, vì đó là điều vốn có."
+      }
     },
     {
       "id": 5,
@@ -118,18 +146,28 @@
       "english": "The fifth NINE, undivided, shows one who is free from insincerity, and yet has fallen ill. Let him not use medicine, and he will have occasion for joy (in his recovery).",
       "explain": "Bệnh bắt nguồn từ sự vô vọng — tức là sự đơn giản quá, không thích ứng được với phức tạp — không nên 'chữa' bằng cách thêm phức tạp vào, chỉ cần yên tĩnh để cơ thể tự phục hồi.",
       "itExample": "Hệ thống gặp vấn đề hiệu năng do quá đơn giản — đừng vội patch hay add tính năng phức tạp, chỉ cần để nó yên tĩnh, monitoring, tự nhiên sẽ tìm ra nguyên nhân đơn giản.",
-      "lifeExample": "Người hoàn toàn chân thực, đơn giản nhưng gặp áp lực từ xã hội phức tạp — đừng cố 'chữa' bằng trở nên giả tạo hoặc phức tạp, chỉ cần yên tĩnh, sự chân thực sẽ hồi phục."
+      "lifeExample": "Người hoàn toàn chân thực, đơn giản nhưng gặp áp lực từ xã hội phức tạp — đừng cố 'chữa' bằng trở nên giả tạo hoặc phức tạp, chỉ cần yên tĩnh, sự chân thực sẽ hồi phục.",
+      "tieuTuong": {
+        "hanzi": "无妄之藥，不可試也。",
+        "hanviet": "Vô vọng chi dược, bất khả thí dã.",
+        "translation": "Thuốc cho bệnh không do mình gây ra, đừng thử."
+      }
     },
     {
       "id": 6,
       "name": "Thượng Cửu",
       "hanzi": "上九：無妄，行有眚，無攸利。",
-      "hanviet": "Thượng Cửu: Vô vọng, hành hữu sao, vô du lợi.",
+      "hanviet": "Thượng Cửu: Vô vọng, hành hữu sảnh, vô du lợi.",
       "translation": "Vô vọng nhưng nếu cứ hành động rồi sẽ gặp tai họa — khi đó không gì có lợi.",
       "english": "The topmost NINE, undivided, shows its subject free from insincerity, yet sure to fall into error, if he take action. (His action) will not be advantageous in any way.",
       "explain": "Hào cuối, đã ở đỉnh, dù chân thực nhưng nếu cứ hành động thêm sẽ đi quá giới hạn, gặp phản phục — cần dừng lại, không hành động thêm.",
       "itExample": "System đã ổn định, chạy với kiến trúc đơn giản, chân thực — nếu cứ thêm feature hay refactor không cần thiết sẽ phá vỡ sự ổn định mà không mang lại lợi ích.",
-      "lifeExample": "Đã đạt được trạng thái tốt thông qua sự chân thực — nhưng nếu cứ kiếm cách 'tối ưu' hay 'hoàn hảo' hơn sẽ phá hỏng sự tốt lành hiện tại."
+      "lifeExample": "Đã đạt được trạng thái tốt thông qua sự chân thực — nhưng nếu cứ kiếm cách 'tối ưu' hay 'hoàn hảo' hơn sẽ phá hỏng sự tốt lành hiện tại.",
+      "tieuTuong": {
+        "hanzi": "无妄之行，窮之災也。",
+        "hanviet": "Vô vọng chi hành, cùng chi tai dã.",
+        "translation": "Đi với lòng chân thật mà vẫn gặp hoạ, vì là tai vạ của chỗ cùng."
+      }
     }
   ],
 

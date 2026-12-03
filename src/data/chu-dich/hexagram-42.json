@@ -15,6 +15,14 @@
     "english": "Yi indicates that (in the state which it denotes) there will be advantage in every movement which shall be undertaken, that it will be advantageous (even) to cross the great stream."
   },
 
+  "thoanTruyen": {
+    "hanzi": "益，損上益下，民說无疆，自上下下，其道大光。利有攸往，中正有慶。利涉大川，木道乃行。益動而巽，日進无疆。天施地生，其益无方。凡益之道，與時偕行。",
+    "hanviet": "Ích, tổn thượng Ích hạ, dân duyệt vô cương, tự thượng hạ hạ, kỳ đạo đại quang. Lợi hữu du vãng, trung chính hữu khánh. Lợi thiệp đại xuyên, mộc đạo nãi hành. Ích động nhi tốn, nhật tiến vô cương. Thiên thi địa sinh, kỳ Ích vô phương. Phàm Ích chi đạo, dữ thời giai hành.",
+    "translation": "Ích: bớt trên thêm dưới, dân vui không bờ bến; từ trên hạ mình xuống dưới, đạo ấy sáng lớn. Lợi có chỗ đi, vì trung chính mà có phúc. Lợi qua sông lớn, vì đạo của gỗ (thuyền) được thi hành. Ích động mà khiêm, mỗi ngày tiến không giới hạn. Trời ban phát, đất sinh ra, sự lợi ích ấy không có giới hạn. Phàm đạo làm lợi, phải đi cùng thời.",
+    "explain": "Ích là tăng thêm: khi người trên chịu thiệt để làm lợi cho người dưới, cả hệ thống cùng lớn mạnh. Đây là nguyên lý của sự đầu tư cho nền tảng.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "風雷，益；君子以見善則遷，有過則改。",
     "hanviet": "Phong lôi, ích; quân tử dĩ kiến thiện tắc thiên, hữu quá tắc cải.",
@@ -84,7 +92,12 @@
       "english": "It will be advantageous for its subject in his position to make a great movement. If it be greatly fortunate, no blame will be imputed to him.",
       "explain": "Ở vị trí thấp nhất nhưng được tăng lực (ích) mạnh nhất — đây là thời điểm thuận lợi để bắt tay vào việc lớn, miễn là làm thật tốt.",
       "itExample": "Được cấp thêm ngân sách/nhân lực ngay từ đầu dự án (seed funding tốt) — đây là lúc dồn hết vào việc quan trọng nhất, làm tốt sẽ không ai trách cứ dù rủi ro.",
-      "lifeExample": "Mới bắt đầu một việc nhưng được hỗ trợ tối đa từ người khác — nên tận dụng để làm việc lớn ngay, đừng phí nguồn lực này vào việc nhỏ."
+      "lifeExample": "Mới bắt đầu một việc nhưng được hỗ trợ tối đa từ người khác — nên tận dụng để làm việc lớn ngay, đừng phí nguồn lực này vào việc nhỏ.",
+      "tieuTuong": {
+        "hanzi": "元吉无咎，下不厚事也。",
+        "hanviet": "Nguyên cát vô cữu, hạ bất hậu sự dã.",
+        "translation": "Rất tốt không lỗi, vì người dưới vốn không gánh được việc lớn."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "Parties add to the stores of its subject ten pairs of tortoise shells whose oracles cannot be opposed. Let him persevere in being firm and correct, and there will be good fortune. The king (also) uses (such offerings) in presenting his offerings to God. There will be good fortune.",
       "explain": "Nhận được sự hỗ trợ lớn, đáng tin cậy — nhưng phải giữ đúng đắn lâu dài, đồng thời biết dùng phần nhận được để phụng sự mục đích cao hơn, không chỉ hưởng riêng.",
       "itExample": "Được cấp một khoản đầu tư/tài nguyên lớn đáng tin cậy (như grant, sponsorship) — cần duy trì kỷ luật sử dụng đúng mục đích, báo cáo minh bạch cho stakeholder cấp cao thay vì tiêu xài tùy tiện.",
-      "lifeExample": "Nhận được sự giúp đỡ quý giá từ người khác — nên dùng nó phục vụ mục đích lớn hơn (gia đình, cộng đồng) và giữ lòng chính trực lâu dài để xứng đáng với sự tin tưởng đó."
+      "lifeExample": "Nhận được sự giúp đỡ quý giá từ người khác — nên dùng nó phục vụ mục đích lớn hơn (gia đình, cộng đồng) và giữ lòng chính trực lâu dài để xứng đáng với sự tin tưởng đó.",
+      "tieuTuong": {
+        "hanzi": "或益之，自外來也。",
+        "hanviet": "Hoặc ích chi, tự ngoại lai dã.",
+        "translation": "Có người làm lợi cho, là từ bên ngoài đến."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "Increase given to its subject by means of what is evil (that he has to encounter), yet he will be free from error, if he has sincerity and observes the path of the Mean; and if he further testify (his sincerity), as if by presenting his mace of appointment to some prince.",
       "explain": "Vị trí bấp bênh giữa quái dưới — nguồn lực thêm vào không phải để hưởng thụ mà để chống đỡ khủng hoảng; miễn giữ lòng thành và báo cáo minh bạch, không có lỗi.",
       "itExample": "Ngân sách khẩn cấp được duyệt để xử lý sự cố lớn (outage) — dùng đúng mục đích và báo cáo rõ ràng lên quản lý (post-mortem có xác nhận) thì không bị quy trách nhiệm.",
-      "lifeExample": "Nhận hỗ trợ tài chính/tinh thần lúc gặp biến cố — miễn dùng đúng vào việc cần thiết và giữ sự minh bạch, chân thành với người giúp mình."
+      "lifeExample": "Nhận hỗ trợ tài chính/tinh thần lúc gặp biến cố — miễn dùng đúng vào việc cần thiết và giữ sự minh bạch, chân thành với người giúp mình.",
+      "tieuTuong": {
+        "hanzi": "益用凶事，固有之也。",
+        "hanviet": "Ích dụng hung sự, cố hữu chi dã.",
+        "translation": "Làm lợi bằng việc xấu, vì đó là điều vốn phải gánh."
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "His advice to his prince is followed. He can with advantage be relied on in such a movement as that of removing the capital.",
       "explain": "Ở vị trí gần vua, được tin dùng — đủ uy tín để đề xuất và thực hiện một thay đổi lớn mang tính nền tảng.",
       "itExample": "Kiến trúc sư được ban lãnh đạo tin tưởng, đề xuất migrate hệ thống sang nền tảng mới (đổi cloud provider, đổi database chính) và được thông qua — vì đã chứng minh uy tín qua các đề xuất trung thực trước đó.",
-      "lifeExample": "Được người khác tin tưởng nghe theo lời khuyên — đây là lúc dùng uy tín đó để thúc đẩy một thay đổi lớn, nền tảng (chuyển nhà, đổi nghề) mà mình tin là đúng."
+      "lifeExample": "Được người khác tin tưởng nghe theo lời khuyên — đây là lúc dùng uy tín đó để thúc đẩy một thay đổi lớn, nền tảng (chuyển nhà, đổi nghề) mà mình tin là đúng.",
+      "tieuTuong": {
+        "hanzi": "告公從，以益志也。",
+        "hanviet": "Cáo công tòng, dĩ ích chí dã.",
+        "translation": "Báo với bậc công mà được theo, vì có chí làm lợi."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "With sincere heart seeking to benefit (all below). There need be no question about it; the result will be great good fortune. All will be sincerely grateful for his goodness.",
       "explain": "Vị vua/lãnh đạo có lòng thành thật muốn làm lợi cho cấp dưới — đây là hào tốt nhất của quẻ, vì động cơ chân thành sẽ được đáp lại bằng lòng biết ơn thật sự.",
       "itExample": "Người quản lý thực tâm đầu tư vào phát triển team (đào tạo, công cụ, cân bằng công việc) không vì PR — kết quả là team gắn bó và hiệu suất tăng tự nhiên, không cần ép buộc.",
-      "lifeExample": "Cho đi với động cơ trong sáng, không mong đáp trả — chính điều đó lại tạo ra sự tin tưởng và biết ơn bền vững nhất từ người xung quanh."
+      "lifeExample": "Cho đi với động cơ trong sáng, không mong đáp trả — chính điều đó lại tạo ra sự tin tưởng và biết ơn bền vững nhất từ người xung quanh.",
+      "tieuTuong": {
+        "hanzi": "有孚惠心，勿問之矣。惠我德，大得志也。",
+        "hanviet": "Hữu phu huệ tâm, vật vấn chi hĩ. Huệ ngã đức, đại đắc chí dã.",
+        "translation": "Có lòng tin và lòng nhân, không cần hỏi nữa. Người ta cảm đức của ta, thật đạt chí lớn."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "To whose increase none will contribute, while many will seek to assail him. He does not lay it down as a fixed rule for his heart (to benefit others). There will be evil.",
       "explain": "Hào cuối, vị trí cao nhất mà thiếu lòng thành bền vững — cạn kiệt sự ủng hộ, thậm chí bị công kích. Bài học: lợi ích không tự duy trì nếu thiếu động cơ chân thành liên tục.",
       "itExample": "Một nền tảng từng được cộng đồng ủng hộ nhưng ngừng đóng góp lại (chỉ khai thác giá trị, không tái đầu tư) — dần mất sự ủng hộ và bắt đầu bị chỉ trích, cạnh tranh gay gắt.",
-      "lifeExample": "Người chỉ nhận mà không còn cho đi, thiếu nhất quán trong thiện ý — cuối cùng mất đi sự ủng hộ của mọi người xung quanh, thậm chí bị phản ứng ngược."
+      "lifeExample": "Người chỉ nhận mà không còn cho đi, thiếu nhất quán trong thiện ý — cuối cùng mất đi sự ủng hộ của mọi người xung quanh, thậm chí bị phản ứng ngược.",
+      "tieuTuong": {
+        "hanzi": "莫益之，偏辭也。或擊之，自外來也。",
+        "hanviet": "Mạc ích chi, thiên từ dã. Hoặc kích chi, tự ngoại lai dã.",
+        "translation": "Không ai làm lợi cho, vì lời nói thiên lệch. Có người đánh, là từ bên ngoài đến."
+      }
     }
   ],
 

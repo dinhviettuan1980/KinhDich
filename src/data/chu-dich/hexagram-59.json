@@ -15,6 +15,14 @@
     "english": "Huan intimates that (under its conditions) there will be progress and success. The king goes to his ancestral temple; and it will be advantageous to cross the great stream. It will be advantageous to be firm and correct."
   },
 
+  "thoanTruyen": {
+    "hanzi": "渙，亨。剛來而不窮，柔得位乎外而上同。王假有廟，王乃在中也。利涉大川，乘木有功也。",
+    "hanviet": "Hoán, hanh. Cương lai nhi bất cùng, nhu đắc vị hồ ngoại nhi thượng đồng. Vương cách hữu miếu, vương nãi tại trung dã. Lợi thiệp đại xuyên, thừa mộc hữu công dã.",
+    "translation": "Hoán hanh thông. Cứng đến mà không cùng, mềm được ngôi ở ngoài mà đồng lòng với người trên. Vua đến nhà miếu, vì vua ở chỗ giữa. Lợi qua sông lớn, vì cưỡi trên gỗ (thuyền) mà có công.",
+    "explain": "Hoán là gió thổi trên nước làm tan rã. Khi lòng người phân tán, phải tập hợp lại bằng một niềm tin chung (nhà miếu) và một người ở trung tâm.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "風行水上，渙；先王以享于帝立廟。",
     "hanviet": "Phong hành thủy thượng, Hoán; tiên vương dĩ hương vu đế lập miếu.",
@@ -69,12 +77,17 @@
       "id": 1,
       "name": "Sơ Lục",
       "hanzi": "初六：用拯馬壯，吉。",
-      "hanviet": "Sơ Lục: Dụng trấn mã tráng, cát.",
+      "hanviet": "Sơ Lục: Dụng chửng mã tráng, cát.",
       "translation": "Dùng con ngựa mạnh mẽ để cứu tế từ khoảnh khắc nguy hiểm — tốt lành.",
       "english": "The first SIX, divided, shows its subject engaged in rescuing (from the impending evil) and having (the assistance of) a strong horse. There will be good fortune.",
       "explain": "Hào đầu, lực lượng âm nhưng không chủ động phân tán mà là ứng cứu từ bên ngoài — giống như lúc bắt đầu tán loạn, cần hành động nhanh để cứu vãn.",
       "itExample": "Gặp outage/crisis, team nhanh chóng mobilize (như ngựa mạnh) để cứu tế trước khi chaos lan rộng — response nhanh ngăn chặn tán loạn lan rộng.",
-      "lifeExample": "Khi tình huống bắt đầu loạn, nhanh chóng gọi người mạnh nhất (mentor, thầy cũ) để giúp đỡ — kịp thời ngăn chặn trước khi mất kiểm soát."
+      "lifeExample": "Khi tình huống bắt đầu loạn, nhanh chóng gọi người mạnh nhất (mentor, thầy cũ) để giúp đỡ — kịp thời ngăn chặn trước khi mất kiểm soát.",
+      "tieuTuong": {
+        "hanzi": "初六之吉，順也。",
+        "hanviet": "Sơ Lục chi cát, thuận dã.",
+        "translation": "Cái tốt của Sơ Lục, vì thuận."
+      }
     },
     {
       "id": 2,
@@ -85,7 +98,12 @@
       "english": "The second NINE, undivided, shows its subject, amid the dispersion, hurrying to his contrivance (for security). All occasion for repentance will disappear.",
       "explain": "Giữa cơn tán loạn, tìm được cách bảo vệ bản thân bằng sự chuẩn bị tốt (contrivance, kỹ xảo) — hành động quyết đoán cứu vãn được tình huống.",
       "itExample": "Hệ thống đang bị phân mảnh (microservices quá nhiều), engineer nhanh chóng thiết lập message queue/API gateway (kỹ xảo) để tái kết nối lại dòng chảy — qua được khủng hoảng.",
-      "lifeExample": "Khi công việc/mối quan hệ đang rơi vào hỗn loạn, tìm được 'chỗ trú ẩn' an toàn (mentorship, support network) thì tình huống được cứu vãn."
+      "lifeExample": "Khi công việc/mối quan hệ đang rơi vào hỗn loạn, tìm được 'chỗ trú ẩn' an toàn (mentorship, support network) thì tình huống được cứu vãn.",
+      "tieuTuong": {
+        "hanzi": "渙奔其机，得願也。",
+        "hanviet": "Hoán bôn kỳ kỷ, đắc nguyện dã.",
+        "translation": "Lúc tan tác chạy đến chỗ dựa, được điều mong muốn."
+      }
     },
     {
       "id": 3,
@@ -96,18 +114,28 @@
       "english": "The third SIX, divided, shows its subject discarding any regard to his own person. There will be no occasion for repentance.",
       "explain": "Từ bỏ tính cách cá nhân/ego trong lúc tán loạn — không cố kéo lại những thứ đã qua mà chấp nhận sự thay đổi, từ đó không có gì phải hối tiếc.",
       "itExample": "Refactor lớn đòi hỏi bỏ đi những legacy code/design decision cũ kỹ của mình (ego coder) — buông bỏ, chấp nhận thay đổi, kết quả tốt hơn.",
-      "lifeExample": "Khi bị cuốn vào sự tán loạn của môi trường xung quanh, thay vì cố giữ lại 'hình tượng của bản thân', hãy buông tay, chấp nhận sự thay đổi — khi đó không có gì để hối tiếc."
+      "lifeExample": "Khi bị cuốn vào sự tán loạn của môi trường xung quanh, thay vì cố giữ lại 'hình tượng của bản thân', hãy buông tay, chấp nhận sự thay đổi — khi đó không có gì để hối tiếc.",
+      "tieuTuong": {
+        "hanzi": "渙其躬，志在外也。",
+        "hanviet": "Hoán kỳ cung, chí tại ngoại dã.",
+        "translation": "Làm tan cái tôi của mình, vì chí ở bên ngoài."
+      }
     },
     {
       "id": 4,
       "name": "Cửu Tứ",
       "hanzi": "六四：渙其群，元吉。渙有丘，匪夷所思。",
-      "hanviet": "Cửu Tứ: Hoán kỳ quần, nguyên cát. Hoán hữu khôi, phỉ di sở tư.",
+      "hanviet": "Cửu Tứ: Hoán kỳ quần, nguyên cát. Hoán hữu khâu, phỉ di sở tư.",
       "translation": "Phân tán những nhóm rời rạc, tái tập hợp thành đám đông mới — cực tốt lành; giải tán rồi lại tụ thành đồi núi, điều không ai tưởng được.",
       "english": "The fourth SIX, divided, shows its subject scattering the (different) parties (in the state); which leads to great good fortune. From the dispersion (he collects again good men standing out, a crowd) like a mound, which is what ordinary men would not have thought of.",
       "explain": "Giai đoạn tái tổ chức — phá vỡ những nhóm lợi ích cũ, rồi từ sự tán loạn đó tập hợp lại một cộng đồng mới có mục đích chung cao hơn.",
       "itExample": "Sau refactor toàn cục, tái tổ chức team từ theo project sang theo technical domain/platform — sự tán loạn tạm thời nhưng tái hợp thành structure mạnh hơn.",
-      "lifeExample": "Công ty/tổ chức đương đầu với phân tán (lay-off, restructure), nhưng từ đó tái hợp lại những người cùng chí hướng, tạo ra văn hóa mới — không ai nghĩ được điều tốt này từ chaos ban đầu."
+      "lifeExample": "Công ty/tổ chức đương đầu với phân tán (lay-off, restructure), nhưng từ đó tái hợp lại những người cùng chí hướng, tạo ra văn hóa mới — không ai nghĩ được điều tốt này từ chaos ban đầu.",
+      "tieuTuong": {
+        "hanzi": "渙其群，元吉；光大也。",
+        "hanviet": "Hoán kỳ quần, nguyên cát; quang đại dã.",
+        "translation": "Làm tan bè nhóm, rất tốt, vì sáng tỏ rộng lớn."
+      }
     },
     {
       "id": 5,
@@ -118,7 +146,12 @@
       "english": "The fifth NINE, undivided, shows its subject amidst the dispersion issuing his great announcements as the perspiration (flows from his body). He scatters abroad (also) the accumulations in the royal granaries. There will be no error.",
       "explain": "Vị trí lãnh đạo tối cao công bố quyết định lớn (thoát ra như mồ hôi) — phân phối tài nguyên khắp mọi nơi, từ đó tạo được sự cân bằng và ổn định.",
       "itExample": "CEO/CTO công bố vision lớn (public announcement), phân bổ funding rộng khắp team, từ đó tái tập hợp mọi lực lượng hướng tới mục tiêu chung.",
-      "lifeExample": "Lãnh đạo công bố quyết định lớn (thường đau đớn nhưng cần thiết) — phân tán nỗi lo/tài nguyên cho cả tổ chức, từ đó tìm thấy sự cân bằng mới."
+      "lifeExample": "Lãnh đạo công bố quyết định lớn (thường đau đớn nhưng cần thiết) — phân tán nỗi lo/tài nguyên cho cả tổ chức, từ đó tìm thấy sự cân bằng mới.",
+      "tieuTuong": {
+        "hanzi": "王居无咎，正位也。",
+        "hanviet": "Vương cư vô cữu, chính vị dã.",
+        "translation": "Vua ở yên thì không lỗi, vì ngôi chính đáng."
+      }
     },
     {
       "id": 6,
@@ -129,7 +162,12 @@
       "english": "The topmost NINE, undivided, shows its subject disposing of (what may be called) its bloody wounds, and going and separating himself from its anxious fears. There will be no error.",
       "explain": "Hào cuối, kết thúc quá trình tán loạn — loại bỏ hoàn toàn những vết thương cũ (máu là tổn thương), rời xa môi trường nguy hiểm, tìm được yên bình mới.",
       "itExample": "Sau refactor xong, hoàn toàn loại bỏ legacy codebase (máu/vết thương), di chuyển team ra khỏi thế chính của codebase cũ — cuối cùng tìm được peace of mind.",
-      "lifeExample": "Kết thúc công việc/mối quan hệ cũ, hoàn toàn rời xa, loại bỏ hết lo lắng/trauma liên quan — tìm được yên tĩnh, không có hối tiếc."
+      "lifeExample": "Kết thúc công việc/mối quan hệ cũ, hoàn toàn rời xa, loại bỏ hết lo lắng/trauma liên quan — tìm được yên tĩnh, không có hối tiếc.",
+      "tieuTuong": {
+        "hanzi": "渙其血，遠害也。",
+        "hanviet": "Hoán kỳ huyết, viễn hại dã.",
+        "translation": "Làm tan máu (thoát hiểm), vì tránh xa điều hại."
+      }
     }
   ],
 

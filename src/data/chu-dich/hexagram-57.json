@@ -15,6 +15,14 @@
     "english": "Penetration indicates modest success. See the great man and move in the direction that implies."
   },
 
+  "thoanTruyen": {
+    "hanzi": "重巽以申命，剛巽乎中正而志行。柔皆順乎剛，是以小亨，利有攸往，利見大人。",
+    "hanviet": "Trùng Tốn dĩ thân mệnh, cương Tốn hồ trung chính nhi chí hành. Nhu giai thuận hồ cương, thị dĩ tiểu hanh, lợi hữu du vãng, lợi kiến đại nhân.",
+    "translation": "Tốn chồng Tốn, để nhắc lại mệnh lệnh. Cứng mà khiêm, ở chỗ trung chính mà chí được thi hành. Mềm đều thuận theo cứng, nên hanh thông nhỏ, lợi có chỗ đi, lợi gặp đại nhân.",
+    "explain": "Tốn là gió: len lỏi khắp nơi một cách mềm mại. Sức ảnh hưởng thật sự đến từ sự kiên trì nhắc lại, thấm dần, chứ không phải ra lệnh một lần.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "隨風，巽；君子以申命行事。",
     "hanviet": "Tùy phong, Tốn; quân tử dĩ thân mệnh hành sự.",
@@ -69,12 +77,17 @@
       "id": 1,
       "name": "Sơ Lục",
       "hanzi": "初六：進退，利武人之貞。",
-      "hanviet": "Sơ Lục: Tiến tuế, lợi võ nhân chi trinh.",
+      "hanviet": "Sơ Lục: Tiến thoái, lợi võ nhân chi trinh.",
       "translation": "Tiến tiếp hay lùi lại (lưỡng lự) — có lợi khi người lính quân sự giữ vững chính đáng.",
       "english": "The first line, magnetic, shows its subject now advancing, now retreating. It would be advantageous for her to have the firm correctness of a brave soldier.",
       "explain": "Vị trí thấp nhất, chưa biết hướng đi — cần sự quyết đoán của người lính (một người có bản lĩnh).",
       "itExample": "Team mới, chưa biết best practice — cần một tech lead/ architect quyết đoán, không phải yếu ớt lưỡng lự về direction.",
-      "lifeExample": "Khi còn trẻ, chưa biết đường đi — cần người mentor quyết đoán, có bản lĩnh hướng dẫn."
+      "lifeExample": "Khi còn trẻ, chưa biết đường đi — cần người mentor quyết đoán, có bản lĩnh hướng dẫn.",
+      "tieuTuong": {
+        "hanzi": "進退，志疑也。利武人之貞，志治也。",
+        "hanviet": "Tiến thoái, chí nghi dã. Lợi vũ nhân chi trinh, chí trị dã.",
+        "translation": "Tiến lùi do dự, vì chí còn nghi. Lợi cho sự bền của người võ, vì chí đã định."
+      }
     },
     {
       "id": 2,
@@ -85,7 +98,12 @@
       "english": "The second line, dynamic, shows penetration under a bed, and one employing diviners and exorcists in a way bordering on confusion. There will be good fortune and no error.",
       "explain": "Ảnh hưởng thấm sâu vào từng chi tiết — cần những người chuyên môn để làm rõ (dù phức tạp, confusion).",
       "itExample": "Áp dụng best practice vào từng góc codebase — cần code review kỹ, test cases chi tiết, documentation rõ — trông rối nhưng cuối cùng vẫn tốt.",
-      "lifeExample": "Thay đổi cách làm việc từng chi tiết nhỏ — cần hướng dẫn chi tiết, tưởng rối nhưng rồi nó sẽ thành thói quen tốt."
+      "lifeExample": "Thay đổi cách làm việc từng chi tiết nhỏ — cần hướng dẫn chi tiết, tưởng rối nhưng rồi nó sẽ thành thói quen tốt.",
+      "tieuTuong": {
+        "hanzi": "紛若之吉，得中也。",
+        "hanviet": "Phân nhược chi cát, đắc trung dã.",
+        "translation": "Cái tốt của sự tấp nập (cầu cúng), vì được trung."
+      }
     },
     {
       "id": 3,
@@ -96,7 +114,12 @@
       "english": "The third line, dynamic, shows its subject penetrating only by violent and repeated efforts. There will be occasion for regret.",
       "explain": "Ảnh hưởng quá liên tục, quá nhiều, quá mạnh — khiến người khác chán nản, mệt mỏi.",
       "itExample": "Enforce best practice quá aggressively (mandatory code review trên tất cả PR, mandatory daily sync meetings) — team sẽ chán nản, productivity giảm.",
-      "lifeExample": "Nhắc nhở/hỏi thăm ai đó liên tục quá nhiều — sẽ khiến họ chán nản, mất đi tình cảm ban đầu."
+      "lifeExample": "Nhắc nhở/hỏi thăm ai đó liên tục quá nhiều — sẽ khiến họ chán nản, mất đi tình cảm ban đầu.",
+      "tieuTuong": {
+        "hanzi": "頻巽之吝，志窮也。",
+        "hanviet": "Tần tốn chi lận, chí cùng dã.",
+        "translation": "Cái đáng tiếc của sự khiêm nhường lặp đi lặp lại, vì chí cùng quẫn."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "The fourth line, magnetic, shows all occasion for repentance in its subject passed away. She takes game for its threefold use in her hunting.",
       "explain": "Ảnh hưởng bắt đầu thấy kết quả — không còn hối tiếc (Lục Tứ = không còn nghi ngờ, có kết quả rõ ràng).",
       "itExample": "Sau vài sprint của agile transformation, bắt đầu thấy improvement: fewer bugs (benefit 1), faster release (benefit 2), team morale up (benefit 3) — không còn nghi ngờ là chúng ta đi đúng hướng.",
-      "lifeExample": "Sau vài tuần thay đổi thói quen, bắt đầu thấy kết quả tích cực — không còn hối tiếc quyết định đó."
+      "lifeExample": "Sau vài tuần thay đổi thói quen, bắt đầu thấy kết quả tích cực — không còn hối tiếc quyết định đó.",
+      "tieuTuong": {
+        "hanzi": "田獲三品，有功也。",
+        "hanviet": "Điền hoạch tam phẩm, hữu công dã.",
+        "translation": "Đi săn được ba loại thú, vì có công."
+      }
     },
     {
       "id": 5,
@@ -118,7 +146,12 @@
       "english": "The fifth line, dynamic, shows that with firm correctness there will be good fortune to its subject. All occasion for repentance will disappear, and all his movements will be advantageous.",
       "explain": "Vị trí cao nhất của thành công — ảnh hưởng đã hoàn toàn thấm nhuần, mọi người tự mình tuân phục mà không cần ép buộc.",
       "itExample": "Culture adoption đã hoàn toàn: không ai cần nhắc nhở, team tự mình ship quickly, tự mình test rigorously, tự mình review code của người khác — không còn lỗi tổ chức.",
-      "lifeExample": "Thay đổi thói quen đã hoàn toàn: nó trở thành tự động, không còn cần effort để maintain, toàn là lợi ích."
+      "lifeExample": "Thay đổi thói quen đã hoàn toàn: nó trở thành tự động, không còn cần effort để maintain, toàn là lợi ích.",
+      "tieuTuong": {
+        "hanzi": "九五之吉，位正中也。",
+        "hanviet": "Cửu Ngũ chi cát, vị chính trung dã.",
+        "translation": "Cái tốt của Cửu Ngũ, vì ngôi chính giữa."
+      }
     },
     {
       "id": 6,
@@ -129,7 +162,12 @@
       "english": "The sixth line, dynamic, shows penetration beneath a bed, and its subject having lost the axe with which he executed his decisions. However firm and correct he may try to be, there will be evil.",
       "explain": "Hào cuối cùng của Tốn — ảnh hưởng thấm sâu quá độ khiến lệch chuẩn, mất đi quyền tự chủ.",
       "itExample": "Best practice được dogmatic tới mức đó là nguy hiểm: team không còn có flexibility để quyết định khi cần exception — mất đi 'cây rìu' (công cụ quyết định) của mình, chỉ còn tuân theo automation/lệnh.",
-      "lifeExample": "Bị chi phối quá nhiều bởi thói quen/quy chuẩn — không còn có độc lập, tự quyết, mất đi sự linh hoạt của bản thân."
+      "lifeExample": "Bị chi phối quá nhiều bởi thói quen/quy chuẩn — không còn có độc lập, tự quyết, mất đi sự linh hoạt của bản thân.",
+      "tieuTuong": {
+        "hanzi": "巽在牀下，上窮也。喪其資斧，正乎凶也。",
+        "hanviet": "Tốn tại sàng hạ, thượng cùng dã. Táng kỳ tư phủ, chính hồ hung dã.",
+        "translation": "Khiêm nhường đến nằm dưới giường, vì ở trên đã cùng. Mất tiền và rìu, chính là xấu."
+      }
     }
   ],
 

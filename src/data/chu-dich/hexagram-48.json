@@ -10,9 +10,17 @@
 
   "judgment": {
     "hanzi": "井：改邑不改井，无喪无得，往來井井。汔至，亦未繘井，羸其瓶，凶。",
-    "hanviet": "Tỉnh: Cải ấp bất cải tỉnh, vô tang vô đắc, vãng lai tỉnh tỉnh. Khế chí, diệc vị thiên tỉnh, luy kỳ bình, hung.",
+    "hanviet": "Tỉnh: Cải ấp bất cải tỉnh, vô táng vô đắc, vãng lai tỉnh tỉnh. Ngật chí, diệc vị thiên tỉnh, luy kỳ bình, hung.",
     "translation": "Tỉnh (Giếng): thay đổi thành phố nhưng không thay đổi giếng, không mất không lợi, đi lại có nước uống. Gần đã tới (nước) nhưng chưa kéo được nước, dây xích giếng đứt, xấu.",
     "english": "Looking at Jing, we think of how the site of a town may be changed, while the fashion of its wells undergoes no change. The water never disappears and never receives great increase, and those who come and go can draw and enjoy benefit. If drawing is nearly accomplished, but before the rope reaches the water, the bucket is broken, this is evil."
+  },
+
+  "thoanTruyen": {
+    "hanzi": "巽乎水而上水，井；井養而不窮也。改邑不改井，乃以剛中也。汔至亦未繘井，未有功也。羸其瓶，是以凶也。",
+    "hanviet": "Tốn hồ thủy nhi thượng thủy, Tỉnh; Tỉnh dưỡng nhi bất cùng dã. Cải ấp bất cải Tỉnh, nãi dĩ cương trung dã. Ngật chí diệc vị duật Tỉnh, vị hữu công dã. Luy kỳ bình, thị dĩ hung dã.",
+    "translation": "Gỗ đi vào nước mà đưa nước lên, gọi là Tỉnh; giếng nuôi người mà không bao giờ cạn. Đổi ấp mà không đổi giếng, vì cứng mà giữ trung. Gần tới nơi mà dây chưa đến miệng giếng, là chưa có công. Làm vỡ bình, nên xấu.",
+    "explain": "Tỉnh (cái giếng) là hình ảnh của thứ phục vụ cộng đồng bền vững: làng có thể dời, giếng thì vẫn đó. Nhưng làm dở dang, gần xong mà đánh vỡ bình, thì mọi công sức thành vô ích.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
   },
 
   "daTuong": {
@@ -74,40 +82,60 @@
       "english": "A well so muddy that men will not drink of it; or an old well to which neither birds nor other creatures resort.",
       "explain": "Vị trí thấp nhất, giếng bị bùn (bẩn) — không ai sử dụng, thậm chí chim thú cũng không ghé.",
       "itExample": "API cũ, deprecated, documentation bẩn, response time quá lâu — không ai muốn dùng, ngay cả internal tools cũng quay sang dùng khác.",
-      "lifeExample": "Kỹ năng cũ, không được update, trở thành vô dụng — không ai muốn học hay thuê để làm."
+      "lifeExample": "Kỹ năng cũ, không được update, trở thành vô dụng — không ai muốn học hay thuê để làm.",
+      "tieuTuong": {
+        "hanzi": "井泥不食，下也。舊井无禽，時舍也。",
+        "hanviet": "Tỉnh nê bất thực, hạ dã. Cựu tỉnh vô cầm, thời xả dã.",
+        "translation": "Giếng bùn không ăn được, vì ở dưới thấp. Giếng cũ không có chim đến, vì đã bị thời bỏ."
+      }
     },
     {
       "id": 2,
       "name": "Cửu Nhị",
       "hanzi": "井谷射鮒，瓮敝漏。",
-      "hanviet": "Cửu Nhị: Tỉnh cốc xạ phúc, úng bệ lậu.",
+      "hanviet": "Cửu Nhị: Tỉnh cốc xạ phụ, úng bệ lậu.",
       "translation": "Cái giếng thung lũng bắn cá lươn, cái xô rách bị rỉ.",
       "english": "A well from which by a hole the water escapes and flows away to the shrimps, or one whose water leaks from a broken basket.",
       "explain": "Lấy nước nhưng xô bị rỉ — công sức mà không có lợi, dữ liệu chảy mất.",
       "itExample": "API bị hit nhiều request, bandwidth quá hạn, response chậm hay bị timeout — client nhận được data không đầy đủ, lỗi ngầm.",
-      "lifeExample": "Học được kiến thức mà tâm trí không tập trung, qua một tai vào tai kia — công sức mà kiến thức chảy mất."
+      "lifeExample": "Học được kiến thức mà tâm trí không tập trung, qua một tai vào tai kia — công sức mà kiến thức chảy mất.",
+      "tieuTuong": {
+        "hanzi": "井谷射鮒，无與也。",
+        "hanviet": "Tỉnh cốc xạ phụ, vô dữ dã.",
+        "translation": "Giếng chỉ bắn được cá diếc, vì không ai giúp."
+      }
     },
     {
       "id": 3,
       "name": "Cửu Tam",
       "hanzi": "井渫不食，為我心惻，可用汲，王明，並受其福。",
-      "hanviet": "Cửu Tam: Tỉnh tích bất thực, vi ngã tâm sát, khả dụng cấp, vương minh, tính thụ kỳ phước.",
+      "hanviet": "Cửu Tam: Tỉnh tiết bất thực, vi ngã tâm trắc, khả dụng cấp, vương minh, tính thụ kỳ phúc.",
       "translation": "Giếng được dọn sạch nhưng không ai uống, tôi thương cảm, có thể kéo nước, nếu vua sáng suốt, cả nước sẽ hưởng phúc.",
       "english": "A well cleared out but unused... if the king were intelligent, both he and we might receive benefit.",
       "explain": "Giếng sạch nhưng không ai biết hay không ai tin — cần vua (leader) phát hiện ra để khuyến khích tất cả dùng.",
       "itExample": "API được tối ưu tốt, đã clean up technical debt, nhưng team không biết dùng — cần leadership promotion, documentation, training để mọi người adopt.",
-      "lifeExample": "Chuẩn bị kỹ năng/sản phẩm tốt nhưng không ai biết — cần người đứng đầu ('vua') khám phá và khuyến khích mọi người dùng."
+      "lifeExample": "Chuẩn bị kỹ năng/sản phẩm tốt nhưng không ai biết — cần người đứng đầu ('vua') khám phá và khuyến khích mọi người dùng.",
+      "tieuTuong": {
+        "hanzi": "井渫不食，行惻也。求王明，受福也。",
+        "hanviet": "Tỉnh tiết bất thực, hành trắc dã. Cầu vương minh, thụ phúc dã.",
+        "translation": "Giếng đã nạo sạch mà không ai dùng, người đi đường cũng thương. Mong có vua sáng, để cùng hưởng phúc."
+      }
     },
     {
       "id": 4,
       "name": "Lục Tứ",
       "hanzi": "井甃，无咎。",
-      "hanviet": "Lục Tứ: Tỉnh chu, vô cữu.",
+      "hanviet": "Lục Tứ: Tỉnh trứu, vô cữu.",
       "translation": "Giếng được xây dựng (gạch lát), không có lỗi.",
       "english": "A well whose lining is well laid. There will be no error.",
       "explain": "Giếng được xây dựng chắc chắn — infra solid, không có lỗi.",
       "itExample": "API được design tốt, database schema solid, monitoring setup, no single point of failure — all good.",
-      "lifeExample": "Xây dựng nên cơ sở lâu dài cho bản thân (học tập, sức khỏe, mối quan hệ) — all solid, không lo sợ."
+      "lifeExample": "Xây dựng nên cơ sở lâu dài cho bản thân (học tập, sức khỏe, mối quan hệ) — all solid, không lo sợ.",
+      "tieuTuong": {
+        "hanzi": "井甃无咎，修井也。",
+        "hanviet": "Tỉnh trứu vô cữu, tu tỉnh dã.",
+        "translation": "Xây lại thành giếng thì không lỗi, vì đang sửa giếng."
+      }
     },
     {
       "id": 5,
@@ -118,7 +146,12 @@
       "english": "A clear, limpid well whose cold spring waters are freely drunk.",
       "explain": "Vị vua, giếng hoàn hảo, nước sạch lạnh, mọi người được hưởng — ideal state.",
       "itExample": "API mature, high performance, good uptime, user love it, adoption rate cao — nước lạnh sạch, mọi người muốn dùng.",
-      "lifeExample": "Người leader, giá trị rõ ràng, mọi người muốn học từ họ — như nước lạnh sạch mà ai cũng muốn uống."
+      "lifeExample": "Người leader, giá trị rõ ràng, mọi người muốn học từ họ — như nước lạnh sạch mà ai cũng muốn uống.",
+      "tieuTuong": {
+        "hanzi": "寒泉之食，中正也。",
+        "hanviet": "Hàn tuyền chi thực, trung chính dã.",
+        "translation": "Suối mát được múc ăn, vì trung chính."
+      }
     },
     {
       "id": 6,
@@ -129,7 +162,12 @@
       "english": "Water drawn up to the top of the well without difficulty. Sincere and dependable – great good fortune.",
       "explain": "Hào cuối, giếng hoàn toàn vận hành, nước dễ dàng được kéo lên, không cần ẩn giấu — thành công toàn vẹn.",
       "itExample": "API maturity level cao, tất cả metrics green, user adoption no friction, reliability 99.99%, không cần worry about failure.",
-      "lifeExample": "Đạt được nền tảng lâu dài, tất cả mọi thứ chảy tự nhiên, không cần che giấu hay lo lắng — thành công thực sự."
+      "lifeExample": "Đạt được nền tảng lâu dài, tất cả mọi thứ chảy tự nhiên, không cần che giấu hay lo lắng — thành công thực sự.",
+      "tieuTuong": {
+        "hanzi": "元吉在上，大成也。",
+        "hanviet": "Nguyên cát tại thượng, đại thành dã.",
+        "translation": "Rất tốt ở trên cùng, vì thành công lớn."
+      }
     }
   ],
 

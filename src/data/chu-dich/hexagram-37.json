@@ -15,6 +15,14 @@
     "english": "For the realisation of what is taught in Jia Ren, or the regulation of the family, it is advantageous that the wife be firm and correct."
   },
 
+  "thoanTruyen": {
+    "hanzi": "家人，女正位乎內，男正位乎外，男女正，天地之大義也。家人有嚴君焉，父母之謂也。父父，子子，兄兄，弟弟，夫夫，婦婦，而家道正；正家而天下定矣。",
+    "hanviet": "Gia Nhân, nữ chính vị hồ nội, nam chính vị hồ ngoại, nam nữ chính, thiên địa chi đại nghĩa dã. Gia Nhân hữu nghiêm quân yên, phụ mẫu chi vị dã. Phụ phụ, tử tử, huynh huynh, đệ đệ, phu phu, phụ phụ, nhi gia đạo chính; chính gia nhi thiên hạ định hĩ.",
+    "translation": "Gia Nhân: người nữ giữ đúng vị trí ở trong, người nam giữ đúng vị trí ở ngoài; nam nữ đều chính, đó là nghĩa lớn của trời đất. Trong nhà có người đứng đầu nghiêm trang, đó là cha mẹ. Cha ra cha, con ra con, anh ra anh, em ra em, chồng ra chồng, vợ ra vợ, thì đạo nhà chính; nhà chính thì thiên hạ định.",
+    "explain": "Gia Nhân bàn về nền nếp gia đình: mỗi người làm tròn vai trò của mình thì nhà yên, nhà yên thì xã hội yên. Phân vai trong nhà ở đây phản ánh xã hội cổ; ý cốt lõi là mỗi người có trách nhiệm rõ ràng.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "風自火出，家人；君子以言有物，而行有恆。",
     "hanviet": "Phong tự hỏa xuất, Gia Nhân; quân tử dĩ ngôn hữu vật, nhi hành hữu hằng.",
@@ -71,12 +79,17 @@
       "id": 1,
       "name": "Sơ Cửu",
       "hanzi": "初九：閑有家，悔亡。",
-      "hanviet": "Sơ Cửu:한hữu gia, hối vong.",
+      "hanviet": "Sơ Cửu: Nhàn hữu gia, hối vong.",
       "translation": "Thiết lập các quy tắc hạn chế trong gia đình; hối tiếc sẽ tiêu tan.",
       "english": "Establishing restrictive regulations in his household; (if he does this before there is need to do so), there will be occasion for repentance to disappear.",
       "explain": "Giai đoạn ban đầu cần thiết lập rõ ràng quy tắc, ranh giới — đặt nền móng đúng từ lúc đầu sẽ tránh được rắc rối sau này.",
       "itExample": "Team mới thành lập cần sớm định nghĩa rõ ràng: coding standard nào, review process thế nào, on-call rotation như thế nào — không nên chờ xảy ra conflict mới sửa, sửa sớm tránh được hối hận.",
-      "lifeExample": "Gia đình mới lập cần sớm thống nhất quy tắc (tiền bạc, trách nhiệm nhà cửa, kỳ vọng lẫn nhau) thay vì để mặc cho sự hiểu lầm tích tụ."
+      "lifeExample": "Gia đình mới lập cần sớm thống nhất quy tắc (tiền bạc, trách nhiệm nhà cửa, kỳ vọng lẫn nhau) thay vì để mặc cho sự hiểu lầm tích tụ.",
+      "tieuTuong": {
+        "hanzi": "閑有家，志未變也。",
+        "hanviet": "Nhàn hữu gia, chí vị biến dã.",
+        "translation": "Phòng giữ trong nhà, khi chí chưa thay đổi."
+      }
     },
     {
       "id": 2,
@@ -87,7 +100,12 @@
       "english": "No occasion to go anywhere else, but remaining in the central place and attending to the preparation of the food: through her firm correctness there will be good fortune.",
       "explain": "Hào này nói tới vai trò nội bộ — người này ở đúng vị trí giữa, chăm sóc những công việc căn bản của tổ chức, không cần 'khác biệt' hay 'nổi bật'; chỉ cần làm tốt vai trò của mình là đủ.",
       "itExample": "Một kỹ sư không cần phải 'leader' hay 'architect'; nếu ở role IC (Individual Contributor) chính và làm tốt công việc kỹ thuật căn bản, support team tốt, code review cẩn thận — đó là sự góp phần đủ tuyệt vời.",
-      "lifeExample": "Không phải ai cũng cần phải là lãnh đạo hay nổi bật; có thể đóng góp lớn lao bằng cách làm tốt công việc căn bản của mình với tâm huyết."
+      "lifeExample": "Không phải ai cũng cần phải là lãnh đạo hay nổi bật; có thể đóng góp lớn lao bằng cách làm tốt công việc căn bản của mình với tâm huyết.",
+      "tieuTuong": {
+        "hanzi": "六二之吉，順以巽也。",
+        "hanviet": "Lục Nhị chi cát, thuận dĩ tốn dã.",
+        "translation": "Cái tốt của Lục Nhị, là thuận mà khiêm."
+      }
     },
     {
       "id": 3,
@@ -98,7 +116,12 @@
       "english": "The members of the family are marked by a stern severity. There will be occasion for repentance, but there will be good fortune. When the women and children of the family are frivolous and silly, the end (of such a state) will be inauspicious.",
       "explain": "Cách quản lý với sự nghiêm khắc khi cần có thể gây cảm giác không thoải mái, nhưng kết quả cuối cùng là tốt. Ngược lại, quá bao dung (để vợ con 'vui chơi') dẫn tới mất kỷ luật, không bền vững.",
       "itExample": "Manager chặt chẽ yêu cầu code quality, deadline, accountability — có thể khiến team 'khó chịu' ngắn hạn, nhưng dài hạn tạo ra văn hóa kỷ luật. Ngược lại, manager quá 'vui vẻ' không có chuẩn mực gì sẽ dẫn tới suy thoái.",
-      "lifeExample": "Kỷ luật trong gia đình/đối với con em khi cần (chặt chẽ học hành, sức khỏe) dù gây cảm giác 'khắn', nhưng bền vững hơn là để tự do hơn dẫn tới lệch lạc."
+      "lifeExample": "Kỷ luật trong gia đình/đối với con em khi cần (chặt chẽ học hành, sức khỏe) dù gây cảm giác 'khắn', nhưng bền vững hơn là để tự do hơn dẫn tới lệch lạc.",
+      "tieuTuong": {
+        "hanzi": "家人嗃嗃，未失也；婦子嘻嘻，失家節也。",
+        "hanviet": "Gia nhân hác hác, vị thất dã; phụ tử hi hi, thất gia tiết dã.",
+        "translation": "Người nhà nghiêm khắc, chưa mất gì; vợ con cười đùa, mất nền nếp nhà."
+      }
     },
     {
       "id": 4,
@@ -109,7 +132,12 @@
       "english": "Wealth in the family is a cause of great fortune, (or prosperity).",
       "explain": "Khi người ở vị trí quyền lực dùng nó để đưa tài nguyên vào cho gia đình/tổ chức chung (thay vì chiếm hữu cá nhân), đó là dấu hiệu của lãnh đạo tốt.",
       "itExample": "Leader đi lobbying để xin thêm budget cho team, mua tools tốt cho team, invest trong training/growth của mọi người — dùng ảnh hưởng để làm giàu tổ chức chung, rất tốt.",
-      "lifeExample": "Người lãnh đạo gia đình dùng thu nhập/tài nguyên của mình để nâng cao chất lượng sống của cả gia đình (không chỉ tư túi cá nhân) — dấu hiệu của lãnh đạo tốt."
+      "lifeExample": "Người lãnh đạo gia đình dùng thu nhập/tài nguyên của mình để nâng cao chất lượng sống của cả gia đình (không chỉ tư túi cá nhân) — dấu hiệu của lãnh đạo tốt.",
+      "tieuTuong": {
+        "hanzi": "富家大吉，順在位也。",
+        "hanviet": "Phú gia đại cát, thuận tại vị dã.",
+        "translation": "Làm giàu cho nhà rất tốt, vì thuận mà ở đúng ngôi."
+      }
     },
     {
       "id": 5,
@@ -120,7 +148,12 @@
       "english": "The sovereign (in a family) in his position, — the wife and children stand in awe of him, and ultimately there is a feeling of propriety in the family.",
       "explain": "Lãnh đạo tối cao xuất hiện và quan tâm tới gia đình/tổ chức (không phải thường xuyên nhưng đúng lúc) — điều này tạo ra sự an tâm, uy tín, không phải sợ hãi mà là sự tôn trọng.",
       "itExample": "CEO hay top leader thỉnh thoảng 'show up' trong meeting team, hỏi thăm tiến độ, quan tâm đến đóng góp của thành viên — không phải spy mà là sự chú ý đúng lúc, tạo ra cảm giác được quan tâm.",
-      "lifeExample": "Cha mẹ tuy bận rộn, nhưng thỉnh thoảng chú ý tới con em, hỏi thăm, chia sẻ quan tâm — có sự hiện diện của lãnh đạo tạo ra an tâm."
+      "lifeExample": "Cha mẹ tuy bận rộn, nhưng thỉnh thoảng chú ý tới con em, hỏi thăm, chia sẻ quan tâm — có sự hiện diện của lãnh đạo tạo ra an tâm.",
+      "tieuTuong": {
+        "hanzi": "王假有家，交相愛也。",
+        "hanviet": "Vương cách hữu gia, giao tương ái dã.",
+        "translation": "Vua đến với nhà mình, vì cùng thương yêu nhau."
+      }
     },
     {
       "id": 6,
@@ -131,7 +164,12 @@
       "english": "There is sincerity and faith, and also a show of dignity and respect, — at last there will be good fortune.",
       "explain": "Hào cuối của lãnh đạo gia đình: kết hợp hoàn hảo giữa 'có tâm' (sincerity, tin tưởng) và 'có uy' (authority, sự tôn trọng quy tắc) — đó là hình mẫu lãnh đạo lý tưởng.",
       "itExample": "Một leader được nhân viên yêu mến vừa vì đó là người tốt bụng (sincerity) vừa vì có quy chuẩn rõ ràng, không bị 'điều hòa' (dignity) — kết hợp này tạo ra văn hóa tổ chức bền vững.",
-      "lifeExample": "Cha mẹ tốt là người có tâm thương con nhưng cũng giữ được uy tín, quy tắc — không phải bạn của con, mà là hình mẫu đáng tôn trọng."
+      "lifeExample": "Cha mẹ tốt là người có tâm thương con nhưng cũng giữ được uy tín, quy tắc — không phải bạn của con, mà là hình mẫu đáng tôn trọng.",
+      "tieuTuong": {
+        "hanzi": "威如之吉，反身之謂也。",
+        "hanviet": "Uy như chi cát, phản thân chi vị dã.",
+        "translation": "Cái tốt của sự uy nghiêm, là nói việc tự xét lại mình."
+      }
     }
   ],
 

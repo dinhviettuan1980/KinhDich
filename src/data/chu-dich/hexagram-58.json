@@ -15,6 +15,14 @@
     "english": "Dui intimates that (under its conditions) there will be progress and attainment. (But) it will be advantageous to be firm and correct."
   },
 
+  "thoanTruyen": {
+    "hanzi": "兌，說也。剛中而柔外，說以利貞，是以順乎天，而應乎人。說以先民，民忘其勞；說以犯難，民忘其死；說之大，民勸矣哉！",
+    "hanviet": "Đoài, duyệt dã. Cương trung nhi nhu ngoại, duyệt dĩ lợi trinh, thị dĩ thuận hồ thiên, nhi ứng hồ nhân. Duyệt dĩ tiên dân, dân vong kỳ lao; duyệt dĩ phạm nạn, dân vong kỳ tử; duyệt chi đại, dân khuyến hĩ tai!",
+    "translation": "Đoài là vui. Cứng ở trong mà mềm ở ngoài, vui mà lợi bền, nên thuận với trời mà ứng với người. Lấy niềm vui đi trước dân, dân quên cả nhọc nhằn; lấy niềm vui mà vượt khó, dân quên cả cái chết; cái lớn của niềm vui, là dân tự khuyến khích nhau!",
+    "explain": "Đoài là đầm nước, là niềm vui. Niềm vui đúng nghĩa: bên trong vững vàng, bên ngoài hoà nhã. Người lãnh đạo tạo được niềm vui thật sự thì mọi người tự nguyện gánh việc khó.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "麗澤，兌；君子以朋友講習。",
     "hanviet": "Lệ trạch, Đoài; quân tử dĩ bằng hữu giảng tập.",
@@ -84,7 +92,12 @@
       "english": "The first NINE, undivided, shows the pleasure of (inward) harmony. There will be good fortune.",
       "explain": "Hào đầu, thấp nhất, chưa bị tác động từ ngoài — niềm vui xuất phát từ nội tâm hài hòa, chưa pha tạp mưu tính, nên tốt.",
       "itExample": "Team mới thành lập giao tiếp cởi mở, thẳng thắn ngay từ đầu (kickoff meeting chân thành, không political agenda) — nền tảng hợp tác tốt.",
-      "lifeExample": "Mối quan hệ mới bắt đầu bằng sự chân thành, vui vẻ tự nhiên, không toan tính — dễ bền lâu."
+      "lifeExample": "Mối quan hệ mới bắt đầu bằng sự chân thành, vui vẻ tự nhiên, không toan tính — dễ bền lâu.",
+      "tieuTuong": {
+        "hanzi": "和兌之吉，行未疑也。",
+        "hanviet": "Hòa đoài chi cát, hành vị nghi dã.",
+        "translation": "Cái tốt của niềm vui hoà nhã, vì hành động chưa có gì đáng ngờ."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "The second NINE, undivided, shows the pleasure arising from (inward) sincerity. There will be good fortune. Occasion for repentance will disappear.",
       "explain": "Gần hào Lục Tam âm nhu (dễ bị dụ dỗ) nhưng vẫn giữ được lòng tin thực làm gốc cho niềm vui, nên dù có nguy cơ vẫn tốt.",
       "itExample": "Engineer giữ vững nguyên tắc kỹ thuật dù bị áp lực từ phía không đáng tin cậy xung quanh — kết quả review vẫn tích cực.",
-      "lifeExample": "Giữ lòng tin thật với người thân dù xung quanh có cám dỗ/thị phi — mối quan hệ vẫn bền, không phải hối tiếc."
+      "lifeExample": "Giữ lòng tin thật với người thân dù xung quanh có cám dỗ/thị phi — mối quan hệ vẫn bền, không phải hối tiếc.",
+      "tieuTuong": {
+        "hanzi": "孚兌之吉，信志也。",
+        "hanviet": "Phu đoài chi cát, tín chí dã.",
+        "translation": "Cái tốt của niềm vui có lòng tin, vì tin vào chí của mình."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "The third SIX, divided, shows its subject bringing round himself whatever can give pleasure. There will be evil.",
       "explain": "Hào âm nhu duy nhất ở vị trí không chính, chủ động chạy theo, lôi kéo niềm vui từ bên ngoài thay vì từ nội tâm — thiếu nguyên tắc, dẫn tới xấu.",
       "itExample": "Sản phẩm chạy theo mọi xu hướng/feature request chỉ để làm hài lòng số đông, không có định hướng riêng — dễ mất phương hướng, chất lượng giảm.",
-      "lifeExample": "Cố lấy lòng người khác bằng mọi giá, đánh mất chính kiến — dẫn tới hậu quả không tốt."
+      "lifeExample": "Cố lấy lòng người khác bằng mọi giá, đánh mất chính kiến — dẫn tới hậu quả không tốt.",
+      "tieuTuong": {
+        "hanzi": "來兌之凶，位不當也。",
+        "hanviet": "Lai đoài chi hung, vị bất đáng dã.",
+        "translation": "Cái xấu của niềm vui tìm đến, vì ngôi không xứng."
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "The fourth NINE, undivided, shows its subject deliberating about what to seek his pleasure in, and not at rest. He borders on what would be injurious, but there will be cause for joy.",
       "explain": "Ở gần vị trí lãnh đạo nhưng cũng gần hào xấu Lục Tam — phải cân nhắc kỹ, giữ khoảng cách rõ ràng với ảnh hưởng tiêu cực mới đạt được niềm vui bền vững.",
       "itExample": "Trước khi merge một dependency hấp dẫn nhưng chưa rõ nguồn gốc, cân nhắc kỹ rủi ro bảo mật, kiên quyết loại bỏ lựa chọn kém chất lượng — quyết định đúng mang lại lợi ích lâu dài.",
-      "lifeExample": "Đắn đo giữa hai lựa chọn hấp dẫn nhưng biết rạch ròi tránh xa lựa chọn có hại — cuối cùng chọn đúng sẽ vui thật sự."
+      "lifeExample": "Đắn đo giữa hai lựa chọn hấp dẫn nhưng biết rạch ròi tránh xa lựa chọn có hại — cuối cùng chọn đúng sẽ vui thật sự.",
+      "tieuTuong": {
+        "hanzi": "九四之喜，有慶也。",
+        "hanviet": "Cửu Tứ chi hỷ, hữu khánh dã.",
+        "translation": "Niềm mừng của Cửu Tứ, vì có phúc."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "The fifth NINE, undivided, shows its subject trusting in one who would injure him. The situation is perilous.",
       "explain": "Vị trí lãnh đạo trung chính nhưng ở sát hào Thượng Lục âm nhu có thể dẫn dụ — cảnh báo: người ở đỉnh cao dễ bị kẻ xu nịnh bên cạnh làm lung lay.",
       "itExample": "Leader tin tưởng cấp quyền truy cập cao cho một thành viên/đối tác chưa được kiểm chứng đầy đủ — dù hệ thống đang ổn định, đây vẫn là lỗ hổng rủi ro cần giám sát.",
-      "lifeExample": "Người ở vị trí cao dễ bị vây quanh bởi những lời tâng bốc — cần tỉnh táo nhận ra ai thật lòng, ai đang lợi dụng."
+      "lifeExample": "Người ở vị trí cao dễ bị vây quanh bởi những lời tâng bốc — cần tỉnh táo nhận ra ai thật lòng, ai đang lợi dụng.",
+      "tieuTuong": {
+        "hanzi": "孚于剝，位正當也。",
+        "hanviet": "Phu vu bác, vị chính đáng dã.",
+        "translation": "Tin vào kẻ bóc mòn mình, dù ngôi chính đáng."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "The topmost SIX, divided, shows the pleasure of its subject in leading and attracting others.",
       "explain": "Hào cuối cùng, ở vị trí ngoài cùng — chủ động dẫn dắt, lan tỏa niềm vui ra bên ngoài; kết quả tốt hay xấu tùy vào động cơ dẫn dắt là chân thành hay chỉ để lôi kéo.",
       "itExample": "Một senior/influencer trong cộng đồng dev chủ động lan tỏa một công nghệ/tư duy mới ra cộng đồng rộng — hiệu ứng tốt hay xấu tùy vào việc dẫn dắt có thực chất hay chỉ là hype.",
-      "lifeExample": "Một người có sức ảnh hưởng chủ động rủ rê, lôi kéo bạn bè tham gia hoạt động chung — kết quả tùy vào việc đó có ý nghĩa thật hay chỉ theo phong trào."
+      "lifeExample": "Một người có sức ảnh hưởng chủ động rủ rê, lôi kéo bạn bè tham gia hoạt động chung — kết quả tùy vào việc đó có ý nghĩa thật hay chỉ theo phong trào.",
+      "tieuTuong": {
+        "hanzi": "上六引兌，未光也。",
+        "hanviet": "Thượng Lục dẫn đoài, vị quang dã.",
+        "translation": "Thượng Lục dẫn dụ niềm vui, vì chưa sáng tỏ."
+      }
     }
   ],
 

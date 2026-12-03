@@ -15,6 +15,14 @@
     "english": "Lü (Treading) suggests the idea of one treading on the tail of a tiger, which does not bite him. There will be progress and success."
   },
 
+  "thoanTruyen": {
+    "hanzi": "履，柔履剛也。說而應乎乾，是以履虎尾，不咥人，亨，利貞。剛中正，履帝位而不疚，光明也。",
+    "hanviet": "Lý, nhu Lý cương dã. Duyệt nhi ứng hồ Càn, thị dĩ Lý hổ vĩ, bất điệt nhân, hanh, lợi trinh. Cương trung chính, Lý đế vị nhi bất cứu, quang minh dã.",
+    "translation": "Lý là mềm dẫm lên cứng. Vui vẻ mà ứng với Càn, nên dẫm đuôi hổ mà hổ không cắn người, hanh thông, lợi bền. Cứng, trung và chính, ở ngôi vua mà không áy náy, vì sáng suốt.",
+    "explain": "Lý là cách cư xử khi đi bên cạnh kẻ mạnh: giữ lễ, hoà nhã và chính đáng thì có thể đi qua nguy hiểm mà không bị hại.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "上天下澤，履；君子以辨上下，定民志。",
     "hanviet": "Thượng thiên hạ trạch, Lý; quân tử dĩ biện thượng hạ, định dân chí.",
@@ -84,7 +92,12 @@
       "english": "The first line, undivided, shows its subject treading his accustomed path. If he go forward, there will be no error.",
       "explain": "Ở vị trí khởi đầu, giữ nếp sống và cách hành xử giản dị, đúng bản phận — tiến bước theo cách tự nhiên của mình thì không gặp lỗi.",
       "itExample": "Dùng đúng convention và cấu hình mặc định khi mới bắt đầu một project, không vội tùy biến phức tạp — nền tảng an toàn để tiến xa hơn.",
-      "lifeExample": "Người mới vào môi trường mới cứ giữ phong cách chân thật, giản dị của bản thân, không cần phô trương để gây ấn tượng — vẫn tiến bước tốt."
+      "lifeExample": "Người mới vào môi trường mới cứ giữ phong cách chân thật, giản dị của bản thân, không cần phô trương để gây ấn tượng — vẫn tiến bước tốt.",
+      "tieuTuong": {
+        "hanzi": "素履之往，獨行願也。",
+        "hanviet": "Tố lý chi vãng, độc hành nguyện dã.",
+        "translation": "Cứ giản dị mà đi, là một mình làm theo điều mình mong."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "The second line, undivided, shows its subject treading the path that is level and easy;—a quiet and solitary man, to whom, if he be firm and correct, there will be good fortune.",
       "explain": "Ở vị trí giữa, có nội lực vững vàng, con đường trước mắt thông thoáng — không cần phô trương, chỉ cần giữ sự điềm tĩnh, chính trực.",
       "itExample": "Engineer âm thầm làm việc theo đúng best-practice đã kiểm chứng, không chạy theo trend ồn ào — hệ thống chạy ổn định, ít bug phát sinh.",
-      "lifeExample": "Sống lặng lẽ, tập trung làm đúng việc mình tin là đúng, không cần sự công nhận ồn ào — vẫn đạt kết quả tốt về lâu dài."
+      "lifeExample": "Sống lặng lẽ, tập trung làm đúng việc mình tin là đúng, không cần sự công nhận ồn ào — vẫn đạt kết quả tốt về lâu dài.",
+      "tieuTuong": {
+        "hanzi": "幽人貞吉，中不自亂也。",
+        "hanviet": "U nhân trinh cát, trung bất tự loạn dã.",
+        "translation": "Người ẩn dật giữ bền thì tốt, vì lòng trung không tự rối loạn."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "The third line, divided, shows a one-eyed man (who thinks he) can see; a lame man (who thinks he) can walk well; one who treads on the tail of a tiger and is bitten. (All this indicates) ill fortune. We have a (mere) bravo acting the part of a great ruler.",
       "explain": "Vị trí bất chính (âm ở hào lẻ), năng lực không đủ mà lại chủ quan tự tin thái quá — hành động vượt quá khả năng thật sự thì gặp họa.",
       "itExample": "Junior dev tự tin cho rằng mình đã hiểu rõ toàn bộ hệ thống rồi tự ý sửa code production mà không qua review — gây outage nghiêm trọng.",
-      "lifeExample": "Đánh giá sai năng lực bản thân, nhận việc quá sức rồi hành xử như một chuyên gia thực thụ — dễ gây hậu quả xấu cho chính mình và người xung quanh."
+      "lifeExample": "Đánh giá sai năng lực bản thân, nhận việc quá sức rồi hành xử như một chuyên gia thực thụ — dễ gây hậu quả xấu cho chính mình và người xung quanh.",
+      "tieuTuong": {
+        "hanzi": "眇能視，不足以有明也。跛能履，不足以與行也。咥人之凶，位不當也。武人為于大君，志剛也。",
+        "hanviet": "Miễu năng thị, bất túc dĩ hữu minh dã. Bả năng lý, bất túc dĩ dữ hành dã. Điệt nhân chi hung, vị bất đáng dã. Vũ nhân vi vu đại quân, chí cương dã.",
+        "translation": "Mắt chột mà nhìn, không đủ để thấy rõ. Chân què mà đi, không đủ để đi cùng ai. Cái xấu của việc bị hổ cắn, vì ngôi không xứng. Kẻ vũ phu làm việc cho vua, vì chí quá cứng."
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "The fourth line, undivided, shows its subject treading on the tail of a tiger. He becomes full of apprehensive caution, and in the end there will be good fortune.",
       "explain": "Ở gần vị trí cao (kề hào 5 — vua), việc phải làm vẫn nguy hiểm như trước, nhưng nếu luôn thận trọng, dè dặt thì sẽ vượt qua an toàn.",
       "itExample": "Deploy hotfix trực tiếp lên production (nguy hiểm) nhưng có checklist đầy đủ, rollback plan sẵn sàng, theo dõi sát sao — cuối cùng thành công.",
-      "lifeExample": "Nhận nhiệm vụ rủi ro cao (đàm phán quan trọng, quyết định lớn) nhưng chuẩn bị kỹ lưỡng, thận trọng từng bước — kết quả tốt đẹp."
+      "lifeExample": "Nhận nhiệm vụ rủi ro cao (đàm phán quan trọng, quyết định lớn) nhưng chuẩn bị kỹ lưỡng, thận trọng từng bước — kết quả tốt đẹp.",
+      "tieuTuong": {
+        "hanzi": "愬愬終吉，志行也。",
+        "hanviet": "Sách sách chung cát, chí hành dã.",
+        "translation": "Run sợ, thận trọng thì cuối cùng tốt, vì chí được thi hành."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "The fifth line, undivided, shows the resolute tread of its subject. Though he be firm and correct, there will be peril.",
       "explain": "Ở ngôi vua, quyền lực và sự quyết đoán tột độ dễ khiến chủ quan; dù hành xử đúng đắn vẫn cần đề phòng vì vị trí cao luôn tiềm ẩn rủi ro.",
       "itExample": "Người có toàn quyền admin hệ thống, thao tác dứt khoát không cần hỏi ai — dù đúng quy trình vẫn nên cẩn trọng vì một sai sót nhỏ ảnh hưởng toàn hệ thống.",
-      "lifeExample": "Người lãnh đạo ra quyết định nhanh, dứt khoát — dù đúng đắn, quyền lực cao vẫn luôn đi kèm rủi ro cần sự tỉnh táo thường trực."
+      "lifeExample": "Người lãnh đạo ra quyết định nhanh, dứt khoát — dù đúng đắn, quyền lực cao vẫn luôn đi kèm rủi ro cần sự tỉnh táo thường trực.",
+      "tieuTuong": {
+        "hanzi": "夬履貞厲，位正當也。",
+        "hanviet": "Quải lý trinh lệ, vị chính đáng dã.",
+        "translation": "Quả quyết mà đi, bền mà nguy, vì ngôi chính đáng."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "The sixth line, undivided, tells us to look at (the whole course) that is trodden, and examine the presage which that gives. If it be complete and without failure, there will be great good fortune.",
       "explain": "Hào cuối cùng — tổng kết cả hành trình. Nhìn lại toàn bộ quá trình hành xử, nếu suốt đường đi đều đúng đắn trọn vẹn thì đại cát.",
       "itExample": "Post-mortem cuối dự án: review lại toàn bộ quy trình từ đầu tới cuối — nếu mọi bước đều tuân thủ đúng chuẩn thì dự án thành công bền vững.",
-      "lifeExample": "Ở cuối một chặng đường dài (sự nghiệp, dự án lớn), nhìn lại cách mình đã hành xử suốt quá trình — nếu giữ được sự chính trực trọn vẹn thì gặt hái thành quả lớn."
+      "lifeExample": "Ở cuối một chặng đường dài (sự nghiệp, dự án lớn), nhìn lại cách mình đã hành xử suốt quá trình — nếu giữ được sự chính trực trọn vẹn thì gặt hái thành quả lớn.",
+      "tieuTuong": {
+        "hanzi": "元吉在上，大有慶也。",
+        "hanviet": "Nguyên cát tại thượng, đại hữu khánh dã.",
+        "translation": "Rất tốt ở trên cùng, có nhiều phúc lớn."
+      }
     }
   ],
 

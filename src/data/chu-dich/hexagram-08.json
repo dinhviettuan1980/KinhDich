@@ -10,9 +10,17 @@
 
   "judgment": {
     "hanzi": "比：吉。原筮元永貞，无咎。不寧方來，後夫凶。",
-    "hanviet": "Tỉ: Cát. Nguyên phệ nguyên vĩnh trinh, vô cữu. Bất ninh phương lai, hậu phu hung.",
+    "hanviet": "Tỉ: Cát. Nguyên thệ nguyên vĩnh trinh, vô cữu. Bất ninh phương lai, hậu phu hung.",
     "translation": "Tỉ (Liên kết, thân gần): tốt lành. Xét lại từ gốc, như bói lại lần đầu, thấy giữ được sự lớn lao, lâu bền, chính đính thì không có lỗi. Những ai chưa yên ổn sẽ tìm đến quy thuận; kẻ đến sau cùng, chậm trễ do dự, sẽ gặp xấu.",
     "english": "Pî indicates that (under the conditions which it supposes) there is good fortune. But let (the principal party intended in it) re-examine himself, (as if) by divination, whether his virtue be great, unintermitting, and firm. If it be so, there will be no error. Those who have not rest will then come to him; and with those who are (too) late in coming it will be ill."
+  },
+
+  "thoanTruyen": {
+    "hanzi": "比，吉也。比，輔也，下順從也。原筮，元永貞，无咎，以剛中也。不寧方來，上下應也。後夫凶，其道窮也。",
+    "hanviet": "Tỉ, cát dã. Tỉ, phụ dã, hạ thuận tòng dã. Nguyên thệ, nguyên vĩnh trinh, vô cữu, dĩ cương trung dã. Bất ninh phương lai, thượng hạ ứng dã. Hậu phu hung, kỳ đạo cùng dã.",
+    "translation": "Tỉ là tốt lành. Tỉ là giúp đỡ, kẻ dưới thuận theo. Xét kỹ lại, giữ điều căn bản, bền lâu, chính đáng thì không lỗi, vì hào cứng ở giữa. Người chưa yên cũng kéo đến, vì trên dưới ứng nhau. Kẻ đến sau thì xấu, vì đường đã cùng.",
+    "explain": "Gắn kết và liên minh: mọi người tụ về quanh một trung tâm đáng tin. Nhưng phải tự xét động cơ của mình, và đừng chần chừ đến lúc cơ hội đã qua.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
   },
 
   "daTuong": {
@@ -84,7 +92,12 @@
       "english": "The first line, divided, shows its subject seeking by his sincerity to win the attachment of his object. There will be no error. Let (the breast) be full of sincerity as an earthenware vessel is of its contents, and it will in the end bring other advantages.",
       "explain": "Nền tảng của mọi liên kết bền vững phải bắt đầu từ sự thành tín thật lòng, không phải thủ đoạn — thành tín 'đầy' như vò sành sẽ tự nhiên thu hút thêm những điều tốt đẹp khác.",
       "itExample": "Xây dựng uy tín với cộng đồng open-source bằng cách minh bạch, giữ đúng cam kết (changelog rõ ràng, phản hồi issue đầy đủ) ngay từ đầu — uy tín tích lũy dần sẽ tự nhiên thu hút thêm contributor và người dùng.",
-      "lifeExample": "Xây dựng một mối quan hệ mới bằng sự chân thành thật lòng ngay từ đầu, không toan tính — sự chân thành đủ đầy sẽ tự nhiên thu hút thêm nhiều điều tốt đẹp khác."
+      "lifeExample": "Xây dựng một mối quan hệ mới bằng sự chân thành thật lòng ngay từ đầu, không toan tính — sự chân thành đủ đầy sẽ tự nhiên thu hút thêm nhiều điều tốt đẹp khác.",
+      "tieuTuong": {
+        "hanzi": "比之初六，有它吉也。",
+        "hanviet": "Tỉ chi Sơ Lục, hữu tha cát dã.",
+        "translation": "Hào Sơ Lục của Tỉ, có điều tốt khác đến."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "In the second line, divided, we see the movement towards union and attachment proceeding from the inward (mind). With firm correctness there will be good fortune.",
       "explain": "Sự gắn kết đẹp nhất là khi xuất phát tự nhiên từ nội tâm, không bị ép buộc hay vì lợi ích bên ngoài — vị trí trung chính của hào này phản ánh sự liên kết đúng đắn, bền vững.",
       "itExample": "Một thành viên team gắn bó với dự án vì thực sự tin vào giá trị/mission của nó, không chỉ vì lương thưởng — sự gắn kết này bền vững và tạo ra chất lượng công việc tốt hơn.",
-      "lifeExample": "Mối quan hệ bền vững nhất là khi cả hai bên gắn bó với nhau từ sự chân thành nội tâm, không phải vì tính toán lợi ích bên ngoài."
+      "lifeExample": "Mối quan hệ bền vững nhất là khi cả hai bên gắn bó với nhau từ sự chân thành nội tâm, không phải vì tính toán lợi ích bên ngoài.",
+      "tieuTuong": {
+        "hanzi": "比之自內，不自失也。",
+        "hanviet": "Tỉ chi tự nội, bất tự thất dã.",
+        "translation": "Thân nhau từ bên trong, không tự đánh mất mình."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "In the third line, divided, we see its subject seeking for union with such as ought not to be associated with.",
       "explain": "Hào ngắn nhất và duy nhất không nói rõ hậu quả — nhưng ý nghĩa đã rõ ràng trong chính lời hào: liên kết sai đối tượng luôn tiềm ẩn rủi ro nghiêm trọng, đây là lời cảnh báo về việc chọn đối tác/liên minh.",
       "itExample": "Tích hợp với một thư viện/vendor thiếu uy tín, không được maintain tốt, hoặc hợp tác với đối tác thiếu minh bạch — rủi ro tiềm ẩn có thể kéo sập cả hệ thống của mình về sau.",
-      "lifeExample": "Kết giao, hợp tác với người thiếu đạo đức hoặc không phù hợp giá trị của mình — dù trước mắt có vẻ ổn, về lâu dài luôn tiềm ẩn rủi ro lớn."
+      "lifeExample": "Kết giao, hợp tác với người thiếu đạo đức hoặc không phù hợp giá trị của mình — dù trước mắt có vẻ ổn, về lâu dài luôn tiềm ẩn rủi ro lớn.",
+      "tieuTuong": {
+        "hanzi": "比之匪人，不亦傷乎！",
+        "hanviet": "Tỉ chi phỉ nhân, bất diệc thương hồ!",
+        "translation": "Thân với kẻ không ra gì, chẳng đáng buồn sao!"
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "In the fourth line, divided, we see its subject seeking for union with the one beyond himself. With firm correctness there will be good fortune.",
       "explain": "Biết tìm kiếm liên kết với người/nguồn lực tốt hơn ở 'bên ngoài' phạm vi hạn hẹp của mình (ứng với hào Cửu Ngũ, vị vua sáng suốt) — mở rộng liên kết đúng hướng mang lại kết quả tốt.",
       "itExample": "Một startup nhỏ chủ động tìm kiếm liên minh/đối tác chiến lược lớn hơn, uy tín hơn, thay vì chỉ loanh quanh trong mạng lưới nội bộ hạn hẹp — mở rộng kết nối đúng hướng giúp phát triển nhanh hơn.",
-      "lifeExample": "Chủ động mở rộng mối quan hệ, tìm kiếm sự kết nối với người giỏi hơn, đáng tin cậy hơn bên ngoài phạm vi quen thuộc của mình — đây là cách phát triển bản thân hiệu quả."
+      "lifeExample": "Chủ động mở rộng mối quan hệ, tìm kiếm sự kết nối với người giỏi hơn, đáng tin cậy hơn bên ngoài phạm vi quen thuộc của mình — đây là cách phát triển bản thân hiệu quả.",
+      "tieuTuong": {
+        "hanzi": "外比於賢，以從上也。",
+        "hanviet": "Ngoại tỉ ư hiền, dĩ tòng thượng dã.",
+        "translation": "Bên ngoài thân với người hiền, là để theo người trên."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "The fifth line, undivided, affords the most illustrious instance of seeking union and attachment. (We seem to see in it) the king urging his pursuit of the game (only) in three directions, and allowing the escape of all the animals before him, while the people of his towns do not warn one another (to prevent it). There will be good fortune.",
       "explain": "Hào tốt nhất của quẻ Tỉ — kiểu liên kết lý tưởng: cởi mở, không ép buộc, chừa đường lui cho người/thú, đến mức người dân tin tưởng nhau tự nhiên mà không cần răn đe, giám sát lẫn nhau.",
       "itExample": "Một cộng đồng/API mở cho phép người dùng tự do rời đi bất cứ lúc nào, không lock-in, dễ export dữ liệu — lại chính là điều khiến người dùng tự nguyện gắn bó lâu dài nhất; tin cậy đến từ sự cởi mở, không phải ràng buộc.",
-      "lifeExample": "Một cộng đồng/gia đình lành mạnh là nơi mọi người tự nguyện gắn bó, tôn trọng quyền tự do của nhau, không cần kiểm soát hay đề phòng lẫn nhau — đây là kiểu liên kết bền vững và đẹp đẽ nhất."
+      "lifeExample": "Một cộng đồng/gia đình lành mạnh là nơi mọi người tự nguyện gắn bó, tôn trọng quyền tự do của nhau, không cần kiểm soát hay đề phòng lẫn nhau — đây là kiểu liên kết bền vững và đẹp đẽ nhất.",
+      "tieuTuong": {
+        "hanzi": "顯比之吉，位正中也。舍逆取順，失前禽也。邑人不誡，上使中也。",
+        "hanviet": "Hiển tỉ chi cát, vị chính trung dã. Xả nghịch thủ thuận, thất tiền cầm dã. Ấp nhân bất giới, thượng sử trung dã.",
+        "translation": "Cái tốt của sự thân rõ ràng, vì ngôi chính giữa. Bỏ kẻ chống, lấy kẻ thuận, nên mất con thú phía trước. Người trong ấp không cần răn, vì người trên dùng đạo trung."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "In the topmost line, divided, we see one seeking union and attachment without having taken the first step (to such an end). There will be evil.",
       "explain": "Hào cuối, quá muộn để bắt đầu liên kết mà thiếu nền tảng, thiếu sự chuẩn bị/dẫn dắt ngay từ đầu — đây chính là hậu quả của 'hậu phu hung' (kẻ đến sau cùng gặp xấu) đã cảnh báo ngay trong lời quẻ.",
       "itExample": "Một thành viên/đối tác tham gia hệ sinh thái quá trễ, không có ai bảo trợ/hướng dẫn hội nhập ngay từ đầu — dễ bị lạc lõng, không theo kịp chuẩn mực chung, dẫn tới thất bại trong việc hòa nhập.",
-      "lifeExample": "Cố gắng xây dựng mối quan hệ/gia nhập một tập thể mà không có sự chuẩn bị, không có ai dẫn dắt ngay từ đầu, thường dẫn tới cảm giác lạc lõng và khó hòa nhập thực sự."
+      "lifeExample": "Cố gắng xây dựng mối quan hệ/gia nhập một tập thể mà không có sự chuẩn bị, không có ai dẫn dắt ngay từ đầu, thường dẫn tới cảm giác lạc lõng và khó hòa nhập thực sự.",
+      "tieuTuong": {
+        "hanzi": "比之无首，无所終也。",
+        "hanviet": "Tỉ chi vô thủ, vô sở chung dã.",
+        "translation": "Thân nhau mà không có đầu mối, thì không có kết cục."
+      }
     }
   ],
 

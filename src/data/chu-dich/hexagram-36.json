@@ -15,6 +15,14 @@
     "english": "Ming Yi indicates that in the circumstances which it denotes it will be advantageous to realise the difficulty (of the position), and maintain firm correctness."
   },
 
+  "thoanTruyen": {
+    "hanzi": "明入地中，明夷。內文明而外柔順，以蒙大難，文王以之。利艱貞，晦其明也，內難而能正其志，箕子以之。",
+    "hanviet": "Minh nhập địa trung, Minh Di. Nội văn minh nhi ngoại nhu thuận, dĩ mông đại nạn, Văn Vương dĩ chi. Lợi gian trinh, hối kỳ minh dã, nội nạn nhi năng chính kỳ chí, Cơ Tử dĩ chi.",
+    "translation": "Ánh sáng đi vào trong đất, gọi là Minh Di. Bên trong văn minh mà bên ngoài mềm thuận, để chịu nạn lớn, Văn Vương đã làm như thế. Lợi khi khó mà giữ bền, là che giấu ánh sáng của mình; trong nhà có nạn mà vẫn giữ được chí ngay, Cơ Tử đã làm như thế.",
+    "explain": "Minh Di là thời người sáng suốt bị tổn hại. Cách sống: giữ sự sáng bên trong, bên ngoài nhẫn nhịn, không phô bày, như Văn Vương bị giam và Cơ Tử giả điên dưới vua bạo.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "明入地中，明夷；君子以蒞眾，用晦而明。",
     "hanviet": "Minh nhập địa trung, Minh Di; quân tử dĩ lị chúng, dụng hối nhi minh.",
@@ -74,7 +82,12 @@
       "english": "The first line, undivided, shows a bird flying, but drooping its wings. The superior man, in a similar case, when active and pursuing his journey, may be three days without eating; and wherever he goes, he may meet with (unfavourable) remarks from the people of the place.",
       "explain": "Ngay từ đầu đã nhận ra dấu hiệu nguy hiểm và chủ động rời đi sớm — dù phải chịu thiệt thòi (đói, bị đàm tiếu) nhưng đó là cái giá cần thiết để tránh vướng sâu vào hoàn cảnh xấu.",
       "itExample": "Nhận ra sớm dấu hiệu công ty/dự án đang đi vào ngõ cụt (văn hóa độc hại, quản lý áp đặt) và chủ động tìm đường rút lui ngay, dù phải chịu giai đoạn khó khăn tài chính/sự nghiệp ngắn hạn — vẫn tốt hơn kẹt lại lâu dài.",
-      "lifeExample": "Rời khỏi một mối quan hệ hay môi trường độc hại ngay khi nhận ra dấu hiệu đầu tiên, dù phải chịu điều tiếng hay khó khăn tạm thời — về lâu dài vẫn là lựa chọn đúng."
+      "lifeExample": "Rời khỏi một mối quan hệ hay môi trường độc hại ngay khi nhận ra dấu hiệu đầu tiên, dù phải chịu điều tiếng hay khó khăn tạm thời — về lâu dài vẫn là lựa chọn đúng.",
+      "tieuTuong": {
+        "hanzi": "君子于行，義不食也。",
+        "hanviet": "Quân tử vu hành, nghĩa bất thực dã.",
+        "translation": "Người quân tử lên đường, theo lẽ không ăn."
+      }
     },
     {
       "id": 2,
@@ -85,7 +98,12 @@
       "english": "The second line, divided, shows its subject, in the condition denoted by Ming Yi, wounded in the left thigh. If he saves himself by the strength of a (galloping) horse, there will be good fortune.",
       "explain": "Đã chịu tổn thương thật sự, nhưng nhờ có phương tiện đủ mạnh (kỹ năng, quan hệ, nguồn lực dự phòng) mà thoát hiểm kịp thời.",
       "itExample": "Bị ảnh hưởng thật sự bởi một quyết định sai của tổ chức (mất dự án, mất uy tín một phần), nhưng nhờ kỹ năng vững và mạng lưới quan hệ tốt (CV mạnh, referral) mà nhanh chóng tìm được vị trí mới tốt hơn.",
-      "lifeExample": "Chịu tổn thất thật sự trong một biến cố (mất việc, đổ vỡ), nhưng nhờ có nền tảng tài chính/kỹ năng/bạn bè vững chắc từ trước mà vượt qua nhanh và an toàn."
+      "lifeExample": "Chịu tổn thất thật sự trong một biến cố (mất việc, đổ vỡ), nhưng nhờ có nền tảng tài chính/kỹ năng/bạn bè vững chắc từ trước mà vượt qua nhanh và an toàn.",
+      "tieuTuong": {
+        "hanzi": "六二之吉，順以則也。",
+        "hanviet": "Lục Nhị chi cát, thuận dĩ tắc dã.",
+        "translation": "Cái tốt của Lục Nhị, là thuận mà theo phép tắc."
+      }
     },
     {
       "id": 3,
@@ -96,7 +114,12 @@
       "english": "The third line, undivided, (shows its subject) hunting in the south, and taking the great chief (of the darkness). He should not be (too) hasty in trying to (make everything at once) correct.",
       "explain": "Cuối cùng cũng có cơ hội và đủ sức xử lý gốc rễ vấn đề (bắt kẻ đầu sỏ) — nhưng cảnh báo quan trọng là không nên nóng vội thay đổi toàn bộ cục diện ngay lập tức, cần từng bước.",
       "itExample": "Cuối cùng tìm ra và có quyền xử lý root cause của một vấn đề mãn tính trong hệ thống (ví dụ: thay thế hẳn 1 dependency độc hại) — nhưng nên làm theo lộ trình từng bước (phased migration) thay vì rip-and-replace ngay lập tức, tránh gây thêm hỗn loạn.",
-      "lifeExample": "Sau cùng có đủ vị thế để giải quyết tận gốc một vấn đề đã kéo dài — nhưng nên xử lý từ từ, có kế hoạch, thay vì làm đảo lộn mọi thứ cùng lúc."
+      "lifeExample": "Sau cùng có đủ vị thế để giải quyết tận gốc một vấn đề đã kéo dài — nhưng nên xử lý từ từ, có kế hoạch, thay vì làm đảo lộn mọi thứ cùng lúc.",
+      "tieuTuong": {
+        "hanzi": "南狩之志，乃大得也。",
+        "hanviet": "Nam thú chi chí, nãi đại đắc dã.",
+        "translation": "Chí của việc săn phía nam, là được lớn."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "The fourth line, divided, (shows its subject) penetrating (as it were) into the left side of the belly (of the dark ruler). He gets the real mind of Ming Yi, and quits the gate and courtyard (of the palace).",
       "explain": "Đã hiểu thấu bản chất thật sự của hoàn cảnh xấu (thấy rõ nội tình) — và từ sự hiểu đó, chọn cách rút lui đúng lúc thay vì tiếp tục ở lại.",
       "itExample": "Sau khi hiểu rõ căn nguyên thật sự của một môi trường làm việc có vấn đề (không phải do mình, mà do cấu trúc/lãnh đạo), quyết định âm thầm rút lui một cách có chuẩn bị thay vì cố ở lại sửa những gì không thể sửa.",
-      "lifeExample": "Sau khi thật sự hiểu rõ bản chất một mối quan hệ hay tổ chức không thể thay đổi được, chọn cách rời đi trong yên bình thay vì tiếp tục cố gắng vô ích."
+      "lifeExample": "Sau khi thật sự hiểu rõ bản chất một mối quan hệ hay tổ chức không thể thay đổi được, chọn cách rời đi trong yên bình thay vì tiếp tục cố gắng vô ích.",
+      "tieuTuong": {
+        "hanzi": "入于左腹，獲心意也。",
+        "hanviet": "Nhập vu tả phúc, hoạch tâm ý dã.",
+        "translation": "Vào bên trái bụng, là biết được tâm ý."
+      }
     },
     {
       "id": 5,
@@ -118,7 +146,12 @@
       "english": "The fifth line, divided, shows the case of the count of Ji in the time of Ming Yi. It will be advantageous to be firm and correct.",
       "explain": "Điển tích Cơ Tử giả điên để bảo toàn tính mạng và giữ được sự sáng suốt bên trong dưới thời bạo chúa — hào này là hình mẫu chuẩn mực cho cách 'giấu sáng' đúng đắn nhất trong cả quẻ.",
       "itExample": "Một kỹ sư giỏi tạm thời chấp nhận làm những việc 'kém hào nhoáng' hơn năng lực thật của mình trong một tổ chức không lành mạnh, âm thầm giữ kỹ năng và đạo đức nghề nghiệp, chờ thời điểm thích hợp để phát huy trở lại.",
-      "lifeExample": "Chấp nhận 'ẩn mình', không phô trương tài năng hay chính kiến trong một hoàn cảnh bất lợi, nhưng bên trong vẫn giữ vững nguyên tắc và giá trị bản thân."
+      "lifeExample": "Chấp nhận 'ẩn mình', không phô trương tài năng hay chính kiến trong một hoàn cảnh bất lợi, nhưng bên trong vẫn giữ vững nguyên tắc và giá trị bản thân.",
+      "tieuTuong": {
+        "hanzi": "箕子之貞，明不可息也。",
+        "hanviet": "Cơ Tử chi trinh, minh bất khả tức dã.",
+        "translation": "Sự bền của Cơ Tử, ánh sáng không thể tắt."
+      }
     },
     {
       "id": 6,
@@ -129,7 +162,12 @@
       "english": "The sixth line, divided, shows the case of one who, without light, (only) produces darkness. At first he ascended to heaven; afterwards he goes down into the earth.",
       "explain": "Hào cuối cùng chỉ chính thế lực gây ra bóng tối — từng ở đỉnh cao quyền lực (lên tới trời), nhưng bản chất thiếu sáng suốt tất yếu dẫn tới sụp đổ (rơi xuống đất).",
       "itExample": "Một tổ chức/lãnh đạo từng ở đỉnh cao thành công nhờ che giấu thông tin và kiểm soát độc đoán, nhưng thiếu minh bạch thật sự (không có observability, không lắng nghe phản hồi) tất yếu dẫn tới sụp đổ khi vấn đề tích tụ đủ lớn.",
-      "lifeExample": "Một người/thế lực từng ở đỉnh cao nhờ che giấu và áp bức, nhưng vì thiếu sự sáng suốt và chính trực thật sự, sớm muộn cũng sẽ suy sụp."
+      "lifeExample": "Một người/thế lực từng ở đỉnh cao nhờ che giấu và áp bức, nhưng vì thiếu sự sáng suốt và chính trực thật sự, sớm muộn cũng sẽ suy sụp.",
+      "tieuTuong": {
+        "hanzi": "初登于天，照四國也。後入于地，失則也。",
+        "hanviet": "Sơ đăng vu thiên, chiếu tứ quốc dã. Hậu nhập vu địa, thất tắc dã.",
+        "translation": "Lúc đầu lên tới trời, chiếu sáng bốn nước. Sau rơi vào đất, vì mất phép tắc."
+      }
     }
   ],
 

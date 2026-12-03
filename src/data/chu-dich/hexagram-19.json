@@ -15,6 +15,14 @@
     "english": "Lin (indicates that under the conditions supposed in it) there will be great progress and success, while it will be advantageous to be firmly correct. In the eighth month there will be evil."
   },
 
+  "thoanTruyen": {
+    "hanzi": "臨，剛浸而長。說而順，剛中而應，大亨以正，天之道也。至于八月有凶，消不久也。",
+    "hanviet": "Lâm, cương tẩm nhi trưởng. Duyệt nhi thuận, cương trung nhi ứng, đại hanh dĩ chính, thiên chi đạo dã. Chí vu bát nguyệt hữu hung, tiêu bất cửu dã.",
+    "translation": "Lâm: cứng dần dần lớn lên. Vui mà thuận, cứng giữ trung lại có ứng, rất hanh thông nhờ chính đáng, đó là đạo của trời. Đến tháng tám thì có điều xấu, vì sự suy tiêu không còn lâu nữa.",
+    "explain": "Lâm là thời đang lên, như mùa xuân. Nhưng ngay khi thịnh cũng phải nhớ: đà lên nào rồi cũng đến lúc xuống, nên phải chuẩn bị trước.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "澤上有地，臨；君子以教思无窮，容保民无疆。",
     "hanviet": "Trạch thượng hữu địa, Lâm; quân tử dĩ giáo tư vô cùng, dung bảo dân vô cương.",
@@ -74,7 +82,12 @@
       "english": "The first NINE, undivided, shows its subject advancing in company (with the subject of the second line). Through his firm correctness there will be good fortune.",
       "explain": "Hào đầu trong hai hào Dương đang lên, được hào 2 hỗ trợ cùng tiến — nếu giữ đúng nguyên tắc sẽ tốt lành.",
       "itExample": "Hai thành viên mới cùng dẫn dắt một sáng kiến mới trong công ty, hỗ trợ lẫn nhau và tuân thủ đúng quy trình — kết quả thuận lợi.",
-      "lifeExample": "Bắt đầu một mối hợp tác mới với người cùng chí hướng, cùng tiến bước và giữ đúng cam kết ban đầu sẽ mang lại kết quả tốt."
+      "lifeExample": "Bắt đầu một mối hợp tác mới với người cùng chí hướng, cùng tiến bước và giữ đúng cam kết ban đầu sẽ mang lại kết quả tốt.",
+      "tieuTuong": {
+        "hanzi": "咸臨貞吉，志行正也。",
+        "hanviet": "Hàm lâm trinh cát, chí hành chính dã.",
+        "translation": "Cùng cảm mà đến, bền thì tốt, vì chí hướng làm điều chính."
+      }
     },
     {
       "id": 2,
@@ -85,7 +98,12 @@
       "english": "The second NINE, undivided, shows its subject advancing in company (with the subject of the first line). There will be good fortune; (advancing) will be in every way advantageous.",
       "explain": "Được hào 5 (vị vua) ứng hợp, tiến lên thuận lợi mọi mặt.",
       "itExample": "Một tính năng được cả đội kỹ thuật lẫn ban lãnh đạo đồng thuận ủng hộ — triển khai thuận lợi ở mọi khía cạnh.",
-      "lifeExample": "Khi cả hai phía — bản thân và người dẫn dắt — đều đồng lòng, con đường tiến tới gần như không gặp trở ngại."
+      "lifeExample": "Khi cả hai phía — bản thân và người dẫn dắt — đều đồng lòng, con đường tiến tới gần như không gặp trở ngại.",
+      "tieuTuong": {
+        "hanzi": "咸臨，吉无不利；未順命也。",
+        "hanviet": "Hàm lâm, cát vô bất lợi; vị thuận mệnh dã.",
+        "translation": "Cùng cảm mà đến, tốt, không gì không lợi, vì chưa phải là chỉ thuận theo mệnh."
+      }
     },
     {
       "id": 3,
@@ -96,7 +114,12 @@
       "english": "The third SIX, divided, shows one well pleased (indeed) to advance, (but whose action) will be in no way advantageous. If he become anxious about it (however), there will be no error.",
       "explain": "Tiếp cận bằng cách lấy lòng, nịnh hót thì không mang lại giá trị thật — nhưng nếu tự nhận ra và lo sửa thì vẫn tránh được lỗi.",
       "itExample": "Quản lý chỉ nói lời hoa mỹ với đội nhóm mà không hành động thực chất sẽ không hiệu quả — nhưng nếu kịp nhận ra và điều chỉnh cách quản lý thì vẫn cứu vãn được.",
-      "lifeExample": "Chỉ lấy lòng người khác bằng lời nói ngọt ngào mà không có hành động thực chất sẽ không bền — cần tự nhận thức và thay đổi."
+      "lifeExample": "Chỉ lấy lòng người khác bằng lời nói ngọt ngào mà không có hành động thực chất sẽ không bền — cần tự nhận thức và thay đổi.",
+      "tieuTuong": {
+        "hanzi": "甘臨，位不當也。既憂之，咎不長也。",
+        "hanviet": "Cam lâm, vị bất đáng dã. Ký ưu chi, cữu bất trường dã.",
+        "translation": "Đến bằng lời ngọt, vì ngôi không xứng. Đã biết lo thì lỗi không kéo dài."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "The fourth SIX, divided, shows one advancing in the highest mode. There will be no error.",
       "explain": "Ở vị trí gần hào 5 (vua), biết tận tâm hết mức trong việc tiếp cận và hỗ trợ, nên không mắc lỗi.",
       "itExample": "Quản lý cấp trung sát sao hỗ trợ đội ngũ, hết lòng vì công việc và cấp trên — không phát sinh sai sót lớn.",
-      "lifeExample": "Hết lòng, tận tâm chăm sóc và tiếp cận người thân hay cấp trên đúng cách sẽ không có gì đáng trách."
+      "lifeExample": "Hết lòng, tận tâm chăm sóc và tiếp cận người thân hay cấp trên đúng cách sẽ không có gì đáng trách.",
+      "tieuTuong": {
+        "hanzi": "至臨无咎，位當也。",
+        "hanviet": "Chí lâm vô cữu, vị đáng dã.",
+        "translation": "Đến tận nơi thì không lỗi, vì ngôi xứng."
+      }
     },
     {
       "id": 5,
@@ -118,7 +146,12 @@
       "english": "The fifth SIX, divided, shows the advance of wisdom, such as befits the great ruler. There will be good fortune.",
       "explain": "Vị trí lãnh đạo, biết dùng người hiền tài, dùng trí tuệ để quản lý thay vì tự mình ôm hết — đây là đạo lãnh đạo đúng đắn.",
       "itExample": "CTO biết giao quyền cho đúng người giỏi, dùng dữ liệu và trí tuệ tập thể để ra quyết định thay vì vi mô hóa mọi thứ — đội ngũ vận hành trơn tru.",
-      "lifeExample": "Người lãnh đạo giỏi biết lắng nghe, dùng trí tuệ và tin tưởng người dưới thay vì ôm đồm — đó là đạo lãnh đạo đúng đắn."
+      "lifeExample": "Người lãnh đạo giỏi biết lắng nghe, dùng trí tuệ và tin tưởng người dưới thay vì ôm đồm — đó là đạo lãnh đạo đúng đắn.",
+      "tieuTuong": {
+        "hanzi": "大君之宜，行中之謂也。",
+        "hanviet": "Đại quân chi nghi, hành trung chi vị dã.",
+        "translation": "Điều phù hợp của bậc vua lớn, nghĩa là làm theo đạo trung."
+      }
     },
     {
       "id": 6,
@@ -129,7 +162,12 @@
       "english": "The sixth SIX, divided, shows the advance of honesty and generosity. There will be good fortune, and no error.",
       "explain": "Hào cuối, dù ở xa nhất nhưng vẫn giữ được tấm lòng chân thành, hậu hĩnh khi tiếp cận người khác — kết quả vẫn tốt lành.",
       "itExample": "Người cố vấn dày dạn kinh nghiệm vẫn hết lòng, chân thành hỗ trợ đội ngũ dù không còn ở vị trí trung tâm — luôn được tin tưởng.",
-      "lifeExample": "Dù ở xa hay đã lớn tuổi, vẫn giữ được tấm lòng chân thành, hậu đãi với người xung quanh — luôn được quý mến."
+      "lifeExample": "Dù ở xa hay đã lớn tuổi, vẫn giữ được tấm lòng chân thành, hậu đãi với người xung quanh — luôn được quý mến.",
+      "tieuTuong": {
+        "hanzi": "敦臨之吉，志在內也。",
+        "hanviet": "Đôn lâm chi cát, chí tại nội dã.",
+        "translation": "Cái tốt của sự đến với lòng thành hậu, vì chí ở bên trong."
+      }
     }
   ],
 

@@ -15,6 +15,14 @@
     "english": "Thun indicates successful progress (in its circumstances). To a small extent it will (still) be advantageous to be firm and correct."
   },
 
+  "thoanTruyen": {
+    "hanzi": "遯亨，遯而亨也。剛當位而應，與時行也。小利貞，浸而長也。遯之時義大矣哉！",
+    "hanviet": "Độn hanh, Độn nhi hanh dã. Cương đáng vị nhi ứng, dữ thời hành dã. Tiểu lợi trinh, tẩm nhi trưởng dã. Độn chi thời nghĩa đại hĩ tai!",
+    "translation": "Độn hanh thông, là lui ẩn mà được hanh thông. Hào cứng đúng ngôi mà có ứng, vì biết đi cùng thời. Chút lợi khi giữ bền, vì âm đang dần dần lớn lên. Ý nghĩa của thời Độn lớn lao thay!",
+    "explain": "Độn là rút lui đúng lúc khi thế xấu đang lên. Rút lui chủ động không phải là thua: giữ được lực lượng, giữ được nguyên tắc, chờ thời.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "天下有山，遯；君子以遠小人，不惡而嚴。",
     "hanviet": "Thiên hạ hữu sơn, Độn; quân tử dĩ viễn tiểu nhân, bất ố nhi nghiêm.",
@@ -84,7 +92,12 @@
       "english": "The first SIX, divided, shows a retiring tail. The position is perilous. No movement in any direction should be made.",
       "explain": "Hào thấp nhất, rút lui chậm nhất (như cái đuôi đi sau cùng) — đã ở thế nguy hiểm nên tốt nhất là án binh bất động, không nên cố làm thêm gì mà chỉ nên chờ thời cơ rút lui an toàn hơn.",
       "itExample": "Một service đã đến lúc phải sunset nhưng vẫn cố thêm tính năng mới vào phút chót — làm vậy chỉ tăng thêm rủi ro; lúc này tốt nhất là dừng mọi thay đổi, chỉ tập trung vào kế hoạch rút lui an toàn.",
-      "lifeExample": "Nhận ra mình đang ở tình thế bất lợi, chậm chân hơn người khác trong việc rút lui — lúc này không nên liều lĩnh làm thêm gì mạo hiểm, chỉ nên thận trọng chờ thời cơ."
+      "lifeExample": "Nhận ra mình đang ở tình thế bất lợi, chậm chân hơn người khác trong việc rút lui — lúc này không nên liều lĩnh làm thêm gì mạo hiểm, chỉ nên thận trọng chờ thời cơ.",
+      "tieuTuong": {
+        "hanzi": "遯尾之厲，不往何災也。",
+        "hanviet": "Độn vĩ chi lệ, bất vãng hà tai dã.",
+        "translation": "Cái nguy của việc lui sau cùng, nếu không đi thì có tai vạ gì."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "The second SIX, divided, shows its subject holding (his purpose) fast as if by a (thong made from the) hide of a yellow ox, which cannot be broken.",
       "explain": "Dù đang trong thế phải rút lui, hào này vẫn giữ vững nguyên tắc, ý chí kiên định như bị buộc chặt — sự kiên định về giá trị cốt lõi này không đổi dù hoàn cảnh bên ngoài đang thay đổi.",
       "itExample": "Dù đang deprecate 1 hệ thống cũ, team vẫn kiên quyết giữ đúng cam kết về chất lượng dữ liệu migration (không cẩu thả vì 'sắp bỏ rồi') — nguyên tắc cốt lõi không đổi dù đang trong giai đoạn rút lui.",
-      "lifeExample": "Dù đang rời khỏi 1 vị trí hay mối quan hệ, vẫn giữ vững các giá trị và cam kết cốt lõi của mình — sự kiên định này không phụ thuộc vào hoàn cảnh đang thay đổi."
+      "lifeExample": "Dù đang rời khỏi 1 vị trí hay mối quan hệ, vẫn giữ vững các giá trị và cam kết cốt lõi của mình — sự kiên định này không phụ thuộc vào hoàn cảnh đang thay đổi.",
+      "tieuTuong": {
+        "hanzi": "執用黃牛，固志也。",
+        "hanviet": "Chấp dụng hoàng ngưu, cố chí dã.",
+        "translation": "Buộc bằng da trâu vàng, vì chí vững chắc."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "The third NINE, undivided, shows one retiring but bound,—to his distress and peril. (If he were to deal with his binders as in) nourishing a servant or concubine, it would be fortunate for him.",
       "explain": "Muốn rút lui nhưng còn vướng bận trách nhiệm/quan hệ ràng buộc — gây khó khăn thực sự; giải pháp là xử lý đúng mực những ràng buộc nhỏ (trách nhiệm hạn chế) trong khi vẫn từng bước rút khỏi cái lớn.",
       "itExample": "Muốn rời khỏi 1 dự án lớn nhưng vẫn còn vướng vài trách nhiệm nhỏ (support, bàn giao) — xử lý tốt những trách nhiệm nhỏ này trước khi rút lui hoàn toàn là cách làm đúng đắn, tránh bỏ lại hậu quả.",
-      "lifeExample": "Muốn rút khỏi một hoàn cảnh khó khăn nhưng còn vướng bận trách nhiệm với người khác — hoàn thành tốt những bổn phận nhỏ trước khi dứt khoát rời đi là cách hành xử có trách nhiệm."
+      "lifeExample": "Muốn rút khỏi một hoàn cảnh khó khăn nhưng còn vướng bận trách nhiệm với người khác — hoàn thành tốt những bổn phận nhỏ trước khi dứt khoát rời đi là cách hành xử có trách nhiệm.",
+      "tieuTuong": {
+        "hanzi": "係遯之厲，有疾憊也。畜臣妾吉，不可大事也。",
+        "hanviet": "Hệ độn chi lệ, hữu tật bị dã. Súc thần thiếp cát, bất khả đại sự dã.",
+        "translation": "Cái nguy của việc lui mà còn vướng víu, vì có bệnh mệt mỏi. Nuôi tôi tớ thì tốt, nhưng không thể làm việc lớn."
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "The fourth NINE, undivided, shows its subject retiring notwithstanding his likings. In a superior man this will lead to good fortune; a small man cannot attain to this.",
       "explain": "Rút lui khi vẫn còn tình cảm, sự quyến luyến với điều mình từ bỏ — đây là thử thách thực sự của ý chí; chỉ người có bản lĩnh (quân tử) mới vượt qua được sự lưu luyến để làm điều đúng đắn.",
       "itExample": "Quyết định deprecate 1 tính năng do chính mình dày công xây dựng dù vẫn còn 'tình cảm' với nó — đây là quyết định khó, đòi hỏi sự khách quan và bản lĩnh thực sự của người kỹ sư trưởng thành.",
-      "lifeExample": "Từ bỏ một điều mình yêu thích nhưng không còn phù hợp (công việc, mối quan hệ) đòi hỏi bản lĩnh thực sự — không phải ai cũng đủ dũng khí vượt qua sự lưu luyến để làm điều đúng."
+      "lifeExample": "Từ bỏ một điều mình yêu thích nhưng không còn phù hợp (công việc, mối quan hệ) đòi hỏi bản lĩnh thực sự — không phải ai cũng đủ dũng khí vượt qua sự lưu luyến để làm điều đúng.",
+      "tieuTuong": {
+        "hanzi": "君子好遯，小人否也。",
+        "hanviet": "Quân tử hảo độn, tiểu nhân bĩ dã.",
+        "translation": "Người quân tử biết lui đúng lúc, kẻ tiểu nhân thì không."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "The fifth NINE, undivided, shows its subject retiring in an admirable way. With firm correctness there will be good fortune.",
       "explain": "Vị trí lãnh đạo, rút lui đúng thời điểm, đúng cách, được mọi người kính trọng — đây là hình mẫu lý tưởng của 'nghệ thuật rút lui': chủ động, đàng hoàng, không để tình thế ép buộc.",
       "itExample": "Một sản phẩm/dịch vụ được deprecate đúng lúc, với thông báo rõ ràng, timeline hợp lý và migration path đầy đủ — đây là hình mẫu graceful shutdown lý tưởng, được cả người dùng lẫn team đánh giá cao.",
-      "lifeExample": "Rời khỏi một vị trí lãnh đạo hay vai trò quan trọng đúng lúc, chủ động và đàng hoàng — đây là cách rút lui được mọi người ngưỡng mộ và ghi nhớ."
+      "lifeExample": "Rời khỏi một vị trí lãnh đạo hay vai trò quan trọng đúng lúc, chủ động và đàng hoàng — đây là cách rút lui được mọi người ngưỡng mộ và ghi nhớ.",
+      "tieuTuong": {
+        "hanzi": "嘉遯貞吉，以正志也。",
+        "hanviet": "Gia độn trinh cát, dĩ chính chí dã.",
+        "translation": "Lui một cách tốt đẹp, bền thì tốt, vì chí ngay chính."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "The topmost NINE, undivided, shows its subject retiring in a noble way. It will be advantageous in every respect.",
       "explain": "Hào cao nhất, xa nhất khỏi mọi ràng buộc — rút lui hoàn toàn thanh thản, dứt khoát, không chút vướng bận; đây là kết quả tốt đẹp nhất của cả quá trình rút lui đúng đắn.",
       "itExample": "Một hệ thống legacy được retire hoàn toàn, sạch sẽ, không còn dependency nào vướng lại — đội ngũ có thể hoàn toàn tập trung vào hướng đi mới mà không phải lo bảo trì gì cho cái cũ nữa.",
-      "lifeExample": "Hoàn toàn buông bỏ một giai đoạn cũ của cuộc đời (công việc, mối quan hệ) một cách thanh thản, dứt khoát, không còn vướng bận gì — đây là trạng thái tự do và nhẹ nhõm nhất."
+      "lifeExample": "Hoàn toàn buông bỏ một giai đoạn cũ của cuộc đời (công việc, mối quan hệ) một cách thanh thản, dứt khoát, không còn vướng bận gì — đây là trạng thái tự do và nhẹ nhõm nhất.",
+      "tieuTuong": {
+        "hanzi": "肥遯，无不利；无所疑也。",
+        "hanviet": "Phì độn, vô bất lợi; vô sở nghi dã.",
+        "translation": "Lui ung dung, không gì không lợi, vì không có điều gì phải nghi ngại."
+      }
     }
   ],
 

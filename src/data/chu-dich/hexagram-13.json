@@ -15,6 +15,14 @@
     "english": "Thung Zăn (Fellowship with Men) appears here (as we find it) in the (remote districts of the) country, indicating progress and success. It will be advantageous to cross the great stream. It will be advantageous to maintain the firm correctness of a superior man."
   },
 
+  "thoanTruyen": {
+    "hanzi": "同人，柔得位得中，而應乎乾，曰同人。同人曰，同人于野，亨。利涉大川，乾行也。文明以健，中正而應，君子正也。唯君子為能通天下之志。",
+    "hanviet": "Đồng Nhân, nhu đắc vị đắc trung, nhi ứng hồ Càn, viết Đồng Nhân. Đồng Nhân viết, Đồng Nhân vu dã, hanh. Lợi thiệp đại xuyên, Càn hành dã. Văn minh dĩ kiện, trung chính nhi ứng, quân tử chính dã. Duy quân tử vi năng thông thiên hạ chi chí.",
+    "translation": "Đồng Nhân: hào mềm được ngôi, được giữa, lại ứng với Càn, gọi là Đồng Nhân. Đồng Nhân nói: hợp với người ở nơi đồng rộng thì hanh thông, lợi qua sông lớn, vì đó là việc của Càn. Văn minh mà mạnh, trung chính mà có ứng, đó là cái chính của người quân tử. Chỉ người quân tử mới thông được chí của thiên hạ.",
+    "explain": "Đoàn kết thật sự cần sự công khai, rộng mở (ở nơi đồng rộng), không phải phe nhóm. Người hiểu được nguyện vọng chung của mọi người mới tập hợp được thiên hạ.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "天與火，同人；君子以類族辨物。",
     "hanviet": "Thiên dữ hỏa, Đồng Nhân; quân tử dĩ loại tộc biện vật.",
@@ -84,7 +92,12 @@
       "english": "The first line, undivided, shows its subject at the gate with the representatives of the union of men. There will be no error.",
       "explain": "Khởi đầu, kết hợp ở cổng — nơi mở để mọi người có thể bước vào. Vị trí đúng để bắt đầu một liên minh, chưa có áp lực, chưa có lỗi.",
       "itExample": "Khởi động một dự án mã nguồn mở hay công khai tuyên bố về hợp tác — mở rộng lời mời cho cộng đồng ở điểm bắt đầu, chưa quá phức tạp.",
-      "lifeExample": "Bắt đầu một nhóm bạn hay tổ chức tự nguyện ở giai đoạn sơ khai, cổng mở để mọi người tham gia — đây là cách xây dựng lâu dài đúng đắn."
+      "lifeExample": "Bắt đầu một nhóm bạn hay tổ chức tự nguyện ở giai đoạn sơ khai, cổng mở để mọi người tham gia — đây là cách xây dựng lâu dài đúng đắn.",
+      "tieuTuong": {
+        "hanzi": "出門同人，又誰咎也。",
+        "hanviet": "Xuất môn đồng nhân, hựu thùy cữu dã.",
+        "translation": "Ra cửa hợp với người, ai trách được."
+      }
     },
     {
       "id": 2,
@@ -95,18 +108,28 @@
       "english": "The second line, divided, shows one who seeks fellowship and union with the members of his family. There will be occasion for repentance.",
       "explain": "Kết hợp nhưng chỉ giới hạn ở những người quen, một tộc — lúc này vòng tròn còn hẹp, bó buộc, dễ có tiếc nuối.",
       "itExample": "Dự án chỉ cho phép thành viên nội bộ hoặc people you know tham gia — bộ lộc quá hẹp làm giới hạn tiềm năng tăng trưởng.",
-      "lifeExample": "Nhóm bạn chỉ tuyển người quen, bạn bè cũ của thành viên hiện tại — thiếu góc nhìn mới, dễ lạc hậu so với cộng đồng rộng lớn."
+      "lifeExample": "Nhóm bạn chỉ tuyển người quen, bạn bè cũ của thành viên hiện tại — thiếu góc nhìn mới, dễ lạc hậu so với cộng đồng rộng lớn.",
+      "tieuTuong": {
+        "hanzi": "同人于宗，吝道也。",
+        "hanviet": "Đồng nhân vu tông, lận đạo dã.",
+        "translation": "Chỉ hợp với người cùng họ, đó là con đường đáng tiếc."
+      }
     },
     {
       "id": 3,
       "name": "Cửu Tam",
       "hanzi": "九三：伏戎于莽，升其高陵，三歲不興。",
-      "hanviet": "Cửu Tam: Phục quân vu mãng, thăng kỳ cao lăng, tam tuế bất hưng.",
+      "hanviet": "Cửu Tam: Phục nhung vu mãng, thăng kỳ cao lăng, tam tuế bất hưng.",
       "translation": "Ẩn giấu quân đội trong bụi rậm, leo lên đỉnh cao, ba năm không có động tĩnh gì.",
       "english": "The third line, undivided, shows one hiding arms in the thick grass and staying at the top of a high mound. For three years he does not rise (to any action).",
       "explain": "Chuẩn bị cho xung đột, mầm bất hòa đã ẩn tàng — kết hợp còn mỏng manh, chưa thực sự đoàn kết được, nên chỉ có thể chờ đợi.",
       "itExample": "Hai nhóm trong cùng một dự án có khác biệt lớn về kỹ thuật hay tầm nhìn — tạm thời không ai chịu nhường, dự án đình trệ.",
-      "lifeExample": "Một nhóm có mâu thuẫn tiềm ẩn nhưng chưa bùng nổ — mọi người cảm thấy được sự căng thẳng nhưng chưa có cơ hội để hòa giải hay tách ra."
+      "lifeExample": "Một nhóm có mâu thuẫn tiềm ẩn nhưng chưa bùng nổ — mọi người cảm thấy được sự căng thẳng nhưng chưa có cơ hội để hòa giải hay tách ra.",
+      "tieuTuong": {
+        "hanzi": "伏戎于莽，敵剛也。三歲不興，安行也。",
+        "hanviet": "Phục nhung vu mãng, địch cương dã. Tam tuế bất hưng, an hành dã.",
+        "translation": "Phục binh trong bụi rậm, vì đối thủ cứng. Ba năm không dấy lên được, thì đi đâu được."
+      }
     },
     {
       "id": 4,
@@ -117,29 +140,44 @@
       "english": "The fourth line, undivided, shows him standing on the city wall. But he does not proceed to make the attack. There will be good fortune.",
       "explain": "Ở vị trí cao, có cơ hội tấn công nhưng không làm — nhận ra rằng hành động quân sự không giải quyết vấn đề, hòa bình mới là lối thoát.",
       "itExample": "Nhận ra có điểm yếu trong dự án rival, nhưng thay vì công kích công khai, chọn cách cải thiện sản phẩm của mình — chiến thắng thông qua quality, không phải conflict.",
-      "lifeExample": "Có cơ hội để đánh bại đối thủ nhưng nhận ra không nên — chọn cách xây dựng lâu dài thay vì chiến thắng ngắn hạn qua tranh cãi."
+      "lifeExample": "Có cơ hội để đánh bại đối thủ nhưng nhận ra không nên — chọn cách xây dựng lâu dài thay vì chiến thắng ngắn hạn qua tranh cãi.",
+      "tieuTuong": {
+        "hanzi": "乘其墉，義弗克也，其吉，則困而反則也。",
+        "hanviet": "Thừa kỳ dung, nghĩa phất khắc dã, kỳ cát, tắc khốn nhi phản tắc dã.",
+        "translation": "Đã cưỡi lên tường, theo lẽ phải thì không đánh. Được tốt là vì gặp khốn mà quay về với phép tắc."
+      }
     },
     {
       "id": 5,
       "name": "Cửu Ngũ",
       "hanzi": "九五：同人，先號啕而後笑。大師克相遇。",
-      "hanviet": "Cửu Ngũ: Đồng Nhân, tiên hao đào nhi hậu tiểu. Đại sư khắc tương ngộ.",
+      "hanviet": "Cửu Ngũ: Đồng Nhân, tiên hào đào nhi hậu tiếu. Đại sư khắc tương ngộ.",
       "translation": "Kết hợp con người ở ngôi vua: lúc đầu khóc thét rồi sau cười tươi — những quân lão thành gặp nhau một cách chiến thắng.",
       "english": "The fifth line, undivided, shows the leaders of the union of men first weeping and then laughing. After great struggles the adherents of the union meet together.",
       "explain": "Ở ngôi cao nhất, thực hiện sự kết hợp toàn bộ không phải dễ dàng — có giai đoạn khó khăn, nước mắt, tranh cãi, nhưng cuối cùng thành công.",
       "itExample": "Merge hai codebase lớn hay hợp tác chiến lược giữa hai công ty — giai đoạn integration khó khăn, conflict, refactoring, nhưng khi hoàn thành là thắng lợi lớn.",
-      "lifeExample": "Khi chính thức bắt đầu một liên minh hoặc hôn nhân, giai đoạn đầu full conflict do phải thích ứng với nhau — nhưng nếu kiên trì qua, sẽ đạt được sự hòa hợp chân thành."
+      "lifeExample": "Khi chính thức bắt đầu một liên minh hoặc hôn nhân, giai đoạn đầu full conflict do phải thích ứng với nhau — nhưng nếu kiên trì qua, sẽ đạt được sự hòa hợp chân thành.",
+      "tieuTuong": {
+        "hanzi": "同人之先，以中直也。大師相遇，言相克也。",
+        "hanviet": "Đồng nhân chi tiên, dĩ trung trực dã. Đại sư tương ngộ, ngôn tương khắc dã.",
+        "translation": "Lúc đầu của Đồng Nhân, vì trung thực và ngay thẳng. Đại quân gặp nhau, nghĩa là đã đánh thắng."
+      }
     },
     {
       "id": 6,
       "name": "Thượng Cửu",
       "hanzi": "上九：同人于郊，無悔。",
-      "hanviet": "Thượng Cửu: Đồng Nhân vu ngoại, vô hối.",
+      "hanviet": "Thượng Cửu: Đồng Nhân vu giao, vô hối.",
       "translation": "Kết hợp con người ở ngoại ô (vùng mở, không có biên giới), không có tiếc nuối.",
       "english": "The topmost line, undivided, shows the union of men in the suburbs (beyond the city). There will be no occasion for repentance.",
       "explain": "Cuối cùng, liên minh đã mở rộng ra ngoài thành phố, ra vùng ngoài có địa giới tự nhiên không. Đây là hình ảnh của sự kết hợp tối đa: không giới hạn bởi ranh giới nhân tạo.",
       "itExample": "Một dự án hoặc platform đã trở thành ecosystem rộng mở, mọi người từ khắp nơi có thể tham gia, không có gate keeper — đây là mô hình bền vững nhất.",
-      "lifeExample": "Một liên minh hoặc cộng đồng đã phát triển tới mức mở rộng ra toàn thế giới, lớn hơn ranh giới quốc gia hay tôn giáo — sự kết hợp chân thành nhất."
+      "lifeExample": "Một liên minh hoặc cộng đồng đã phát triển tới mức mở rộng ra toàn thế giới, lớn hơn ranh giới quốc gia hay tôn giáo — sự kết hợp chân thành nhất.",
+      "tieuTuong": {
+        "hanzi": "同人于郊，志未得也。",
+        "hanviet": "Đồng nhân vu giao, chí vị đắc dã.",
+        "translation": "Hợp với người ở ngoại ô, vì chí chưa đạt được."
+      }
     }
   ],
 

@@ -15,6 +15,14 @@
     "english": "Hsiâo Khû indicates that (under its conditions) there will be progress and success. (We see) dense clouds, but no rain coming from our borders in the west."
   },
 
+  "thoanTruyen": {
+    "hanzi": "小畜，柔得位而上下應之，曰小畜。健而巽，剛中而志行，乃亨。密雲不雨，尚往也。自我西郊，施未行也。",
+    "hanviet": "Tiểu Súc, nhu đắc vị nhi thượng hạ ứng chi, viết Tiểu Súc. Kiện nhi tốn, cương trung nhi chí hành, nãi hanh. Mật vân bất vũ, thượng vãng dã. Tự ngã tây giao, thi vị hành dã.",
+    "translation": "Tiểu Súc: hào mềm được ngôi mà trên dưới đều ứng, gọi là Tiểu Súc (chứa nhỏ). Mạnh mà khiêm, cứng giữ trung mà chí được thi hành, nên hanh thông. Mây dày mà chưa mưa, vì còn đang đi lên. Từ phía tây ngoại ô ta, vì ân huệ chưa ban xuống được.",
+    "explain": "Một lực nhỏ mềm mỏng có thể tạm kìm được sức mạnh lớn, nhưng chưa đủ để có kết quả trọn vẹn: mây đã kéo mà mưa chưa rơi. Cần kiên nhẫn tích luỹ thêm.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "風行天上，小畜，君子以懿文德。",
     "hanviet": "Phong hành thiên thượng, Tiểu Súc; quân tử dĩ ý văn đức.",
@@ -84,7 +92,12 @@
       "english": "The first line, undivided, shows its subject returning and pursuing his own course. What mistake should he fall into? There will be good fortune.",
       "explain": "Bước đầu tích lũy — biết quay về đúng con đường, đúng bản chất của mình thay vì chạy theo cản trở bên ngoài, đây là khởi đầu tốt đẹp và tự nhiên nhất.",
       "itExample": "Sau khi thử vài hướng đi sai (dùng sai công nghệ, sai kiến trúc), team quay lại đúng nguyên tắc thiết kế ban đầu vốn phù hợp với bài toán — không có gì sai khi 'quay lại điểm xuất phát đúng đắn'.",
-      "lifeExample": "Quay trở lại con đường/nguyên tắc sống phù hợp với bản thân sau một thời gian lạc hướng — đây không phải thất bại mà là bước khởi đầu tốt đẹp."
+      "lifeExample": "Quay trở lại con đường/nguyên tắc sống phù hợp với bản thân sau một thời gian lạc hướng — đây không phải thất bại mà là bước khởi đầu tốt đẹp.",
+      "tieuTuong": {
+        "hanzi": "復自道，其義吉也。",
+        "hanviet": "Phục tự đạo, kỳ nghĩa cát dã.",
+        "translation": "Trở về theo đường của mình, nghĩa là tốt."
+      }
     },
     {
       "id": 2,
@@ -95,7 +108,12 @@
       "english": "The second line, undivided, shows its subject, by the attraction (of the former line), returning (to the proper course). There will be good fortune.",
       "explain": "Không tự mình nhận ra ngay mà nhờ có sự dẫn dắt/ảnh hưởng tích cực từ đồng đội (Sơ Cửu) mà quay lại đúng hướng — bài học về giá trị của tập thể trong quá trình tích lũy đúng đắn.",
       "itExample": "Một dev lạc hướng trong cách tiếp cận, nhờ pair programming với đồng nghiệp mà được 'kéo' trở lại đúng best practice — sức mạnh của việc học hỏi lẫn nhau trong team.",
-      "lifeExample": "Đôi khi tự mình khó nhận ra sai lầm, nhưng nhờ ảnh hưởng tích cực từ bạn bè/đồng nghiệp tốt mà quay lại đúng hướng đi — đây là giá trị của việc ở gần người tốt."
+      "lifeExample": "Đôi khi tự mình khó nhận ra sai lầm, nhưng nhờ ảnh hưởng tích cực từ bạn bè/đồng nghiệp tốt mà quay lại đúng hướng đi — đây là giá trị của việc ở gần người tốt.",
+      "tieuTuong": {
+        "hanzi": "牽復在中，亦不自失也。",
+        "hanviet": "Khiên phục tại trung, diệc bất tự thất dã.",
+        "translation": "Dắt nhau trở về, ở giữa, cũng không tự đánh mất mình."
+      }
     },
     {
       "id": 3,
@@ -106,7 +124,12 @@
       "english": "The third line, undivided, suggests the idea of a carriage, the strap beneath which has been removed, or of a husband and wife looking on each other with averted eyes.",
       "explain": "Hào bị cản trở trực tiếp bởi lực tích lũy từ hào Lục Tứ phía trên — xung đột nội bộ nổ ra khi hai bên vốn phải hợp tác (như vợ chồng) lại bất hòa, tiến trình bị đình trệ.",
       "itExample": "Hai module vốn phải phối hợp chặt chẽ (frontend-backend) đột nhiên xung đột nghiêm trọng về interface/contract do một thay đổi nhỏ — cả hệ thống bị đình trệ vì mất đồng bộ.",
-      "lifeExample": "Một mâu thuẫn nhỏ nhưng để tích tụ có thể khiến hai người vốn thân thiết đột nhiên bất hòa nghiêm trọng — cần giải quyết gốc rễ trước khi nó làm gián đoạn mọi thứ."
+      "lifeExample": "Một mâu thuẫn nhỏ nhưng để tích tụ có thể khiến hai người vốn thân thiết đột nhiên bất hòa nghiêm trọng — cần giải quyết gốc rễ trước khi nó làm gián đoạn mọi thứ.",
+      "tieuTuong": {
+        "hanzi": "夫妻反目，不能正室也。",
+        "hanviet": "Phu thê phản mục, bất năng chính thất dã.",
+        "translation": "Vợ chồng trợn mắt nhìn nhau, vì không giữ cho nhà mình ngay ngắn."
+      }
     },
     {
       "id": 4,
@@ -117,7 +140,12 @@
       "english": "The fourth line, divided, shows its subject possessed of sincerity. The danger of bloodshed is thereby averted, and his (ground for) apprehension dismissed. There will be no mistake.",
       "explain": "Vị trí duy nhất là Âm trong quẻ, đóng vai trò 'cản trở' cả nhóm hào Dương nhưng nhờ giữ được lòng thành tín mà hóa giải được nguy hiểm, xung đột dịu đi.",
       "itExample": "Một blocker/feature flag tưởng như cản trở cả team hóa ra lại là bước cần thiết, đúng đắn — nhờ giao tiếp minh bạch, thành thật về lý do, team hiểu và xung đột được hóa giải.",
-      "lifeExample": "Một quyết định gây tranh cãi ban đầu nhưng nhờ sự chân thành, minh bạch trong giải thích lý do mà mọi hiểu lầm, lo lắng đều được hóa giải."
+      "lifeExample": "Một quyết định gây tranh cãi ban đầu nhưng nhờ sự chân thành, minh bạch trong giải thích lý do mà mọi hiểu lầm, lo lắng đều được hóa giải.",
+      "tieuTuong": {
+        "hanzi": "有孚。惕出。上合志也。",
+        "hanviet": "Hữu phu. Dịch xuất. Thượng hợp chí dã.",
+        "translation": "Có lòng tin, thoát khỏi lo sợ, vì người trên hợp chí."
+      }
     },
     {
       "id": 5,
@@ -128,7 +156,12 @@
       "english": "The fifth line, undivided, shows its subject possessed of sincerity, and drawing others to unite with him. Rich in resources, he employs his neighbours (in the same cause with himself).",
       "explain": "Vị trí trung chính tôn quý — sự tích lũy tốt đẹp nhất không phải là giữ riêng cho mình mà là chia sẻ nguồn lực dồi dào với những người xung quanh, tạo nên sự gắn kết bền vững.",
       "itExample": "Một công ty/team có nguồn lực dồi dào (kiến thức, công cụ tốt) chủ động chia sẻ, mở nguồn cho cộng đồng xung quanh thay vì giữ riêng — sự chia sẻ này tạo ra hệ sinh thái bền vững, cùng thắng.",
-      "lifeExample": "Khi có nguồn lực dư dả (kiến thức, tài chính), chia sẻ với những người xung quanh thay vì giữ riêng cho mình sẽ tạo nên những mối quan hệ và giá trị bền vững hơn."
+      "lifeExample": "Khi có nguồn lực dư dả (kiến thức, tài chính), chia sẻ với những người xung quanh thay vì giữ riêng cho mình sẽ tạo nên những mối quan hệ và giá trị bền vững hơn.",
+      "tieuTuong": {
+        "hanzi": "有孚攣如，不獨富也。",
+        "hanviet": "Hữu phu luyến như, bất độc phú dã.",
+        "translation": "Có lòng tin ràng buộc nhau, không giàu một mình."
+      }
     },
     {
       "id": 6,
@@ -139,7 +172,12 @@
       "english": "The topmost line, undivided, shows how the rain has fallen, and the (onward progress) is stayed;—(so) must we value the full accumulation of the virtue (represented by the upper trigram). But a wife (exercising restraint), however firm and correct she may be, is in a position of peril, (and like) the moon approaching to the full. If the superior man prosecute his measures (in such circumstances), there will be evil.",
       "explain": "Hào cuối, mưa cuối cùng đã đổ — quá trình tích lũy đã hoàn tất, đạt đỉnh điểm. Lời cảnh báo kinh điển của quẻ Tiểu Súc: khi đã tích lũy đủ đầy (trăng gần tròn), cố gắng tiến thêm/mở rộng thêm nữa sẽ phá vỡ sự cân bằng và gặp nguy hiểm.",
       "itExample": "Sau khi feature/pilot đã đạt kết quả tốt và ổn định, nếu team cố nhồi nhét thêm nhiều thay đổi lớn ngay lúc hệ thống đang ở đỉnh ổn định sẽ phá vỡ sự cân bằng vừa đạt được — biết dừng đúng lúc quan trọng hơn tham lam mở rộng thêm.",
-      "lifeExample": "Khi một giai đoạn tích lũy, cố gắng đã đạt kết quả viên mãn, cố gắng đẩy xa hơn nữa thường phá vỡ sự cân bằng tốt đẹp vừa đạt được — biết dừng lại đúng lúc là trí tuệ."
+      "lifeExample": "Khi một giai đoạn tích lũy, cố gắng đã đạt kết quả viên mãn, cố gắng đẩy xa hơn nữa thường phá vỡ sự cân bằng tốt đẹp vừa đạt được — biết dừng lại đúng lúc là trí tuệ.",
+      "tieuTuong": {
+        "hanzi": "既雨既處，德積載也。君子征凶，有所疑也。",
+        "hanviet": "Ký vũ ký xử, đức tích tải dã. Quân tử chinh hung, hữu sở nghi dã.",
+        "translation": "Đã mưa đã dừng, vì đức tích chứa đã đầy. Người quân tử tiến lên thì xấu, vì có điều đáng ngờ."
+      }
     }
   ],
 

@@ -15,6 +15,14 @@
     "english": "Shih Ho indicates successful progress (in the condition of things which it supposes). It will be advantageous to use legal constraints."
   },
 
+  "thoanTruyen": {
+    "hanzi": "頤中有物，曰噬嗑，噬嗑而亨。剛柔分，動而明，雷電合而章。柔得中而上行，雖不當位，利用獄也。",
+    "hanviet": "Di trung hữu vật, viết Phệ Hạp, Phệ Hạp nhi hanh. Cương nhu phân, động nhi minh, lôi điện hợp nhi chương. Nhu đắc trung nhi thượng hành, tuy bất đáng vị, lợi dụng ngục dã.",
+    "translation": "Trong miệng có vật, gọi là Phệ Hạp; cắn đứt được thì hanh thông. Cứng mềm phân chia, động mà sáng, sấm sét hợp lại mà rõ ràng. Hào mềm được giữa mà đi lên, tuy không đúng ngôi, nhưng lợi cho việc xử án.",
+    "explain": "Phệ Hạp là cắn đứt vật cản giữa hai hàm: gặp trở ngại thì phải xử lý dứt khoát, như sấm (uy lực) kết hợp với chớp (sáng suốt). Đây là quẻ của pháp luật công minh.",
+    "note": "Thoán truyện (彖傳) — thuộc Thập Dực, lời giải thích Thoán từ, tương truyền của Khổng Tử và học trò."
+  },
+
   "daTuong": {
     "hanzi": "雷電噬嗑；先王以明罰敕法。",
     "hanviet": "Lôi điện Phệ Hạp; tiên vương dĩ minh phạt sắc pháp.",
@@ -74,7 +82,12 @@
       "english": "The first NINE, undivided, shows one with his feet in the stocks and deprived of his toes. There will be no error.",
       "explain": "Trừng phạt nhỏ ngay từ lỗi đầu tiên, dù khó chịu nhưng ngăn chặn được việc lớn hơn về sau — không đáng trách.",
       "itExample": "Linter hoặc CI chặn ngay một commit vi phạm coding convention nhỏ ngay từ đầu — gây khó chịu tức thời nhưng ngăn được lỗi lớn tích lũy sau này.",
-      "lifeExample": "Bị nhắc nhở hoặc phạt nhẹ ngay từ lỗi nhỏ đầu đời giúp tránh được sai lầm nghiêm trọng hơn về sau."
+      "lifeExample": "Bị nhắc nhở hoặc phạt nhẹ ngay từ lỗi nhỏ đầu đời giúp tránh được sai lầm nghiêm trọng hơn về sau.",
+      "tieuTuong": {
+        "hanzi": "屨校滅趾，不行也。",
+        "hanviet": "Cụ giáo diệt chỉ, bất hành dã.",
+        "translation": "Đeo cùm ở chân mất ngón, để không đi làm bậy nữa."
+      }
     },
     {
       "id": 2,
@@ -85,7 +98,12 @@
       "english": "The second SIX, divided, shows one biting through the soft flesh, and (going on to) bite off the nose. There will be no error.",
       "explain": "Xử lý vấn đề còn dễ (thịt mềm) một cách quyết liệt, dứt khoát — hiệu quả và không sai.",
       "itExample": "Xử lý dứt điểm một bug đơn giản, rõ ràng nguyên nhân — hành động nhanh gọn, không chần chừ, kết quả tốt.",
-      "lifeExample": "Giải quyết dứt khoát một vấn đề nhỏ, rõ ràng ngay khi phát hiện — không để dây dưa."
+      "lifeExample": "Giải quyết dứt khoát một vấn đề nhỏ, rõ ràng ngay khi phát hiện — không để dây dưa.",
+      "tieuTuong": {
+        "hanzi": "噬膚滅鼻，乘剛也。",
+        "hanviet": "Phệ phu diệt tị, thừa cương dã.",
+        "translation": "Cắn vào thịt mềm ngập cả mũi, vì ở trên hào cứng."
+      }
     },
     {
       "id": 3,
@@ -96,7 +114,12 @@
       "english": "The third SIX, divided, shows one gnawing dried flesh, and meeting with what is disagreeable. There will be occasion for some small regret, but no (great) error.",
       "explain": "Vấn đề gặp phải khó xử lý hơn dự kiến — có chút khó chịu hoặc thiệt hại nhỏ nhưng không nghiêm trọng.",
       "itExample": "Xử lý một bug tưởng đơn giản nhưng hóa ra liên quan tới hệ thống cũ khó đụng vào — mất thêm thời gian, hơi khó chịu nhưng không gây hậu quả lớn.",
-      "lifeExample": "Giải quyết một vấn đề tưởng nhỏ nhưng hóa ra phức tạp, gây chút phiền toái — chấp nhận và xử lý tiếp, không đáng lo ngại."
+      "lifeExample": "Giải quyết một vấn đề tưởng nhỏ nhưng hóa ra phức tạp, gây chút phiền toái — chấp nhận và xử lý tiếp, không đáng lo ngại.",
+      "tieuTuong": {
+        "hanzi": "遇毒，位不當也。",
+        "hanviet": "Ngộ độc, vị bất đáng dã.",
+        "translation": "Gặp chất độc, vì ngôi không xứng."
+      }
     },
     {
       "id": 4,
@@ -107,7 +130,12 @@
       "english": "The fourth NINE, undivided, shows one gnawing the flesh dried on the bone, and getting the pledges of money and arrows. It will be advantageous to him to realise the difficulty of his task and be firm,—in which case there will be good fortune.",
       "explain": "Việc khó khăn hơn nhưng nếu kiên trì, cẩn trọng sẽ tìm ra bằng chứng cốt lõi và đạt kết quả tốt.",
       "itExample": "Debug một lỗi hệ thống phức tạp, khó truy vết — nếu kiên trì đào sâu, cuối cùng cũng tìm ra nguyên nhân gốc rễ chính xác.",
-      "lifeExample": "Đối mặt với thử thách lớn, cần sự kiên trì và chính trực để vượt qua — khi tìm ra được giải pháp đúng, kết quả sẽ tốt."
+      "lifeExample": "Đối mặt với thử thách lớn, cần sự kiên trì và chính trực để vượt qua — khi tìm ra được giải pháp đúng, kết quả sẽ tốt.",
+      "tieuTuong": {
+        "hanzi": "利艱貞吉，未光也。",
+        "hanviet": "Lợi gian trinh cát, vị quang dã.",
+        "translation": "Lợi khi khó khăn mà giữ bền thì tốt, vì chưa sáng tỏ."
+      }
     },
     {
       "id": 5,
@@ -118,7 +146,12 @@
       "english": "The fifth SIX, divided, shows one gnawing at dried flesh, and finding the yellow gold. Let him be firm and correct, realising the peril (of his position). There will be no error.",
       "explain": "Ở vị trí lãnh đạo xử lý việc khó (xét xử, kỷ luật), nếu giữ vững nguyên tắc dù biết có rủi ro thì vẫn không sai.",
       "itExample": "Lãnh đạo phải đưa ra quyết định kỷ luật khó khăn — biết có rủi ro về quan hệ nhưng vẫn giữ nguyên tắc công bằng, kết quả là đúng đắn.",
-      "lifeExample": "Đưa ra quyết định khó khăn nhưng đúng đắn, dù biết sẽ có phản ứng trái chiều — giữ vững lập trường công tâm sẽ không có gì sai."
+      "lifeExample": "Đưa ra quyết định khó khăn nhưng đúng đắn, dù biết sẽ có phản ứng trái chiều — giữ vững lập trường công tâm sẽ không có gì sai.",
+      "tieuTuong": {
+        "hanzi": "貞厲无咎，得當也。",
+        "hanviet": "Trinh lệ vô cữu, đắc đáng dã.",
+        "translation": "Bền mà nguy, không lỗi, vì làm đúng mực."
+      }
     },
     {
       "id": 6,
@@ -129,7 +162,12 @@
       "english": "The sixth NINE, undivided, shows one wearing the cangue, and deprived of his ears. There will be evil.",
       "explain": "Hào cuối, sai lầm đã tích tụ quá lâu không được sửa từ đầu — khác với Sơ Cửu chỉ bị phạt nhẹ, nay phải chịu hình phạt nặng.",
       "itExample": "Nợ kỹ thuật hoặc lỗ hổng bảo mật bị phớt lờ quá lâu, đến khi bị khai thác gây sự cố nghiêm trọng — hậu quả nặng nề vì không xử lý từ sớm.",
-      "lifeExample": "Sai lầm nhỏ bị phớt lờ nhiều lần, không sửa từ đầu, cuối cùng dẫn đến hậu quả nghiêm trọng, khó cứu vãn."
+      "lifeExample": "Sai lầm nhỏ bị phớt lờ nhiều lần, không sửa từ đầu, cuối cùng dẫn đến hậu quả nghiêm trọng, khó cứu vãn.",
+      "tieuTuong": {
+        "hanzi": "何校滅耳，聰不明也。",
+        "hanviet": "Hà giáo diệt nhĩ, thông bất minh dã.",
+        "translation": "Mang gông ngập tai, vì nghe mà không hiểu."
+      }
     }
   ],
 
