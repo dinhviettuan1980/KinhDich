@@ -69,6 +69,14 @@ export default function ChuDichIntroPage() {
           <div className="text-sm font-bold text-gray-900 dark:text-gray-100">🏛️ Lịch sử →</div>
           <p className="text-xs text-gray-500 dark:text-gray-400 mt-1 leading-relaxed">Từ Phục Hy đến Leibniz; Vương Bật, Chu Hy, Phan Bội Châu.</p>
         </button>
+        <button onClick={() => navigate('/chu-dich/mai-hoa')} className="card p-4 text-left hover:ring-2 hover:ring-primary/30 transition-all">
+          <div className="text-sm font-bold text-gray-900 dark:text-gray-100">🌸 Mai Hoa Dịch Số →</div>
+          <p className="text-xs text-gray-500 dark:text-gray-400 mt-1 leading-relaxed">Lập quẻ theo giờ hoặc con số, luận Thể – Dụng.</p>
+        </button>
+        <button onClick={() => navigate('/chu-dich/ky-mon')} className="card p-4 text-left hover:ring-2 hover:ring-primary/30 transition-all">
+          <div className="text-sm font-bold text-gray-900 dark:text-gray-100">🧭 Kỳ Môn Độn Giáp →</div>
+          <p className="text-xs text-gray-500 dark:text-gray-400 mt-1 leading-relaxed">Tam kỳ, bát môn, cửu tinh; Địa bàn theo 18 cục.</p>
+        </button>
       </div>
 
       <button
