@@ -1,9 +1,11 @@
 import { useState, useEffect, useRef } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useNavigate, Link } from 'react-router-dom'
 import FullHexagramSVG from '../components/FullHexagramSVG'
 import CoinAnimation from '../components/CoinAnimation'
 import { computeHexagrams, TRIGRAM_SHORT, TRIGRAM_ELEMENT, getHexagramById } from '../data/hexagrams'
 import { getUserId, BASE } from '../api'
+import { getHexagramDetail } from '../data/chu-dich/registry'
+import { cachDocQue, hoQuai } from '../data/quanHe'
 import {
   playCoinToss, playCoinLand, playLineComplete, playHexagramComplete,
   isSoundOn, setSoundEnabled,
@@ -20,6 +22,46 @@ function tossCoins() {
   const sum = coins.reduce((a, b) => a + b, 0)
   // 6=âm động, 7=dương tĩnh, 8=âm tĩnh, 9=dương động
   return { coins, value: sum }
+}
+
+// Lời cần đọc theo quy tắc Chu Hy — trích nguyên văn từ module Chu Dịch Nguyên Tác
+function ReadingGuide({ origId, changedId, movingLines }) {
+  const { rule, steps } = cachDocQue(origId, changedId, movingLines)
+  const ho = hoQuai(origId)
+  return (
+    <div className="card p-4 space-y-3 border-l-4 border-primary">
+      <div className="text-sm font-semibold text-gray-800 dark:text-gray-100">📖 Lời cần đọc (theo Chu Hy)</div>
+      <p className="text-xs text-gray-500 dark:text-gray-400">{rule}</p>
+      {steps.map((st, i) => {
+        const d = getHexagramDetail(st.hex)
+        if (!d) return null
+        const t = st.kind === 'judgment' ? d.judgment : d.yao.find((y) => y.id === st.yao)
+        if (!t) return null
+        const label = st.kind === 'judgment' ? `Thoán từ quẻ ${d.hanviet}` : `${t.name} — quẻ ${d.hanviet}`
+        return (
+          <div key={i} className={`rounded-lg p-3 space-y-1 ${st.main ? 'bg-primary/5' : 'bg-gray-50 dark:bg-dark-card/50'}`}>
+            <div className="text-[11px] font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400">
+              {label} {st.main && steps.length > 1 && <span className="text-primary normal-case">· làm chủ</span>}
+            </div>
+            <div className="font-display text-gray-900 dark:text-gray-100">{t.hanzi}</div>
+            <div className="text-xs font-semibold text-primary">{t.hanviet}</div>
+            <div className="text-sm text-gray-700 dark:text-gray-300">{t.translation}</div>
+            {st.kind === 'yao' && t.tieuTuong && (
+              <div className="text-xs text-gray-500 dark:text-gray-400 italic">Tiểu Tượng: {t.tieuTuong.translation}</div>
+            )}
+            <Link to={`/chu-dich/que/${st.hex}`} className="text-xs text-primary hover:underline">
+              Xem đầy đủ quẻ {d.hanviet} →
+            </Link>
+          </div>
+        )
+      })}
+      <p className="text-[11px] text-gray-400 dark:text-gray-500">
+        Hỗ quái (diễn biến bên trong): <Link className="text-primary hover:underline" to={`/chu-dich/que/${ho}`}>
+          {ho}. {getHexagramById(ho).name}</Link> ·{' '}
+        <Link className="text-primary hover:underline" to={`/chu-dich/cach-doc`}>Vì sao đọc như vậy?</Link>
+      </p>
+    </div>
+  )
 }
 
 function lineLabel(v) {
@@ -318,6 +360,8 @@ export default function CastingPage() {
             </p>
           </div>
         )}
+
+        <ReadingGuide origId={original.id} changedId={changed?.id} movingLines={movingLines} />
 
         {/* Educational meaning */}
         <div className="space-y-3">

@@ -541,5 +541,7 @@ export function computeHexagrams(lines) {
     changedLines,
     upperTrigram: upper,
     lowerTrigram: lower,
+    changedUpper,
+    changedLower,
   }
 }

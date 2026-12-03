@@ -2,6 +2,8 @@ import { useState } from 'react'
 import { useParams, useNavigate, Link } from 'react-router-dom'
 import { CHU_DICH_REGISTRY, getHexagramDetail } from '../data/chu-dich/registry'
 import HexagramCharacterCard from '../components/chuDich/HexagramCharacterCard'
+import FullHexagramSVG from '../components/FullHexagramSVG'
+import { idToBits, hoQuai, thacQuai, tongQuai, phanTichHao } from '../data/quanHe'
 
 function Section({ title, children }) {
   return (
@@ -19,6 +21,64 @@ function TextBlock({ hanzi, hanviet, translation, english }) {
       <div className="text-sm font-semibold text-primary">{hanviet}</div>
       <div className="text-sm text-gray-700 dark:text-gray-300">{translation}</div>
       {english && <div className="text-xs text-gray-400 dark:text-gray-500 italic">{english}</div>}
+    </div>
+  )
+}
+
+const POS_NAME = ['', 'Sơ', 'Nhị', 'Tam', 'Tứ', 'Ngũ', 'Thượng']
+const bitsToLines = (id) => idToBits(id).map((b) => (b ? 7 : 8))
+
+function RelatedHex({ label, hanzi, id, self, desc }) {
+  const meta = CHU_DICH_REGISTRY.find((h) => h.id === id)
+  return (
+    <Link
+      to={`/chu-dich/que/${id}`}
+      className="flex flex-col items-center gap-1.5 p-3 rounded-xl bg-gray-50 dark:bg-dark-card/50 hover:bg-primary/10 transition-colors text-center"
+    >
+      <div className="text-[11px] font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400">
+        {label} <span className="font-display normal-case">{hanzi}</span>
+      </div>
+      <FullHexagramSVG lines={bitsToLines(id)} size={0.55} />
+      <div className="text-xs font-semibold text-primary leading-tight">
+        {id}. {meta?.name}{self && <span className="block text-[10px] font-normal text-gray-400">(chính nó)</span>}
+      </div>
+      <div className="text-[10px] text-gray-500 dark:text-gray-400 leading-snug">{desc}</div>
+    </Link>
+  )
+}
+
+function Badge({ ok, children, title }) {
+  return (
+    <span
+      title={title}
+      className={`px-1.5 py-0.5 rounded text-[10px] font-semibold ${
+        ok
+          ? 'bg-emerald-50 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-300'
+          : 'bg-gray-100 text-gray-500 dark:bg-gray-800 dark:text-gray-400'
+      }`}
+    >
+      {children}
+    </span>
+  )
+}
+
+function YaoPosition({ hexId, pos }) {
+  if (pos > 6) return null
+  const a = phanTichHao(hexId, pos)
+  return (
+    <div className="flex flex-wrap gap-1">
+      <Badge ok={a.dangVi} title="Dương ở vị lẻ (1,3,5), âm ở vị chẵn (2,4,6) là đắc chính">
+        {a.dangVi ? 'Đắc chính' : 'Bất chính'}
+      </Badge>
+      {a.trung && <Badge ok title="Hào 2 và hào 5 ở giữa quái dưới/trên">Đắc trung</Badge>}
+      <Badge ok={a.coUng} title={`Hào ${POS_NAME[pos]} ứng với hào ${POS_NAME[a.ungPos]}; một âm một dương mới là có ứng`}>
+        {a.coUng ? `Có ứng (với hào ${POS_NAME[a.ungPos]})` : `Vô ứng (hào ${POS_NAME[a.ungPos]} cùng tính)`}
+      </Badge>
+      {a.ty.length > 0 && (
+        <Badge ok title="Hào kề bên khác tính (âm cạnh dương) thì tương tỷ — gần gũi, nâng đỡ nhau">
+          Tỷ với hào {a.ty.map((p) => POS_NAME[p]).join(', ')}
+        </Badge>
+      )}
     </div>
   )
 }
@@ -87,6 +147,19 @@ export default function ChuDichHexagramPage() {
             <p className="text-[11px] text-gray-400 dark:text-gray-500 italic mt-2">{hex.daTuong.note}</p>
           </Section>
 
+          <Section title="🔄 Quẻ liên quan — Hỗ · Thác · Tống">
+            <div className="grid grid-cols-3 gap-2">
+              <RelatedHex label="Hỗ" hanzi="互" id={hoQuai(meta.id)} self={hoQuai(meta.id) === meta.id} desc="Bên trong: hào 2-3-4 và 3-4-5" />
+              <RelatedHex label="Thác" hanzi="錯" id={thacQuai(meta.id)} desc="Mặt trái: đổi âm↔dương cả 6 hào" />
+              <RelatedHex label="Tống" hanzi="綜" id={tongQuai(meta.id)} self={tongQuai(meta.id) === meta.id} desc="Nhìn ngược: lật quẻ 180°" />
+            </div>
+            <p className="text-[11px] text-gray-500 dark:text-gray-400 mt-3 leading-relaxed">
+              Một quẻ không đứng riêng lẻ: Hỗ cho thấy diễn biến ngầm bên trong, Thác là tình thế đối lập hoàn toàn,
+              Tống là cùng sự việc khi đứng ở vị trí người kia.{' '}
+              <Link to="/chu-dich/cach-doc" className="text-primary hover:underline">Tìm hiểu thêm →</Link>
+            </p>
+          </Section>
+
           <Section title="🧠 Giải thích dễ hiểu">
             <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">{hex.meaning}</p>
           </Section>
@@ -121,6 +194,7 @@ export default function ChuDichHexagramPage() {
               {hex.yao.map((y) => (
                 <div key={y.id} className="card p-4 space-y-2">
                   <div className="text-sm font-bold text-primary">{y.name}</div>
+                  <YaoPosition hexId={meta.id} pos={y.id} />
                   <TextBlock hanzi={y.hanzi} hanviet={y.hanviet} translation={y.translation} english={y.english} />
                   {y.tieuTuong && (
                     <div className="pl-3 border-l-2 border-amber-300 dark:border-amber-700 space-y-0.5">

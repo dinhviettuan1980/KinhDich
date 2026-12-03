@@ -44,6 +44,16 @@ export default function ChuDichIntroPage() {
         </ul>
       </div>
 
+      <button
+        onClick={() => navigate('/chu-dich/cach-doc')}
+        className="card p-5 w-full text-left hover:ring-2 hover:ring-primary/30 transition-all"
+      >
+        <div className="text-sm font-bold text-gray-900 dark:text-gray-100">🧭 Cách đọc một quẻ →</div>
+        <p className="text-xs text-gray-500 dark:text-gray-400 mt-1 leading-relaxed">
+          Vị trí 6 hào (chính, trung, ứng, tỷ) · Hỗ, Thác, Tống quái · quy tắc đọc hào động khi gieo theo Chu Hy, kèm ô thử nghiệm.
+        </p>
+      </button>
+
       <div className="card p-4 text-center">
         <span className="text-sm text-gray-500 dark:text-gray-400">
           Đã hoàn thiện <span className="font-bold text-primary">{readyCount}</span>/64 quẻ — đang triển khai dần

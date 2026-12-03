@@ -31,6 +31,7 @@ import FingerCpuGameHexagramBuilderPage from './pages/FingerCpuGameHexagramBuild
 import FingerCpuGameBinaryModePage from './pages/FingerCpuGameBinaryModePage'
 import ChuDichIntroPage from './pages/ChuDichIntroPage'
 import ChuDichHexagramPage from './pages/ChuDichHexagramPage'
+import ChuDichCachDocPage from './pages/ChuDichCachDocPage'
 import { useStore } from './store'
 import { getMe } from './api'
 
@@ -97,6 +98,7 @@ export default function App() {
             <Route path="/finger-cpu/game/binary-mode" element={<FingerCpuGameBinaryModePage />} />
             <Route path="/chu-dich" element={<ChuDichIntroPage />} />
             <Route path="/chu-dich/que/:id" element={<ChuDichHexagramPage />} />
+            <Route path="/chu-dich/cach-doc" element={<ChuDichCachDocPage />} />
             <Route path="/additional/chinese/:id" element={<ChineseCharPage />} />
           </Routes>
         </main>
