@@ -4,6 +4,7 @@ import { CHU_DICH_REGISTRY, getHexagramDetail } from '../data/chu-dich/registry'
 import HexagramCharacterCard from '../components/chuDich/HexagramCharacterCard'
 import FullHexagramSVG from '../components/FullHexagramSVG'
 import { idToBits, hoQuai, thacQuai, tongQuai, phanTichHao } from '../data/quanHe'
+import TQ from '../data/chu-dich/tu-quai.json'
 
 function Section({ title, children }) {
   return (
@@ -158,6 +159,28 @@ export default function ChuDichHexagramPage() {
               Tống là cùng sự việc khi đứng ở vị trí người kia.{' '}
               <Link to="/chu-dich/cach-doc" className="text-primary hover:underline">Tìm hiểu thêm →</Link>
             </p>
+          </Section>
+
+          <Section title="🧭 Vị trí trong 64 quẻ — Tự Quái · Tạp Quái">
+            <div className="space-y-4">
+              <div className="space-y-1">
+                <div className="text-[11px] font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-400">
+                  Tự Quái (序卦) — vì sao quẻ này đứng ở đây{prevId ? ` (sau quẻ ${prevId})` : ''}
+                </div>
+                <div className="font-display text-gray-900 dark:text-gray-100">{TQ.tuQuai[meta.id].hanzi}</div>
+                <div className="text-xs font-semibold text-primary">{TQ.tuQuai[meta.id].hanviet}</div>
+                <div className="text-sm text-gray-700 dark:text-gray-300">{TQ.tuQuai[meta.id].translation}</div>
+              </div>
+              <div className="space-y-1 pt-3 border-t border-gray-100 dark:border-gray-800">
+                <div className="text-[11px] font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-400">
+                  Tạp Quái (雜卦) — một chữ cho mỗi quẻ, xét theo cặp
+                </div>
+                <div className="font-display text-gray-900 dark:text-gray-100">{TQ.tapQuai[meta.id].hanzi}</div>
+                <div className="text-xs font-semibold text-primary">{TQ.tapQuai[meta.id].hanviet}</div>
+                <div className="text-sm text-gray-700 dark:text-gray-300">{TQ.tapQuai[meta.id].translation}</div>
+              </div>
+            </div>
+            <p className="text-[11px] text-gray-400 dark:text-gray-500 italic mt-3">{TQ.source}</p>
           </Section>
 
           <Section title="🧠 Giải thích dễ hiểu">

@@ -34,6 +34,8 @@ import ChuDichHexagramPage from './pages/ChuDichHexagramPage'
 import ChuDichCachDocPage from './pages/ChuDichCachDocPage'
 import ChuDichHeTuPage from './pages/ChuDichHeTuPage'
 import ChuDichDanhNgonPage from './pages/ChuDichDanhNgonPage'
+import ChuDichBatQuaiPage from './pages/ChuDichBatQuaiPage'
+import ChuDichLichSuPage from './pages/ChuDichLichSuPage'
 import { useStore } from './store'
 import { getMe } from './api'
 
@@ -103,6 +105,8 @@ export default function App() {
             <Route path="/chu-dich/cach-doc" element={<ChuDichCachDocPage />} />
             <Route path="/chu-dich/he-tu" element={<ChuDichHeTuPage />} />
             <Route path="/chu-dich/danh-ngon" element={<ChuDichDanhNgonPage />} />
+            <Route path="/chu-dich/bat-quai" element={<ChuDichBatQuaiPage />} />
+            <Route path="/chu-dich/lich-su" element={<ChuDichLichSuPage />} />
             <Route path="/additional/chinese/:id" element={<ChineseCharPage />} />
           </Routes>
         </main>

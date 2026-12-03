@@ -1,0 +1,647 @@
+{
+ "tuQuai": {
+  "1": {
+   "hanzi": "有天地，然後萬物生焉。",
+   "hanviet": "Hữu Thiên Địa, nhiên hậu vạn vật sinh yên.",
+   "translation": "Có trời đất, rồi sau muôn vật mới sinh ra."
+  },
+  "2": {
+   "hanzi": "有天地，然後萬物生焉。",
+   "hanviet": "Hữu Thiên Địa, nhiên hậu vạn vật sinh yên.",
+   "translation": "Có trời đất, rồi sau muôn vật mới sinh ra."
+  },
+  "3": {
+   "hanzi": "盈天地之間者，唯萬物，故受之以屯；屯者盈也，屯者物之始生也。",
+   "hanviet": "Doanh thiên địa chi gian giả, duy vạn vật, cố thụ chi dĩ Truân; Truân giả doanh dã, Truân giả vật chi thủy sinh dã.",
+   "translation": "Đầy khắp khoảng trời đất chỉ là muôn vật, nên tiếp theo là quẻ Truân. Truân là đầy, là lúc vạn vật mới sinh."
+  },
+  "4": {
+   "hanzi": "物生必蒙，故受之以蒙；蒙者蒙也，物之穉也。",
+   "hanviet": "Vật sinh tất mông, cố thụ chi dĩ Mông; Mông giả mông dã, vật chi trĩ dã.",
+   "translation": "Vật mới sinh ắt còn non dại, nên tiếp theo là quẻ Mông. Mông là non nớt, là lúc vật còn thơ ấu."
+  },
+  "5": {
+   "hanzi": "物穉不可不養也，故受之以需；需者飲食之道也。",
+   "hanviet": "Vật trĩ bất khả bất dưỡng dã, cố thụ chi dĩ Nhu; Nhu giả ẩm thực chi đạo dã.",
+   "translation": "Vật thơ ấu không thể không nuôi, nên tiếp theo là quẻ Nhu. Nhu là đạo ăn uống."
+  },
+  "6": {
+   "hanzi": "飲食必有訟，故受之以訟。",
+   "hanviet": "Ẩm thực tất hữu tụng, cố thụ chi dĩ Tụng.",
+   "translation": "Ăn uống ắt có tranh giành, nên tiếp theo là quẻ Tụng (kiện cáo)."
+  },
+  "7": {
+   "hanzi": "訟必有眾起，故受之以師；師者眾也。",
+   "hanviet": "Tụng tất hữu chúng khởi, cố thụ chi dĩ Sư; Sư giả chúng dã.",
+   "translation": "Tranh chấp ắt có đám đông nổi lên, nên tiếp theo là quẻ Sư. Sư là đông người (quân đội)."
+  },
+  "8": {
+   "hanzi": "眾必有所比，故受之以比；比者比也。",
+   "hanviet": "Chúng tất hữu sở tỉ, cố thụ chi dĩ Tỉ; Tỉ giả tỉ dã.",
+   "translation": "Đông người ắt phải gắn bó với nhau, nên tiếp theo là quẻ Tỉ. Tỉ là thân cận, gắn bó."
+  },
+  "9": {
+   "hanzi": "比必有所畜也，故受之以小畜。",
+   "hanviet": "Tỉ tất hữu sở súc dã, cố thụ chi dĩ Tiểu Súc.",
+   "translation": "Gắn bó ắt có chỗ tích chứa, nên tiếp theo là quẻ Tiểu Súc."
+  },
+  "10": {
+   "hanzi": "物畜然後有禮，故受之以履。",
+   "hanviet": "Vật súc nhiên hậu hữu lễ, cố thụ chi dĩ Lý.",
+   "translation": "Vật có tích chứa rồi mới có lễ, nên tiếp theo là quẻ Lý."
+  },
+  "11": {
+   "hanzi": "履而泰，然後安，故受之以泰；泰者通也。",
+   "hanviet": "Lý nhi thái, nhiên hậu an, cố thụ chi dĩ Thái; Thái giả thông dã.",
+   "translation": "Theo lễ mà được thông thái, rồi mới yên, nên tiếp theo là quẻ Thái. Thái là thông suốt."
+  },
+  "12": {
+   "hanzi": "物不可以終通，故受之以否。",
+   "hanviet": "Vật bất khả dĩ chung thông, cố thụ chi dĩ Bĩ.",
+   "translation": "Vật không thể thông suốt mãi, nên tiếp theo là quẻ Bĩ (bế tắc)."
+  },
+  "13": {
+   "hanzi": "物不可以終否，故受之以同人。",
+   "hanviet": "Vật bất khả dĩ chung bĩ, cố thụ chi dĩ Đồng Nhân.",
+   "translation": "Vật không thể bế tắc mãi, nên tiếp theo là quẻ Đồng Nhân (cùng người)."
+  },
+  "14": {
+   "hanzi": "與人同者，物必歸焉，故受之以大有。",
+   "hanviet": "Dữ nhân đồng giả, vật tất quy yên, cố thụ chi dĩ Đại Hữu.",
+   "translation": "Cùng chung với người thì vật ắt quy về, nên tiếp theo là quẻ Đại Hữu (có lớn)."
+  },
+  "15": {
+   "hanzi": "有大者不可以盈，故受之以謙。",
+   "hanviet": "Hữu đại giả bất khả dĩ doanh, cố thụ chi dĩ Khiêm.",
+   "translation": "Có lớn thì không được tự mãn, nên tiếp theo là quẻ Khiêm."
+  },
+  "16": {
+   "hanzi": "有大而能謙，必豫，故受之以豫。",
+   "hanviet": "Hữu đại nhi năng khiêm, tất dự, cố thụ chi dĩ Dự.",
+   "translation": "Có lớn mà biết khiêm thì ắt vui vẻ, nên tiếp theo là quẻ Dự (vui)."
+  },
+  "17": {
+   "hanzi": "豫必有隨，故受之以隨。",
+   "hanviet": "Dự tất hữu tùy, cố thụ chi dĩ Tùy.",
+   "translation": "Vui thì ắt có người theo, nên tiếp theo là quẻ Tùy."
+  },
+  "18": {
+   "hanzi": "以喜隨人者，必有事，故受之以蠱；蠱者事也。",
+   "hanviet": "Dĩ hỷ tùy nhân giả, tất hữu sự, cố thụ chi dĩ Cổ; Cổ giả sự dã.",
+   "translation": "Lấy niềm vui mà theo người thì ắt sinh chuyện, nên tiếp theo là quẻ Cổ. Cổ là sự việc (cần xử lý)."
+  },
+  "19": {
+   "hanzi": "有事而后可大，故受之以臨；臨者大也。",
+   "hanviet": "Hữu sự nhi hậu khả đại, cố thụ chi dĩ Lâm; Lâm giả đại dã.",
+   "translation": "Có việc rồi sau mới lớn được, nên tiếp theo là quẻ Lâm. Lâm là lớn."
+  },
+  "20": {
+   "hanzi": "物大然後可觀，故受之以觀。",
+   "hanviet": "Vật đại nhiên hậu khả quan, cố thụ chi dĩ Quan.",
+   "translation": "Vật lớn rồi mới đáng xem, nên tiếp theo là quẻ Quan (xem xét)."
+  },
+  "21": {
+   "hanzi": "可觀而后有所合，故受之以噬嗑；嗑者合也。",
+   "hanviet": "Khả quan nhi hậu hữu sở hợp, cố thụ chi dĩ Phệ Hạp; hạp giả hợp dã.",
+   "translation": "Đáng xem rồi mới có chỗ hợp, nên tiếp theo là quẻ Phệ Hạp. Hạp là hợp."
+  },
+  "22": {
+   "hanzi": "物不可以苟合而已，故受之以賁；賁者飾也。",
+   "hanviet": "Vật bất khả dĩ cẩu hợp nhi dĩ, cố thụ chi dĩ Bí; Bí giả sức dã.",
+   "translation": "Vật không thể chỉ hợp tạm bợ, nên tiếp theo là quẻ Bí. Bí là trang sức."
+  },
+  "23": {
+   "hanzi": "致飾然後亨，則盡矣，故受之以剝；剝者剝也。",
+   "hanviet": "Trí sức nhiên hậu hanh, tắc tận hĩ, cố thụ chi dĩ Bác; Bác giả bác dã.",
+   "translation": "Trang sức đến cùng rồi mới hanh thông, thì cũng là hết, nên tiếp theo là quẻ Bác. Bác là bóc mòn."
+  },
+  "24": {
+   "hanzi": "物不可以終盡，剝窮上反下，故受之以復。",
+   "hanviet": "Vật bất khả dĩ chung tận, bác cùng thượng phản hạ, cố thụ chi dĩ Phục.",
+   "translation": "Vật không thể hết hẳn; bóc mòn tận trên thì quay lại dưới, nên tiếp theo là quẻ Phục (trở lại)."
+  },
+  "25": {
+   "hanzi": "復則不妄矣，故受之以无妄。",
+   "hanviet": "Phục tắc bất vọng hĩ, cố thụ chi dĩ Vô Vọng.",
+   "translation": "Trở lại (với gốc) thì không càn bậy, nên tiếp theo là quẻ Vô Vọng."
+  },
+  "26": {
+   "hanzi": "有无妄然後可畜，故受之以大畜。",
+   "hanviet": "Hữu vô vọng nhiên hậu khả súc, cố thụ chi dĩ Đại Súc.",
+   "translation": "Không càn bậy rồi mới tích chứa được, nên tiếp theo là quẻ Đại Súc."
+  },
+  "27": {
+   "hanzi": "物畜然後可養，故受之以頤；頤者養也。",
+   "hanviet": "Vật súc nhiên hậu khả dưỡng, cố thụ chi dĩ Di; Di giả dưỡng dã.",
+   "translation": "Vật tích chứa rồi mới nuôi được, nên tiếp theo là quẻ Di. Di là nuôi dưỡng."
+  },
+  "28": {
+   "hanzi": "不養則不可動，故受之以大過。",
+   "hanviet": "Bất dưỡng tắc bất khả động, cố thụ chi dĩ Đại Quá.",
+   "translation": "Không nuôi thì không thể động, nên tiếp theo là quẻ Đại Quá (quá lớn)."
+  },
+  "29": {
+   "hanzi": "物不可以終過，故受之以坎；坎者陷也。",
+   "hanviet": "Vật bất khả dĩ chung quá, cố thụ chi dĩ Khảm; Khảm giả hãm dã.",
+   "translation": "Vật không thể quá mãi, nên tiếp theo là quẻ Khảm. Khảm là sa hãm."
+  },
+  "30": {
+   "hanzi": "陷必有所麗，故受之以離；離者麗也。",
+   "hanviet": "Hãm tất hữu sở lệ, cố thụ chi dĩ Ly; Ly giả lệ dã.",
+   "translation": "Sa hãm ắt phải có chỗ bám, nên tiếp theo là quẻ Ly. Ly là bám vào."
+  },
+  "31": {
+   "hanzi": "有天地然後有萬物，有萬物然後有男女，有男女然後有夫婦，有夫婦然後有父子，有父子然後有君臣，有君臣然後有上下，有上下然後禮儀有所錯。",
+   "hanviet": "Hữu Thiên Địa nhiên hậu hữu vạn vật, hữu vạn vật nhiên hậu hữu nam nữ, hữu nam nữ nhiên hậu hữu phu phụ, hữu phu phụ nhiên hậu hữu phụ tử, hữu phụ tử nhiên hậu hữu quân thần, hữu quân thần nhiên hậu hữu thượng hạ, hữu thượng hạ nhiên hậu lễ nghi hữu sở thố.",
+   "translation": "Có trời đất rồi có muôn vật, có muôn vật rồi có nam nữ, có nam nữ rồi có vợ chồng, có vợ chồng rồi có cha con, có cha con rồi có vua tôi, có vua tôi rồi có trên dưới, có trên dưới rồi lễ nghĩa mới có chỗ đặt. (Vì thế Hạ Kinh mở đầu bằng Hàm: cảm ứng nam nữ.)"
+  },
+  "32": {
+   "hanzi": "夫婦之道，不可以不久也，故受之以恆；恆者久也。",
+   "hanviet": "Phu phụ chi đạo, bất khả dĩ bất cửu dã, cố thụ chi dĩ Hằng; Hằng giả cửu dã.",
+   "translation": "Đạo vợ chồng không thể không lâu bền, nên tiếp theo là quẻ Hằng. Hằng là lâu dài."
+  },
+  "33": {
+   "hanzi": "物不可以久居其所，故受之以遯；遯者退也。",
+   "hanviet": "Vật bất khả dĩ cửu cư kỳ sở, cố thụ chi dĩ Độn; Độn giả thoái dã.",
+   "translation": "Vật không thể ở mãi một chỗ, nên tiếp theo là quẻ Độn. Độn là lui."
+  },
+  "34": {
+   "hanzi": "物不可終遯，故受之以大壯。",
+   "hanviet": "Vật bất khả chung độn, cố thụ chi dĩ Đại Tráng.",
+   "translation": "Vật không thể lui mãi, nên tiếp theo là quẻ Đại Tráng (mạnh lớn)."
+  },
+  "35": {
+   "hanzi": "物不可以終壯，故受之以晉；晉者進也。",
+   "hanviet": "Vật bất khả dĩ chung tráng, cố thụ chi dĩ Tấn; Tấn giả tiến dã.",
+   "translation": "Vật không thể mạnh mãi, nên tiếp theo là quẻ Tấn. Tấn là tiến."
+  },
+  "36": {
+   "hanzi": "進必有所傷，故受之以明夷；夷者傷也。",
+   "hanviet": "Tiến tất hữu sở thương, cố thụ chi dĩ Minh Di; di giả thương dã.",
+   "translation": "Tiến ắt có chỗ bị thương, nên tiếp theo là quẻ Minh Di. Di là bị thương."
+  },
+  "37": {
+   "hanzi": "傷於外者，必反其家，故受之以家人。",
+   "hanviet": "Thương ư ngoại giả, tất phản kỳ gia, cố thụ chi dĩ Gia Nhân.",
+   "translation": "Bị thương ở ngoài ắt quay về nhà, nên tiếp theo là quẻ Gia Nhân (người nhà)."
+  },
+  "38": {
+   "hanzi": "家道窮必乖，故受之以睽；睽者乖也。",
+   "hanviet": "Gia đạo cùng tất quai, cố thụ chi dĩ Khuê; Khuê giả quai dã.",
+   "translation": "Đạo nhà đến cùng ắt chia lìa, nên tiếp theo là quẻ Khuê. Khuê là trái nhau."
+  },
+  "39": {
+   "hanzi": "乖必有難，故受之以蹇；蹇者難也。",
+   "hanviet": "Quai tất hữu nạn, cố thụ chi dĩ Kiển; Kiển giả nạn dã.",
+   "translation": "Trái nhau ắt có gian nan, nên tiếp theo là quẻ Kiển. Kiển là gian nan."
+  },
+  "40": {
+   "hanzi": "物不可終難，故受之以解；解者緩也。",
+   "hanviet": "Vật bất khả chung nạn, cố thụ chi dĩ Giải; Giải giả hoãn dã.",
+   "translation": "Vật không thể gian nan mãi, nên tiếp theo là quẻ Giải. Giải là thong thả (gỡ ra)."
+  },
+  "41": {
+   "hanzi": "緩必有所失，故受之以損。",
+   "hanviet": "Hoãn tất hữu sở thất, cố thụ chi dĩ Tổn.",
+   "translation": "Thong thả ắt có chỗ sơ suất mất mát, nên tiếp theo là quẻ Tổn (bớt)."
+  },
+  "42": {
+   "hanzi": "損而不已，必益，故受之以益。",
+   "hanviet": "Tổn nhi bất dĩ, tất ích, cố thụ chi dĩ Ích.",
+   "translation": "Bớt mãi không thôi thì ắt được thêm, nên tiếp theo là quẻ Ích (thêm)."
+  },
+  "43": {
+   "hanzi": "益而不已，必決，故受之以夬；夬者決也。",
+   "hanviet": "Ích nhi bất dĩ, tất quyết, cố thụ chi dĩ Quải; Quải giả quyết dã.",
+   "translation": "Thêm mãi không thôi thì ắt vỡ ra, nên tiếp theo là quẻ Quải. Quải là quyết đoán, vỡ bờ."
+  },
+  "44": {
+   "hanzi": "決必有所遇，故受之以姤；姤者遇也。",
+   "hanviet": "Quyết tất hữu sở ngộ, cố thụ chi dĩ Cấu; Cấu giả ngộ dã.",
+   "translation": "Vỡ ra ắt gặp gỡ, nên tiếp theo là quẻ Cấu. Cấu là gặp."
+  },
+  "45": {
+   "hanzi": "物相遇而后聚，故受之以萃；萃者聚也。",
+   "hanviet": "Vật tương ngộ nhi hậu tụ, cố thụ chi dĩ Tụy; Tụy giả tụ dã.",
+   "translation": "Vật gặp nhau rồi mới tụ, nên tiếp theo là quẻ Tụy. Tụy là tụ họp."
+  },
+  "46": {
+   "hanzi": "聚而上者，謂之升，故受之以升。",
+   "hanviet": "Tụ nhi thượng giả, vị chi thăng, cố thụ chi dĩ Thăng.",
+   "translation": "Tụ lại mà đi lên thì gọi là thăng, nên tiếp theo là quẻ Thăng."
+  },
+  "47": {
+   "hanzi": "升而不已，必困，故受之以困。",
+   "hanviet": "Thăng nhi bất dĩ, tất khốn, cố thụ chi dĩ Khốn.",
+   "translation": "Lên mãi không thôi thì ắt khốn, nên tiếp theo là quẻ Khốn."
+  },
+  "48": {
+   "hanzi": "困乎上者，必反下，故受之以井。",
+   "hanviet": "Khốn hồ thượng giả, tất phản hạ, cố thụ chi dĩ Tỉnh.",
+   "translation": "Khốn ở trên ắt quay xuống dưới, nên tiếp theo là quẻ Tỉnh (giếng)."
+  },
+  "49": {
+   "hanzi": "井道不可不革，故受之以革。",
+   "hanviet": "Tỉnh đạo bất khả bất cách, cố thụ chi dĩ Cách.",
+   "translation": "Đạo giếng không thể không đổi mới, nên tiếp theo là quẻ Cách (đổi)."
+  },
+  "50": {
+   "hanzi": "革物者莫若鼎，故受之以鼎。",
+   "hanviet": "Cách vật giả mạc nhược đỉnh, cố thụ chi dĩ Đỉnh.",
+   "translation": "Đổi mới vật không gì bằng cái vạc (nấu chín đồ sống), nên tiếp theo là quẻ Đỉnh."
+  },
+  "51": {
+   "hanzi": "主器者莫若長子，故受之以震；震者動也。",
+   "hanviet": "Chủ khí giả mạc nhược trưởng tử, cố thụ chi dĩ Chấn; Chấn giả động dã.",
+   "translation": "Người giữ đồ tế khí (cái vạc) không ai bằng con trưởng, nên tiếp theo là quẻ Chấn. Chấn là động."
+  },
+  "52": {
+   "hanzi": "物不可以終動，止之，故受之以艮；艮者止也。",
+   "hanviet": "Vật bất khả dĩ chung động, chỉ chi, cố thụ chi dĩ Cấn; Cấn giả chỉ dã.",
+   "translation": "Vật không thể động mãi, phải dừng, nên tiếp theo là quẻ Cấn. Cấn là dừng."
+  },
+  "53": {
+   "hanzi": "物不可以終止，故受之以漸；漸者進也。",
+   "hanviet": "Vật bất khả dĩ chung chỉ, cố thụ chi dĩ Tiệm; Tiệm giả tiến dã.",
+   "translation": "Vật không thể dừng mãi, nên tiếp theo là quẻ Tiệm. Tiệm là tiến dần."
+  },
+  "54": {
+   "hanzi": "進必有所歸，故受之以歸妹。",
+   "hanviet": "Tiến tất hữu sở quy, cố thụ chi dĩ Quy Muội.",
+   "translation": "Tiến ắt phải có chỗ về, nên tiếp theo là quẻ Quy Muội (em gái về nhà chồng)."
+  },
+  "55": {
+   "hanzi": "得其所歸者必大，故受之以豐；豐者大也。",
+   "hanviet": "Đắc kỳ sở quy giả tất đại, cố thụ chi dĩ Phong; Phong giả đại dã.",
+   "translation": "Được chỗ về thì ắt lớn, nên tiếp theo là quẻ Phong. Phong là thịnh lớn."
+  },
+  "56": {
+   "hanzi": "窮大者必失其居，故受之以旅。",
+   "hanviet": "Cùng đại giả tất thất kỳ cư, cố thụ chi dĩ Lữ.",
+   "translation": "Lớn đến cùng ắt mất chỗ ở, nên tiếp theo là quẻ Lữ (đi trọ)."
+  },
+  "57": {
+   "hanzi": "旅而無所容，故受之以巽；巽者入也。",
+   "hanviet": "Lữ nhi vô sở dung, cố thụ chi dĩ Tốn; Tốn giả nhập dã.",
+   "translation": "Đi trọ mà không chỗ dung thân, nên tiếp theo là quẻ Tốn. Tốn là thâm nhập."
+  },
+  "58": {
+   "hanzi": "入而后說之，故受之以兌；兌者說也。",
+   "hanviet": "Nhập nhi hậu duyệt chi, cố thụ chi dĩ Đoài; Đoài giả duyệt dã.",
+   "translation": "Vào được rồi sau mới vui, nên tiếp theo là quẻ Đoài. Đoài là vui."
+  },
+  "59": {
+   "hanzi": "說而后散之，故受之以渙；渙者離也。",
+   "hanviet": "Duyệt nhi hậu tán chi, cố thụ chi dĩ Hoán; Hoán giả ly dã.",
+   "translation": "Vui rồi sau thì tan ra, nên tiếp theo là quẻ Hoán. Hoán là ly tán."
+  },
+  "60": {
+   "hanzi": "物不可以終離，故受之以節。",
+   "hanviet": "Vật bất khả dĩ chung ly, cố thụ chi dĩ Tiết.",
+   "translation": "Vật không thể ly tán mãi, nên tiếp theo là quẻ Tiết (tiết chế)."
+  },
+  "61": {
+   "hanzi": "節而信之，故受之以中孚。",
+   "hanviet": "Tiết nhi tín chi, cố thụ chi dĩ Trung Phu.",
+   "translation": "Có tiết chế thì được tin, nên tiếp theo là quẻ Trung Phu (lòng thành tín)."
+  },
+  "62": {
+   "hanzi": "有其信者，必行之，故受之以小過。",
+   "hanviet": "Hữu kỳ tín giả, tất hành chi, cố thụ chi dĩ Tiểu Quá.",
+   "translation": "Có lòng tin ắt đem ra làm, nên tiếp theo là quẻ Tiểu Quá (hơi quá)."
+  },
+  "63": {
+   "hanzi": "有過物者，必濟，故受之既濟。",
+   "hanviet": "Hữu quá vật giả, tất tế, cố thụ chi Ký Tế.",
+   "translation": "Có cái hơn người ắt làm xong việc, nên tiếp theo là quẻ Ký Tế (đã xong)."
+  },
+  "64": {
+   "hanzi": "物不可窮也，故受之以未濟；終焉。",
+   "hanviet": "Vật bất khả cùng dã, cố thụ chi dĩ Vị Tế; chung yên.",
+   "translation": "Vật không thể cùng tận được, nên tiếp theo là quẻ Vị Tế (chưa xong), và kết thúc ở đó."
+  }
+ },
+ "tapQuai": {
+  "1": {
+   "hanzi": "乾剛坤柔，比樂師憂。",
+   "hanviet": "Càn cương Khôn nhu, Tỉ lạc Sư ưu.",
+   "translation": "Càn cứng, Khôn mềm; Tỉ vui, Sư lo."
+  },
+  "2": {
+   "hanzi": "乾剛坤柔，比樂師憂。",
+   "hanviet": "Càn cương Khôn nhu, Tỉ lạc Sư ưu.",
+   "translation": "Càn cứng, Khôn mềm; Tỉ vui, Sư lo."
+  },
+  "8": {
+   "hanzi": "乾剛坤柔，比樂師憂。",
+   "hanviet": "Càn cương Khôn nhu, Tỉ lạc Sư ưu.",
+   "translation": "Càn cứng, Khôn mềm; Tỉ vui, Sư lo."
+  },
+  "7": {
+   "hanzi": "乾剛坤柔，比樂師憂。",
+   "hanviet": "Càn cương Khôn nhu, Tỉ lạc Sư ưu.",
+   "translation": "Càn cứng, Khôn mềm; Tỉ vui, Sư lo."
+  },
+  "19": {
+   "hanzi": "臨、觀之義，或與或求。",
+   "hanviet": "Lâm, Quan chi nghĩa, hoặc dữ hoặc cầu.",
+   "translation": "Nghĩa của Lâm và Quan: một bên ban cho, một bên cầu xin."
+  },
+  "20": {
+   "hanzi": "臨、觀之義，或與或求。",
+   "hanviet": "Lâm, Quan chi nghĩa, hoặc dữ hoặc cầu.",
+   "translation": "Nghĩa của Lâm và Quan: một bên ban cho, một bên cầu xin."
+  },
+  "3": {
+   "hanzi": "屯見而不失其居，蒙雜而著。",
+   "hanviet": "Truân hiện nhi bất thất kỳ cư, Mông tạp nhi trứ.",
+   "translation": "Truân: hiện ra mà không mất chỗ ở; Mông: lẫn lộn mà rồi sáng rõ."
+  },
+  "4": {
+   "hanzi": "屯見而不失其居，蒙雜而著。",
+   "hanviet": "Truân hiện nhi bất thất kỳ cư, Mông tạp nhi trứ.",
+   "translation": "Truân: hiện ra mà không mất chỗ ở; Mông: lẫn lộn mà rồi sáng rõ."
+  },
+  "51": {
+   "hanzi": "震起也，艮止也。",
+   "hanviet": "Chấn khởi dã, Cấn chỉ dã.",
+   "translation": "Chấn là khởi lên; Cấn là dừng lại."
+  },
+  "52": {
+   "hanzi": "震起也，艮止也。",
+   "hanviet": "Chấn khởi dã, Cấn chỉ dã.",
+   "translation": "Chấn là khởi lên; Cấn là dừng lại."
+  },
+  "41": {
+   "hanzi": "損、益，盛衰之始也。",
+   "hanviet": "Tổn, Ích, thịnh suy chi thủy dã.",
+   "translation": "Tổn và Ích là khởi đầu của thịnh và suy."
+  },
+  "42": {
+   "hanzi": "損、益，盛衰之始也。",
+   "hanviet": "Tổn, Ích, thịnh suy chi thủy dã.",
+   "translation": "Tổn và Ích là khởi đầu của thịnh và suy."
+  },
+  "26": {
+   "hanzi": "大畜時也，无妄災也。",
+   "hanviet": "Đại Súc thời dã, Vô Vọng tai dã.",
+   "translation": "Đại Súc là thời (biết chờ thời); Vô Vọng là tai hoạ bất ngờ."
+  },
+  "25": {
+   "hanzi": "大畜時也，无妄災也。",
+   "hanviet": "Đại Súc thời dã, Vô Vọng tai dã.",
+   "translation": "Đại Súc là thời (biết chờ thời); Vô Vọng là tai hoạ bất ngờ."
+  },
+  "45": {
+   "hanzi": "萃聚，而升不來也。",
+   "hanviet": "Tụy tụ, nhi Thăng bất lai dã.",
+   "translation": "Tụy là tụ lại; Thăng là đi lên không trở lại."
+  },
+  "46": {
+   "hanzi": "萃聚，而升不來也。",
+   "hanviet": "Tụy tụ, nhi Thăng bất lai dã.",
+   "translation": "Tụy là tụ lại; Thăng là đi lên không trở lại."
+  },
+  "15": {
+   "hanzi": "謙輕，而豫怠也。",
+   "hanviet": "Khiêm khinh, nhi Dự đãi dã.",
+   "translation": "Khiêm là coi nhẹ mình; Dự là lười nhác."
+  },
+  "16": {
+   "hanzi": "謙輕，而豫怠也。",
+   "hanviet": "Khiêm khinh, nhi Dự đãi dã.",
+   "translation": "Khiêm là coi nhẹ mình; Dự là lười nhác."
+  },
+  "21": {
+   "hanzi": "噬嗑食也，賁无色也。",
+   "hanviet": "Phệ Hạp thực dã, Bí vô sắc dã.",
+   "translation": "Phệ Hạp là ăn; Bí là không màu (vẻ đẹp mộc)."
+  },
+  "22": {
+   "hanzi": "噬嗑食也，賁无色也。",
+   "hanviet": "Phệ Hạp thực dã, Bí vô sắc dã.",
+   "translation": "Phệ Hạp là ăn; Bí là không màu (vẻ đẹp mộc)."
+  },
+  "58": {
+   "hanzi": "兌見，而巽伏也。",
+   "hanviet": "Đoài hiện, nhi Tốn phục dã.",
+   "translation": "Đoài là hiện ra; Tốn là ẩn phục."
+  },
+  "57": {
+   "hanzi": "兌見，而巽伏也。",
+   "hanviet": "Đoài hiện, nhi Tốn phục dã.",
+   "translation": "Đoài là hiện ra; Tốn là ẩn phục."
+  },
+  "17": {
+   "hanzi": "隨无故也，蠱則飭也。",
+   "hanviet": "Tùy vô cố dã, Cổ tắc sắc dã.",
+   "translation": "Tùy là không có việc cũ vướng bận; Cổ là chỉnh đốn."
+  },
+  "18": {
+   "hanzi": "隨无故也，蠱則飭也。",
+   "hanviet": "Tùy vô cố dã, Cổ tắc sắc dã.",
+   "translation": "Tùy là không có việc cũ vướng bận; Cổ là chỉnh đốn."
+  },
+  "23": {
+   "hanzi": "剝爛也，復反也。",
+   "hanviet": "Bác lạn dã, Phục phản dã.",
+   "translation": "Bác là rã nát; Phục là trở lại."
+  },
+  "24": {
+   "hanzi": "剝爛也，復反也。",
+   "hanviet": "Bác lạn dã, Phục phản dã.",
+   "translation": "Bác là rã nát; Phục là trở lại."
+  },
+  "35": {
+   "hanzi": "晉晝也，明夷誅也。",
+   "hanviet": "Tấn trú dã, Minh Di tru dã.",
+   "translation": "Tấn là ban ngày; Minh Di là bị hại (ánh sáng bị diệt)."
+  },
+  "36": {
+   "hanzi": "晉晝也，明夷誅也。",
+   "hanviet": "Tấn trú dã, Minh Di tru dã.",
+   "translation": "Tấn là ban ngày; Minh Di là bị hại (ánh sáng bị diệt)."
+  },
+  "48": {
+   "hanzi": "井通，而困相遇也。",
+   "hanviet": "Tỉnh thông, nhi Khốn tương ngộ dã.",
+   "translation": "Tỉnh là thông; Khốn là gặp trắc trở."
+  },
+  "47": {
+   "hanzi": "井通，而困相遇也。",
+   "hanviet": "Tỉnh thông, nhi Khốn tương ngộ dã.",
+   "translation": "Tỉnh là thông; Khốn là gặp trắc trở."
+  },
+  "31": {
+   "hanzi": "咸速也，恒久也。",
+   "hanviet": "Hàm tốc dã, Hằng cửu dã.",
+   "translation": "Hàm là nhanh (cảm ứng tức thì); Hằng là lâu bền."
+  },
+  "32": {
+   "hanzi": "咸速也，恒久也。",
+   "hanviet": "Hàm tốc dã, Hằng cửu dã.",
+   "translation": "Hàm là nhanh (cảm ứng tức thì); Hằng là lâu bền."
+  },
+  "59": {
+   "hanzi": "渙離也，節止也。",
+   "hanviet": "Hoán ly dã, Tiết chỉ dã.",
+   "translation": "Hoán là ly tán; Tiết là dừng lại."
+  },
+  "60": {
+   "hanzi": "渙離也，節止也。",
+   "hanviet": "Hoán ly dã, Tiết chỉ dã.",
+   "translation": "Hoán là ly tán; Tiết là dừng lại."
+  },
+  "40": {
+   "hanzi": "解緩也，蹇難也。",
+   "hanviet": "Giải hoãn dã, Kiển nạn dã.",
+   "translation": "Giải là thong thả; Kiển là gian nan."
+  },
+  "39": {
+   "hanzi": "解緩也，蹇難也。",
+   "hanviet": "Giải hoãn dã, Kiển nạn dã.",
+   "translation": "Giải là thong thả; Kiển là gian nan."
+  },
+  "38": {
+   "hanzi": "睽外也，家人內也。",
+   "hanviet": "Khuê ngoại dã, Gia Nhân nội dã.",
+   "translation": "Khuê là hướng ra ngoài; Gia Nhân là hướng vào trong."
+  },
+  "37": {
+   "hanzi": "睽外也，家人內也。",
+   "hanviet": "Khuê ngoại dã, Gia Nhân nội dã.",
+   "translation": "Khuê là hướng ra ngoài; Gia Nhân là hướng vào trong."
+  },
+  "12": {
+   "hanzi": "否、泰，反其類也。",
+   "hanviet": "Bĩ, Thái, phản kỳ loại dã.",
+   "translation": "Bĩ và Thái là ngược loại nhau."
+  },
+  "11": {
+   "hanzi": "否、泰，反其類也。",
+   "hanviet": "Bĩ, Thái, phản kỳ loại dã.",
+   "translation": "Bĩ và Thái là ngược loại nhau."
+  },
+  "34": {
+   "hanzi": "大壯則止，遯則退也。",
+   "hanviet": "Đại Tráng tắc chỉ, Độn tắc thoái dã.",
+   "translation": "Đại Tráng thì dừng lại; Độn thì lui đi."
+  },
+  "33": {
+   "hanzi": "大壯則止，遯則退也。",
+   "hanviet": "Đại Tráng tắc chỉ, Độn tắc thoái dã.",
+   "translation": "Đại Tráng thì dừng lại; Độn thì lui đi."
+  },
+  "14": {
+   "hanzi": "大有眾也，同人親也。",
+   "hanviet": "Đại Hữu chúng dã, Đồng Nhân thân dã.",
+   "translation": "Đại Hữu là đông người; Đồng Nhân là thân thiết."
+  },
+  "13": {
+   "hanzi": "大有眾也，同人親也。",
+   "hanviet": "Đại Hữu chúng dã, Đồng Nhân thân dã.",
+   "translation": "Đại Hữu là đông người; Đồng Nhân là thân thiết."
+  },
+  "49": {
+   "hanzi": "革去故也，鼎取新也。",
+   "hanviet": "Cách khứ cố dã, Đỉnh thủ tân dã.",
+   "translation": "Cách là bỏ cái cũ; Đỉnh là lấy cái mới."
+  },
+  "50": {
+   "hanzi": "革去故也，鼎取新也。",
+   "hanviet": "Cách khứ cố dã, Đỉnh thủ tân dã.",
+   "translation": "Cách là bỏ cái cũ; Đỉnh là lấy cái mới."
+  },
+  "62": {
+   "hanzi": "小過過也，中孚信也。",
+   "hanviet": "Tiểu Quá quá dã, Trung Phu tín dã.",
+   "translation": "Tiểu Quá là hơi quá; Trung Phu là tin."
+  },
+  "61": {
+   "hanzi": "小過過也，中孚信也。",
+   "hanviet": "Tiểu Quá quá dã, Trung Phu tín dã.",
+   "translation": "Tiểu Quá là hơi quá; Trung Phu là tin."
+  },
+  "55": {
+   "hanzi": "豐多故也，親寡旅也。",
+   "hanviet": "Phong đa cố dã, thân quả Lữ dã.",
+   "translation": "Phong là nhiều chuyện; người thân ít là Lữ."
+  },
+  "56": {
+   "hanzi": "豐多故也，親寡旅也。",
+   "hanviet": "Phong đa cố dã, thân quả Lữ dã.",
+   "translation": "Phong là nhiều chuyện; người thân ít là Lữ."
+  },
+  "30": {
+   "hanzi": "離上，而坎下也。",
+   "hanviet": "Ly thượng, nhi Khảm hạ dã.",
+   "translation": "Ly bốc lên trên, Khảm chảy xuống dưới."
+  },
+  "29": {
+   "hanzi": "離上，而坎下也。",
+   "hanviet": "Ly thượng, nhi Khảm hạ dã.",
+   "translation": "Ly bốc lên trên, Khảm chảy xuống dưới."
+  },
+  "9": {
+   "hanzi": "小畜寡也，履不處也。",
+   "hanviet": "Tiểu Súc quả dã, Lý bất xử dã.",
+   "translation": "Tiểu Súc là ít ỏi; Lý là không ở yên."
+  },
+  "10": {
+   "hanzi": "小畜寡也，履不處也。",
+   "hanviet": "Tiểu Súc quả dã, Lý bất xử dã.",
+   "translation": "Tiểu Súc là ít ỏi; Lý là không ở yên."
+  },
+  "5": {
+   "hanzi": "需不進也，訟不親也。",
+   "hanviet": "Nhu bất tiến dã, Tụng bất thân dã.",
+   "translation": "Nhu là không tiến; Tụng là không thân."
+  },
+  "6": {
+   "hanzi": "需不進也，訟不親也。",
+   "hanviet": "Nhu bất tiến dã, Tụng bất thân dã.",
+   "translation": "Nhu là không tiến; Tụng là không thân."
+  },
+  "28": {
+   "hanzi": "大過顛也，姤遇也，柔遇剛也。",
+   "hanviet": "Đại Quá điên dã, Cấu ngộ dã, nhu ngộ cương dã.",
+   "translation": "Đại Quá là nghiêng đổ; Cấu là gặp, mềm gặp cứng."
+  },
+  "44": {
+   "hanzi": "大過顛也，姤遇也，柔遇剛也。",
+   "hanviet": "Đại Quá điên dã, Cấu ngộ dã, nhu ngộ cương dã.",
+   "translation": "Đại Quá là nghiêng đổ; Cấu là gặp, mềm gặp cứng."
+  },
+  "53": {
+   "hanzi": "漸女歸待男行也，頤養正也，既濟定也。",
+   "hanviet": "Tiệm nữ quy đãi nam hành dã, Di dưỡng chính dã, Ký Tế định dã.",
+   "translation": "Tiệm là con gái về nhà chồng chờ nhà trai đón; Di là nuôi dưỡng đúng đắn; Ký Tế là yên định."
+  },
+  "27": {
+   "hanzi": "漸女歸待男行也，頤養正也，既濟定也。",
+   "hanviet": "Tiệm nữ quy đãi nam hành dã, Di dưỡng chính dã, Ký Tế định dã.",
+   "translation": "Tiệm là con gái về nhà chồng chờ nhà trai đón; Di là nuôi dưỡng đúng đắn; Ký Tế là yên định."
+  },
+  "63": {
+   "hanzi": "漸女歸待男行也，頤養正也，既濟定也。",
+   "hanviet": "Tiệm nữ quy đãi nam hành dã, Di dưỡng chính dã, Ký Tế định dã.",
+   "translation": "Tiệm là con gái về nhà chồng chờ nhà trai đón; Di là nuôi dưỡng đúng đắn; Ký Tế là yên định."
+  },
+  "54": {
+   "hanzi": "歸妹女之終也，未濟男之窮也。",
+   "hanviet": "Quy Muội nữ chi chung dã, Vị Tế nam chi cùng dã.",
+   "translation": "Quy Muội là chỗ kết thúc của người con gái; Vị Tế là chỗ cùng của người con trai."
+  },
+  "64": {
+   "hanzi": "歸妹女之終也，未濟男之窮也。",
+   "hanviet": "Quy Muội nữ chi chung dã, Vị Tế nam chi cùng dã.",
+   "translation": "Quy Muội là chỗ kết thúc của người con gái; Vị Tế là chỗ cùng của người con trai."
+  },
+  "43": {
+   "hanzi": "夬決也，剛決柔也。君子道長，小人道消也。",
+   "hanviet": "Quải quyết dã, cương quyết nhu dã. Quân tử đạo trưởng, tiểu nhân đạo tiêu dã.",
+   "translation": "Quải là quyết, cứng quyết trừ mềm. Đạo quân tử lớn lên, đạo tiểu nhân tiêu mòn."
+  }
+ },
+ "source": "Nguyên văn: Wikisource 易傳/序卦, 易傳/雜卦 (public domain). Phiên âm và bản dịch do module biên soạn."
+}

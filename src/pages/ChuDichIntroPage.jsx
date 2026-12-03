@@ -40,6 +40,8 @@ export default function ChuDichIntroPage() {
               <li><em>Thoán truyện</em> giải thích lời quẻ: vì sao quẻ được gọi như vậy, vì sao tốt hay xấu.</li>
               <li><em>Đại Tượng</em> rút từ hình tượng hai quái ra bài học cho người quân tử.</li>
               <li><em>Tiểu Tượng</em> giải thích từng hào, thường bằng vị trí (trung, chính, đáng vị).</li>
+              <li><em>Hệ Từ</em> (2 thiên) bàn về Dịch nói chung; <em>Văn Ngôn</em> giảng riêng Càn, Khôn.</li>
+              <li><em>Thuyết Quái</em> giải nghĩa tám quái; <em>Tự Quái</em> giải thích thứ tự 64 quẻ; <em>Tạp Quái</em> tóm mỗi quẻ một chữ.</li>
             </ul>
           </li>
         </ul>
@@ -58,6 +60,14 @@ export default function ChuDichIntroPage() {
         <button onClick={() => navigate('/chu-dich/danh-ngon')} className="card p-4 text-left hover:ring-2 hover:ring-primary/30 transition-all">
           <div className="text-sm font-bold text-gray-900 dark:text-gray-100">🪶 Danh ngôn →</div>
           <p className="text-xs text-gray-500 dark:text-gray-400 mt-1 leading-relaxed">Câu nổi tiếng theo chủ đề, có nguồn chính xác.</p>
+        </button>
+        <button onClick={() => navigate('/chu-dich/bat-quai')} className="card p-4 text-left hover:ring-2 hover:ring-primary/30 transition-all">
+          <div className="text-sm font-bold text-gray-900 dark:text-gray-100">☯ Bát quái →</div>
+          <p className="text-xs text-gray-500 dark:text-gray-400 mt-1 leading-relaxed">Tiên Thiên & Hậu Thiên, Lạc Thư, tám quái theo Thuyết Quái.</p>
+        </button>
+        <button onClick={() => navigate('/chu-dich/lich-su')} className="card p-4 text-left hover:ring-2 hover:ring-primary/30 transition-all">
+          <div className="text-sm font-bold text-gray-900 dark:text-gray-100">🏛️ Lịch sử →</div>
+          <p className="text-xs text-gray-500 dark:text-gray-400 mt-1 leading-relaxed">Từ Phục Hy đến Leibniz; Vương Bật, Chu Hy, Phan Bội Châu.</p>
         </button>
       </div>
 
