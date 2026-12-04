@@ -5,6 +5,7 @@ import HexagramCharacterCard from '../components/chuDich/HexagramCharacterCard'
 import FullHexagramSVG from '../components/FullHexagramSVG'
 import { idToBits, hoQuai, thacQuai, tongQuai, phanTichHao } from '../data/quanHe'
 import TQ from '../data/chu-dich/tu-quai.json'
+import VanNgon from '../components/chuDich/VanNgon'
 
 function Section({ title, children }) {
   return (
@@ -244,6 +245,8 @@ export default function ChuDichHexagramPage() {
               ))}
             </div>
           </div>
+
+          <VanNgon hexId={meta.id} />
 
           <Section title="🔗 Liên kết">
             <div className="flex flex-col gap-1.5">

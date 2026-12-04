@@ -1,4 +1,4 @@
-import { useNavigate } from 'react-router-dom'
+import { useNavigate, Link } from 'react-router-dom'
 import { CHU_DICH_REGISTRY } from '../data/chu-dich/registry'
 import { QuoteCard, quoteOfDay } from './ChuDichDanhNgonPage'
 
@@ -40,7 +40,7 @@ export default function ChuDichIntroPage() {
               <li><em>Thoán truyện</em> giải thích lời quẻ: vì sao quẻ được gọi như vậy, vì sao tốt hay xấu.</li>
               <li><em>Đại Tượng</em> rút từ hình tượng hai quái ra bài học cho người quân tử.</li>
               <li><em>Tiểu Tượng</em> giải thích từng hào, thường bằng vị trí (trung, chính, đáng vị).</li>
-              <li><em>Hệ Từ</em> (2 thiên) bàn về Dịch nói chung; <em>Văn Ngôn</em> giảng riêng Càn, Khôn.</li>
+              <li><em>Hệ Từ</em> (2 thiên) bàn về Dịch nói chung; <em>Văn Ngôn</em> giảng riêng <Link to="/chu-dich/que/1#van-ngon" className="text-primary hover:underline">Càn</Link>, <Link to="/chu-dich/que/2#van-ngon" className="text-primary hover:underline">Khôn</Link> (đọc ở cuối trang hai quẻ này).</li>
               <li><em>Thuyết Quái</em> giải nghĩa tám quái; <em>Tự Quái</em> giải thích thứ tự 64 quẻ; <em>Tạp Quái</em> tóm mỗi quẻ một chữ.</li>
             </ul>
           </li>

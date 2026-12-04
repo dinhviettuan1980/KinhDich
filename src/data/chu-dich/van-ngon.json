@@ -1,0 +1,265 @@
+{
+ "source": "Nguyên văn theo Wikisource (周易·文言). Phiên âm Hán Việt và bản dịch do module tự biên soạn; cách chia tiết theo Chu Hy (Chu Dịch bản nghĩa).",
+ "intro": "Văn Ngôn (文言傳) là một trong Thập Dực, chỉ giảng riêng hai quẻ Càn và Khôn: hai “cửa” của Kinh Dịch, mọi quẻ khác đều do âm dương của hai quẻ này phối hợp mà thành. “Văn ngôn” thường được hiểu là lời văn vẻ để giải thích lời quẻ, lời hào.",
+ "1": {
+  "sections": [
+   {
+    "title": "Tiết 1 — Bốn đức Nguyên, Hanh, Lợi, Trinh",
+    "note": "Câu mở đầu gần như trùng với lời Mục Khương trong Tả truyện (Tương công năm 9), cho thấy Văn Ngôn kế thừa cách giải nghĩa có từ trước.",
+    "units": [
+     {
+      "hanzi": "元者，善之長也。亨者，嘉之會也。利者，義之和也。貞者，事之幹也。君子體仁足以長人，嘉會足以合禮，利物足以和義，貞固足以幹事。君子行此四德者，故曰：「乾，元、亨、利、貞。」",
+      "hanviet": "Nguyên giả, thiện chi trưởng dã. Hanh giả, gia chi hội dã. Lợi giả, nghĩa chi hòa dã. Trinh giả, sự chi cán dã. Quân tử thể nhân túc dĩ trưởng nhân, gia hội túc dĩ hợp lễ, lợi vật túc dĩ hòa nghĩa, trinh cố túc dĩ cán sự. Quân tử hành thử tứ đức giả, cố viết: “Càn, nguyên, hanh, lợi, trinh.”",
+      "translation": "Nguyên là cái đứng đầu mọi điều thiện. Hanh là chỗ hội tụ của mọi điều tốt đẹp. Lợi là sự hài hoà của nghĩa. Trinh là cái cốt cán của mọi việc. Người quân tử thể hiện điều nhân thì đủ để làm người đứng đầu; hội tụ điều tốt đẹp thì đủ để hợp với lễ; làm lợi cho muôn vật thì đủ để hài hoà với nghĩa; giữ chính bền vững thì đủ để gánh vác công việc. Quân tử thực hành bốn đức ấy, nên nói: “Càn: nguyên, hanh, lợi, trinh.”"
+     }
+    ]
+   },
+   {
+    "title": "Tiết 2 — Khổng Tử giảng sáu hào bằng hỏi đáp",
+    "note": "Mỗi hào nêu lời hào, hỏi “nghĩa là gì?”, rồi đáp bằng đạo làm người của quân tử.",
+    "units": [
+     {
+      "hanzi": "初九曰：「潛龍，勿用。」何謂也？子曰：「龍德而隱者也。不易乎世，不成乎名，遯世无悶，不見是而无悶，樂則行之，憂則違之，確乎其不可拔，潛龍也。」",
+      "hanviet": "Sơ cửu viết: “Tiềm long, vật dụng.” Hà vị dã? Tử viết: “Long đức nhi ẩn giả dã. Bất dịch hồ thế, bất thành hồ danh, độn thế vô muộn, bất kiến thị nhi vô muộn, lạc tắc hành chi, ưu tắc vi chi, xác hồ kỳ bất khả bạt, tiềm long dã.”",
+      "translation": "Hào Sơ Cửu nói: “Rồng ẩn, chớ dùng.” Nghĩa là gì? Khổng Tử đáp: “Đó là người có đức của rồng mà còn ẩn mình. Không vì đời mà đổi chí, không cầu thành danh; lánh đời mà không buồn, không được ai nhận ra mà cũng không buồn; vui thì làm, lo thì tránh; vững vàng không gì lay chuyển được: ấy là rồng ẩn.”",
+      "yao": 1
+     },
+     {
+      "hanzi": "九二曰：「見龍在田，利見大人。」何謂也？子曰：「龍德而正中者也。庸言之信，庸行之謹；閑邪存其誠，善世而不伐，德博而化。易曰：『見龍在田，利見大人。』君德也。」",
+      "hanviet": "Cửu nhị viết: “Hiện long tại điền, lợi kiến đại nhân.” Hà vị dã? Tử viết: “Long đức nhi chính trung giả dã. Dung ngôn chi tín, dung hạnh chi cẩn; nhàn tà tồn kỳ thành, thiện thế nhi bất phạt, đức bác nhi hóa. Dịch viết: ‘Hiện long tại điền, lợi kiến đại nhân.’ Quân đức dã.”",
+      "translation": "Hào Cửu Nhị nói: “Rồng hiện ở ruộng, lợi gặp đại nhân.” Nghĩa là gì? Khổng Tử đáp: “Đó là người có đức của rồng, ở chỗ chính và trung. Lời nói thường ngày thì giữ chữ tín, việc làm thường ngày thì cẩn trọng; ngăn điều tà để giữ lòng thành, làm lợi cho đời mà không khoe công, đức rộng mà cảm hoá được người. Kinh Dịch nói: ‘Rồng hiện ở ruộng, lợi gặp đại nhân’ là nói đức của bậc làm vua.”",
+      "yao": 2
+     },
+     {
+      "hanzi": "九三曰：「君子終日乾乾，夕惕若，厲，无咎。」何謂也？子曰：「君子進德脩業。忠信，所以進德也；脩辭立其誠，所以居業也。知至至之，可與言幾也。知終終之，可與存義也。是故居上位而不驕，在下位而不憂，故乾乾因其時而惕，雖危无咎矣。」",
+      "hanviet": "Cửu tam viết: “Quân tử chung nhật kiền kiền, tịch dịch nhược, lệ, vô cữu.” Hà vị dã? Tử viết: “Quân tử tiến đức tu nghiệp. Trung tín, sở dĩ tiến đức dã; tu từ lập kỳ thành, sở dĩ cư nghiệp dã. Tri chí chí chi, khả dữ ngôn ki dã. Tri chung chung chi, khả dữ tồn nghĩa dã. Thị cố cư thượng vị nhi bất kiêu, tại hạ vị nhi bất ưu, cố kiền kiền nhân kỳ thời nhi dịch, tuy nguy vô cữu hĩ.”",
+      "translation": "Hào Cửu Tam nói: “Quân tử suốt ngày hăng hái không nghỉ, tối vẫn còn lo sợ; nguy, nhưng không lỗi.” Nghĩa là gì? Khổng Tử đáp: “Quân tử trau dồi đức, tu sửa nghiệp. Trung tín là để tiến đức; sửa lời nói cho thành thật là để giữ nghiệp. Biết chỗ cần đến mà đến được, thì có thể cùng bàn về cái mầm nhỏ của sự việc; biết chỗ phải dừng mà dừng được, thì có thể cùng giữ điều nghĩa. Vì vậy ở trên thì không kiêu, ở dưới thì không lo. Cho nên hăng hái theo thời mà vẫn biết sợ, tuy nguy mà không lỗi.”",
+      "yao": 3
+     },
+     {
+      "hanzi": "九四曰：「或躍在淵，无咎。」何謂也？子曰：「上下无常，非為邪也。進退无恒，非離羣也。君子進德脩業，欲及時也。故无咎。」",
+      "hanviet": "Cửu tứ viết: “Hoặc dược tại uyên, vô cữu.” Hà vị dã? Tử viết: “Thượng hạ vô thường, phi vi tà dã. Tiến thoái vô hằng, phi ly quần dã. Quân tử tiến đức tu nghiệp, dục cập thời dã. Cố vô cữu.”",
+      "translation": "Hào Cửu Tứ nói: “Hoặc nhảy lên, hoặc còn ở vực, không lỗi.” Nghĩa là gì? Khổng Tử đáp: “Lên xuống không cố định nhưng không phải vì làm điều tà; tiến lui không thường nhưng không phải vì rời bỏ bạn bè. Quân tử trau dồi đức, tu sửa nghiệp là muốn kịp thời cơ. Cho nên không lỗi.”",
+      "yao": 4
+     },
+     {
+      "hanzi": "九五曰：「飛龍在天，利見大人。」何謂也？子曰：「同聲相應，同氣相求；水流濕，火就燥，雲從龍，風從虎；聖人作而萬物覩；本乎天者親上，本乎地者親下，則各從其類也。」",
+      "hanviet": "Cửu ngũ viết: “Phi long tại thiên, lợi kiến đại nhân.” Hà vị dã? Tử viết: “Đồng thanh tương ứng, đồng khí tương cầu; thủy lưu thấp, hỏa tựu táo, vân tòng long, phong tòng hổ; thánh nhân tác nhi vạn vật đổ; bản hồ thiên giả thân thượng, bản hồ địa giả thân hạ, tắc các tòng kỳ loại dã.”",
+      "translation": "Hào Cửu Ngũ nói: “Rồng bay trên trời, lợi gặp đại nhân.” Nghĩa là gì? Khổng Tử đáp: “Cùng tiếng thì ứng nhau, cùng khí thì tìm nhau. Nước chảy chỗ ẩm, lửa bén chỗ khô; mây theo rồng, gió theo hổ. Thánh nhân xuất hiện thì muôn vật đều trông thấy. Cái gốc ở trời thì gần với trên, cái gốc ở đất thì gần với dưới: mỗi vật đều theo loài của nó.”",
+      "yao": 5
+     },
+     {
+      "hanzi": "上九曰：「亢龍，有悔。」何謂也？子曰：「貴而无位，高而无民，賢人在下位而无輔，是以動而有悔也。」",
+      "hanviet": "Thượng cửu viết: “Kháng long, hữu hối.” Hà vị dã? Tử viết: “Quý nhi vô vị, cao nhi vô dân, hiền nhân tại hạ vị nhi vô phụ, thị dĩ động nhi hữu hối dã.”",
+      "translation": "Hào Thượng Cửu nói: “Rồng lên quá cao, có hối.” Nghĩa là gì? Khổng Tử đáp: “Sang mà không có ngôi, cao mà không có dân, người hiền ở dưới mà không giúp mình; vì thế hễ động là có hối.”",
+      "yao": 6
+     }
+    ]
+   },
+   {
+    "title": "Tiết 3 — Sáu hào nói về việc người",
+    "note": "Mỗi hào một câu ngắn, nhìn từ vị trí và việc làm của con người.",
+    "units": [
+     {
+      "hanzi": "「潛龍勿用」，下也。",
+      "hanviet": "“Tiềm long vật dụng”, hạ dã.",
+      "translation": "“Rồng ẩn, chớ dùng”: vì còn ở dưới thấp.",
+      "yao": 1
+     },
+     {
+      "hanzi": "「見龍在田」，時舍也。",
+      "hanviet": "“Hiện long tại điền”, thời xá dã.",
+      "translation": "“Rồng hiện ở ruộng”: tạm dừng chờ thời.",
+      "yao": 2
+     },
+     {
+      "hanzi": "「終日乾乾」，行事也。",
+      "hanviet": "“Chung nhật kiền kiền”, hành sự dã.",
+      "translation": "“Suốt ngày hăng hái”: đang làm việc.",
+      "yao": 3
+     },
+     {
+      "hanzi": "「或躍在淵」，自試也。",
+      "hanviet": "“Hoặc dược tại uyên”, tự thí dã.",
+      "translation": "“Hoặc nhảy lên ở vực”: tự thử sức mình.",
+      "yao": 4
+     },
+     {
+      "hanzi": "「飛龍在天」，上治也。",
+      "hanviet": "“Phi long tại thiên”, thượng trị dã.",
+      "translation": "“Rồng bay trên trời”: ở trên mà cai trị.",
+      "yao": 5
+     },
+     {
+      "hanzi": "「亢龍有悔」，窮之災也。",
+      "hanviet": "“Kháng long hữu hối”, cùng chi tai dã.",
+      "translation": "“Rồng lên quá cao, có hối”: tai hoạ vì đã đến cùng.",
+      "yao": 6
+     },
+     {
+      "hanzi": "「乾元用九」，天下治也。",
+      "hanviet": "“Càn nguyên dụng cửu”, thiên hạ trị dã.",
+      "translation": "“Càn nguyên dùng số chín”: thiên hạ được trị yên.",
+      "yao": 7
+     }
+    ]
+   },
+   {
+    "title": "Tiết 4 — Sáu hào nói về thời trời",
+    "note": "Cùng sáu lời hào ấy, lần này nhìn từ sự vận hành của khí dương theo thời.",
+    "units": [
+     {
+      "hanzi": "「潛龍勿用」，陽氣潛藏。",
+      "hanviet": "“Tiềm long vật dụng”, dương khí tiềm tàng.",
+      "translation": "“Rồng ẩn, chớ dùng”: khí dương còn ẩn giấu.",
+      "yao": 1
+     },
+     {
+      "hanzi": "「見龍在田」，天下文明。",
+      "hanviet": "“Hiện long tại điền”, thiên hạ văn minh.",
+      "translation": "“Rồng hiện ở ruộng”: thiên hạ được văn vẻ sáng sủa.",
+      "yao": 2
+     },
+     {
+      "hanzi": "「終日乾乾」，與時偕行。",
+      "hanviet": "“Chung nhật kiền kiền”, dữ thời giai hành.",
+      "translation": "“Suốt ngày hăng hái”: cùng đi với thời.",
+      "yao": 3
+     },
+     {
+      "hanzi": "「或躍在淵」，乾道乃革。",
+      "hanviet": "“Hoặc dược tại uyên”, Càn đạo nãi cách.",
+      "translation": "“Hoặc nhảy lên ở vực”: đạo Càn bắt đầu đổi thay.",
+      "yao": 4
+     },
+     {
+      "hanzi": "「飛龍在天」，乃位乎天德。",
+      "hanviet": "“Phi long tại thiên”, nãi vị hồ thiên đức.",
+      "translation": "“Rồng bay trên trời”: ngôi ở chỗ đức của trời.",
+      "yao": 5
+     },
+     {
+      "hanzi": "「亢龍有悔」，與時偕極。",
+      "hanviet": "“Kháng long hữu hối”, dữ thời giai cực.",
+      "translation": "“Rồng lên quá cao, có hối”: cùng với thời mà đi đến cực.",
+      "yao": 6
+     },
+     {
+      "hanzi": "「乾元用九」，乃見天則。",
+      "hanviet": "“Càn nguyên dụng cửu”, nãi hiện thiên tắc.",
+      "translation": "“Càn nguyên dùng số chín”: thấy được phép tắc của trời.",
+      "yao": 7
+     }
+    ]
+   },
+   {
+    "title": "Tiết 5 — Lại bàn đức của Càn",
+    "units": [
+     {
+      "hanzi": "乾元者，始而亨者也。利貞者，性情也。乾始能以美利利天下，不言所利，大矣哉！大哉乾元，剛健中正，純粹精也。六爻發揮，旁通情也。時乘六龍，以御天也。雲行雨施，天下平也。",
+      "hanviet": "Càn nguyên giả, thủy nhi hanh giả dã. Lợi trinh giả, tính tình dã. Càn thủy năng dĩ mỹ lợi lợi thiên hạ, bất ngôn sở lợi, đại hĩ tai! Đại tai Càn nguyên, cương kiện trung chính, thuần túy tinh dã. Lục hào phát huy, bàng thông tình dã. Thời thừa lục long, dĩ ngự thiên dã. Vân hành vũ thi, thiên hạ bình dã.",
+      "translation": "Càn nguyên là cái khởi đầu mà hanh thông. Lợi trinh là tính và tình của nó. Càn lúc khởi đầu đem cái lợi tốt đẹp làm lợi cho thiên hạ mà không nói mình làm lợi gì: lớn lao thay! Lớn thay Càn nguyên: cương, kiện, trung, chính, thuần, tuý, tinh. Sáu hào phát triển ra, thông suốt mọi tình lý. Đúng thời thì cưỡi sáu rồng để chế ngự trời; mây bay, mưa rải, thiên hạ được thái bình."
+     }
+    ]
+   },
+   {
+    "title": "Tiết 6 — Lại giảng sáu hào",
+    "note": "Lần giảng thứ tư, nhấn mạnh vị trí hào: Cửu Tam, Cửu Tứ “trùng cương bất trung”; Cửu Ngũ là đại nhân hợp đức trời đất.",
+    "units": [
+     {
+      "hanzi": "君子以成德為行，日可見之行也。潛之為言也，隱而未見，行而未成，是以君子弗用也。",
+      "hanviet": "Quân tử dĩ thành đức vi hạnh, nhật khả hiện chi hạnh dã. Tiềm chi vi ngôn dã, ẩn nhi vị hiện, hành nhi vị thành, thị dĩ quân tử phất dụng dã.",
+      "translation": "Quân tử lấy việc thành đức làm việc làm của mình, ngày ngày thấy được ở hành vi. “Tiềm” (ẩn) có nghĩa là còn ẩn mà chưa hiện, làm mà chưa thành; vì vậy quân tử chưa đem ra dùng.",
+      "yao": 1
+     },
+     {
+      "hanzi": "君子學以聚之，問以辯之，寬以居之，仁以行之，易曰：「見龍在田，利見大人。」君德也。",
+      "hanviet": "Quân tử học dĩ tụ chi, vấn dĩ biện chi, khoan dĩ cư chi, nhân dĩ hành chi, Dịch viết: “Hiện long tại điền, lợi kiến đại nhân.” Quân đức dã.",
+      "translation": "Quân tử học để gom góp điều hay, hỏi để phân biệt phải trái, rộng lượng để giữ mình, theo điều nhân mà làm. Kinh Dịch nói: “Rồng hiện ở ruộng, lợi gặp đại nhân” là nói đức của bậc làm vua.",
+      "yao": 2
+     },
+     {
+      "hanzi": "九三，重剛而不中，上不在天，下不在田；故乾乾因其時而惕，雖危，无咎矣。",
+      "hanviet": "Cửu tam, trùng cương nhi bất trung, thượng bất tại thiên, hạ bất tại điền; cố kiền kiền nhân kỳ thời nhi dịch, tuy nguy, vô cữu hĩ.",
+      "translation": "Hào Cửu Tam: hai lần cương mà không ở giữa; trên chưa đến trời, dưới đã rời ruộng. Cho nên phải hăng hái theo thời mà lo sợ; tuy nguy mà không lỗi.",
+      "yao": 3
+     },
+     {
+      "hanzi": "九四，重剛而不中，上不在天，下不在田，中不在人，故或之。或之者，疑之也，故无咎。",
+      "hanviet": "Cửu tứ, trùng cương nhi bất trung, thượng bất tại thiên, hạ bất tại điền, trung bất tại nhân, cố hoặc chi. Hoặc chi giả, nghi chi dã, cố vô cữu.",
+      "translation": "Hào Cửu Tứ: hai lần cương mà không ở giữa; trên chưa đến trời, dưới đã rời ruộng, ở giữa cũng không phải chỗ của người. Cho nên nói “hoặc”. “Hoặc” là còn ngờ, còn cân nhắc; vì thế không lỗi.",
+      "yao": 4
+     },
+     {
+      "hanzi": "夫大人者，與天地合其德，與日月合其明，與四時合其序，與鬼神合其吉凶；先天而天弗違，後天而奉天時，天且弗違，而況於人乎？況於鬼神乎？",
+      "hanviet": "Phù đại nhân giả, dữ thiên địa hợp kỳ đức, dữ nhật nguyệt hợp kỳ minh, dữ tứ thời hợp kỳ tự, dữ quỷ thần hợp kỳ cát hung; tiên thiên nhi thiên phất vi, hậu thiên nhi phụng thiên thời, thiên thả phất vi, nhi huống ư nhân hồ? Huống ư quỷ thần hồ?",
+      "translation": "Bậc đại nhân thì đức hợp với trời đất, sáng hợp với mặt trời mặt trăng, thứ tự hợp với bốn mùa, lành dữ hợp với quỷ thần. Làm trước trời mà trời không trái, làm sau trời thì vâng theo thời của trời. Trời còn không trái, huống chi người? Huống chi quỷ thần?",
+      "yao": 5
+     },
+     {
+      "hanzi": "亢之為言也，知進而不知退，知存而不知亡，知得而不知喪；其唯聖人乎？知進退存亡而不失其正者，其唯聖人乎！",
+      "hanviet": "Kháng chi vi ngôn dã, tri tiến nhi bất tri thoái, tri tồn nhi bất tri vong, tri đắc nhi bất tri táng; kỳ duy thánh nhân hồ? Tri tiến thoái tồn vong nhi bất thất kỳ chính giả, kỳ duy thánh nhân hồ!",
+      "translation": "“Kháng” (lên quá cao) có nghĩa là chỉ biết tiến mà không biết lui, chỉ biết còn mà không biết mất, chỉ biết được mà không biết thua. Có lẽ chỉ bậc thánh nhân chăng? Biết tiến lui, còn mất mà không lạc mất lẽ chính: có lẽ chỉ bậc thánh nhân thôi!",
+      "yao": 6
+     }
+    ]
+   }
+  ]
+ },
+ "2": {
+  "sections": [
+   {
+    "title": "Tiết 1 — Đức của Khôn",
+    "units": [
+     {
+      "hanzi": "坤至柔而動也剛，至靜而德方。後得主而有常，含萬物而化光。坤道其順乎！承天而時行。",
+      "hanviet": "Khôn chí nhu nhi động dã cương, chí tĩnh nhi đức phương. Hậu đắc chủ nhi hữu thường, hàm vạn vật nhi hóa quang. Khôn đạo kỳ thuận hồ! Thừa thiên nhi thời hành.",
+      "translation": "Khôn hết sức mềm mà khi động thì cứng, hết sức tĩnh mà đức thì vuông vức. Đi sau thì được chủ và có thường đạo; bao chứa muôn vật mà công hoá dục sáng rỡ. Đạo Khôn thật là thuận! Vâng theo trời mà làm đúng thời."
+     }
+    ]
+   },
+   {
+    "title": "Tiết 2 — Giảng sáu hào",
+    "note": "Mỗi đoạn ứng với một hào, từ Sơ Lục (giẫm sương) đến Thượng Lục (rồng đánh nhau ngoài đồng).",
+    "units": [
+     {
+      "hanzi": "積善之家，必有餘慶；積不善之家，必有餘殃。臣弒其君，子弒其父，非一朝一夕之故，其所由來者漸矣。由辨之不早辨也。易曰：「履霜，堅冰至。」蓋言順也。",
+      "hanviet": "Tích thiện chi gia, tất hữu dư khánh; tích bất thiện chi gia, tất hữu dư ương. Thần thí kỳ quân, tử thí kỳ phụ, phi nhất triêu nhất tịch chi cố, kỳ sở do lai giả tiệm hĩ. Do biện chi bất tảo biện dã. Dịch viết: “Lý sương, kiên băng chí.” Cái ngôn thuận dã.",
+      "translation": "Nhà tích điều thiện ắt có phúc thừa; nhà tích điều bất thiện ắt có hoạ thừa. Bề tôi giết vua, con giết cha, đâu phải chuyện một sớm một chiều; nguyên do của nó đã dần dần mà đến, chỉ vì không sớm phân biệt. Kinh Dịch nói: “Giẫm sương, băng cứng sắp đến” là nói sự việc thuận theo đà mà lớn dần.",
+      "yao": 1
+     },
+     {
+      "hanzi": "直其正也，方其義也。君子敬以直內，義以方外，敬義立而德不孤。「直方大，不習无不利。」則不疑其所行也。",
+      "hanviet": "Trực kỳ chính dã, phương kỳ nghĩa dã. Quân tử kính dĩ trực nội, nghĩa dĩ phương ngoại, kính nghĩa lập nhi đức bất cô. “Trực phương đại, bất tập vô bất lợi.” Tắc bất nghi kỳ sở hành dã.",
+      "translation": "“Thẳng” là sự chính, “vuông” là sự nghĩa. Quân tử lấy kính để giữ trong lòng ngay thẳng, lấy nghĩa để làm việc bên ngoài cho vuông vức. Kính và nghĩa đã đứng vững thì đức không lẻ loi. “Thẳng, vuông, lớn; không cần tập mà không gì không lợi”: vì không còn ngờ vực điều mình làm.",
+      "yao": 2
+     },
+     {
+      "hanzi": "陰雖有美，含之。以從王事，弗敢成也。地道也，妻道也，臣道也。地道无成，而代有終也。",
+      "hanviet": "Âm tuy hữu mỹ, hàm chi. Dĩ tòng vương sự, phất cảm thành dã. Địa đạo dã, thê đạo dã, thần đạo dã. Địa đạo vô thành, nhi đại hữu chung dã.",
+      "translation": "Âm tuy có cái đẹp nhưng ngậm giữ lại; theo làm việc vua mà không dám nhận thành công về mình. Đó là đạo của đất, đạo của vợ, đạo của bề tôi. Đạo đất không tự nhận thành công, mà thay trời làm cho việc có kết cục.",
+      "yao": 3
+     },
+     {
+      "hanzi": "天地變化，草木蕃；天地閉，賢人隱。易曰：「括囊，无咎，无譽。」蓋言謹也。",
+      "hanviet": "Thiên địa biến hóa, thảo mộc phiền; thiên địa bế, hiền nhân ẩn. Dịch viết: “Quát nang, vô cữu, vô dự.” Cái ngôn cẩn dã.",
+      "translation": "Trời đất biến hoá thì cây cỏ tốt tươi; trời đất bế tắc thì người hiền ẩn mình. Kinh Dịch nói: “Thắt miệng túi, không lỗi, không khen” là nói sự thận trọng.",
+      "yao": 4
+     },
+     {
+      "hanzi": "君子黃中通理，正位居體，美在其中，而暢於四支，發於事業，美之至也。",
+      "hanviet": "Quân tử hoàng trung thông lý, chính vị cư thể, mỹ tại kỳ trung, nhi sướng ư tứ chi, phát ư sự nghiệp, mỹ chi chí dã.",
+      "translation": "Quân tử có đức vàng (trung) ở bên trong mà thông suốt lẽ phải, ở đúng ngôi, giữ đúng thể. Cái đẹp ở bên trong, toả ra tứ chi, phát ra thành sự nghiệp: đó là cái đẹp đến cực điểm.",
+      "yao": 5
+     },
+     {
+      "hanzi": "陰疑於陽必戰，為其嫌於无陽也，故稱龍焉。猶未離其類也，故稱血焉。夫玄黃者，天地之雜也。天玄而地黃。",
+      "hanviet": "Âm nghi ư dương tất chiến, vị kỳ hiềm ư vô dương dã, cố xưng long yên. Do vị ly kỳ loại dã, cố xưng huyết yên. Phù huyền hoàng giả, thiên địa chi tạp dã. Thiên huyền nhi địa hoàng.",
+      "translation": "Âm bị ngờ là ngang với dương thì ắt đánh nhau. Vì sợ bị cho là không còn dương, nên gọi là “rồng”; nhưng vẫn chưa rời khỏi loài âm, nên gọi là “máu”. Huyền hoàng (đen và vàng) là sự pha trộn của trời đất: trời màu huyền, đất màu vàng.",
+      "yao": 6
+     }
+    ]
+   }
+  ]
+ }
+}
