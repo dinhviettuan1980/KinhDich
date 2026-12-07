@@ -109,11 +109,14 @@ export function lapLaSo({ day, month, year, leap }, gio, nam) {
   TRUONG_SINH.forEach((s, i) => { o[m12(TS_GOC[hanhCuc] + (thuan ? i : -i))].ts = s })
   BAC_SI.forEach((s, i) => { o[m12(loc + (thuan ? i : -i))].bs = s })
   for (let i = 0; i < 12; i++) o[m12(menh + (thuan ? i : -i))].daiHan = cuc + 10 * i
+  // Tiểu hạn: năm sinh khởi ở Tuất (Thân Tý Thìn), Mùi (Tỵ Dậu Sửu), Thìn (Dần Ngọ Tuất), Sửu (Hợi Mão Mùi); nam thuận, nữ nghịch
+  const khoiTH = m12(10 - 3 * chiNam)
+  for (let k = 0; k < 12; k++) o[m12(khoiTH + (nam ? k : -k))].tieuHan = m12(chiNam + k)
 
   return {
     cung: o, menh, than, cuc, tenCuc, napMenh, banMenh: NAP_AM[Math.floor(nam60 / 2)],
     namCanChi: `${CAN[canNam]} ${CHI[chiNam]}`, amDuong: `${duongNam ? 'Dương' : 'Âm'} ${nam ? 'Nam' : 'Nữ'}`, thuan,
-    menhChu: MENH_CHU[menh], thanChu: THAN_CHU[chiNam], thang, gio, tuVi: tv, thienPhu: tp,
+    nam, namAm: year, menhChu: MENH_CHU[menh], thanChu: THAN_CHU[chiNam], thang, gio, tuVi: tv, thienPhu: tp,
   }
 }
 
@@ -123,4 +126,24 @@ export function laSoTuDuong(date, nam) {
   const d = new Date(date.getTime() + (h >= 23 ? 3600000 : 0))
   const am = solar2lunar(d.getDate(), d.getMonth() + 1, d.getFullYear())
   return { am, ...lapLaSo(am, gioChi(h), nam) }
+}
+
+// Lưu niên cho một năm âm lịch: tuổi, cung đại hạn và tiểu hạn, các sao lưu, tứ hoá lưu
+export function luuNien(ls, namXem) {
+  const can = (namXem + 6) % 10, chi = (namXem + 8) % 12
+  const tuoi = namXem - ls.namAm + 1
+  const sao = Array.from({ length: 12 }, () => [])
+  const dat = (z, ten) => sao[m12(z)].push(ten)
+  const loc = LOC_TON[can]
+  dat(chi, 'L. Thái Tuế'); dat(chi + 2, 'L. Tang Môn'); dat(chi + 8, 'L. Bạch Hổ')
+  dat(loc, 'L. Lộc Tồn'); dat(loc + 1, 'L. Kình Dương'); dat(loc - 1, 'L. Đà La')
+  dat([2, 11, 8, 5][tamHop(chi)], 'L. Thiên Mã')
+  dat(6 - chi, 'L. Thiên Khốc'); dat(6 + chi, 'L. Thiên Hư')
+  const hoa = {}
+  TU_HOA[can].forEach((s, i) => { hoa[s] = HOA[i] })
+  const daiHan = ls.cung.find((c) => tuoi >= c.daiHan && tuoi < c.daiHan + 10)
+  return {
+    namXem, canChi: `${CAN[can]} ${CHI[chi]}`, tuoi, sao, hoa,
+    daiHanCung: daiHan ? daiHan.chi : null, tieuHanCung: ls.cung.find((c) => c.tieuHan === chi).chi,
+  }
 }

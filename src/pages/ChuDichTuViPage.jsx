@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { CHI, CAT, SAT, HANH_SAO, SANG, doSang, laSoTuDuong, lapLaSo } from '../data/tuVi'
+import { CHI, CAT, SAT, HANH_SAO, SANG, doSang, laSoTuDuong, lapLaSo, luuNien } from '../data/tuVi'
 import { solar2lunar } from '../data/amlich'
 
 // Vị trí 12 cung trên lưới 4×4 (Tỵ góc trên trái, đi thuận chiều kim đồng hồ)
@@ -20,27 +20,30 @@ function Card({ title, children }) {
 
 const MAU_SANG = { M: 'text-emerald-600 dark:text-emerald-400', V: 'text-emerald-600 dark:text-emerald-400', Đ: 'text-sky-600 dark:text-sky-400', B: 'text-gray-400', H: 'text-rose-500' }
 
-function Sao({ ten, hoa, chinh, sang }) {
+function Sao({ ten, hoa, chinh, sang, luuHoa }) {
   const mau = chinh ? MAU_HANH[HANH_SAO[ten]] : CAT.has(ten) ? 'text-emerald-600 dark:text-emerald-400' : SAT.has(ten) ? 'text-rose-500' : 'text-gray-500 dark:text-gray-400'
   return (
     <div className={chinh ? `font-bold text-[12px] ${mau}` : `text-[10px] ${mau}`}>
       {ten}
       {sang && <span title={SANG[sang]} className={`ml-0.5 font-semibold ${chinh ? 'text-[10px]' : 'text-[9px]'} ${MAU_SANG[sang]}`}>({sang})</span>}
       {hoa && <span className={`ml-0.5 px-1 rounded text-[9px] font-semibold ${MAU_HOA[hoa]}`}>{hoa.replace('Hoá ', '')}</span>}
+      {luuHoa && <span title={`${luuHoa} (lưu niên)`} className="ml-0.5 px-1 rounded text-[9px] font-semibold border border-fuchsia-400 text-fuchsia-600 dark:text-fuchsia-300">L.{luuHoa.replace('Hoá ', '')}</span>}
     </div>
   )
 }
 
-function LaSo({ ls, tuoi }) {
+function LaSo({ ls, ln }) {
   return (
     <div className="overflow-x-auto -mx-2 px-2">
       <div className="grid grid-cols-4 grid-rows-4 gap-px bg-gray-300 dark:bg-gray-700 border border-gray-300 dark:border-gray-700 min-w-[560px]">
         {ls.cung.map((c) => {
           const [r, col] = O[c.chi]
-          const hanNay = tuoi >= c.daiHan && tuoi < c.daiHan + 10
+          const hanNay = ln && c.chi === ln.daiHanCung
+          const tieuHanNay = ln && c.chi === ln.tieuHanCung
           return (
             <div key={c.chi} style={{ gridRow: r, gridColumn: col }}
               className={`p-1.5 min-h-[150px] flex flex-col ${c.chi === ls.menh ? 'bg-amber-50 dark:bg-amber-900/20' : 'bg-white dark:bg-dark-card'} ${hanNay ? 'ring-2 ring-inset ring-primary' : ''}`}>
+              {tieuHanNay && <div className="-mx-1.5 -mt-1.5 mb-1 bg-fuchsia-500 text-white text-[9px] font-semibold text-center">Tiểu hạn {ln.namXem}</div>}
               <div className="flex justify-between items-start text-[10px]">
                 <span className="text-gray-400">{c.can} {CHI[c.chi]}</span>
                 <span className="font-semibold text-gray-500">{c.daiHan}</span>
@@ -49,13 +52,15 @@ function LaSo({ ls, tuoi }) {
                 {c.ten}{c.than && <span className="ml-1 text-[9px] px-1 rounded bg-primary text-white normal-case">Thân</span>}
               </div>
               <div className="text-center my-1 space-y-0.5">
-                {c.chinh.length ? c.chinh.map((s) => <Sao key={s} ten={s} hoa={c.hoa[s]} sang={doSang(s, c.chi)} chinh />) : <div className="text-[10px] text-gray-300 italic">vô chính diệu</div>}
+                {c.chinh.length ? c.chinh.map((s) => <Sao key={s} ten={s} hoa={c.hoa[s]} sang={doSang(s, c.chi)} luuHoa={ln?.hoa[s]} chinh />) : <div className="text-[10px] text-gray-300 italic">vô chính diệu</div>}
               </div>
               <div className="flex-1 grid grid-cols-2 gap-x-1 leading-tight">
-                {c.phu.map((s) => <Sao key={s} ten={s} hoa={c.hoa[s]} sang={doSang(s, c.chi)} />)}
+                {c.phu.map((s) => <Sao key={s} ten={s} hoa={c.hoa[s]} sang={doSang(s, c.chi)} luuHoa={ln?.hoa[s]} />)}
+                {ln?.sao[c.chi].map((s) => <div key={s} className="text-[10px] text-fuchsia-600 dark:text-fuchsia-300">{s}</div>)}
               </div>
               <div className="flex justify-between text-[9px] text-gray-400 mt-1">
                 <span>{c.ts}</span>
+                <span className="text-fuchsia-500" title="Năm tiểu hạn đến cung này">TH {CHI[c.tieuHan]}</span>
                 {(c.tuan || c.triet) && <span className="font-bold text-gray-600 dark:text-gray-300">{[c.tuan && 'Tuần', c.triet && 'Triệt'].filter(Boolean).join(' · ')}</span>}
                 <span>{c.bs}</span>
               </div>
@@ -70,7 +75,13 @@ function LaSo({ ls, tuoi }) {
           <div>Cục: <strong>{ls.tenCuc}</strong> ({ls.napMenh})</div>
           <div>Mệnh tại <strong>{CHI[ls.menh]}</strong>, Thân tại <strong>{CHI[ls.than]}</strong> ({ls.cung[ls.than].ten})</div>
           <div>Mệnh chủ: {ls.menhChu} · Thân chủ: {ls.thanChu}</div>
-          <div className="text-gray-400">Đại hạn đi {ls.thuan ? 'thuận' : 'nghịch'}, khởi {ls.cuc} tuổi{tuoi ? ` · năm nay ${tuoi} tuổi (âm)` : ''}</div>
+          <div className="text-gray-400">Đại hạn đi {ls.thuan ? 'thuận' : 'nghịch'}, khởi {ls.cuc} tuổi; tiểu hạn đi {ls.nam ? 'thuận' : 'nghịch'}</div>
+          {ln && (
+            <div className="mt-1 pt-1 border-t border-gray-200 dark:border-gray-700 text-fuchsia-700 dark:text-fuchsia-300">
+              Lưu niên {ln.canChi} ({ln.namXem}): {ln.tuoi} tuổi âm · đại hạn ở {ln.daiHanCung == null ? '—' : `${CHI[ln.daiHanCung]} (${ls.cung[ln.daiHanCung].ten})`}
+              {' '}· tiểu hạn ở {CHI[ln.tieuHanCung]} ({ls.cung[ln.tieuHanCung].ten})
+            </div>
+          )}
         </div>
       </div>
     </div>
@@ -88,6 +99,7 @@ export default function ChuDichTuViPage() {
   const [am, setAm] = useState({ day: 1, month: 1, year: 1990, leap: 0, gio: 0 })
   const [nam, setNam] = useState(true)
   const [ls, setLs] = useState(null)
+  const [namXem, setNamXem] = useState(nayAm.year)
 
   const lap = () => {
     if (cheDo === 'duong') {
@@ -99,7 +111,8 @@ export default function ChuDichTuViPage() {
       setLs({ am: a, ...lapLaSo(a, +am.gio, nam) })
     }
   }
-  const tuoi = ls ? nayAm.year - ls.am.year + 1 : 0
+  const nx = Number(namXem)
+  const ln = ls && nx >= ls.am.year && nx <= ls.am.year + 120 ? luuNien(ls, nx) : null
   const input = 'px-3 py-2 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-dark-card text-sm'
 
   return (
@@ -109,7 +122,7 @@ export default function ChuDichTuViPage() {
         <div className="text-4xl">🌌</div>
         <h1 className="text-2xl font-display font-bold text-gray-900 dark:text-gray-100">Tử Vi Đẩu Số</h1>
         <p className="text-sm text-gray-500 dark:text-gray-400 max-w-md mx-auto">
-          Lập lá số theo ngày giờ sinh âm lịch: 12 cung, 14 chính tinh, các phụ tinh chính, độ sáng miếu hãm, tứ hoá, Tuần Triệt, Tràng sinh và đại hạn.
+          Lập lá số theo ngày giờ sinh âm lịch: 12 cung, 14 chính tinh, các phụ tinh chính, độ sáng miếu hãm, tứ hoá, Tuần Triệt, Tràng sinh, đại hạn, tiểu hạn và lưu niên.
         </p>
       </div>
 
@@ -156,9 +169,18 @@ export default function ChuDichTuViPage() {
 
       {ls && (
         <div className="space-y-2">
-          <LaSo ls={ls} tuoi={tuoi} />
+          <div className="flex items-center gap-2 text-sm">
+            <span className="text-gray-500 text-xs">Xem lưu niên năm (âm lịch):</span>
+            <button onClick={() => setNamXem(nx - 1)} className="btn-secondary px-2 py-1 text-xs">−</button>
+            <input type="number" value={namXem} onChange={(e) => setNamXem(e.target.value)}
+              className="w-20 px-2 py-1 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-dark-card text-sm text-center" />
+            <button onClick={() => setNamXem(nx + 1)} className="btn-secondary px-2 py-1 text-xs">+</button>
+            {ln && <span className="text-xs font-semibold text-fuchsia-600 dark:text-fuchsia-300">{ln.canChi} · {ln.tuoi} tuổi</span>}
+          </div>
+          <LaSo ls={ls} ln={ln} />
           <p className="text-[11px] text-gray-400 leading-relaxed">
-            Ô nền vàng là cung Mệnh; ô viền tím là đại hạn đang đi ({tuoi} tuổi âm). Số ở góc phải mỗi cung là tuổi bắt đầu đại hạn.
+            Ô nền vàng là cung Mệnh; ô viền tím là đại hạn của năm đang xem; ô có dải hồng là tiểu hạn năm đó. Số ở góc phải mỗi cung là tuổi bắt đầu
+            đại hạn; “TH Dần” ở chân cung nghĩa là năm Dần tiểu hạn đến cung ấy. Chữ hồng bắt đầu bằng “L.” là sao lưu niên, nhãn viền hồng “L.Lộc/Quyền/Khoa/Kỵ” là tứ hoá lưu theo can năm xem.
             Chính tinh tô màu theo hành (Kim xám, Mộc xanh lá, Thuỷ xanh dương, Hoả đỏ, Thổ nâu); phụ tinh tốt màu xanh, sát tinh màu đỏ.
             Chữ trong ngoặc là độ sáng của sao tại cung: <strong>M</strong> miếu, <strong>V</strong> vượng, <strong>Đ</strong> đắc, <strong>B</strong> bình hoà, <strong>H</strong> hãm.
             Dưới cùng mỗi cung: vòng Tràng sinh (trái) và vòng Bác sĩ (phải).
@@ -194,7 +216,12 @@ export default function ChuDichTuViPage() {
       <Card title="3. Phạm vi của công cụ">
         <ul className="list-disc ml-5 space-y-1 text-xs">
           <li>Theo cách an phổ biến ở Việt Nam. Giờ Tý từ 23h tính sang ngày hôm sau; người sinh tháng nhuận thì 15 ngày đầu tính theo tháng đó, từ ngày 16 tính sang tháng sau. Các sách xử lý hai chỗ này không giống nhau.</li>
-          <li>Có 14 chính tinh và khoảng 25 phụ tinh thường dùng nhất. Chưa có tiểu hạn, lưu niên và các sao nhỏ khác.</li>
+          <li>Có 14 chính tinh và khoảng 25 phụ tinh thường dùng nhất, chưa có các sao nhỏ khác.</li>
+          <li>
+            Tiểu hạn: năm sinh Thân Tý Thìn khởi ở Tuất, Tỵ Dậu Sửu ở Mùi, Dần Ngọ Tuất ở Thìn, Hợi Mão Mùi ở Sửu; nam đi thuận, nữ đi nghịch, mỗi năm một cung.
+            Lưu niên gồm Thái Tuế, Tang Môn, Bạch Hổ, Lộc Tồn, Kình Dương, Đà La, Thiên Mã, Thiên Khốc, Thiên Hư và tứ hoá theo can chi năm xem.
+            Các phép lưu khác (lưu đại hạn, nguyệt hạn) chưa có.
+          </li>
           <li>
             Độ sáng (miếu, vượng, đắc, bình hoà, hãm) ghi cho 13 chính tinh và Kình Dương, Đà La, Hoả Tinh, Linh Tinh, Địa Không, Địa Kiếp, theo bảng
             của phần mềm mã nguồn mở <a href="https://github.com/doanguyen/lasotuvi" target="_blank" rel="noreferrer" className="text-primary hover:underline">lasotuvi</a>.
