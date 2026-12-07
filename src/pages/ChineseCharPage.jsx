@@ -1,10 +1,13 @@
-import { useEffect, useState, useCallback } from 'react'
+import { useEffect, useState, useCallback, lazy, Suspense } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
 import {
   fetchHantuList, fetchHantu, fetchHantuQuiz,
   fetchHantuProgress, fetchHantuStats, fetchDailyHantu,
   saveHantuProgress,
 } from '../api'
+
+// Phần bổ sung (cấu tạo chữ, kinh văn...) tải riêng khi mở trang chi tiết
+const HanTuMoRong = lazy(() => import('../components/HanTuMoRong'))
 
 // ---- Progress status ----
 function getStatus(score, reviewCount) {
@@ -681,6 +684,9 @@ function DetailSection({ charId, onBack, progress, onRefresh, showIT }) {
           </div>
         )}
       </div>
+      <Suspense fallback={null}>
+        <HanTuMoRong id={data.id} coSan={{ kinhDichContext: !!data.kinhDichContext, lifeExample: !!data.lifeExample }} />
+      </Suspense>
     </div>
   )
 }
