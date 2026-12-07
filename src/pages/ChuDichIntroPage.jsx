@@ -85,6 +85,10 @@ export default function ChuDichIntroPage() {
           <div className="text-sm font-bold text-gray-900 dark:text-gray-100">📅 Xem ngày tốt xấu →</div>
           <p className="text-xs text-gray-500 dark:text-gray-400 mt-1 leading-relaxed">Hoàng đạo, 12 trực, giờ tốt, chọn ngày theo việc.</p>
         </button>
+        <button onClick={() => navigate('/chu-dich/sao-han')} className="card p-4 text-left hover:ring-2 hover:ring-primary/30 transition-all">
+          <div className="text-sm font-bold text-gray-900 dark:text-gray-100">⭐ Sao hạn · Tam tai · Kim lâu →</div>
+          <p className="text-xs text-gray-500 dark:text-gray-400 mt-1 leading-relaxed">Sao chiếu mệnh trong năm, năm Tam tai, tuổi Kim lâu, Hoang ốc.</p>
+        </button>
       </div>
 
       <button

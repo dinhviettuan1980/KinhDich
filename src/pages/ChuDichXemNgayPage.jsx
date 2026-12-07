@@ -212,7 +212,8 @@ export default function ChuDichXemNgayPage() {
 
       <p className="text-[11px] text-gray-400 text-center">
         Liên quan: <Link to="/chu-dich/tu-vi" className="text-primary hover:underline">Tử Vi Đẩu Số</Link> ·{' '}
-        <Link to="/chu-dich/ky-mon" className="text-primary hover:underline">Kỳ Môn Độn Giáp</Link>
+        <Link to="/chu-dich/ky-mon" className="text-primary hover:underline">Kỳ Môn Độn Giáp</Link> ·{' '}
+        <Link to={`/chu-dich/sao-han${tuoi ? `?tuoi=${tuoi}` : ''}`} className="text-primary hover:underline">Sao hạn, Tam tai, Kim lâu</Link>
       </p>
     </div>
   )
