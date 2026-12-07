@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
+import { anDiaBan, lapBan } from '../data/kyMon'
 
 // Kỳ Môn Độn Giáp — trang kiến thức + Địa bàn (an Lục nghi, Tam kỳ theo cục).
 // Cửu cung Lạc Thư, vẽ Nam ở trên: hàng trên 4-9-2, giữa 3-5-7, dưới 8-1-6
@@ -15,28 +16,11 @@ const CUNG = {
   8: { quai: 'Cấn', huong: 'Đông Bắc', mon: 'Sinh', tinh: 'Thiên Nhậm' },
   9: { quai: 'Ly', huong: 'Nam', mon: 'Cảnh', tinh: 'Thiên Anh' },
 }
-// Thứ tự an: Lục nghi (Mậu Kỷ Canh Tân Nhâm Quý) rồi Tam kỳ đi ngược (Đinh Bính Ất)
-const NGHI_KY = ['Mậu', 'Kỷ', 'Canh', 'Tân', 'Nhâm', 'Quý', 'Đinh', 'Bính', 'Ất']
 const KY = ['Ất', 'Bính', 'Đinh']
 const GIAP = { Mậu: 'Giáp Tý', Kỷ: 'Giáp Tuất', Canh: 'Giáp Thân', Tân: 'Giáp Ngọ', Nhâm: 'Giáp Thìn', Quý: 'Giáp Dần' }
 const MON_TOT = { Khai: 1, Hưu: 1, Sinh: 1, Tử: -1, Kinh: -1, Thương: -1, Đỗ: 0, Cảnh: 0 }
-
-function anDiaBan(duong, cuc) {
-  const out = {}
-  NGHI_KY.forEach((c, i) => {
-    const n = duong ? ((cuc - 1 + i) % 9) + 1 : ((cuc - 1 - i + 90) % 9) + 1
-    out[n] = c
-  })
-  return out
-}
-
-// Dương độn: từ Đông chí (~21/12) đến trước Hạ chí (~21/6); còn lại Âm độn (gần đúng theo ngày dương)
-function donHienTai(d = new Date()) {
-  const m = d.getMonth() + 1, day = d.getDate()
-  const sauDongChi = m === 12 && day >= 22
-  const truocHaChi = m < 6 || (m === 6 && day < 21)
-  return sauDongChi || truocHaChi ? 'duong' : 'am'
-}
+const THAN_TOT = { 'Trực Phù': 1, 'Thái Âm': 1, 'Lục Hợp': 1, 'Cửu Địa': 1, 'Cửu Thiên': 1, 'Đằng Xà': -1, 'Bạch Hổ': -1, 'Huyền Vũ': -1 }
+const donHienTai = () => (lapBan(new Date()).duong ? 'duong' : 'am')
 
 function Card({ title, children }) {
   return (
@@ -90,8 +74,85 @@ function DiaBan() {
       </div>
       <p className="text-[11px] text-gray-400">
         {don === 'duong' ? 'Dương' : 'Âm'} độn {cuc} cục: Mậu khởi ở cung {cuc}, rồi Kỷ, Canh, Tân, Nhâm, Quý, Đinh, Bính, Ất lần lượt{' '}
-        {don === 'duong' ? 'thuận (1→2→…→9)' : 'nghịch (9→8→…→1)'}. Bát môn và cửu tinh ở đây là vị trí gốc (định bàn); khi lập bàn theo giờ,
-        chúng xoay theo Trực phù, Trực sử. Hôm nay đang trong kỳ <strong>{donHienTai() === 'duong' ? 'Dương' : 'Âm'} độn</strong> (tính gần đúng theo ngày Đông chí, Hạ chí).
+        {don === 'duong' ? 'thuận (1→2→…→9)' : 'nghịch (9→8→…→1)'}. Bát môn và cửu tinh ở đây là vị trí gốc (định bàn); khi lập bàn theo giờ (mục bên dưới),
+        chúng xoay theo Trực phù, Trực sử. Hôm nay đang trong kỳ <strong>{donHienTai() === 'duong' ? 'Dương' : 'Âm'} độn</strong> (tính theo hoàng kinh Mặt Trời).
+      </p>
+    </div>
+  )
+}
+
+const pad = (n) => String(n).padStart(2, '0')
+const toInput = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`
+
+function BanGio() {
+  const [t, setT] = useState(toInput(new Date()))
+  const date = new Date(t)
+  if (Number.isNaN(date.getTime())) return null
+  const b = lapBan(date)
+  const mon = (m) => (MON_TOT[m] > 0 ? 'text-emerald-600 dark:text-emerald-400' : MON_TOT[m] < 0 ? 'text-rose-500' : 'text-gray-500')
+  return (
+    <div className="space-y-3">
+      <div className="flex gap-2 items-center">
+        <input type="datetime-local" value={t} onChange={(e) => setT(e.target.value)}
+          className="flex-1 px-3 py-2 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-dark-card text-sm" />
+        <button onClick={() => setT(toInput(new Date()))} className="btn-secondary text-xs px-3 py-2">Bây giờ</button>
+      </div>
+      <div className="rounded-xl bg-gray-50 dark:bg-dark-card/50 p-3 text-xs space-y-1">
+        <div className="text-base font-bold text-gray-900 dark:text-gray-100">
+          {b.duong ? 'Dương' : 'Âm'} độn {b.cuc} cục
+          {b.phucNgam && <span className="ml-2 text-[10px] px-1.5 py-0.5 rounded bg-amber-100 text-amber-700 dark:bg-amber-900/30 dark:text-amber-300">Phục ngâm</span>}
+          {b.phanNgam && <span className="ml-2 text-[10px] px-1.5 py-0.5 rounded bg-rose-100 text-rose-700 dark:bg-rose-900/30 dark:text-rose-300">Phản ngâm</span>}
+        </div>
+        <div>Ngày <strong>{b.ngay}</strong>, giờ <strong>{b.gio}</strong> · tiết <strong>{b.tiet}</strong> ({b.hoangKinh.toFixed(1)}°) · {b.nguyen} (phù đầu {b.phuDau})</div>
+        <div>Tuần thủ {b.tuanThu} · Trực phù <strong>{b.trucPhu}</strong> · Trực sử <strong>{b.trucSu} môn</strong> · Tuần không {b.khongChi.join(', ')}</div>
+      </div>
+      <div className="grid grid-cols-3 gap-1.5">
+        {GRID.map((n) => {
+          const c = b.cung[n]
+          if (n === 5) {
+            return (
+              <div key={n} className="rounded-lg p-2 text-center border border-gray-100 dark:border-gray-800 bg-gray-50 dark:bg-dark-card/50 flex flex-col justify-center">
+                <div className="text-[10px] text-gray-400">5 · Trung cung</div>
+                <div className="text-lg font-bold text-gray-500">{c.dia}</div>
+                <div className="text-[10px] text-gray-400">Cầm ký cung Khôn</div>
+              </div>
+            )
+          }
+          return (
+            <div key={n} className={`rounded-lg p-1.5 text-center border text-[11px] leading-tight space-y-0.5 ${n === b.dich ? 'border-amber-400 bg-amber-50 dark:bg-amber-900/20' : 'border-gray-100 dark:border-gray-800 bg-gray-50 dark:bg-dark-card/50'}`}>
+              <div className="text-[10px] text-gray-400">{n} · {CUNG[n].quai}{c.khong && <span className="ml-1 text-rose-400" title="Tuần không">○</span>}</div>
+              <div className={`font-semibold ${THAN_TOT[c.than] > 0 ? 'text-indigo-600 dark:text-indigo-300' : 'text-gray-500'}`}>{c.than}</div>
+              <div className="text-gray-700 dark:text-gray-300">{c.tinh}{c.cam ? ' + Cầm' : ''}</div>
+              <div className={`font-bold ${c.thien.length > 1 ? 'text-sm' : 'text-base'}`}>
+                <span className={c.thien.some((x) => KY.includes(x)) ? 'text-rose-600 dark:text-rose-400' : 'text-gray-900 dark:text-gray-100'}>{c.thien.join('·')}</span>
+                <span className="text-gray-300 dark:text-gray-600 mx-0.5">/</span>
+                <span className={KY.includes(c.dia) ? 'text-rose-500' : 'text-gray-500'}>{c.dia}</span>
+              </div>
+              <div className={`font-semibold ${mon(c.mon)}`}>{c.mon} môn</div>
+            </div>
+          )
+        })}
+      </div>
+      <p className="text-[11px] text-gray-400">
+        Mỗi cung, từ trên xuống: bát thần · cửu tinh · <em>can thiên bàn / can địa bàn</em> · bát môn. Ô viền vàng là cung có can giờ, nơi sao Trực phù tới;
+        ○ là cung tuần không.
+      </p>
+      <details className="text-xs text-gray-600 dark:text-gray-400">
+        <summary className="cursor-pointer text-primary">Các bước tính bàn này</summary>
+        <ol className="list-decimal ml-5 mt-2 space-y-1">
+          <li>Hoàng kinh Mặt Trời {b.hoangKinh.toFixed(2)}° → tiết <strong>{b.tiet}</strong> → {b.duong ? 'Dương' : 'Âm'} độn.</li>
+          <li>Ngày {b.ngay}; ngày Giáp/Kỷ gần nhất (phù đầu) là {b.phuDau} → <strong>{b.nguyen}</strong> → tra bảng ra <strong>{b.cuc} cục</strong>.</li>
+          <li>An địa bàn: Mậu khởi ở cung {b.cuc}, các can còn lại đi {b.duong ? 'thuận' : 'nghịch'}.</li>
+          <li>Giờ {b.gio} thuộc tuần {b.tuanThu}. Can {b.nghi} nằm ở cung {b.phuCung} → sao gốc ở đó là Trực phù ({b.trucPhu}), cửa gốc là Trực sử ({b.trucSu}){b.phuCung === 5 ? '; cung 5 không có cửa nên ký sang cung 2' : ''}.</li>
+          <li>Can giờ {b.canGio}{b.canGio === 'Giáp' ? ` (Giáp ẩn dưới ${b.nghi})` : ''} nằm ở cung {b.dich} → đưa sao Trực phù tới cung {b.dich}, cả vòng cửu tinh xoay theo, mang can địa bàn gốc của mình lên làm can thiên bàn.</li>
+          <li>Từ cung {b.phuCung}, Trực sử đi {b.buoc} bước {b.duong ? 'thuận' : 'nghịch'} (mỗi giờ kể từ đầu tuần một cung) → tới cung {b.suTho}; bát môn xoay theo.</li>
+          <li>Bát thần: Trực Phù đứng cùng sao Trực phù, các thần còn lại xếp {b.duong ? 'thuận' : 'nghịch'} chiều kim đồng hồ.</li>
+        </ol>
+      </details>
+      <p className="text-[11px] text-gray-400 italic">
+        Bàn tính theo phép <strong>chuyển bàn</strong>, định cục bằng <strong>sách bổ</strong> (lấy đúng tiết khí đang ở, không xét siêu thần tiếp khí),
+        giờ Tý từ 23h tính sang ngày mới, bát thần dùng Bạch Hổ, Huyền Vũ. Phái khác (phi bàn, trí nhuận) có thể ra bàn khác. Giờ theo đồng hồ máy;
+        sát ranh giới tiết khí (vài phút) có thể lệch cục. Bàn chỉ để học cách lập, không phải lời đoán.
       </p>
     </div>
   )
@@ -154,6 +215,10 @@ export default function ChuDichKyMonPage() {
 
       <Card title="🧪 Địa bàn theo cục">
         <DiaBan />
+      </Card>
+
+      <Card title="🧮 Lập bàn theo giờ">
+        <BanGio />
       </Card>
 
       <Card title="4. Lịch sử">
