@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import { fetchCases, fetchCase } from '../api'
+import TinhHuongMoRong from '../components/TinhHuongMoRong'
 
 function CaseDetail({ id, onBack, onNext, hasNext }) {
   const [data, setData] = useState(null)
@@ -8,6 +10,7 @@ function CaseDetail({ id, onBack, onNext, hasNext }) {
 
   useEffect(() => {
     setLoading(true); setSelected(null); setData(null)
+
     fetchCase(id).then(setData).catch(() => {}).finally(() => setLoading(false))
   }, [id])
 
@@ -57,6 +60,8 @@ function CaseDetail({ id, onBack, onNext, hasNext }) {
         </div>
       )}
 
+      {revealed && <TinhHuongMoRong id={data.id} options={data.options} correct={data.correct} />}
+
       {revealed && (
         <div className="flex gap-3">
           <button onClick={onBack} className="btn-secondary flex-1">Danh sách</button>
@@ -70,7 +75,13 @@ function CaseDetail({ id, onBack, onNext, hasNext }) {
 export default function CasesPage() {
   const [cases, setCases] = useState([])
   const [loading, setLoading] = useState(true)
-  const [activeId, setActiveId] = useState(null)
+  // ?id=5 mở thẳng tình huống 5 (để các trang khác liên kết tới)
+  const [params, setParams] = useSearchParams()
+  const activeId = params.get('id') ? Number(params.get('id')) : null
+  const setActiveId = (id) => {
+    setParams(id == null ? {} : { id: String(id) })
+    window.scrollTo(0, 0)
+  }
 
   useEffect(() => {
     fetchCases().then(setCases).catch(() => {}).finally(() => setLoading(false))
