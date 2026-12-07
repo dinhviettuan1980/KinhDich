@@ -54,6 +54,35 @@ export const TU = [
 ]
 export const PHUONG_TU = ['Đông (Thanh Long)', 'Bắc (Huyền Vũ)', 'Tây (Bạch Hổ)', 'Nam (Chu Tước)']
 
+// Thần sát theo tháng tiết khí (k = 0 là tháng Dần), theo Hiệp Kỷ Biện Phương Thư.
+// ['can', i] ứng ngày có can i; ['chi', i] ứng ngày có chi i (tháng 2, 5, 8, 11 Thiên Đức ở quẻ Khôn, Càn, Cấn, Tốn, lịch quy về ngày Thân, Hợi, Dần, Tỵ).
+const THIEN_DUC = [['can', 3], ['chi', 8], ['can', 8], ['can', 7], ['chi', 11], ['can', 0], ['can', 9], ['chi', 2], ['can', 2], ['can', 1], ['chi', 5], ['can', 6]]
+const THIEN_DUC_HOP = [['can', 8], ['chi', 5], ['can', 3], ['can', 2], ['chi', 2], ['can', 5], ['can', 4], ['chi', 11], ['can', 7], ['can', 6], ['chi', 8], ['can', 1]]
+const NGUYET_DUC = [2, 0, 8, 6] // theo tam hợp của tháng: Dần Ngọ Tuất Bính, Hợi Mão Mùi Giáp, Thân Tý Thìn Nhâm, Tỵ Dậu Sửu Canh
+const NGUYET_DUC_HOP = [7, 5, 3, 1]
+const VANG_VONG = [2, 5, 8, 11, 3, 6, 9, 0, 4, 7, 10, 1]
+const nhomTamHop = (z) => [2, 1, 0, 3][z % 4] // 0 Dần Ngọ Tuất, 1 Hợi Mão Mùi, 2 Thân Tý Thìn, 3 Tỵ Dậu Sửu
+
+export const SAO_NGAY_Y = {
+  'Thiên Đức': 'Phúc đức của trời: mọi việc lành đều tốt, giải được nhiều hung sát.',
+  'Thiên Đức hợp': 'Hợp với Thiên Đức: tốt cho cầu phúc, cưới hỏi, khởi tạo.',
+  'Nguyệt Đức': 'Phúc đức của tháng: tốt cho cưới hỏi, sửa chữa, nhậm chức, cúng tế.',
+  'Nguyệt Đức hợp': 'Hợp với Nguyệt Đức: tốt cho phần lớn việc, nhất là việc cần người giúp.',
+  'Thiên Xá': 'Ngày trời tha tội, mỗi mùa một ngày: rất tốt để giải oan, sám hối, sửa sai, bắt đầu lại.',
+  'Thiên Hỷ': 'Ngày vui: tốt cho cưới hỏi, hội họp, khai trương.',
+  'Vãng vong': 'Ngày “đi mà không về”: kỵ xuất hành, đi xa, cưới hỏi, nhậm chức.',
+  'Tứ ly': 'Ngày trước Xuân phân, Hạ chí, Thu phân, Đông chí: khí sắp đổi, kỵ xuất hành, cưới hỏi, việc lớn.',
+  'Tứ tuyệt': 'Ngày trước Lập xuân, Lập hạ, Lập thu, Lập đông: khí của mùa cũ đã tận, kỵ khởi sự việc lớn.',
+}
+
+// Ngày (theo giờ Việt Nam) có chứa thời điểm Mặt Trời tới kinh độ deg không
+function coTietTrongNgay(y, m, d, deg) {
+  const t0 = Date.UTC(y, m - 1, d) - 7 * 3600000
+  const a = hoangKinh(new Date(t0)), b = hoangKinh(new Date(t0 + 86400000))
+  const da = (((a - deg) % 360) + 360) % 360, db = (((b - deg) % 360) + 360) % 360
+  return da > 300 && db < 60
+}
+
 const HY_THAN = ['Đông Bắc', 'Tây Bắc', 'Tây Nam', 'Chính Nam', 'Đông Nam'] // Giáp Kỷ, Ất Canh, Bính Tân, Đinh Nhâm, Mậu Quý
 const TAI_THAN = ['Đông Nam', 'Đông Nam', 'Chính Đông', 'Chính Đông', 'Chính Bắc', 'Chính Nam', 'Tây Nam', 'Tây Nam', 'Chính Tây', 'Tây Bắc']
 const DUONG_CONG = { 1: [13], 2: [11], 3: [9], 4: [7], 5: [5], 6: [3], 7: [8, 29], 8: [27], 9: [25], 10: [23], 11: [21], 12: [19] }
@@ -80,14 +109,34 @@ export function xemNgay(y, m, d, chiTuoi = null) {
   if (!am.leap && DUONG_CONG[am.month].includes(am.day)) ky.push(['Dương công kỵ nhật', 'Một trong 13 ngày kỵ của Dương Công: tránh khởi công, cưới hỏi, xuất hành xa.'])
   const xung = chiTuoi != null && (chi - chiTuoi + 12) % 12 === 6
   const gioHoangDao = CHI.map((_, z) => z).filter((z) => thanCua(chi, z)[1])
+  // Thần sát theo tháng tiết khí
+  const k = (chiThangTiet - 2 + 12) % 12
+  const trung = ([kieu, i]) => (kieu === 'can' ? can === i : chi === i)
+  const saoNgay = []
+  if (trung(THIEN_DUC[k])) saoNgay.push('Thiên Đức')
+  if (trung(THIEN_DUC_HOP[k])) saoNgay.push('Thiên Đức hợp')
+  if (can === NGUYET_DUC[nhomTamHop(chiThangTiet)]) saoNgay.push('Nguyệt Đức')
+  if (can === NGUYET_DUC_HOP[nhomTamHop(chiThangTiet)]) saoNgay.push('Nguyệt Đức hợp')
+  const mua = Math.floor(k / 3) // 0 xuân … 3 đông
+  if ([[4, 2], [0, 6], [4, 8], [0, 0]][mua].every((v, i) => (i ? chi : can) === v)) saoNgay.push('Thiên Xá')
+  if (chi === (chiThangTiet + 8) % 12) saoNgay.push('Thiên Hỷ')
+  if (chi === VANG_VONG[k]) saoNgay.push('Vãng vong')
+  const mai = new Date(y, m - 1, d + 1)
+  const [y2, m2, d2] = [mai.getFullYear(), mai.getMonth() + 1, mai.getDate()]
+  if ([0, 90, 180, 270].some((g) => coTietTrongNgay(y2, m2, d2, g))) saoNgay.push('Tứ ly')
+  if ([315, 45, 135, 225].some((g) => coTietTrongNgay(y2, m2, d2, g))) saoNgay.push('Tứ tuyệt')
+  const SAO_XAU = ['Vãng vong', 'Tứ ly', 'Tứ tuyệt']
+  const sao = saoNgay.map((ten) => ({ ten, tot: !SAO_XAU.includes(ten), y: SAO_NGAY_Y[ten] }))
+
   const iTu = (J + 11) % 28
   const tu = { ten: TU[iTu][0], dieu: TU[iTu][1], vat: TU[iTu][2], tot: TU[iTu][3], phuong: PHUONG_TU[Math.floor(iTu / 7)] }
-  const diem = (than[1] ? 1 : -1) + (truc.tot ? 1 : -1) + (tu.tot ? 0.5 : -0.5) - ky.length * 1 - (xung ? 2 : 0)
+  const diemSao = Math.min(1.5, sao.filter((x) => x.tot).length * 0.5) - sao.filter((x) => !x.tot).length
+  const diem = (than[1] ? 1 : -1) + (truc.tot ? 1 : -1) + (tu.tot ? 0.5 : -0.5) + diemSao - ky.length * 1 - (xung ? 2 : 0)
   const danhGia = diem >= 2 ? 'tot' : diem >= 0 ? 'binh' : 'xau'
   return {
-    y, m, d, am, can, chi, canChi: `${CAN[can]} ${CHI[chi]}`, than, truc, tu, ky, xung, gioHoangDao, danhGia,
+    y, m, d, am, can, chi, canChi: `${CAN[can]} ${CHI[chi]}`, than, truc, tu, sao, ky, xung, gioHoangDao, danhGia,
     hyThan: HY_THAN[can % 5], taiThan: TAI_THAN[can],
   }
 }
 
-export const hopViec = (n, viec) => !!viec && VIEC[viec].includes(n.truc.ten) && n.than[1] && n.ky.length === 0 && !n.xung
+export const hopViec = (n, viec) => !!viec && VIEC[viec].includes(n.truc.ten) && n.than[1] && n.ky.length === 0 && !n.xung && n.sao.every((x) => x.tot)

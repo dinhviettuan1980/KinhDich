@@ -34,6 +34,18 @@ function ChiTiet({ n }) {
           chòm phương {n.tu.phuong}.{' '}
           <span className="text-xs text-gray-500">{n.tu.tot ? 'Sao tốt: thuận cho phần lớn việc.' : 'Sao xấu: việc lớn nên cân nhắc.'}</span>
         </li>
+        {n.sao.length > 0 && (
+          <li>
+            Sao trong ngày:
+            <ul className="mt-1 ml-4 space-y-0.5">
+              {n.sao.map((x) => (
+                <li key={x.ten} className="text-xs">
+                  <strong className={x.tot ? 'text-emerald-600' : 'text-rose-600'}>{x.tot ? '★' : '✕'} {x.ten}</strong>: {x.y}
+                </li>
+              ))}
+            </ul>
+          </li>
+        )}
         {n.ky.map(([t, y]) => <li key={t}><strong className="text-rose-600">{t}</strong>: <span className="text-xs">{y}</span></li>)}
         {n.xung && <li><strong className="text-rose-600">Xung tuổi</strong>: <span className="text-xs">ngày {CHI[n.chi]} xung với tuổi của bạn, tránh việc quan trọng.</span></li>}
         <li>
@@ -73,7 +85,7 @@ export default function ChuDichXemNgayPage() {
         <div className="text-4xl">📅</div>
         <h1 className="text-2xl font-display font-bold text-gray-900 dark:text-gray-100">Xem ngày tốt xấu</h1>
         <p className="text-sm text-gray-500 dark:text-gray-400 max-w-md mx-auto">
-          Hoàng đạo, hắc đạo, 12 trực, nhị thập bát tú, ngày kỵ dân gian, giờ hoàng đạo và hướng xuất hành theo lịch truyền thống.
+          Hoàng đạo, hắc đạo, 12 trực, nhị thập bát tú, sao tốt xấu (Thiên Đức, Nguyệt Đức…), ngày kỵ dân gian, giờ hoàng đạo và hướng xuất hành theo lịch truyền thống.
         </p>
       </div>
 
@@ -95,7 +107,7 @@ export default function ChuDichXemNgayPage() {
         {viec && (
           <p className="text-xs text-gray-600 dark:text-gray-300">
             {hop.length ? <>Tháng này có <strong>{hop.length}</strong> ngày hợp {viec.toLowerCase()} (viền xanh đậm): {hop.map((n) => `${n.d}/${n.m}`).join(', ')}.</> : <>Tháng này không có ngày nào đủ điều kiện cho {viec.toLowerCase()}; thử tháng khác.</>}
-            {' '}Điều kiện: hoàng đạo, trực {VIEC[viec].join('/')}, không phạm ngày kỵ{chiTuoi != null ? ', không xung tuổi' : ''}.
+            {' '}Điều kiện: hoàng đạo, trực {VIEC[viec].join('/')}, không phạm ngày kỵ, không có sao xấu{chiTuoi != null ? ', không xung tuổi' : ''}.
           </p>
         )}
       </div>
@@ -121,12 +133,18 @@ export default function ChuDichXemNgayPage() {
                 <span className={n.than[1] ? 'text-emerald-600' : 'text-gray-400'}>{n.than[1] ? '● HĐ' : '○'}</span>
                 <span className="text-gray-500">{n.truc.ten} · <span className={n.tu.tot ? 'text-emerald-600' : ''}>{n.tu.ten}</span></span>
                 {(n.xung || n.ky.length > 0) && <span className="text-rose-500 font-semibold">{n.xung ? 'xung' : 'kỵ'}</span>}
+                {n.sao.length > 0 && (
+                  <span className="text-[9px]">
+                    {n.sao.filter((x) => x.tot).length > 0 && <span className="text-amber-500">{'★'.repeat(Math.min(3, n.sao.filter((x) => x.tot).length))}</span>}
+                    {n.sao.some((x) => !x.tot) && <span className="text-rose-500">✕</span>}
+                  </span>
+                )}
               </button>
             )
           })}
         </div>
         <p className="text-[11px] text-gray-400">
-          Ô xanh: ngày tốt · ô đỏ: ngày xấu · ● HĐ: hoàng đạo · số nhỏ: ngày âm · chữ dưới cùng: trực · sao nhị thập bát tú (xanh là sao tốt). Bấm một ngày để xem chi tiết.
+          Ô xanh: ngày tốt · ô đỏ: ngày xấu · ● HĐ: hoàng đạo · số nhỏ: ngày âm · chữ dưới cùng: trực · sao nhị thập bát tú (xanh là sao tốt) · ★ sao tốt như Thiên Đức, Nguyệt Đức · ✕ sao xấu như Vãng vong, Tứ ly. Bấm một ngày để xem chi tiết.
         </p>
       </div>
 
@@ -150,9 +168,17 @@ export default function ChuDichXemNgayPage() {
             thất diệu (Mộc, Kim, Thổ, Nhật, Nguyệt, Hoả, Thuỷ) trùng với thứ trong tuần: sao thuộc Nhật luôn vào Chủ nhật, Nguyệt vào thứ Hai… 14 sao tốt:
             Giác, Phòng, Vĩ, Cơ, Đẩu, Thất, Bích, Lâu, Vị, Tất, Sâm, Tỉnh, Trương, Chẩn; vài sách xếp một số sao khác đi.
           </li>
-          <li><strong>Đánh giá</strong> ghép từ hoàng đạo/hắc đạo, trực tốt/xấu, sao nhị thập bát tú (nhẹ hơn), ngày kỵ và xung tuổi; đây là cách tóm tắt của công cụ, không phải một bảng cổ.</li>
           <li>
-            Lịch vạn niên còn dùng nhiều yếu tố khác (sao tốt xấu theo ngày như Thiên Đức, Nguyệt Đức, Sát chủ, Thọ tử…) chưa có ở đây,
+            <strong>Sao theo ngày</strong> (thần sát), tính theo tháng tiết khí như <em>Hiệp Kỷ Biện Phương Thư</em>: Thiên Đức (tháng Giêng ngày Đinh, tháng Hai
+            Thân, tháng Ba Nhâm, tháng Tư Tân, tháng Năm Hợi, tháng Sáu Giáp, tháng Bảy Quý, tháng Tám Dần, tháng Chín Bính, tháng Mười Ất, tháng Một Tỵ,
+            tháng Chạp Canh) và Thiên Đức hợp; Nguyệt Đức theo tam hợp của tháng (Dần Ngọ Tuất: Bính; Thân Tý Thìn: Nhâm; Hợi Mão Mùi: Giáp; Tỵ Dậu Sửu:
+            Canh) và Nguyệt Đức hợp; Thiên Xá (xuân Mậu Dần, hạ Giáp Ngọ, thu Mậu Thân, đông Giáp Tý); Thiên Hỷ; Vãng vong; Tứ ly, Tứ tuyệt (ngày trước
+            hai phân, hai chí và bốn tiết lập, tính theo thiên văn). Nhiều trang lịch Việt dùng bảng Thiên Đức khác (theo chi ngày), và Sát chủ, Thọ tử mỗi
+            nguồn một bảng nên chưa đưa vào.
+          </li>
+          <li><strong>Đánh giá</strong> ghép từ hoàng đạo/hắc đạo, trực tốt/xấu, sao nhị thập bát tú (nhẹ hơn), sao tốt xấu theo ngày, ngày kỵ và xung tuổi; đây là cách tóm tắt của công cụ, không phải một bảng cổ.</li>
+          <li>
+            Lịch vạn niên còn dùng nhiều yếu tố khác (hàng chục thần sát khác như Thiên Ân, Mẫu Thương, Sát chủ, Thọ tử…) chưa có ở đây,
             và các sách có chỗ khác nhau. Chọn ngày chỉ là tham khảo theo phong tục; sự chuẩn bị chu đáo mới quyết định việc thành.
           </li>
         </ul>
