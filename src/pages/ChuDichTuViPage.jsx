@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { CHI, CAT, SAT, HANH_SAO, SANG, doSang, laSoTuDuong, lapLaSo, luuNien } from '../data/tuVi'
 import { solar2lunar } from '../data/amlich'
+import { timCachCuc } from '../data/tuViCachCuc'
 import { CUNG_Y, SAO_Y, HOA_Y, TUAN_TRIET, TRUONG_SINH_Y } from '../data/tuViYNghia'
 
 // Vị trí 12 cung trên lưới 4×4 (Tỵ góc trên trái, đi thuận chiều kim đồng hồ)
@@ -194,6 +195,53 @@ function LuanGiai({ ls, ln, chi }) {
   )
 }
 
+const MAU_CACH = {
+  tốt: 'border-emerald-300 bg-emerald-50 dark:border-emerald-800 dark:bg-emerald-900/20',
+  trung: 'border-amber-300 bg-amber-50 dark:border-amber-800 dark:bg-amber-900/20',
+  xấu: 'border-rose-300 bg-rose-50 dark:border-rose-800 dark:bg-rose-900/20',
+}
+const NHAN_CACH = { tốt: 'Cách tốt', trung: 'Tốt xấu tuỳ sao đi kèm', xấu: 'Cách xấu' }
+
+function CachCuc({ ls }) {
+  const { ds, pha } = timCachCuc(ls)
+  const thuTu = { tốt: 0, trung: 1, xấu: 2 }
+  return (
+    <section className="card p-5 space-y-3">
+      <h2 className="text-sm font-bold text-gray-900 dark:text-gray-100">🏛 Cách cục của lá số</h2>
+      <p className="text-xs text-gray-500 dark:text-gray-400">
+        Cách cục là những tổ hợp sao có tên riêng trong sách, xét chủ yếu ở cung Mệnh và tam phương tứ chính (Mệnh, Quan Lộc, Tài Bạch, Thiên Di).
+      </p>
+      {ds.length === 0 ? (
+        <p className="text-sm text-gray-600 dark:text-gray-300">
+          Không thấy cách cục nổi bật nào trong danh sách. Phần lớn lá số như vậy; khi đó luận theo từng sao ở Mệnh và tam phương tứ chính (xem phần luận giải cung bên dưới).
+        </p>
+      ) : (
+        <div className="grid gap-2">
+          {[...ds].sort((a, b) => thuTu[a.loai] - thuTu[b.loai]).map((x) => (
+            <div key={x.ten} className={`rounded-xl border p-3 space-y-1 ${MAU_CACH[x.loai]}`}>
+              <div className="flex justify-between gap-2 items-baseline">
+                <strong className="text-sm text-gray-900 dark:text-gray-100">{x.ten}</strong>
+                <span className="text-[10px] text-gray-500 whitespace-nowrap">{NHAN_CACH[x.loai]}</span>
+              </div>
+              <p className="text-[11px] text-gray-500 dark:text-gray-400">Vì: {x.ly}</p>
+              <p className="text-xs text-gray-700 dark:text-gray-300 leading-relaxed">{x.y}</p>
+            </div>
+          ))}
+        </div>
+      )}
+      {pha.length > 0 && ds.some((x) => x.loai === 'tốt') && (
+        <p className="text-xs text-rose-600 dark:text-rose-400">
+          Lưu ý: cung Mệnh có {pha.join(', ')}. Theo sách, các yếu tố này có thể làm cách tốt giảm sức hoặc “phá cách”.
+        </p>
+      )}
+      <p className="text-[11px] text-gray-400 italic">
+        Công cụ dò khoảng 30 cách phổ biến với điều kiện ở mức thông dụng; nhiều sách đặt điều kiện chặt hơn (ví dụ đòi sao phải miếu vượng, không gặp
+        sát tinh) và còn hàng trăm cách khác chưa có ở đây. Có cách tốt không có nghĩa là đời chắc chắn tốt, và ngược lại.
+      </p>
+    </section>
+  )
+}
+
 const homNay = new Date()
 const nayAm = solar2lunar(homNay.getDate(), homNay.getMonth() + 1, homNay.getFullYear())
 
@@ -231,7 +279,7 @@ export default function ChuDichTuViPage() {
         <div className="text-4xl">🌌</div>
         <h1 className="text-2xl font-display font-bold text-gray-900 dark:text-gray-100">Tử Vi Đẩu Số</h1>
         <p className="text-sm text-gray-500 dark:text-gray-400 max-w-md mx-auto">
-          Lập lá số theo ngày giờ sinh âm lịch: 12 cung, 14 chính tinh, các phụ tinh chính, độ sáng miếu hãm, tứ hoá, Tuần Triệt, Tràng sinh, đại hạn, tiểu hạn, lưu niên, lưu đại hạn và nguyệt hạn.
+          Lập lá số theo ngày giờ sinh âm lịch: 12 cung, 14 chính tinh, các phụ tinh chính, độ sáng miếu hãm, tứ hoá, Tuần Triệt, Tràng sinh, đại hạn, tiểu hạn, lưu niên, lưu đại hạn, nguyệt hạn, kèm luận giải cung và cách cục.
         </p>
       </div>
 
@@ -298,6 +346,7 @@ export default function ChuDichTuViPage() {
         </div>
       )}
 
+      {ls && <CachCuc ls={ls} />}
       {ls && chon != null && <LuanGiai ls={ls} ln={ln} chi={chon} />}
 
       <Card title="1. Tử Vi là gì">
