@@ -16,6 +16,7 @@ import CasesPage from './pages/CasesPage'
 import CastingPage from './pages/CastingPage'
 import CastingHistoryPage from './pages/CastingHistoryPage'
 import ChineseCharPage from './pages/ChineseCharPage'
+import LoTrinhPage from './pages/LoTrinhPage'
 import SearchPage from './pages/SearchPage'
 import FingerCpuIntroPage from './pages/FingerCpuIntroPage'
 import FingerCpuLessonPage from './pages/FingerCpuLessonPage'
@@ -86,6 +87,7 @@ export default function App() {
             <Route path="/van-khan/:slug" element={<VanKhanPage />} />
             <Route path="/tutor" element={<TutorPage />} />
             <Route path="/map" element={<MapPage />} />
+            <Route path="/lo-trinh" element={<LoTrinhPage />} />
             <Route path="/reflection" element={<ReflectionPage />} />
             <Route path="/observe" element={<ObservePage />} />
             <Route path="/cases" element={<CasesPage />} />

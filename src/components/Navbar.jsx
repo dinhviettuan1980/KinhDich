@@ -21,6 +21,7 @@ export default function Navbar() {
   const groups = [
     { title: 'Học Kinh Dịch', links: [
       { to: '/', label: '🏠 Trang chủ' },
+      { to: '/lo-trinh', label: '🧭 Lộ trình học A→Z' },
       { to: '/map', label: '🗺️ Bản đồ học' },
       { to: '/que', label: '📖 64 Quẻ' },
       { to: '/search', label: '🔍 Tra cứu' },

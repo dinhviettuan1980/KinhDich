@@ -68,6 +68,17 @@ export default function Dashboard() {
 
   return (
     <div className="max-w-2xl mx-auto px-4 py-6 space-y-6 animate-fade-in">
+      {/* Lộ trình */}
+      <button onClick={() => navigate('/lo-trinh')}
+        className="w-full card p-4 flex items-center gap-3 text-left hover:border-primary hover:scale-[1.01] transition-all">
+        <span className="text-2xl">🧭</span>
+        <span className="flex-1">
+          <span className="block font-semibold text-gray-900 dark:text-gray-100">Lộ trình học từ A đến Z</span>
+          <span className="block text-xs text-gray-500 dark:text-gray-400">Không biết bắt đầu từ đâu? Đi theo 8 chặng, từ nền tảng đến đọc nguyên tác.</span>
+        </span>
+        <span className="text-primary">→</span>
+      </button>
+
       {/* Hero stats */}
       <div className="card p-6 bg-gradient-to-br from-primary/5 to-purple-100/50 dark:from-primary/10 dark:to-purple-900/20">
         <div className="flex items-start justify-between mb-4">
