@@ -89,14 +89,18 @@ export const useStore = create(
       },
 
       // ---- SSO Keycloak (tuandv.id.vn/auth, realm tuandv) ----
-      // Gọi khi app khởi động. Vừa đăng nhập SSO xong thì thay phiên hiện có; nếu không,
-      // chỉ nhận phiên SSO khi chưa có ai đăng nhập.
+      // Gọi khi app khởi động (main.jsx đã đảm bảo có phiên SSO). Nạp tài khoản từ /me,
+      // thay mọi phiên cũ; nếu đã là phiên SSO thì chỉ làm mới quyền admin.
       initSsoAuth: async () => {
         const justLoggedIn = sessionStorage.getItem('kd_sso_new') === '1'
         sessionStorage.removeItem('kd_sso_new')
         if (!hasSso()) return
         const cur = get().user
-        if (cur && cur.provider !== 'sso' && !justLoggedIn) return
+        // Bắt buộc SSO: phiên cũ (Firebase / tài khoản cũ) được thay bằng tài khoản SSO.
+        if (cur?.provider === 'sso' && !justLoggedIn && cur.username) {
+          getMe().then((me) => get().updateUser({ isAdmin: me.isAdmin })).catch(() => {})
+          return
+        }
         try {
           const me = await getMe()
           const p = ssoProfile() || {}

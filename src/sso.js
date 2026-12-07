@@ -100,7 +100,7 @@ export async function getSsoToken() {
   if (s.exp - Date.now() > 30_000) return s.access
   refreshing ||= tokenRequest({ grant_type: 'refresh_token', refresh_token: s.refresh })
     .then((tok) => save(tok).access)
-    .catch(() => { clearSso(); return null })
+    .catch(() => { clearSso(); startSsoLogin(); return null }) // phiên SSO hết hạn → đăng nhập lại
     .finally(() => { refreshing = null })
   return refreshing
 }
