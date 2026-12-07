@@ -165,7 +165,7 @@ export const useStore = create(
       },
 
       // Khóa theo ĐĂNG NHẬP: chưa login → khóa hết; đã login (kể cả admin) → mở hết.
-      isDayUnlocked: () => !!get().user,
+      isDayUnlocked: () => true,
 
       isDayCompleted: (day) => {
         const { progress } = get()

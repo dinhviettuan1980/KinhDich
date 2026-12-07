@@ -162,12 +162,6 @@ export default function Navbar() {
                   Liên kết tài khoản cũ
                 </button>
               )}
-              <button
-                onClick={openLogin}
-                className="px-3 py-1.5 rounded-lg text-sm font-semibold bg-primary text-white hover:bg-primary-light transition-colors"
-              >
-                Đăng nhập
-              </button>
             </div>
           )}
 
@@ -212,6 +206,13 @@ export default function Navbar() {
                 </div>
               ))}
             </div>
+            {!user && (
+              <div className="max-w-5xl mx-auto px-4 pb-4 -mt-1 text-xs text-gray-400 dark:text-gray-500">
+                Mọi trang đều xem tự do, không cần đăng nhập.{' '}
+                <button onClick={() => { setMenuOpen(false); openLogin() }} className="text-primary hover:underline">Đăng nhập</button>
+                {' '}(tuỳ chọn) để đồng bộ tiến độ giữa các máy.
+              </div>
+            )}
           </div>
         </>
       )}
