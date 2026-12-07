@@ -236,3 +236,63 @@ export function quanHe(ds) {
   }
   return kq
 }
+
+// ---------------- Thập nhị trường sinh ----------------
+export const TRUONG_SINH = ['Trường sinh', 'Mộc dục', 'Quan đới', 'Lâm quan', 'Đế vượng', 'Suy', 'Bệnh', 'Tử', 'Mộ', 'Tuyệt', 'Thai', 'Dưỡng']
+// Chi khởi Trường sinh của 10 can (Mậu theo Bính, Kỷ theo Đinh); can dương đi thuận, can âm đi nghịch
+const KHOI_TS = [11, 6, 2, 9, 2, 9, 5, 0, 8, 3]
+export const truongSinh = (c, z) => TRUONG_SINH[c % 2 === 0 ? (z - KHOI_TS[c] + 12) % 12 : (KHOI_TS[c] - z + 12) % 12]
+export const TRUONG_SINH_Y = {
+  'Trường sinh': 'mới sinh, có sức sống, được nuôi dưỡng',
+  'Mộc dục': 'tắm gội, non nớt, dễ dao động',
+  'Quan đới': 'đội mũ, trưởng thành dần',
+  'Lâm quan': 'ra làm việc, tự lập (cũng là Lộc)',
+  'Đế vượng': 'cực thịnh',
+  'Suy': 'bắt đầu yếu',
+  'Bệnh': 'yếu',
+  'Tử': 'hết lực',
+  'Mộ': 'thu tàng, cất giữ (kho)',
+  'Tuyệt': 'đứt khí, yếu nhất',
+  'Thai': 'khí mới hình thành',
+  'Dưỡng': 'được nuôi trong bụng mẹ, chờ sinh',
+}
+
+// ---------------- Cách cục theo Tử Bình chân thuyên ----------------
+export const CACH_Y = {
+  'Chính Quan': { nhom: 'cát', y: 'Kỷ luật, danh dự, hợp làm việc trong tổ chức.', hy: ['Chính Tài', 'Thiên Tài', 'Chính Ấn', 'Thiên Ấn'], ky: ['Thương Quan', 'Thất Sát'], ghi: 'Cần Tài sinh Quan, Ấn hộ Quan; kỵ Thương Quan khắc Quan, kỵ Thất Sát lẫn vào (Quan Sát hỗn tạp).' },
+  'Thất Sát': { nhom: 'hung', y: 'Áp lực lớn, quyền uy, dám đương đầu; cần được chế phục mới thành.', hy: ['Thực Thần', 'Chính Ấn', 'Thiên Ấn'], ky: ['Chính Tài', 'Thiên Tài'], ghi: 'Hỷ Thực Thần chế Sát, hoặc Ấn hoá Sát; kỵ Tài sinh Sát khi không có chế.' },
+  'Chính Tài': { nhom: 'cát', y: 'Thực tế, cần mẫn, trọng tài sản ổn định.', hy: ['Chính Quan', 'Thực Thần', 'Thương Quan'], ky: ['Tỷ Kiên', 'Kiếp Tài'], ghi: 'Hỷ Thực Thương sinh Tài, Tài vượng sinh Quan; kỵ Tỷ Kiếp đoạt Tài.' },
+  'Thiên Tài': { nhom: 'cát', y: 'Nhạy kinh doanh, hào phóng, tiền đến đi nhanh.', hy: ['Chính Quan', 'Thực Thần', 'Thương Quan'], ky: ['Tỷ Kiên', 'Kiếp Tài'], ghi: 'Như Chính Tài: hỷ Thực Thương, Quan; kỵ Tỷ Kiếp.' },
+  'Chính Ấn': { nhom: 'cát', y: 'Học vấn, nhân hậu, được che chở.', hy: ['Chính Quan', 'Thất Sát'], ky: ['Chính Tài', 'Thiên Tài'], ghi: 'Hỷ Quan Sát sinh Ấn; kỵ Tài phá Ấn (tham Tài hoại Ấn).' },
+  'Thiên Ấn': { nhom: 'hung', y: 'Tư duy riêng, chuyên môn đặc biệt, huyền học.', hy: ['Chính Quan', 'Thất Sát', 'Chính Tài', 'Thiên Tài'], ky: ['Thực Thần'], ghi: 'Kiêu (Thiên Ấn) kỵ gặp Thực Thần (Kiêu đoạt Thực); dùng Tài chế Kiêu hoặc Quan Sát dẫn Kiêu.' },
+  'Thực Thần': { nhom: 'cát', y: 'Hiền hoà, tài năng tự nhiên, biết hưởng thụ.', hy: ['Chính Tài', 'Thiên Tài'], ky: ['Thiên Ấn'], ghi: 'Hỷ Thực Thần sinh Tài; kỵ Kiêu Ấn đoạt Thực.' },
+  'Thương Quan': { nhom: 'hung', y: 'Tài hoa, sắc sảo, phá cách; cần dẫn dắt đúng chỗ.', hy: ['Chính Ấn', 'Thiên Ấn', 'Chính Tài', 'Thiên Tài'], ky: ['Chính Quan'], ghi: 'Hỷ Thương Quan bội Ấn hoặc Thương Quan sinh Tài; kỵ gặp Chính Quan (Thương Quan kiến Quan).' },
+  'Kiến Lộc': { nhom: 'trung', y: 'Lệnh tháng là Lộc của Nhật chủ: thân có gốc, tự lực cánh sinh.', hy: ['Chính Quan', 'Thất Sát', 'Chính Tài', 'Thiên Tài', 'Thực Thần', 'Thương Quan'], ky: [], ghi: 'Lộc không lấy làm cách; xét Tài, Quan, Sát, Thực Thương lộ ra để dùng. Không có thì thân vượng mà không chỗ phát huy.' },
+  'Dương Nhận': { nhom: 'hung', y: 'Lệnh tháng là Dương nhận: cương mãnh, quyết liệt.', hy: ['Chính Quan', 'Thất Sát'], ky: [], ghi: 'Dương nhận cần Quan Sát chế (Nhận Sát tương tế là quý cách); không có chế thì dễ quá cương.' },
+  'Nguyệt Kiếp': { nhom: 'trung', y: 'Lệnh tháng là Kiếp Tài của can âm: tự lập, dễ hao tài.', hy: ['Chính Quan', 'Thất Sát', 'Chính Tài', 'Thiên Tài', 'Thực Thần', 'Thương Quan'], ky: [], ghi: 'Như Kiến Lộc: tìm Tài, Quan, Sát, Thực Thương lộ ra để dùng.' },
+}
+
+export function cachCuc(r) {
+  const n = r.nhat, thang = r.tru[1]
+  const lo = [r.tru[0], r.tru[1], r.tru[3]] // can lộ (trừ Nhật chủ)
+  const loThan = lo.map((p) => ({ tru: p.ten, can: p.can, than: thapThan(n, p.c) }))
+  const tang = TANG_CAN[thang.z]
+  let ten, ly
+  if (thang.z === LOC[n]) { ten = 'Kiến Lộc'; ly = `Lệnh tháng ${thang.chi} là Lộc (Lâm quan) của ${CAN[n]}.` }
+  else if (n % 2 === 0 && thang.z === DUONG_NHAN[n]) { ten = 'Dương Nhận'; ly = `Lệnh tháng ${thang.chi} là Dương nhận (Đế vượng) của ${CAN[n]}.` }
+  else {
+    const thau = tang.filter((t) => lo.some((p) => p.c === t && p.ten !== 'Ngày'))
+    const chon = tang.find((t) => thau.includes(t) && !['Tỷ Kiên', 'Kiếp Tài'].includes(thapThan(n, t)))
+    const t = chon ?? tang[0]
+    ten = thapThan(n, t)
+    if (ten === 'Kiếp Tài' || ten === 'Tỷ Kiên') { ten = 'Nguyệt Kiếp'; ly = `Chủ khí ${CAN[t]} của lệnh tháng ${thang.chi} là Tỷ Kiếp của Nhật chủ, không có can khác của tháng thấu ra.` }
+    else if (chon != null && chon !== tang[0]) ly = `Chủ khí ${CAN[tang[0]]} của lệnh tháng ${thang.chi} không thấu (hoặc là Tỷ Kiếp); ${CAN[t]} tàng trong ${thang.chi} thấu lên can → lấy ${ten} làm cách.`
+    else if (chon != null) ly = `Chủ khí ${CAN[t]} của lệnh tháng ${thang.chi} thấu lên can → ${ten} cách, cách rõ ràng.`
+    else if (thau.length) ly = `Trong ${thang.chi} chỉ có ${thau.map((x) => CAN[x]).join(', ')} (Tỷ Kiếp) thấu lên can, không dùng làm cách; lấy chủ khí ${CAN[t]} (${ten}) làm cách.`
+    else ly = `Các can tàng trong ${thang.chi} không thấu; lấy chủ khí ${CAN[t]} (${ten}) làm cách.`
+  }
+  const info = CACH_Y[ten]
+  const hy = loThan.filter((x) => info.hy.includes(x.than))
+  const ky = loThan.filter((x) => info.ky.includes(x.than))
+  return { ten: `${ten} cách`, goc: ten, ly, ...info, loThan, coHy: hy, coKy: ky }
+}

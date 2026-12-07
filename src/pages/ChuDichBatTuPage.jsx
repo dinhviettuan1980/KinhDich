@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
-import { lapTuTru, truNam, HANH, hanhCan, HANH_CHI, NHAT_CHU_Y, THAP_THAN_Y, CHI, thanSat, THAN_SAT_Y, quanHe, QUAN_HE_Y } from '../data/batTu'
+import { lapTuTru, truNam, HANH, hanhCan, HANH_CHI, NHAT_CHU_Y, THAP_THAN_Y, CHI, thanSat, THAN_SAT_Y, quanHe, QUAN_HE_Y, truongSinh, TRUONG_SINH_Y, cachCuc } from '../data/batTu'
 
 const MAU_HANH = [
   'text-emerald-600 dark:text-emerald-400',
@@ -73,6 +73,10 @@ function BangTru({ r }) {
             <td className="text-[11px] text-gray-400">Nạp âm</td>
             {cot.map((p) => <td key={p.ten} className={`${o} text-[11px] text-gray-500 dark:text-gray-400`}>{p.napAm}</td>)}
           </tr>
+          <tr>
+            <td className="text-[11px] text-gray-400">Trường sinh</td>
+            {cot.map((p) => <td key={p.ten} className={`${o} text-[11px] text-gray-600 dark:text-gray-300`} title="Nhật chủ ở chi này">{truongSinh(r.nhat, p.z)}</td>)}
+          </tr>
         </tbody>
       </table>
     </div>
@@ -124,6 +128,37 @@ function DongQuanHe({ q }) {
         <span className="text-gray-500 dark:text-gray-400">({[...new Set(q.tru)].map((t) => /^\d/.test(t) ? `năm ${t}` : t.startsWith('Vận') ? 'đại vận' : `trụ ${t}`).join(' · ')})</span>
       </span>
     </li>
+  )
+}
+
+function CachCuc({ r }) {
+  const k = cachCuc(r)
+  const mau = { cát: 'text-emerald-600 dark:text-emerald-400', hung: 'text-rose-600 dark:text-rose-400', trung: 'text-amber-600 dark:text-amber-400' }[k.nhom]
+  const ts = r.tru.map((p) => ({ ten: p.ten, chi: p.chi, g: truongSinh(r.nhat, p.z) }))
+  return (
+    <Card title="🏛️ Cách cục (theo Tử Bình chân thuyên)">
+      <p className="text-base"><strong className={mau}>{k.ten}</strong> <span className="text-xs text-gray-500 dark:text-gray-400">({k.nhom === 'cát' ? 'cát thần, thuận dụng' : k.nhom === 'hung' ? 'hung thần, nghịch dụng: cần chế hoá' : 'không lấy làm cách, xét thần khác'})</span></p>
+      <p className="text-xs text-gray-500 dark:text-gray-400">{k.ly}</p>
+      <p>{k.y}</p>
+      <p className="text-gray-600 dark:text-gray-400">{k.ghi}</p>
+      <div className="grid grid-cols-2 gap-2 text-xs">
+        <div className="rounded-xl bg-emerald-50 dark:bg-emerald-900/20 p-2">
+          <div className="font-semibold text-emerald-700 dark:text-emerald-300 mb-0.5">Hỷ thần lộ trên can</div>
+          {k.coHy.length ? k.coHy.map((x) => <div key={x.tru}>{x.can} ({x.than}) · trụ {x.tru}</div>) : <div className="text-gray-500">Chưa thấy</div>}
+        </div>
+        <div className="rounded-xl bg-rose-50 dark:bg-rose-900/20 p-2">
+          <div className="font-semibold text-rose-700 dark:text-rose-300 mb-0.5">Kỵ thần lộ trên can</div>
+          {k.coKy.length ? k.coKy.map((x) => <div key={x.tru}>{x.can} ({x.than}) · trụ {x.tru}</div>) : <div className="text-gray-500">Không có</div>}
+        </div>
+      </div>
+      <div className="text-xs">
+        <div className="font-semibold text-gray-500 dark:text-gray-400 mb-0.5">Nhật chủ {r.tru[2].can} qua 12 cung trường sinh:</div>
+        {ts.map((x) => <div key={x.ten}>Trụ {x.ten} ({x.chi}): <strong>{x.g}</strong> <span className="text-gray-500 dark:text-gray-400">· {TRUONG_SINH_Y[x.g]}</span></div>)}
+      </div>
+      <p className="text-xs text-gray-500 dark:text-gray-400">
+        Quy tắc: lấy cách ở lệnh tháng; can tàng trong chi tháng mà thấu lên can năm, tháng, giờ thì dùng (ưu tiên chủ khí); không thấu thì lấy chủ khí. Lộc và Kiếp ở tháng không thành cách. Đây là bước định cách sơ bộ; xét thành cách hay phá cách còn phải xem hợp, xung, độ vượng suy của từng thần.
+      </p>
+    </Card>
   )
 }
 
@@ -179,6 +214,7 @@ function DaiVan({ r, namNay }) {
             <div className={`font-display font-bold ${MAU_HANH[hanhCan(v.c)]}`}>{v.can}</div>
             <div className={`font-display font-bold ${MAU_HANH[HANH_CHI[v.z]]}`}>{v.chi}</div>
             <div className="text-[10px] text-gray-500 dark:text-gray-400 leading-tight mt-0.5">{v.than}</div>
+            <div className="text-[10px] text-gray-400 leading-tight">{truongSinh(r.nhat, v.z)}</div>
             <div className="text-[10px] text-gray-400">{v.nam}</div>
           </div>
         ))}
@@ -273,6 +309,7 @@ export default function ChuDichBatTuPage() {
           </Card>
 
           <NguHanh r={r} />
+          <CachCuc r={r} />
 
           <Card title="🔟 Thập thần xuất hiện trong lá số">
             <ul className="space-y-1.5">
