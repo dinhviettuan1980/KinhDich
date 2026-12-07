@@ -142,8 +142,24 @@ export function luuNien(ls, namXem) {
   const hoa = {}
   TU_HOA[can].forEach((s, i) => { hoa[s] = HOA[i] })
   const daiHan = ls.cung.find((c) => tuoi >= c.daiHan && tuoi < c.daiHan + 10)
+  const tieuHanCung = ls.cung.find((c) => c.tieuHan === chi).chi
+  // Lưu đại hạn (Tử Vi Thực Hành tr.141, Tân Biên tr.21): năm đầu ở cung đại hạn, năm 2 sang cung xung chiếu,
+  // năm 3 lùi một cung, năm 4 về lại cung xung chiếu, từ năm 5 đi tiếp mỗi năm một cung theo chiều đại hạn.
+  let luuDaiHanCung = null
+  if (daiHan) {
+    const k = tuoi - daiHan.daiHan, h = ls.thuan ? 1 : -1, xung = m12(daiHan.chi + 6)
+    luuDaiHanCung = k === 0 ? daiHan.chi : k === 1 ? xung : k === 2 ? m12(xung - h) : m12(xung + h * (k - 3))
+  }
+  // Đồng hạn cho trẻ 1–12 tuổi (Tử Vi Thực Hành tr.22–23): cung cố định theo tuổi
+  const DONG = ['Mệnh', 'Tài Bạch', 'Tật Ách', 'Phu Thê', 'Phúc Đức', 'Quan Lộc', 'Nô Bộc', 'Thiên Di', 'Tử Tức', 'Huynh Đệ', 'Phụ Mẫu', 'Điền Trạch']
+  const dongHanCung = tuoi >= 1 && tuoi <= 12 ? ls.cung.find((c) => c.ten === DONG[tuoi - 1]).chi : null
+  // Nguyệt hạn: từ cung tiểu hạn kể là tháng Giêng, đếm nghịch đến tháng sinh, kể đó là giờ Tý, đếm thuận đến giờ sinh
+  // được cung tháng Giêng; các tháng sau mỗi tháng tiến một cung.
+  const thangGieng = m12(tieuHanCung - (ls.thang - 1) + ls.gio)
+  const nguyetHan = Array(12)
+  for (let t = 1; t <= 12; t++) nguyetHan[m12(thangGieng + t - 1)] = t
   return {
     namXem, canChi: `${CAN[can]} ${CHI[chi]}`, tuoi, sao, hoa,
-    daiHanCung: daiHan ? daiHan.chi : null, tieuHanCung: ls.cung.find((c) => c.tieuHan === chi).chi,
+    daiHanCung: daiHan ? daiHan.chi : null, tieuHanCung, luuDaiHanCung, dongHanCung, nguyetHan, thangGieng,
   }
 }

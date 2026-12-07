@@ -43,9 +43,16 @@ function LaSo({ ls, ln }) {
           return (
             <div key={c.chi} style={{ gridRow: r, gridColumn: col }}
               className={`p-1.5 min-h-[150px] flex flex-col ${c.chi === ls.menh ? 'bg-amber-50 dark:bg-amber-900/20' : 'bg-white dark:bg-dark-card'} ${hanNay ? 'ring-2 ring-inset ring-primary' : ''}`}>
-              {tieuHanNay && <div className="-mx-1.5 -mt-1.5 mb-1 bg-fuchsia-500 text-white text-[9px] font-semibold text-center">Tiểu hạn {ln.namXem}</div>}
+              {ln && (tieuHanNay || c.chi === ln.luuDaiHanCung || c.chi === ln.dongHanCung) && (
+                <div className="-mx-1.5 -mt-1.5 mb-1 flex text-[9px] font-semibold text-center text-white">
+                  {tieuHanNay && <span className="flex-1 bg-fuchsia-500">Tiểu hạn</span>}
+                  {c.chi === ln.luuDaiHanCung && <span className="flex-1 bg-violet-600">Lưu đại hạn</span>}
+                  {c.chi === ln.dongHanCung && <span className="flex-1 bg-amber-500">Đồng hạn</span>}
+                </div>
+              )}
               <div className="flex justify-between items-start text-[10px]">
                 <span className="text-gray-400">{c.can} {CHI[c.chi]}</span>
+                {ln && <span className="text-fuchsia-500 font-semibold" title={`Nguyệt hạn tháng ${ln.nguyetHan[c.chi]} năm ${ln.namXem}`}>Th.{ln.nguyetHan[c.chi]}</span>}
                 <span className="font-semibold text-gray-500">{c.daiHan}</span>
               </div>
               <div className="text-center text-[11px] font-bold uppercase tracking-wide text-gray-800 dark:text-gray-100">
@@ -80,6 +87,9 @@ function LaSo({ ls, ln }) {
             <div className="mt-1 pt-1 border-t border-gray-200 dark:border-gray-700 text-fuchsia-700 dark:text-fuchsia-300">
               Lưu niên {ln.canChi} ({ln.namXem}): {ln.tuoi} tuổi âm · đại hạn ở {ln.daiHanCung == null ? '—' : `${CHI[ln.daiHanCung]} (${ls.cung[ln.daiHanCung].ten})`}
               {' '}· tiểu hạn ở {CHI[ln.tieuHanCung]} ({ls.cung[ln.tieuHanCung].ten})
+              {ln.luuDaiHanCung != null && <> · lưu đại hạn ở {CHI[ln.luuDaiHanCung]} ({ls.cung[ln.luuDaiHanCung].ten})</>}
+              {ln.dongHanCung != null && <> · đồng hạn ở {CHI[ln.dongHanCung]} ({ls.cung[ln.dongHanCung].ten})</>}
+              {' '}· nguyệt hạn tháng Giêng ở {CHI[ln.thangGieng]}
             </div>
           )}
         </div>
@@ -122,7 +132,7 @@ export default function ChuDichTuViPage() {
         <div className="text-4xl">🌌</div>
         <h1 className="text-2xl font-display font-bold text-gray-900 dark:text-gray-100">Tử Vi Đẩu Số</h1>
         <p className="text-sm text-gray-500 dark:text-gray-400 max-w-md mx-auto">
-          Lập lá số theo ngày giờ sinh âm lịch: 12 cung, 14 chính tinh, các phụ tinh chính, độ sáng miếu hãm, tứ hoá, Tuần Triệt, Tràng sinh, đại hạn, tiểu hạn và lưu niên.
+          Lập lá số theo ngày giờ sinh âm lịch: 12 cung, 14 chính tinh, các phụ tinh chính, độ sáng miếu hãm, tứ hoá, Tuần Triệt, Tràng sinh, đại hạn, tiểu hạn, lưu niên, lưu đại hạn và nguyệt hạn.
         </p>
       </div>
 
@@ -179,7 +189,8 @@ export default function ChuDichTuViPage() {
           </div>
           <LaSo ls={ls} ln={ln} />
           <p className="text-[11px] text-gray-400 leading-relaxed">
-            Ô nền vàng là cung Mệnh; ô viền tím là đại hạn của năm đang xem; ô có dải hồng là tiểu hạn năm đó. Số ở góc phải mỗi cung là tuổi bắt đầu
+            Ô nền vàng là cung Mệnh; ô viền tím là đại hạn của năm đang xem; dải màu trên đầu cung đánh dấu tiểu hạn (hồng), lưu đại hạn (tím), đồng hạn cho trẻ 1–12 tuổi (cam).
+            “Th.3” ở đầu cung là nguyệt hạn: tháng 3 âm của năm đang xem đi vào cung đó. Số ở góc phải mỗi cung là tuổi bắt đầu
             đại hạn; “TH Dần” ở chân cung nghĩa là năm Dần tiểu hạn đến cung ấy. Chữ hồng bắt đầu bằng “L.” là sao lưu niên, nhãn viền hồng “L.Lộc/Quyền/Khoa/Kỵ” là tứ hoá lưu theo can năm xem.
             Chính tinh tô màu theo hành (Kim xám, Mộc xanh lá, Thuỷ xanh dương, Hoả đỏ, Thổ nâu); phụ tinh tốt màu xanh, sát tinh màu đỏ.
             Chữ trong ngoặc là độ sáng của sao tại cung: <strong>M</strong> miếu, <strong>V</strong> vượng, <strong>Đ</strong> đắc, <strong>B</strong> bình hoà, <strong>H</strong> hãm.
@@ -220,7 +231,16 @@ export default function ChuDichTuViPage() {
           <li>
             Tiểu hạn: năm sinh Thân Tý Thìn khởi ở Tuất, Tỵ Dậu Sửu ở Mùi, Dần Ngọ Tuất ở Thìn, Hợi Mão Mùi ở Sửu; nam đi thuận, nữ đi nghịch, mỗi năm một cung.
             Lưu niên gồm Thái Tuế, Tang Môn, Bạch Hổ, Lộc Tồn, Kình Dương, Đà La, Thiên Mã, Thiên Khốc, Thiên Hư và tứ hoá theo can chi năm xem.
-            Các phép lưu khác (lưu đại hạn, nguyệt hạn) chưa có.
+          </li>
+          <li>
+            Lưu đại hạn theo <em>Tử Vi Thực Hành</em> (tr.141, cũng khớp Tân Biên tr.21): năm đầu của đại hạn ở chính cung đại hạn, năm thứ hai sang cung
+            xung chiếu, năm thứ ba lùi một cung, năm thứ tư về lại cung xung chiếu, từ năm thứ năm đi tiếp mỗi năm một cung theo chiều đại hạn. Có
+            sách khác dùng thẳng cung chi năm làm cung lưu niên. Trước tuổi vào đại hạn đầu thì không tính lưu đại hạn; trẻ 1–12 tuổi xem thêm đồng hạn
+            (1 tuổi Mệnh, 2 Tài, 3 Tật, 4 Phu Thê, 5 Phúc, 6 Quan, 7 Nô, 8 Thiên Di, 9 Tử, 10 Huynh, 11 Phụ, 12 Điền).
+          </li>
+          <li>
+            Nguyệt hạn (“nghịch tháng thuận giờ”): từ cung tiểu hạn kể là tháng Giêng, đếm nghịch đến tháng sinh, cung đó kể là giờ Tý rồi đếm thuận đến
+            giờ sinh, được cung tháng Giêng; các tháng sau mỗi tháng tiến một cung. Tháng nhuận của năm xem dùng chung cung với tháng chính.
           </li>
           <li>
             Độ sáng (miếu, vượng, đắc, bình hoà, hãm) ghi cho 13 chính tinh và Kình Dương, Đà La, Hoả Tinh, Linh Tinh, Địa Không, Địa Kiếp, theo bảng
