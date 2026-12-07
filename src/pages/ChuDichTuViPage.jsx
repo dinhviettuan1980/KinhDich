@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { CHI, CAT, SAT, HANH_SAO, SANG, doSang, laSoTuDuong, lapLaSo, luuNien } from '../data/tuVi'
 import { solar2lunar } from '../data/amlich'
+import { CUNG_Y, SAO_Y, HOA_Y, TUAN_TRIET, TRUONG_SINH_Y } from '../data/tuViYNghia'
 
 // Vị trí 12 cung trên lưới 4×4 (Tỵ góc trên trái, đi thuận chiều kim đồng hồ)
 const O = { 5: [1, 1], 6: [1, 2], 7: [1, 3], 8: [1, 4], 9: [2, 4], 10: [3, 4], 11: [4, 4], 0: [4, 3], 1: [4, 2], 2: [4, 1], 3: [3, 1], 4: [2, 1] }
@@ -32,7 +33,7 @@ function Sao({ ten, hoa, chinh, sang, luuHoa }) {
   )
 }
 
-function LaSo({ ls, ln }) {
+function LaSo({ ls, ln, chon, onChon }) {
   return (
     <div className="overflow-x-auto -mx-2 px-2">
       <div className="grid grid-cols-4 grid-rows-4 gap-px bg-gray-300 dark:bg-gray-700 border border-gray-300 dark:border-gray-700 min-w-[560px]">
@@ -41,8 +42,8 @@ function LaSo({ ls, ln }) {
           const hanNay = ln && c.chi === ln.daiHanCung
           const tieuHanNay = ln && c.chi === ln.tieuHanCung
           return (
-            <div key={c.chi} style={{ gridRow: r, gridColumn: col }}
-              className={`p-1.5 min-h-[150px] flex flex-col ${c.chi === ls.menh ? 'bg-amber-50 dark:bg-amber-900/20' : 'bg-white dark:bg-dark-card'} ${hanNay ? 'ring-2 ring-inset ring-primary' : ''}`}>
+            <div key={c.chi} style={{ gridRow: r, gridColumn: col }} onClick={() => onChon(c.chi)} role="button" title="Bấm để xem luận giải cung này"
+              className={`p-1.5 min-h-[150px] flex flex-col cursor-pointer hover:bg-gray-50 dark:hover:bg-dark-card/80 ${chon === c.chi ? 'outline outline-2 outline-amber-500 z-10' : ''} ${c.chi === ls.menh ? 'bg-amber-50 dark:bg-amber-900/20' : 'bg-white dark:bg-dark-card'} ${hanNay ? 'ring-2 ring-inset ring-primary' : ''}`}>
               {ln && (tieuHanNay || c.chi === ln.luuDaiHanCung || c.chi === ln.dongHanCung) && (
                 <div className="-mx-1.5 -mt-1.5 mb-1 flex text-[9px] font-semibold text-center text-white">
                   {tieuHanNay && <span className="flex-1 bg-fuchsia-500">Tiểu hạn</span>}
@@ -98,6 +99,101 @@ function LaSo({ ls, ln }) {
   )
 }
 
+const SANG_CHU = { M: 'miếu', V: 'vượng', Đ: 'đắc', B: 'bình hoà', H: 'hãm' }
+
+function YSao({ ten, chi, hoa, luuHoa }) {
+  const y = SAO_Y[ten]
+  if (!y) return null
+  const sg = doSang(ten, chi)
+  const xau = sg === 'H'
+  return (
+    <div className="space-y-0.5">
+      <div className="text-sm">
+        <strong className={xau ? 'text-rose-600 dark:text-rose-400' : 'text-gray-900 dark:text-gray-100'}>{ten}</strong>
+        {y.loai && <span className="text-xs text-gray-400"> · {y.loai}</span>}
+        {sg && <span className={`text-xs ml-1 ${MAU_SANG[sg]}`}>({SANG_CHU[sg]})</span>}
+        {hoa && <span className={`ml-1 px-1 rounded text-[10px] font-semibold ${MAU_HOA[hoa]}`}>{hoa}</span>}
+        {luuHoa && <span className="ml-1 px-1 rounded text-[10px] font-semibold border border-fuchsia-400 text-fuchsia-600 dark:text-fuchsia-300">{luuHoa} lưu niên</span>}
+      </div>
+      <p className="text-xs text-gray-600 dark:text-gray-300 leading-relaxed">
+        {y.tom}{' '}
+        {y.tot && y.xau && (xau ? <span className="text-rose-600 dark:text-rose-400">{y.xau}</span> : sg === 'B' ? <>{y.tot} <span className="text-gray-400">(Ở cung bình hoà, sức tốt giảm.)</span></> : y.tot)}
+      </p>
+      {hoa && <p className="text-[11px] text-gray-500 dark:text-gray-400">↳ {hoa}: {HOA_Y[hoa]}</p>}
+      {luuHoa && <p className="text-[11px] text-fuchsia-600 dark:text-fuchsia-300">↳ {luuHoa} lưu niên (chỉ trong năm đang xem): {HOA_Y[luuHoa]}</p>}
+    </div>
+  )
+}
+
+function LuanGiai({ ls, ln, chi }) {
+  const c = ls.cung[chi]
+  const doi = ls.cung[(chi + 6) % 12]
+  const tamHop = [(chi + 4) % 12, (chi + 8) % 12].map((z) => ls.cung[z])
+  const chinhTen = (x) => (x.chinh.length ? x.chinh.join(', ') : 'vô chính diệu')
+  const ghi = []
+  if (chi === ls.menh) ghi.push('Đây là cung Mệnh.')
+  if (c.than) ghi.push('Thân cư tại đây: từ trung niên trở đi, đời sống xoay quanh việc của cung này.')
+  if (ln && chi === ln.daiHanCung) ghi.push(`Đại hạn ${c.daiHan}–${c.daiHan + 9} tuổi đang đi qua cung này.`)
+  if (ln && chi === ln.tieuHanCung) ghi.push(`Tiểu hạn năm ${ln.canChi} ở cung này.`)
+  if (ln && chi === ln.luuDaiHanCung) ghi.push(`Lưu đại hạn năm ${ln.canChi} ở cung này.`)
+  return (
+    <section className="card p-5 space-y-4">
+      <div>
+        <h2 className="text-sm font-bold text-gray-900 dark:text-gray-100">
+          📖 Luận giải cung {c.ten} <span className="text-gray-400 font-normal">({c.can} {CHI[chi]})</span>
+        </h2>
+        <p className="text-xs text-gray-400 mt-0.5">Bấm vào một cung trên lá số để xem cung đó.</p>
+      </div>
+      <p className="text-sm text-gray-700 dark:text-gray-300">{CUNG_Y[c.ten]}</p>
+      {ghi.length > 0 && <p className="text-xs text-primary font-semibold">{ghi.join(' ')}</p>}
+
+      <div className="space-y-3">
+        <h3 className="text-xs font-bold uppercase tracking-wider text-gray-400">Chính tinh</h3>
+        {c.chinh.length ? c.chinh.map((s) => <YSao key={s} ten={s} chi={chi} hoa={c.hoa[s]} luuHoa={ln?.hoa[s]} />) : (
+          <p className="text-xs text-gray-600 dark:text-gray-300">
+            Vô chính diệu: cung không có chính tinh, phải mượn chính tinh ở cung xung chiếu ({doi.ten}: {chinhTen(doi)}) để luận, sức yếu hơn. Sách cho
+            rằng cung vô chính diệu gặp Tuần, Triệt hoặc Địa Không, Địa Kiếp lại tốt hơn (“vô chính diệu đắc tam không”).
+          </p>
+        )}
+      </div>
+
+      {c.phu.length > 0 && (
+        <div className="space-y-3">
+          <h3 className="text-xs font-bold uppercase tracking-wider text-gray-400">Phụ tinh</h3>
+          {c.phu.map((s) => <YSao key={s} ten={s} chi={chi} hoa={c.hoa[s]} luuHoa={ln?.hoa[s]} />)}
+        </div>
+      )}
+
+      <div className="space-y-1 text-xs text-gray-600 dark:text-gray-300">
+        <h3 className="text-xs font-bold uppercase tracking-wider text-gray-400">Khác</h3>
+        <p>Vòng Tràng sinh: <strong>{c.ts}</strong> ({TRUONG_SINH_Y[c.ts]}).</p>
+        {c.tuan && <p>{TUAN_TRIET.tuan}</p>}
+        {c.triet && <p>{TUAN_TRIET.triet}</p>}
+        {ln?.sao[chi].length > 0 && (
+          <p className="text-fuchsia-600 dark:text-fuchsia-300">
+            Năm {ln.canChi} có {ln.sao[chi].join(', ')} lưu đến: mang tính chất của các sao ấy trong riêng năm này
+            (Lưu Thái Tuế: việc nổi bật trong năm; Tang Môn, Bạch Hổ: tang chế, tai nạn, kiện tụng; Lộc Tồn: lộc; Kình, Đà: trở ngại; Mã: di chuyển).
+          </p>
+        )}
+      </div>
+
+      <div className="space-y-1 text-xs text-gray-600 dark:text-gray-300">
+        <h3 className="text-xs font-bold uppercase tracking-wider text-gray-400">Tam phương tứ chính</h3>
+        <p>Khi luận một cung phải xem cả cung xung chiếu và hai cung tam hợp, vì sao ở đó chiếu về:</p>
+        <ul className="list-disc ml-5">
+          <li>Xung chiếu: <strong>{doi.ten}</strong> ({CHI[doi.chi]}) — {chinhTen(doi)}</li>
+          {tamHop.map((x) => <li key={x.chi}>Tam hợp: <strong>{x.ten}</strong> ({CHI[x.chi]}) — {chinhTen(x)}</li>)}
+        </ul>
+      </div>
+
+      <p className="text-[11px] text-gray-400 italic">
+        Đây là ý nghĩa từng sao tách riêng, tóm theo sách Tử Vi phổ biến. Luận thật phải tổng hợp các sao trong cả tam phương tứ chính, xét cách cục,
+        hạn và nhiều yếu tố khác; không nên dùng đoạn này để quyết định việc lớn.
+      </p>
+    </section>
+  )
+}
+
 const homNay = new Date()
 const nayAm = solar2lunar(homNay.getDate(), homNay.getMonth() + 1, homNay.getFullYear())
 
@@ -110,15 +206,18 @@ export default function ChuDichTuViPage() {
   const [nam, setNam] = useState(true)
   const [ls, setLs] = useState(null)
   const [namXem, setNamXem] = useState(nayAm.year)
+  const [chon, setChon] = useState(null)
 
   const lap = () => {
     if (cheDo === 'duong') {
       const d = new Date(`${ngay}T${gio || '12:00'}`)
       if (Number.isNaN(d.getTime())) return
-      setLs(laSoTuDuong(d, nam))
+      const r = laSoTuDuong(d, nam)
+      setLs(r); setChon(r.menh)
     } else {
       const a = { day: +am.day, month: +am.month, year: +am.year, leap: am.leap ? 1 : 0 }
-      setLs({ am: a, ...lapLaSo(a, +am.gio, nam) })
+      const r = { am: a, ...lapLaSo(a, +am.gio, nam) }
+      setLs(r); setChon(r.menh)
     }
   }
   const nx = Number(namXem)
@@ -187,7 +286,7 @@ export default function ChuDichTuViPage() {
             <button onClick={() => setNamXem(nx + 1)} className="btn-secondary px-2 py-1 text-xs">+</button>
             {ln && <span className="text-xs font-semibold text-fuchsia-600 dark:text-fuchsia-300">{ln.canChi} · {ln.tuoi} tuổi</span>}
           </div>
-          <LaSo ls={ls} ln={ln} />
+          <LaSo ls={ls} ln={ln} chon={chon} onChon={setChon} />
           <p className="text-[11px] text-gray-400 leading-relaxed">
             Ô nền vàng là cung Mệnh; ô viền tím là đại hạn của năm đang xem; dải màu trên đầu cung đánh dấu tiểu hạn (hồng), lưu đại hạn (tím), đồng hạn cho trẻ 1–12 tuổi (cam).
             “Th.3” ở đầu cung là nguyệt hạn: tháng 3 âm của năm đang xem đi vào cung đó. Số ở góc phải mỗi cung là tuổi bắt đầu
@@ -198,6 +297,8 @@ export default function ChuDichTuViPage() {
           </p>
         </div>
       )}
+
+      {ls && chon != null && <LuanGiai ls={ls} ln={ln} chi={chon} />}
 
       <Card title="1. Tử Vi là gì">
         <p>
