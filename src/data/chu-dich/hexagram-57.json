@@ -26,7 +26,7 @@
   "daTuong": {
     "hanzi": "隨風，巽；君子以申命行事。",
     "hanviet": "Tùy phong, Tốn; quân tử dĩ thân mệnh hành sự.",
-    "translation": "Lặp lại gió (gió chồng lên gió) — đó là hình tượng quẻ Tốn. Người quân tử noi theo đó mà reiterate lại lệnh (để mọi người hiểu rõ) rồi thực thi công việc.",
+    "translation": "Lặp lại gió (gió chồng lên gió) — đó là hình tượng quẻ Tốn. Người quân tử noi theo đó mà nhắc lại mệnh lệnh (để mọi người hiểu rõ) rồi mới thi hành công việc.",
     "english": "Two wind trigrams following each other form Penetration. The superior man proclaims his commands and undertakes his work.",
     "note": "Đại Tượng truyện (大象傳) — thuộc Thập Dực, lời bình về hình tượng quẻ, không phải Thoán từ gốc."
   },
@@ -54,8 +54,8 @@
       "hanzi": "申",
       "pinyin": "shēn",
       "hanviet": "thân",
-      "meaning": "Reiterate, nhắc lại, stretech/mở rộng, tên của một vị trí thiên thể.",
-      "origin": "Chữ tượng hình: hình vẽ kiến trúc giãn ra/mở rộng (nguyên là 身 'thân', được giãn ra). Vốn biểu thị 'mở rộng, giãn ra', về sau có ý 'nhắc lại, reiterate' (vì giãn dài một ý = nhắc lại).",
+      "meaning": "Nhắc lại, trình bày lại; kéo dài, mở rộng; cũng là chi Thân (申) trong mười hai địa chi.",
+      "origin": "Chữ tượng hình: hình vẽ kiến trúc giãn ra/mở rộng (nguyên là 身 'thân', được giãn ra). Vốn biểu thị 'mở rộng, giãn ra', về sau có ý 'nhắc lại' (vì giãn dài một ý = nhắc lại).",
       "example": "申請 (thân thỉnh) = đơn xin; 申述 (thân thuật) = tóm tắt lại, nhắc lại.",
       "cs": "Reinforce",
       "csExplain": "Lặp lại một thông điệp/chỉ thị để đảm bảo nó thấm sâu, chứ không phải nói 1 lần rồi thôi."
@@ -68,7 +68,7 @@
       "origin": "Chữ hình thanh-hội ý: 口 (khẩu, miệng) + 令 (lệnh, biểu thị 'hành động từ miệng'). Vốn biểu thị 'lệnh từ miệng', mở rộng thành 'số mệnh, sứ mệnh'.",
       "example": "命令 (mệnh lệnh) = lệnh chỉ; 使命 (sứ mệnh) = sứ mệnh.",
       "cs": "Directive",
-      "csExplain": "Một chỉ thị rõ ràng từ leadership — nhưng trong Tốn, nó không được tuyên bố cứng rắn mà được 'thân' (reiterate) mềm mỏi để mọi người hiểu từng bước."
+      "csExplain": "Một chỉ thị rõ ràng từ leadership — nhưng trong Tốn, nó không được tuyên bố cứng rắn mà được 'thân' (nhắc đi nhắc lại) mềm mỏng để mọi người hiểu từng bước."
     }
   ],
 

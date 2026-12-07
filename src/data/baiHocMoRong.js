@@ -512,4 +512,491 @@ export const BAI_HOC_MO_RONG = {
       { label: 'Tình huống thực hành', to: '/cases' },
     ],
   },
+  11: {
+    nguyenVan: [
+      {
+        hanzi: '是故易有太極，是生兩儀，兩儀生四象，四象生八卦，八卦定吉凶，吉凶生大業。',
+        hanviet: 'Thị cố Dịch hữu thái cực, thị sinh lưỡng nghi, lưỡng nghi sinh tứ tượng, tứ tượng sinh bát quái, bát quái định cát hung, cát hung sinh đại nghiệp.',
+        dich: 'Cho nên Dịch có Thái Cực, Thái Cực sinh Lưỡng Nghi, Lưỡng Nghi sinh Tứ Tượng, Tứ Tượng sinh Bát Quái. Bát Quái định cát hung, cát hung sinh ra sự nghiệp lớn.',
+        nguon: 'Hệ Từ thượng truyện, chương 11',
+        link: '/chu-dich/he-tu#thuong-11',
+      },
+    ],
+    phan: [
+      {
+        tieuDe: 'Bốn tượng là bốn cặp vạch',
+        noiDung: [
+          'Chồng thêm một vạch lên mỗi vạch âm, dương, ta có 2 × 2 = 4 hình hai vạch. Theo cách gọi phổ biến từ Thiệu Ung và Chu Hy: Thái dương (hai vạch dương), Thiếu âm (dương dưới, âm trên), Thiếu dương (âm dưới, dương trên), Thái âm (hai vạch âm). "Thái" là già, đã cực; "thiếu" là non, mới sinh. Đọc từ dưới lên: vạch dưới là gốc, vạch trên là cái đang nảy ra.',
+          'Bốn tượng thường được ghép với bốn mùa: Thiếu dương là xuân (dương mới lớn), Thái dương là hạ (dương cực), Thiếu âm là thu (âm mới lớn), Thái âm là đông (âm cực). Đây là chu trình của bài 7 và 8 chia nhỏ thành bốn chặng.',
+        ],
+      },
+      {
+        tieuDe: 'Một câu, nhiều cách hiểu',
+        noiDung: [
+          'Câu Hệ Từ này được giải theo ít nhất hai hướng. Khổng Dĩnh Đạt (đời Đường) cho rằng tứ tượng là kim, mộc, thuỷ, hoả, ứng với bốn mùa. Chu Hy (đời Tống) theo phép "gia nhất bội" (gấp đôi dần) của Thiệu Ung: Thái cực chia thành âm dương, mỗi bên lại chia đôi thành bốn, rồi tám. Cách của Chu Hy thành chuẩn mực về sau và là cách khoá học này dùng.',
+          'Ngoài ra, câu này vốn nằm trong đoạn nói về phép bói cỏ thi, nên có người hiểu đây là quy trình đếm cỏ để lập quẻ hơn là thuyết vũ trụ sinh thành. Biết có nhiều cách đọc giúp ta không coi một cách giải là duy nhất đúng.',
+        ],
+      },
+    ],
+    hieuLam: [
+      'Tứ tượng (四象, bốn hình hai vạch) khác Tứ linh hay Tứ tượng thú (Thanh Long, Bạch Hổ, Chu Tước, Huyền Vũ). Hai thứ trùng tên nhưng không cùng hệ.',
+      'Thiếu âm có hào dưới là dương, Thiếu dương có hào dưới là âm. Nhiều người nhầm vì nhìn vạch dưới để gọi tên; thực ra gọi tên theo vạch trên, vạch đang nảy ra.',
+    ],
+    tuNgam: [
+      'Việc lớn nhất bạn đang làm đang ở "mùa" nào: xuân (mới nảy), hạ (đang thịnh), thu (bắt đầu thu hoạch, chậm lại) hay đông (nghỉ, tích trữ)?',
+      'Bạn có đang hành động như thể việc ấy ở mùa khác với thực tế không?',
+    ],
+    hocTiep: [
+      { label: 'Hệ Từ thượng, chương 11', to: '/chu-dich/he-tu#thuong-11' },
+      { label: 'Bát quái: Tiên Thiên và sơ đồ Thái cực sinh Bát quái', to: '/chu-dich/bat-quai' },
+    ],
+  },
+
+  12: {
+    nguyenVan: [
+      {
+        hanzi: '乾：元亨，利貞。',
+        hanviet: 'Càn: Nguyên, hanh, lợi, trinh.',
+        dich: 'Càn (Trời): mở đầu lớn lao, hanh thông, thuận lợi, chính bền.',
+        nguon: 'Thoán từ quẻ Càn (1)',
+        link: '/chu-dich/que/1',
+      },
+      {
+        hanzi: '元者，善之長也；亨者，嘉之會也；利者，義之和也；貞者，事之幹也。',
+        hanviet: 'Nguyên giả, thiện chi trưởng dã; hanh giả, gia chi hội dã; lợi giả, nghĩa chi hoà dã; trinh giả, sự chi cán dã.',
+        dich: 'Nguyên là đứng đầu các điều thiện; hanh là nơi hội tụ cái đẹp; lợi là sự hài hoà của điều nghĩa; trinh là cái cốt cán của mọi việc.',
+        nguon: 'Văn Ngôn truyện, quẻ Càn',
+        link: '/chu-dich/que/1#van-ngon',
+      },
+    ],
+    phan: [
+      {
+        tieuDe: 'Nguyên – Hanh – Lợi – Trinh: bốn đức, bốn chặng',
+        noiDung: [
+          'Bốn chữ mở đầu Kinh Dịch thường được giải là bốn chặng của mọi quá trình, ứng với bốn mùa: Nguyên là khởi đầu, nảy mầm (xuân); Hanh là thông suốt, lớn mạnh (hạ); Lợi là có kết quả, thu hoạch (thu); Trinh là giữ vững, cất giữ, chuẩn bị cho vòng sau (đông). Chu Hy trong Chu Dịch bản nghĩa đọc theo cách này.',
+          'Áp vào một dự án: Nguyên là lúc chọn hướng đi và người cùng làm; Hanh là lúc phát triển nhanh, mọi thứ phải thông; Lợi là lúc bàn giao, đo kết quả, chia phần công bằng ("hoà của nghĩa"); Trinh là lúc củng cố, ghi lại bài học, giữ những gì đúng làm nền cho dự án sau. Nhiều dự án làm tốt ba chặng đầu nhưng bỏ chặng Trinh, nên vòng sau lại bắt đầu từ con số không.',
+        ],
+      },
+      {
+        tieuDe: 'Một câu, hai cách đọc',
+        noiDung: [
+          'Có một cách đọc cổ hơn: "nguyên hanh, lợi trinh" là hai cụm, nghĩa là "rất hanh thông; lợi về việc giữ chính" (hoặc "lợi cho việc bói hỏi"). Nhiều học giả hiện đại cho rằng đây là nghĩa gốc của lời bói, còn bốn đức là cách đọc triết học của Văn Ngôn về sau. Cả hai cách đều đáng biết: một cho thấy nguồn gốc, một cho thấy chiều sâu mà người xưa đã khai thác.',
+        ],
+      },
+    ],
+    hieuLam: [
+      '"Trinh" (貞) ở đây là chính bền, giữ đúng đạo; không phải "trinh tiết".',
+      'Bốn chặng không phải lúc nào cũng đều nhau. Có việc Nguyên rất dài, có việc Hanh rất ngắn.',
+    ],
+    tuNgam: [
+      'Dự án gần nhất của bạn có chặng "Trinh" không? Bạn đã giữ lại được gì cho lần sau?',
+      'Ở chặng "Lợi", kết quả có được chia theo đúng đóng góp ("hoà của nghĩa") không?',
+    ],
+    hocTiep: [
+      { label: 'Văn Ngôn quẻ Càn: giảng bốn đức', to: '/chu-dich/que/1#van-ngon' },
+      { label: 'Tình huống thực hành', to: '/cases' },
+    ],
+  },
+
+  13: {
+    nguyenVan: [
+      {
+        hanzi: '天地定位，山澤通氣，雷風相薄，水火不相射，八卦相錯。',
+        hanviet: 'Thiên địa định vị, sơn trạch thông khí, lôi phong tương bạc, thuỷ hoả bất tương xạ, bát quái tương thác.',
+        dich: 'Trời đất định ngôi, núi và đầm thông khí, sấm và gió xô vào nhau, nước và lửa không bắn phá nhau, tám quái đan xen với nhau.',
+        nguon: 'Thuyết Quái truyện, chương 3',
+      },
+    ],
+    phan: [
+      {
+        tieuDe: 'Vì sao là ba vạch, vì sao là tám?',
+        noiDung: [
+          'Hai vạch cho bốn tượng; thêm vạch thứ ba thì có 2³ = 8 hình. Truyền thống giải con số ba bằng "tam tài": vạch dưới là đất, vạch giữa là người, vạch trên là trời. Một quái vì thế là một bức tranh nhỏ có đủ trời, người, đất.',
+          'Tám quái và tượng tự nhiên của chúng: Càn ☰ trời, Đoài ☱ đầm (hồ), Ly ☲ lửa, Chấn ☳ sấm, Tốn ☴ gió (cũng là cây), Khảm ☵ nước, Cấn ☶ núi, Khôn ☷ đất.',
+        ],
+      },
+      {
+        tieuDe: 'Bốn cặp đối nhau',
+        noiDung: [
+          'Câu Thuyết Quái ở trên xếp tám quái thành bốn cặp, mỗi cặp là hai quái có mọi vạch ngược nhau: trời – đất (Càn ☰ – Khôn ☷), núi – đầm (Cấn ☶ – Đoài ☱), sấm – gió (Chấn ☳ – Tốn ☴), nước – lửa (Khảm ☵ – Ly ☲). Thiệu Ung dựa vào câu này để vẽ vòng Bát quái Tiên Thiên: hai quái mỗi cặp đứng đối diện nhau trên vòng tròn.',
+          'Mỗi cặp là một kiểu quan hệ: định vị (mỗi bên một chỗ), thông khí (trao đổi qua lại), tương bạc (va chạm tạo năng lượng), bất tương xạ (đối lập mà không huỷ nhau). Bốn kiểu này dùng được để nhìn các mối quan hệ trong đời sống và công việc.',
+        ],
+      },
+      {
+        tieuDe: 'Đếm theo nhị phân',
+        noiDung: [
+          'Nếu coi dương là 1, âm là 0 và lấy vạch dưới cùng (vạch sinh ra trước) làm chữ số cao nhất, thứ tự Tiên Thiên Càn, Đoài, Ly, Chấn, Tốn, Khảm, Cấn, Khôn chính là 7, 6, 5, 4, 3, 2, 1, 0 (Càn ☰ = 111, Đoài ☱ = 110, Ly ☲ = 101…). Đây là điều khiến Leibniz kinh ngạc năm 1703.',
+        ],
+      },
+    ],
+    hieuLam: [
+      'Khảm ☵ là nước và có hào dương ở giữa; Ly ☲ là lửa và có hào âm ở giữa. Đừng đoán theo "nước là âm thì phải nhiều vạch âm": quái được gọi theo hào ít nhất, hào chủ.',
+      'Tốn ngoài "gió" còn là "cây" (mộc), vì gió và rễ cây đều len lỏi thấm vào.',
+    ],
+    tuNgam: [
+      'Trong nhóm của bạn có cặp nào giống "sấm – gió" (va chạm tạo động lực) và cặp nào giống "nước – lửa" (khác hẳn nhau nhưng không phá nhau)?',
+    ],
+    hocTiep: [
+      { label: 'Bát quái Tiên Thiên & Hậu Thiên', to: '/chu-dich/bat-quai' },
+      { label: 'Finger CPU Lab: dựng quẻ bằng nhị phân', to: '/finger-cpu' },
+    ],
+  },
+
+  14: {
+    nguyenVan: [
+      {
+        hanzi: '天行健，君子以自強不息。',
+        hanviet: 'Thiên hành kiện, quân tử dĩ tự cường bất tức.',
+        dich: 'Trời vận hành mạnh mẽ, không ngừng nghỉ; người quân tử noi theo đó mà tự rèn luyện không thôi.',
+        nguon: 'Đại Tượng, quẻ Càn (1)',
+        link: '/chu-dich/que/1',
+      },
+      {
+        hanzi: '地勢坤，君子以厚德載物。',
+        hanviet: 'Địa thế Khôn, quân tử dĩ hậu đức tải vật.',
+        dich: 'Thế đất là sự mềm mại, bao dung; người quân tử noi theo đó mà tu dưỡng đức dày để chở nâng vạn vật.',
+        nguon: 'Đại Tượng, quẻ Khôn (2)',
+        link: '/chu-dich/que/2',
+      },
+      {
+        hanzi: '乾，健也。坤，順也。',
+        hanviet: 'Càn, kiện dã. Khôn, thuận dã.',
+        dich: 'Càn là mạnh mẽ. Khôn là thuận theo.',
+        nguon: 'Thuyết Quái truyện, chương 7',
+      },
+    ],
+    phan: [
+      {
+        tieuDe: 'Bảng tượng của Càn và Khôn (theo Thuyết Quái)',
+        noiDung: [
+          'Càn ☰: trời, tròn, vua, cha, ngọc, kim loại, lạnh, băng, màu đỏ thẫm, ngựa tốt; trên thân người là đầu; trong nhà là cha. Đức: kiện (mạnh, bền bỉ).',
+          'Khôn ☷: đất, mẹ, vải, nồi, keo kiệt (giữ của), cân bằng, bò mẹ có con, xe lớn, văn vẻ, đám đông, cán (tay cầm), đất màu đen; trên thân người là bụng; trong nhà là mẹ. Đức: thuận (theo, đón nhận).',
+          'Hai câu Đại Tượng "tự cường bất tức" và "hậu đức tải vật" được Đại học Thanh Hoa (Bắc Kinh) chọn làm hiệu huấn từ năm 1914, và đến nay vẫn là hai câu Kinh Dịch được trích nhiều nhất.',
+        ],
+      },
+      {
+        tieuDe: 'Khôn không phải là thụ động',
+        noiDung: [
+          'Thoán từ Khôn có câu "tiên mê, hậu đắc chủ" (đi trước thì lạc, đi sau thì được chủ): Khôn mạnh nhất khi biết theo một hướng đúng. Văn Ngôn Khôn nói: "Khôn chí nhu nhi động dã cương" (Khôn cực mềm mà khi động thì cứng). Mặt đất chở mọi thứ, nuôi mọi thứ; đó là một loại sức mạnh, chỉ là không ồn ào.',
+          'Trong một tổ chức, Càn là tầm nhìn, sáng kiến, người dám khởi xướng; Khôn là năng lực thực thi, nâng đỡ, biến ý tưởng thành việc. Thiếu Càn thì không ai dẫn hướng; thiếu Khôn thì ý tưởng không thành hình.',
+        ],
+      },
+    ],
+    hieuLam: [
+      'Càn không phải "tốt hơn" Khôn. Hai quẻ đứng đầu Kinh Dịch như hai cửa ngõ: Hệ Từ gọi Càn Khôn là "cửa của Dịch" (Dịch chi môn).',
+      'Khôn gắn với mẹ, nhưng không có nghĩa phụ nữ phải thuận theo. Đó là vai trò, ai cũng có lúc cần đóng.',
+    ],
+    tuNgam: [
+      'Bạn mạnh hơn ở vai Càn (khởi xướng) hay vai Khôn (nâng đỡ, hoàn thành)? Vai còn lại bạn luyện bằng cách nào?',
+    ],
+    hocTiep: [
+      { label: 'Quẻ Càn (1) nguyên tác và Văn Ngôn', to: '/chu-dich/que/1' },
+      { label: 'Quẻ Khôn (2) nguyên tác và Văn Ngôn', to: '/chu-dich/que/2' },
+    ],
+  },
+
+  15: {
+    nguyenVan: [
+      {
+        hanzi: '洊雷，震；君子以恐懼修省。',
+        hanviet: 'Tiến lôi, Chấn; quân tử dĩ khủng cụ tu tỉnh.',
+        dich: 'Sấm dồn dập nối tiếp nhau là quẻ Chấn. Người quân tử noi theo đó mà giữ lòng lo sợ, thận trọng để tu dưỡng và tự xét lại mình.',
+        nguon: 'Đại Tượng, quẻ Chấn (51)',
+        link: '/chu-dich/que/51',
+      },
+      {
+        hanzi: '隨風，巽；君子以申命行事。',
+        hanviet: 'Tuỳ phong, Tốn; quân tử dĩ thân mệnh hành sự.',
+        dich: 'Gió nối theo gió là quẻ Tốn. Người quân tử noi theo đó mà nhắc lại mệnh lệnh cho rõ rồi mới thi hành.',
+        nguon: 'Đại Tượng, quẻ Tốn (57)',
+        link: '/chu-dich/que/57',
+      },
+      {
+        hanzi: '風雷，益；君子以見善則遷，有過則改。',
+        hanviet: 'Phong lôi, Ích; quân tử dĩ kiến thiện tắc thiên, hữu quá tắc cải.',
+        dich: 'Gió và sấm hợp lại là quẻ Ích; người quân tử thấy điều thiện thì theo ngay, có lỗi thì sửa ngay.',
+        nguon: 'Đại Tượng, quẻ Ích (42)',
+        link: '/chu-dich/que/42',
+      },
+    ],
+    phan: [
+      {
+        tieuDe: 'Chấn ☳: một hào dương bật lên từ dưới',
+        noiDung: [
+          'Chấn có một hào dương ở dưới hai hào âm: năng lượng bị đè rồi bật lên, như sấm đầu xuân. Thuyết Quái: "Chấn, động dã" (Chấn là động); tượng: sấm, rồng, chân, con trai trưởng, đường lớn, tre non, phương đông. Trong Hậu Thiên Bát quái, Chấn đứng ở phương Đông, mùa xuân: "Đế xuất hồ Chấn" (muôn vật khởi ra ở Chấn).',
+          'Đại Tượng quẻ Chấn không khuyên "hãy mạnh mẽ như sấm" mà khuyên "khủng cụ tu tỉnh": khi có biến động như sấm, hãy dùng nỗi sợ để tự xét mình. Thoán từ Chấn tả người giữ được bình tĩnh giữa tiếng sấm vang trăm dặm "bất táng chuỷ sưởng" (không đánh rơi muỗng và rượu tế).',
+        ],
+      },
+      {
+        tieuDe: 'Tốn ☴: một hào âm len vào từ dưới',
+        noiDung: [
+          'Tốn có một hào âm ở dưới hai hào dương: cái mềm len lỏi vào nền. Thuyết Quái: "Tốn, nhập dã" (Tốn là thấm vào); tượng: gió, cây, đùi, con gái trưởng, dây thừng, thợ mộc, người buôn bán được lời gấp ba, phương đông nam. Gió không phá cửa mà len qua khe; ảnh hưởng của Tốn đến từ sự bền bỉ và lặp lại.',
+          '"Thân mệnh hành sự" là bài học quản lý rất thực tế: một chỉ thị cần được nhắc lại, giải thích đến khi mọi người thấm, như gió thổi lớp này đến lớp khác, rồi mới yêu cầu làm.',
+        ],
+      },
+      {
+        tieuDe: 'Khi sấm và gió gặp nhau',
+        noiDung: [
+          'Gió trên sấm dưới là quẻ 42 Ích (tăng thêm). Đại Tượng rút ra câu nổi tiếng: thấy điều tốt thì theo nhanh như gió, có lỗi thì sửa mạnh như sấm. Sấm trên gió dưới là quẻ 32 Hằng (bền lâu). Cùng hai quái, đảo vị trí là ra hai bài học khác nhau: đây là ví dụ đầu tiên cho thấy vì sao vị trí trên dưới quan trọng.',
+        ],
+      },
+    ],
+    hieuLam: [
+      'Chấn và Tốn là cặp đối (mọi vạch ngược nhau), không phải hai quái "giống nhau vì cùng có tính động".',
+      'Trong gia đình quái, quái "trưởng" có hào chủ ở dưới cùng, không phải ở trên cùng.',
+    ],
+    tuNgam: [
+      'Lần gần nhất bạn gặp một "tiếng sấm" (tin xấu bất ngờ), bạn đã phản ứng hay đã tự xét lại?',
+      'Có điều gì bạn đã nói một lần rồi trách người khác không làm theo? Có cần "thân mệnh" không?',
+    ],
+    hocTiep: [
+      { label: 'Quẻ Chấn (51)', to: '/chu-dich/que/51' },
+      { label: 'Quẻ Tốn (57)', to: '/chu-dich/que/57' },
+      { label: 'Quẻ Ích (42) và Hằng (32)', to: '/chu-dich/que/42' },
+    ],
+  },
+
+  16: {
+    nguyenVan: [
+      {
+        hanzi: '習坎，重險也。水流而不盈，行險而不失其信。',
+        hanviet: 'Tập Khảm, trùng hiểm dã. Thuỷ lưu nhi bất doanh, hành hiểm nhi bất thất kỳ tín.',
+        dich: 'Tập Khảm là hiểm chồng lên hiểm. Nước chảy mà không đầy tràn, đi qua hiểm mà không mất lòng tin.',
+        nguon: 'Thoán truyện, quẻ Khảm (29)',
+        link: '/chu-dich/que/29',
+      },
+      {
+        hanzi: '明兩作離，大人以繼明照于四方。',
+        hanviet: 'Minh lưỡng tác Ly, đại nhân dĩ kế minh chiếu vu tứ phương.',
+        dich: 'Ánh sáng nối tiếp ánh sáng tạo thành Ly; bậc đại nhân noi theo đó mà nối tiếp ánh sáng của mình chiếu khắp bốn phương.',
+        nguon: 'Đại Tượng, quẻ Ly (30)',
+        link: '/chu-dich/que/30',
+      },
+    ],
+    phan: [
+      {
+        tieuDe: 'Khảm ☵: dương bị kẹp giữa hai âm',
+        noiDung: [
+          'Khảm có một hào dương ở giữa hai hào âm: cái cứng bị vây giữa chỗ hiểm, như dòng nước chảy giữa hai vách. Thuyết Quái: "Khảm, hãm dã" (Khảm là sa vào); tượng: nước, mương rãnh, ẩn náu, cung và bánh xe, tai, máu, con trai giữa, kẻ trộm, phương bắc.',
+          'Điều Thoán truyện khen ở nước không phải sức mạnh mà là "bất thất kỳ tín": nước chảy qua mọi khe hiểm mà không đổi bản chất, luôn tìm chỗ thấp mà đi, không bao giờ ngừng. Cái "tín" này chính là hào dương ở giữa: lõi cứng, trung thực, giữa vòng vây.',
+        ],
+      },
+      {
+        tieuDe: 'Ly ☲: âm nương giữa hai dương',
+        noiDung: [
+          'Ly có một hào âm ở giữa hai hào dương: bên ngoài sáng, bên trong rỗng, như ngọn lửa. Thuyết Quái: "Ly, lệ dã" (Ly là bám vào); tượng: lửa, mặt trời, chớp, mắt, con gái giữa, áo giáp, mai rùa, phương nam. Lửa không tự cháy được, phải bám vào vật; ánh sáng của Ly vì thế luôn cần một chỗ dựa đúng.',
+          'Thoán từ Ly khuyên "súc tẫn ngưu, cát" (nuôi bò cái thì tốt): sự sáng suốt cần đi cùng sự nhu thuận, khiêm tốn, như hào âm ở giữa.',
+        ],
+      },
+      {
+        tieuDe: 'Ký Tế và Vị Tế: hai quẻ kết thúc sách',
+        noiDung: [
+          'Nước trên lửa là quẻ 63 Ký Tế (đã xong): nước và lửa mỗi thứ phát huy đúng chỗ, như nồi nước trên bếp. Đại Tượng vẫn khuyên "tư hoạn nhi dự phòng chi": đã xong thì phải nghĩ trước hoạ để phòng. Lửa trên nước là quẻ 64 Vị Tế (chưa xong), quẻ cuối cùng của Kinh Dịch. Sách kết thúc bằng "chưa xong", vì sự biến hoá không bao giờ kết thúc.',
+        ],
+      },
+    ],
+    hieuLam: [
+      'Khảm là "hiểm", nhưng quẻ Khảm không chỉ có nghĩa xấu: Thoán truyện kết bằng "Khảm chi thời dụng đại hĩ tai" (cái dùng đúng lúc của hiểm thật lớn), vì vua chúa dựa vào hiểm trở để giữ nước.',
+      'Ly vừa là "lìa" vừa là "bám" (麗). Trong Kinh Dịch nghĩa chính là bám vào, nương vào.',
+    ],
+    tuNgam: [
+      'Bạn đang ở trong một tình huống "Khảm" (khó khăn chồng khó khăn) không? Cái "tín", cái lõi không đổi của bạn ở đó là gì?',
+      'Ánh sáng (hiểu biết, ảnh hưởng) của bạn đang "bám" vào đâu? Chỗ bám đó có vững không?',
+    ],
+    hocTiep: [
+      { label: 'Quẻ Khảm (29)', to: '/chu-dich/que/29' },
+      { label: 'Quẻ Ly (30)', to: '/chu-dich/que/30' },
+      { label: 'Quẻ Vị Tế (64): kết thúc mở', to: '/chu-dich/que/64' },
+    ],
+  },
+
+  17: {
+    nguyenVan: [
+      {
+        hanzi: '艮，止也。時止則止，時行則行，動靜不失其時，其道光明。',
+        hanviet: 'Cấn, chỉ dã. Thời chỉ tắc chỉ, thời hành tắc hành, động tĩnh bất thất kỳ thời, kỳ đạo quang minh.',
+        dich: 'Cấn là dừng. Lúc nên dừng thì dừng, lúc nên đi thì đi, động hay tĩnh đều không sai thời, đạo ấy sáng tỏ.',
+        nguon: 'Thoán truyện, quẻ Cấn (52)',
+        link: '/chu-dich/que/52',
+      },
+      {
+        hanzi: '麗澤，兌；君子以朋友講習。',
+        hanviet: 'Lệ trạch, Đoài; quân tử dĩ bằng hữu giảng tập.',
+        dich: 'Hai đầm nước nối liền nhau là quẻ Đoài; người quân tử noi theo đó mà cùng bạn bè giảng luận, ôn tập.',
+        nguon: 'Đại Tượng, quẻ Đoài (58)',
+        link: '/chu-dich/que/58',
+      },
+    ],
+    phan: [
+      {
+        tieuDe: 'Cấn ☶: dương chặn ở trên cùng',
+        noiDung: [
+          'Cấn có một hào dương nằm trên hai hào âm, như đỉnh núi chặn lại. Thuyết Quái: "Cấn, chỉ dã" (Cấn là dừng); tượng: núi, đường nhỏ, đá nhỏ, cổng, quả và hạt, người gác cửa, ngón tay, chó, con trai út, phương đông bắc. Trong Hậu Thiên, Cấn là nơi "vạn vật chi sở thành chung nhi sở thành thuỷ" (nơi muôn vật kết thúc và cũng là nơi bắt đầu).',
+          'Thoán truyện nói rõ: dừng không phải là đứng im mãi, mà là "thời chỉ tắc chỉ, thời hành tắc hành". Đại Tượng Cấn: "quân tử dĩ tư bất xuất kỳ vị" (nghĩ không vượt khỏi phạm vi trách nhiệm của mình). Biết dừng đúng lúc, đúng chỗ là một năng lực khó hơn biết tiến.',
+        ],
+      },
+      {
+        tieuDe: 'Đoài ☱: âm vui vẻ ở trên cùng',
+        noiDung: [
+          'Đoài có một hào âm trên hai hào dương: mặt nước phẳng lặng trên nền vững, cũng là cái miệng mở ra cười. Thuyết Quái: "Đoài, duyệt dã" (Đoài là vui, chữ 說 đọc là "duyệt"); tượng: đầm, miệng, lưỡi, con gái út, thầy cúng (người dùng lời), dê, phương tây. Niềm vui của Đoài đến từ trao đổi: hai đầm nối nhau thì nước qua lại, bạn bè học cùng nhau thì hiểu biết qua lại.',
+        ],
+      },
+      {
+        tieuDe: 'Núi và đầm: Hàm và Tổn',
+        noiDung: [
+          'Đầm trên núi là quẻ 31 Hàm (cảm ứng): "quân tử dĩ hư thụ nhân" (giữ lòng trống để đón nhận người khác), như đỉnh núi lõm xuống mới chứa được nước. Núi trên đầm là quẻ 41 Tổn (bớt đi): "quân tử dĩ trừng phẫn trất dục" (kiềm cơn giận, chặn lòng ham muốn). Một bên dạy mở lòng, một bên dạy bớt đi: cả hai đều là cách "dừng" của Cấn kết hợp với cái "vui" của Đoài.',
+        ],
+      },
+    ],
+    hieuLam: [
+      '"Cấn" (dừng) không phải "lười". Thoán truyện đặt dừng và đi ngang nhau: cái quý là đúng thời.',
+      'Niềm vui của Đoài không phải hưởng lạc. Hào 3 quẻ Đoài "lai đoài, hung" (cố tìm vui đến thì xấu) cảnh báo niềm vui do chạy theo.',
+    ],
+    tuNgam: [
+      'Việc nào bạn nên "dừng" ngay bây giờ nhưng vẫn đang tiếp tục vì ngại bỏ dở?',
+      'Lần gần nhất bạn "giảng tập" (học cùng bạn bè, trao đổi đến nơi đến chốn) là khi nào?',
+    ],
+    hocTiep: [
+      { label: 'Quẻ Cấn (52)', to: '/chu-dich/que/52' },
+      { label: 'Quẻ Đoài (58)', to: '/chu-dich/que/58' },
+      { label: 'Quẻ Hàm (31) và Tổn (41)', to: '/chu-dich/que/31' },
+    ],
+  },
+
+  18: {
+    nguyenVan: [
+      {
+        hanzi: '八卦成列，象在其中矣；因而重之，爻在其中矣；剛柔相推，變在其中矣。',
+        hanviet: 'Bát quái thành liệt, tượng tại kỳ trung hĩ; nhân nhi trùng chi, hào tại kỳ trung hĩ; cương nhu tương suy, biến tại kỳ trung hĩ.',
+        dich: 'Tám quái bày thành hàng, hình tượng đã ở trong đó; chồng lên nhau, hào đã ở trong đó; cương nhu đẩy nhau, biến đã ở trong đó.',
+        nguon: 'Hệ Từ hạ truyện, chương 1',
+        link: '/chu-dich/he-tu#ha-1',
+      },
+    ],
+    phan: [
+      {
+        tieuDe: 'Ai chồng 8 quái thành 64 quẻ?',
+        noiDung: [
+          'Hệ Từ chỉ nói "nhân nhi trùng chi" (chồng lên), không nói ai làm. Khổng Dĩnh Đạt trong Chu Dịch chính nghĩa ghi lại bốn thuyết: Vương Bật cho là Phục Hy tự chồng; Trịnh Huyền cho là Thần Nông; Tôn Thịnh cho là vua Vũ nhà Hạ; Tư Mã Thiên cho là Văn Vương (Sử ký, Chu bản kỷ: khi bị giam ở Dũ Lý, "ích Dịch chi bát quái vi lục thập tứ quái"). Thuyết Văn Vương phổ biến nhất ở Việt Nam, nhưng đó chỉ là một trong bốn.',
+          'Khảo cổ hiện đại cho thấy các nhóm sáu con số khắc trên giáp cốt và đồ đồng thời Thương – Chu (gọi là "số tự quái") có trước các vạch liền đứt. Tức là quẻ sáu hào có thể xuất hiện trực tiếp từ việc ghi kết quả bói, chứ không nhất thiết từ việc chồng hai quái.',
+        ],
+      },
+      {
+        tieuDe: 'Thứ tự 64 quẻ đi theo từng cặp',
+        noiDung: [
+          'Thứ tự Văn Vương (thứ tự trong sách) xếp quẻ thành 32 cặp. Trong 28 cặp, quẻ sau là quẻ trước lật ngược (như Truân 3 lật thành Mông 4). Bốn cặp còn lại là quẻ đối xứng, lật không đổi, nên được ghép với quẻ có mọi hào ngược lại: Càn – Khôn, Di – Đại Quá, Khảm – Ly, Trung Phu – Tiểu Quá. Hãy nhìn bảng 64 quẻ để tự kiểm tra: mỗi cặp là hai mặt của một tình huống.',
+          'Tự Quái truyện còn giải thích vì sao quẻ này tiếp quẻ kia, ví dụ: "Có trời đất rồi muôn vật sinh ra. Đầy khoảng trời đất chỉ có muôn vật, nên tiếp bằng Truân; Truân là đầy, là lúc vật mới sinh."',
+        ],
+      },
+    ],
+    hieuLam: [
+      '64 quẻ không phải 64 "câu trả lời". Mỗi quẻ có sáu hào, nên có 384 tình huống con, chưa kể các quẻ biến.',
+      'Thứ tự Văn Vương và thứ tự Phục Hy (Tiên Thiên, nhị phân) là hai thứ tự khác nhau; đừng lẫn số thứ tự quẻ với giá trị nhị phân.',
+    ],
+    tuNgam: [
+      'Một tình huống của bạn khi "lật ngược" (nhìn từ phía người kia) thì thành tình huống gì?',
+    ],
+    hocTiep: [
+      { label: 'Tự Quái: vì sao quẻ này tiếp quẻ kia', to: '/chu-dich' },
+      { label: 'Bảng 64 quẻ', to: '/que' },
+    ],
+  },
+
+  19: {
+    nguyenVan: [
+      {
+        hanzi: '六爻之動，三極之道也。',
+        hanviet: 'Lục hào chi động, tam cực chi đạo dã.',
+        dich: 'Sáu hào chuyển động là đạo của ba cực (trời, đất, người).',
+        nguon: 'Hệ Từ thượng truyện, chương 2',
+        link: '/chu-dich/he-tu#thuong-2',
+      },
+    ],
+    phan: [
+      {
+        tieuDe: 'Nội quái và ngoại quái',
+        noiDung: [
+          'Quái dưới (hào 1–3) còn gọi là nội quái, quái trên (hào 4–6) là ngoại quái. Nội là bên trong: bản thân, nội bộ, việc gần, việc đã có. Ngoại là bên ngoài: hoàn cảnh, người khác, việc xa, việc sắp tới. Đọc một quẻ thường bắt đầu bằng câu hỏi: bên trong ta đang thế nào (nội quái), bên ngoài đang thế nào (ngoại quái), hai bên gặp nhau ra sao?',
+          'Người xưa còn gọi nội quái là "trinh" (貞), ngoại quái là "hối" (悔). Kinh Thư thiên Hồng Phạm có câu "viết trinh, viết hối"; Tả truyện (Hy công năm 15) chép quẻ Cổ ䷑ là "trinh phong, hối sơn": quái trong là gió (Tốn), quái ngoài là núi (Cấn).',
+        ],
+      },
+      {
+        tieuDe: 'Ví dụ: quẻ Tỉnh (48) cái giếng',
+        noiDung: [
+          'Quẻ Tỉnh ䷯: ngoại quái Khảm (nước), nội quái Tốn (gỗ, cũng là "thấm vào"). Đại Tượng: "Mộc thượng hữu thuỷ, Tỉnh" (trên gỗ có nước là cái giếng): gàu gỗ thả xuống rồi kéo nước lên. Từ hai quái, người xưa dựng ra một hình ảnh cụ thể, rồi từ hình ảnh rút ra bài học: giếng không dời được nhưng nuôi cả làng, ai đến cũng múc được.',
+        ],
+      },
+      {
+        tieuDe: 'Hỗ quái: quái ẩn bên trong',
+        noiDung: [
+          'Ngoài hai quái trên dưới, lấy hào 2–3–4 làm một quái và hào 3–4–5 làm một quái, ta có hai "hỗ quái" (quái đan xen). Ghép lại thành "quẻ hỗ", cho thấy diễn biến bên trong, phần chưa lộ ra. Ví dụ quẻ Tỉnh có hỗ quái Đoài (hào 2–4) và Ly (hào 3–5), quẻ hỗ là Hoả Trạch Khuể (38). Không phải nhà chú giải nào cũng dùng hỗ quái, nhưng đây là công cụ quen thuộc ở dòng Tượng số.',
+        ],
+      },
+    ],
+    hieuLam: [
+      'Hào được đếm từ dưới lên, giống cây mọc từ gốc. Hào 1 ở dưới cùng, hào 6 ở trên cùng.',
+      'Tên quẻ đọc quái trên trước (Thuỷ Phong Tỉnh: Thuỷ trên, Phong dưới), nhưng khi vẽ thì vẽ từ dưới lên.',
+    ],
+    tuNgam: [
+      'Trong vấn đề bạn đang gặp, phần "nội" (do mình) và phần "ngoại" (do hoàn cảnh) là gì? Bạn có đang đổ hết cho một bên không?',
+    ],
+    hocTiep: [
+      { label: 'Cách đọc một quẻ: vị trí, ứng, hỗ quái', to: '/chu-dich/cach-doc' },
+      { label: 'Quẻ Tỉnh (48)', to: '/chu-dich/que/48' },
+    ],
+  },
+
+  20: {
+    nguyenVan: [
+      {
+        hanzi: '雲雷，屯；君子以經綸。',
+        hanviet: 'Vân lôi, Truân; quân tử dĩ kinh luân.',
+        dich: 'Mây và sấm (chưa thành mưa) là quẻ Truân; người quân tử noi theo đó mà sắp xếp, tổ chức như gỡ mối tơ rối.',
+        nguon: 'Đại Tượng, quẻ Truân (3)',
+        link: '/chu-dich/que/3',
+      },
+      {
+        hanzi: '山下出泉，蒙；君子以果行育德。',
+        hanviet: 'Sơn hạ xuất tuyền, Mông; quân tử dĩ quả hành dục đức.',
+        dich: 'Suối nước vừa chảy ra từ chân núi là quẻ Mông; người quân tử noi theo đó mà quả quyết trong hành động để bồi dưỡng đức.',
+        nguon: 'Đại Tượng, quẻ Mông (4)',
+        link: '/chu-dich/que/4',
+      },
+    ],
+    phan: [
+      {
+        tieuDe: 'Công thức tên quẻ',
+        noiDung: [
+          'Tên đầy đủ của một quẻ trong tiếng Việt gồm ba phần: tượng quái trên + tượng quái dưới + tên quẻ. Ví dụ Thuỷ Lôi Truân: Thuỷ (Khảm) ở trên, Lôi (Chấn) ở dưới, tên quẻ là Truân. Tám tượng dùng trong tên: Thiên (Càn), Địa (Khôn), Lôi (Chấn), Phong (Tốn), Thuỷ (Khảm), Hoả (Ly), Sơn (Cấn), Trạch (Đoài).',
+          'Tám quẻ có hai quái giống nhau gọi là "bát thuần": Thuần Càn, Thuần Khôn, Thuần Chấn (Chấn vi Lôi), Thuần Tốn, Thuần Khảm, Thuần Ly, Thuần Cấn, Thuần Đoài. Riêng phần tên quẻ (Truân, Mông, Nhu…) là chữ có sẵn trong kinh văn, không suy ra được từ hai quái; phải học thuộc.',
+        ],
+      },
+      {
+        tieuDe: 'Đại Tượng nói tên theo cùng một khuôn',
+        noiDung: [
+          'Câu Đại Tượng nào cũng mở đầu bằng hình ảnh hai quái rồi mới đến tên quẻ: "Vân lôi, Truân" (mây sấm là Truân), "Sơn hạ xuất tuyền, Mông" (dưới núi ra suối là Mông), "Vân thướng ư thiên, Nhu" (mây lên trời là Nhu). Lưu ý Khảm có lúc là mây, có lúc là suối, có lúc là mưa: cùng là nước nhưng tuỳ vị trí mà hiện ra khác nhau.',
+          'Vế sau luôn là "quân tử dĩ…" (người quân tử noi theo đó mà…): từ hình ảnh tự nhiên rút ra một hành động. 64 câu Đại Tượng vì thế giống 64 lời khuyên ngắn, rất đáng chép lại.',
+        ],
+      },
+      {
+        tieuDe: 'Mẹo nhớ',
+        noiDung: [
+          'Tập "đọc ngược" một tên quẻ thành hình ảnh: Hoả Thiên Đại Hữu (lửa trên trời, mặt trời chiếu khắp: có được nhiều), Địa Sơn Khiêm (núi ẩn dưới đất: cao mà khiêm), Phong Hoả Gia Nhân (lửa trong bếp, gió từ bếp lan ra: gia đình). Khi tên quẻ thành một bức tranh, bạn sẽ nhớ nó lâu hơn.',
+        ],
+      },
+    ],
+    hieuLam: [
+      'Thứ tự trong tên luôn là trên trước, dưới sau. "Địa Thiên Thái" là đất trên trời dưới, không phải ngược lại.',
+      'Không có quy tắc nào suy tên quẻ (Truân, Mông…) từ hai quái. Phần này phải học như học từ vựng.',
+    ],
+    tuNgam: [
+      'Thử chọn một quẻ bất kỳ trong bảng 64 quẻ, đọc tên, vẽ hình ảnh hai quái trong đầu, rồi đoán ý trước khi đọc lời giải.',
+    ],
+    hocTiep: [
+      { label: 'Bảng 64 quẻ', to: '/que' },
+      { label: 'Quẻ Truân (3) và Mông (4)', to: '/chu-dich/que/3' },
+      { label: 'Gieo quẻ và đọc tên quẻ', to: '/casting' },
+    ],
+  },
+
 }
