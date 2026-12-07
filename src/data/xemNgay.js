@@ -83,6 +83,11 @@ function coTietTrongNgay(y, m, d, deg) {
   return da > 300 && db < 60
 }
 
+// Giờ Sát chủ theo tháng âm (cặp tháng 1–7, 2–8…): Dần, Tỵ, Thân, Thìn, Dậu, Mão
+const GIO_SAT_CHU = [2, 5, 8, 4, 9, 3]
+// Giờ Thọ tử theo chi của ngày (Tý → Hợi). Bảng dân gian, nguồn ghi rõ là “không mang tính qui luật”.
+const GIO_THO_TU = [1, 6, 6, 5, 5, 6, 7, 6, 3, 5, 7, 6]
+
 const HY_THAN = ['Đông Bắc', 'Tây Bắc', 'Tây Nam', 'Chính Nam', 'Đông Nam'] // Giáp Kỷ, Ất Canh, Bính Tân, Đinh Nhâm, Mậu Quý
 const TAI_THAN = ['Đông Nam', 'Đông Nam', 'Chính Đông', 'Chính Đông', 'Chính Bắc', 'Chính Nam', 'Tây Nam', 'Tây Nam', 'Chính Tây', 'Tây Bắc']
 const DUONG_CONG = { 1: [13], 2: [11], 3: [9], 4: [7], 5: [5], 6: [3], 7: [8, 29], 8: [27], 9: [25], 10: [23], 11: [21], 12: [19] }
@@ -109,6 +114,8 @@ export function xemNgay(y, m, d, chiTuoi = null) {
   if (!am.leap && DUONG_CONG[am.month].includes(am.day)) ky.push(['Dương công kỵ nhật', 'Một trong 13 ngày kỵ của Dương Công: tránh khởi công, cưới hỏi, xuất hành xa.'])
   const xung = chiTuoi != null && (chi - chiTuoi + 12) % 12 === 6
   const gioHoangDao = CHI.map((_, z) => z).filter((z) => thanCua(chi, z)[1])
+  const gioSatChu = GIO_SAT_CHU[(am.month - 1) % 6], gioThoTu = GIO_THO_TU[chi]
+  const gio = CHI.map((_, z) => ({ z, than: thanCua(chi, z)[0], hoangDao: thanCua(chi, z)[1], satChu: z === gioSatChu, thoTu: z === gioThoTu }))
   // Thần sát theo tháng tiết khí
   const k = (chiThangTiet - 2 + 12) % 12
   const trung = ([kieu, i]) => (kieu === 'can' ? can === i : chi === i)
@@ -134,7 +141,7 @@ export function xemNgay(y, m, d, chiTuoi = null) {
   const diem = (than[1] ? 1 : -1) + (truc.tot ? 1 : -1) + (tu.tot ? 0.5 : -0.5) + diemSao - ky.length * 1 - (xung ? 2 : 0)
   const danhGia = diem >= 2 ? 'tot' : diem >= 0 ? 'binh' : 'xau'
   return {
-    y, m, d, am, can, chi, canChi: `${CAN[can]} ${CHI[chi]}`, than, truc, tu, sao, ky, xung, gioHoangDao, danhGia,
+    y, m, d, am, can, chi, canChi: `${CAN[can]} ${CHI[chi]}`, than, truc, tu, sao, ky, gio, gioSatChu, gioThoTu, xung, gioHoangDao, danhGia,
     hyThan: HY_THAN[can % 5], taiThan: TAI_THAN[can],
   }
 }

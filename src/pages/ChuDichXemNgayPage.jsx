@@ -49,7 +49,27 @@ function ChiTiet({ n }) {
         {n.ky.map(([t, y]) => <li key={t}><strong className="text-rose-600">{t}</strong>: <span className="text-xs">{y}</span></li>)}
         {n.xung && <li><strong className="text-rose-600">Xung tuổi</strong>: <span className="text-xs">ngày {CHI[n.chi]} xung với tuổi của bạn, tránh việc quan trọng.</span></li>}
         <li>
-          Giờ hoàng đạo: <span className="text-xs">{n.gioHoangDao.map(GIO).join(', ')}</span>
+          Giờ hoàng đạo: <span className="text-xs">{n.gioHoangDao.filter((z) => z !== n.gioSatChu && z !== n.gioThoTu).map(GIO).join(', ')}</span>
+          {n.gioHoangDao.some((z) => z === n.gioSatChu || z === n.gioThoTu) && (
+            <span className="text-xs text-rose-500"> (bỏ giờ {n.gioHoangDao.filter((z) => z === n.gioSatChu || z === n.gioThoTu).map((z) => CHI[z]).join(', ')} vì trùng giờ xấu)</span>
+          )}
+        </li>
+        <li>
+          Giờ xấu: <strong className="text-rose-600">Sát chủ</strong> <span className="text-xs">{GIO(n.gioSatChu)}</span> ·{' '}
+          <strong className="text-rose-600">Thọ tử</strong> <span className="text-xs">{GIO(n.gioThoTu)}</span>
+          <span className="text-xs text-gray-500"> — dân gian kiêng khởi sự, xuất hành, động thổ vào giờ này.</span>
+          <div className="grid grid-cols-6 sm:grid-cols-12 gap-1 mt-2">
+            {n.gio.map((g) => (
+              <div key={g.z} title={`${GIO(g.z)} · ${g.than}`}
+                className={`rounded-md p-1 text-center text-[10px] leading-tight border ${g.satChu || g.thoTu ? 'bg-rose-50 border-rose-300 dark:bg-rose-900/30 dark:border-rose-700' : g.hoangDao ? 'bg-emerald-50 border-emerald-200 dark:bg-emerald-900/20 dark:border-emerald-800' : 'border-gray-100 dark:border-gray-800'}`}>
+                <div className="font-bold text-gray-800 dark:text-gray-100">{CHI[g.z]}</div>
+                <div className="text-gray-400">{String((g.z * 2 + 23) % 24).padStart(2, '0')}h</div>
+                <div className={g.hoangDao ? 'text-emerald-600' : 'text-gray-400'}>{g.hoangDao ? 'HĐ' : '·'}</div>
+                {g.satChu && <div className="text-rose-600 font-semibold">S.chủ</div>}
+                {g.thoTu && <div className="text-rose-600 font-semibold">T.tử</div>}
+              </div>
+            ))}
+          </div>
         </li>
         <li>Xuất hành: Hỷ thần hướng <strong>{n.hyThan}</strong>, Tài thần hướng <strong>{n.taiThan}</strong>.</li>
         <li className="text-xs text-gray-500">
@@ -161,6 +181,12 @@ export default function ChuDichXemNgayPage() {
           <li>
             <strong>12 trực</strong> theo tháng tiết khí (tháng Dần bắt đầu từ Lập xuân): ngày có chi trùng chi tháng là trực Kiến, rồi Trừ, Mãn, Bình…
             “Trừ, Nguy, Định, Chấp, Thành, Khai” là các trực tốt. Ngày giao tiết thì trực lặp lại.
+          </li>
+          <li>
+            <strong>Giờ Sát chủ</strong> theo tháng âm: tháng 1 và 7 giờ Dần, 2 và 8 giờ Tỵ, 3 và 9 giờ Thân, 4 và 10 giờ Thìn, 5 và 11 giờ Dậu, 6 và 12 giờ Mão.{' '}
+            <strong>Giờ Thọ tử</strong> theo chi ngày: Tý–Sửu, Sửu–Ngọ, Dần–Ngọ, Mão–Tỵ, Thìn–Tỵ, Tỵ–Ngọ, Ngọ–Mùi, Mùi–Ngọ, Thân–Mão, Dậu–Tỵ, Tuất–Mùi, Hợi–Ngọ.
+            Cả hai là bảng dân gian chép trên các trang lịch Việt; chính nguồn ghi giờ Thọ tử là “không mang tính qui luật”, và có nơi dùng bảng Thọ tử theo
+            tháng khác hẳn.
           </li>
           <li><strong>Ngày kỵ dân gian</strong>: Tam nương (3, 7, 13, 18, 22, 27), Nguyệt kỵ (5, 14, 23) và 13 ngày Dương công kỵ nhật, đều tính theo ngày âm.</li>
           <li>
