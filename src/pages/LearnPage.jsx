@@ -4,6 +4,7 @@ import { fetchLesson, saveReflection } from '../api'
 import { LEVEL_COLORS, LEVEL_NAMES, LENS } from '../store'
 import { AllTrigrams, HexagramSVG } from '../components/HexagramSVG'
 import ReadAloudButton from '../components/ReadAloudButton'
+import BaiHocMoRong from '../components/BaiHocMoRong'
 
 const TRIGRAM_DAY = { 14: 'qian', 15: 'zhen', 16: 'kan', 17: 'gen' }
 const LEVEL_TRIGRAMS = { 4: true, 5: true }
@@ -165,6 +166,8 @@ export default function LearnPage() {
           <p className="text-xs text-gray-400 dark:text-gray-500 italic">💡 {lesson.imageHint}</p>
         </div>
       )}
+
+      <BaiHocMoRong day={dayNum} />
 
       {/* Reflection — suy ngẫm trước khi làm quiz */}
       {lesson.reflection && (
