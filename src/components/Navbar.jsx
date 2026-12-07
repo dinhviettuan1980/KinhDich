@@ -1,12 +1,19 @@
 import { Link, useLocation } from 'react-router-dom'
 import { useState } from 'react'
 import { useStore } from '../store'
+import { MUC_CO_CHU, layCoChu, datCoChu } from '../fontSize'
 
 export default function Navbar() {
   const {
     darkMode, toggleDark, progress, user, logout,
   } = useStore()
   const [menuOpen, setMenuOpen] = useState(false)
+  const [coChu, setCoChu] = useState(layCoChu)
+  const doiCoChu = (buoc) => {
+    const i = MUC_CO_CHU.indexOf(coChu)
+    const v = buoc === 0 ? 100 : MUC_CO_CHU[Math.min(MUC_CO_CHU.length - 1, Math.max(0, i + buoc))]
+    datCoChu(v); setCoChu(v)
+  }
   const [profileOpen, setProfileOpen] = useState(false)
   const location = useLocation()
   const streak = progress?.streak || 0
@@ -65,6 +72,20 @@ export default function Navbar() {
               🔥 {streak}
             </div>
           )}
+          <div className="flex items-center rounded-lg border border-gray-200 dark:border-dark-border overflow-hidden" role="group" aria-label="Cỡ chữ">
+            <button
+              onClick={() => doiCoChu(-1)}
+              disabled={coChu === MUC_CO_CHU[0]}
+              className="w-8 h-8 flex items-center justify-center text-xs font-bold text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-dark-card disabled:opacity-30"
+              aria-label="Giảm cỡ chữ" title={`Giảm cỡ chữ (đang ${coChu}%)`}
+            >A−</button>
+            <button
+              onClick={() => doiCoChu(1)}
+              disabled={coChu === MUC_CO_CHU[MUC_CO_CHU.length - 1]}
+              className="w-8 h-8 flex items-center justify-center text-base font-bold text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-dark-card border-l border-gray-200 dark:border-dark-border disabled:opacity-30"
+              aria-label="Tăng cỡ chữ" title={`Tăng cỡ chữ (đang ${coChu}%)`}
+            >A+</button>
+          </div>
           <button
             onClick={toggleDark}
             className="w-9 h-9 flex items-center justify-center rounded-lg hover:bg-gray-100 dark:hover:bg-dark-card transition-colors text-lg"
@@ -136,6 +157,13 @@ export default function Navbar() {
         <>
           <div className="fixed inset-0 top-14 z-40 bg-black/20" onClick={() => setMenuOpen(false)} />
           <div className="absolute left-0 right-0 top-full z-50 border-b border-gray-200 dark:border-dark-border bg-white dark:bg-dark-bg shadow-lg max-h-[calc(100vh-3.5rem)] overflow-y-auto animate-fade-in">
+            <div className="max-w-5xl mx-auto px-4 pt-4 flex items-center gap-2 text-sm text-gray-600 dark:text-gray-300">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-gray-400 dark:text-gray-500 mr-1">Cỡ chữ</span>
+              <button onClick={() => doiCoChu(-1)} disabled={coChu === MUC_CO_CHU[0]} className="px-3 py-1 rounded-lg bg-gray-100 dark:bg-dark-card font-bold disabled:opacity-30">A−</button>
+              <span className="w-14 text-center font-semibold tabular-nums">{coChu}%</span>
+              <button onClick={() => doiCoChu(1)} disabled={coChu === MUC_CO_CHU[MUC_CO_CHU.length - 1]} className="px-3 py-1 rounded-lg bg-gray-100 dark:bg-dark-card font-bold disabled:opacity-30">A+</button>
+              {coChu !== 100 && <button onClick={() => doiCoChu(0)} className="ml-1 text-xs text-primary hover:underline">Mặc định</button>}
+            </div>
             <div className="max-w-5xl mx-auto px-4 py-4 grid gap-x-6 gap-y-4 sm:grid-cols-2 lg:grid-cols-4">
               {groups.map((g) => (
                 <div key={g.title}>

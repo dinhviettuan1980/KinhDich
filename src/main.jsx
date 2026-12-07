@@ -2,6 +2,10 @@ import React from 'react'
 import ReactDOM from 'react-dom/client'
 import App from './App.jsx'
 import './index.css'
+import { layCoChu, datCoChu } from './fontSize'
+
+// Áp cỡ chữ đã chọn trước khi vẽ trang (tránh nháy)
+datCoChu(layCoChu())
 import { handleSsoCallback, getSsoToken, startSsoLogin } from './sso'
 
 const root = () => ReactDOM.createRoot(document.getElementById('root'))
