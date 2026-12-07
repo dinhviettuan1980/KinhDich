@@ -97,6 +97,23 @@ function jdn(y, m, d) {
   return d + Math.floor((153 * mm + 2) / 5) + 365 * yy + Math.floor(yy / 4) - Math.floor(yy / 100) + Math.floor(yy / 400) - 32045
 }
 
+// Khổng Minh Lục Diệu (theo ngày): đếm từ Đại An ở tháng Giêng, mùng 1 → (tháng − 1 + ngày − 1) mod 6, thứ tự gốc Trung Hoa
+export const LUC_DIEU = [
+  ['Đại An', true, 'Yên ổn, mọi việc thuận.'], ['Lưu Liên', false, 'Dây dưa, chậm trễ, việc khó dứt.'],
+  ['Tốc Hỷ', true, 'Tin vui đến nhanh, nên làm sớm.'], ['Xích Khẩu', false, 'Dễ khẩu thiệt, tranh cãi.'],
+  ['Tiểu Cát', true, 'Tốt nhỏ, may mắn, được giúp.'], ['Không Vong', false, 'Hư không, cầu gì khó được.'],
+]
+// Giờ xuất hành Lý Thuần Phong (bản lịch Việt): thứ tự Đại An, Tốc Hỷ, Lưu Niên, Xích Khẩu, Tiểu Cát, Tuyệt Lộ;
+// giờ Tý ứng với (tháng âm − 1 + ngày âm − 1) mod 6, mỗi giờ sau tiến một bậc. Đối chiếu khớp với lịch xemlicham.com.
+export const LY_THUAN_PHONG = [
+  { ten: 'Đại An', viet: 'Đ.An', tot: true, y: 'Mọi việc êm thấm; cầu tài nên đi hướng Tây Nam; nhà cửa yên, người đi bình an.' },
+  { ten: 'Tốc Hỷ', viet: 'T.Hỷ', tot: true, y: 'Tin vui sắp tới; cầu tài đi hướng Nam; gặp gỡ, việc quan thuận lợi.' },
+  { ten: 'Lưu Niên', viet: 'L.Niên', tot: false, y: 'Việc khó thành, cầu tài mờ mịt, kiện tụng nên hoãn; làm gì cũng chậm, cần thận trọng.' },
+  { ten: 'Xích Khẩu', viet: 'X.Khẩu', tot: false, y: 'Dễ cãi vã, thị phi; tránh họp bàn, tranh luận, việc quan; nếu buộc phải đi thì nên nhịn lời.' },
+  { ten: 'Tiểu Cát', viet: 'T.Cát', tot: true, y: 'Rất tốt: đi gặp may, buôn bán có lời, người đi sắp về, việc nhà hoà hợp.' },
+  { ten: 'Tuyệt Lộ', viet: 'T.Lộ', tot: false, y: 'Cầu tài không lợi, việc hay trái ý; đi xa dễ hao tổn, việc lớn dễ gặp trở ngại.' },
+]
+
 // Thông tin một ngày dương lịch (y, m, d). chiTuoi: chi năm sinh (tuỳ chọn) để báo ngày xung tuổi.
 export function xemNgay(y, m, d, chiTuoi = null) {
   const J = jdn(y, m, d)
@@ -115,7 +132,9 @@ export function xemNgay(y, m, d, chiTuoi = null) {
   const xung = chiTuoi != null && (chi - chiTuoi + 12) % 12 === 6
   const gioHoangDao = CHI.map((_, z) => z).filter((z) => thanCua(chi, z)[1])
   const gioSatChu = GIO_SAT_CHU[(am.month - 1) % 6], gioThoTu = GIO_THO_TU[chi]
-  const gio = CHI.map((_, z) => ({ z, than: thanCua(chi, z)[0], hoangDao: thanCua(chi, z)[1], satChu: z === gioSatChu, thoTu: z === gioThoTu }))
+  const goc6 = (am.month - 1 + am.day - 1) % 6
+  const lucDieu = LUC_DIEU[goc6]
+  const gio = CHI.map((_, z) => ({ z, than: thanCua(chi, z)[0], hoangDao: thanCua(chi, z)[1], satChu: z === gioSatChu, thoTu: z === gioThoTu, ltp: LY_THUAN_PHONG[(goc6 + z) % 6] }))
   // Thần sát theo tháng tiết khí
   const k = (chiThangTiet - 2 + 12) % 12
   const trung = ([kieu, i]) => (kieu === 'can' ? can === i : chi === i)
@@ -141,7 +160,7 @@ export function xemNgay(y, m, d, chiTuoi = null) {
   const diem = (than[1] ? 1 : -1) + (truc.tot ? 1 : -1) + (tu.tot ? 0.5 : -0.5) + diemSao - ky.length * 1 - (xung ? 2 : 0)
   const danhGia = diem >= 2 ? 'tot' : diem >= 0 ? 'binh' : 'xau'
   return {
-    y, m, d, am, can, chi, canChi: `${CAN[can]} ${CHI[chi]}`, than, truc, tu, sao, ky, gio, gioSatChu, gioThoTu, xung, gioHoangDao, danhGia,
+    y, m, d, am, can, chi, canChi: `${CAN[can]} ${CHI[chi]}`, than, truc, tu, sao, ky, gio, gioSatChu, gioThoTu, xung, gioHoangDao, danhGia, lucDieu,
     hyThan: HY_THAN[can % 5], taiThan: TAI_THAN[can],
   }
 }

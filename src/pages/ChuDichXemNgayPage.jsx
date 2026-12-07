@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
-import { CHI, TRUC, VIEC, xemNgay, hopViec } from '../data/xemNgay'
+import { CHI, TRUC, VIEC, xemNgay, hopViec, LY_THUAN_PHONG } from '../data/xemNgay'
 
 const THU = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN']
 const MAU = {
@@ -67,9 +67,25 @@ function ChiTiet({ n }) {
                 <div className={g.hoangDao ? 'text-emerald-600' : 'text-gray-400'}>{g.hoangDao ? 'HĐ' : '·'}</div>
                 {g.satChu && <div className="text-rose-600 font-semibold">S.chủ</div>}
                 {g.thoTu && <div className="text-rose-600 font-semibold">T.tử</div>}
+                <div className={`mt-0.5 ${g.ltp.tot ? 'text-sky-600 dark:text-sky-400' : 'text-gray-400'}`}>{g.ltp.viet}</div>
               </div>
             ))}
           </div>
+        </li>
+        <li>
+          Giờ xuất hành <strong>Lý Thuần Phong</strong> <span className="text-xs text-gray-500">(hàng chữ xanh trong dải giờ trên)</span>:
+          <ul className="mt-1 ml-4 space-y-0.5">
+            {LY_THUAN_PHONG.map((t) => (
+              <li key={t.ten} className="text-xs">
+                <strong className={t.tot ? 'text-sky-600 dark:text-sky-400' : 'text-rose-600'}>{t.ten}</strong>{' '}
+                <span className="text-gray-500">({n.gio.filter((g) => g.ltp.ten === t.ten).map((g) => GIO(g.z)).join(', ')})</span>: {t.y}
+              </li>
+            ))}
+          </ul>
+        </li>
+        <li>
+          Khổng Minh Lục Diệu: ngày <strong className={n.lucDieu[1] ? 'text-emerald-600' : 'text-rose-600'}>{n.lucDieu[0]}</strong>{' '}
+          <span className="text-xs">— {n.lucDieu[2]}</span>
         </li>
         <li>Xuất hành: Hỷ thần hướng <strong>{n.hyThan}</strong>, Tài thần hướng <strong>{n.taiThan}</strong>.</li>
         <li className="text-xs text-gray-500">
@@ -187,6 +203,13 @@ export default function ChuDichXemNgayPage() {
             <strong>Giờ Thọ tử</strong> theo chi ngày: Tý–Sửu, Sửu–Ngọ, Dần–Ngọ, Mão–Tỵ, Thìn–Tỵ, Tỵ–Ngọ, Ngọ–Mùi, Mùi–Ngọ, Thân–Mão, Dậu–Tỵ, Tuất–Mùi, Hợi–Ngọ.
             Cả hai là bảng dân gian chép trên các trang lịch Việt; chính nguồn ghi giờ Thọ tử là “không mang tính qui luật”, và có nơi dùng bảng Thọ tử theo
             tháng khác hẳn.
+          </li>
+          <li>
+            <strong>Giờ xuất hành Lý Thuần Phong</strong> (Tiểu Lục Nhâm): sáu trạng thái Đại An, Tốc Hỷ, Lưu Niên, Xích Khẩu, Tiểu Cát, Tuyệt Lộ xoay vòng.
+            Giờ Tý ứng với số (tháng âm − 1 + ngày âm − 1) chia 6 lấy dư, mỗi giờ sau tiến một bậc, nên hai giờ cách nhau 6 (Tý–Ngọ, Sửu–Mùi…) luôn cùng loại.
+            Thứ tự trên là thứ tự lịch Việt đang dùng; bản gốc Trung Hoa xếp Lưu Liên đứng trước Tốc Hỷ. Đã đối chiếu khớp với một số ngày trên{' '}
+            <a href="https://www.xemlicham.com/am-lich/nam/2026/thang/12/ngay/7" target="_blank" rel="noreferrer" className="text-primary hover:underline">xemlicham.com</a>.{' '}
+            <strong>Khổng Minh Lục Diệu</strong> của ngày dùng cùng số đó với thứ tự gốc Đại An, Lưu Liên, Tốc Hỷ, Xích Khẩu, Tiểu Cát, Không Vong.
           </li>
           <li><strong>Ngày kỵ dân gian</strong>: Tam nương (3, 7, 13, 18, 22, 27), Nguyệt kỵ (5, 14, 23) và 13 ngày Dương công kỵ nhật, đều tính theo ngày âm.</li>
           <li>
