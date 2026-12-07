@@ -1,4 +1,5 @@
 import { auth } from './firebase'
+import { getSsoToken } from './sso'
 
 export const BASE = '/api/kinhdich'
 
@@ -25,11 +26,14 @@ export function clearActiveUser() {
 }
 
 // ---- Hồ sơ tài khoản ----
-// Ưu tiên Firebase (SSO chung hệ sinh thái) nếu đang đăng nhập; fallback token cũ.
+// Ưu tiên SSO Keycloak (tuandv.id.vn/auth), rồi Firebase, cuối cùng token cũ.
 async function authHeaders(json) {
   const h = {}
   if (json) h['Content-Type'] = 'application/json'
-  if (auth.currentUser) {
+  const sso = await getSsoToken()
+  if (sso) {
+    h['Authorization'] = `Bearer ${sso}`
+  } else if (auth.currentUser) {
     h['Authorization'] = `Bearer ${await auth.currentUser.getIdToken()}`
   } else {
     h['x-kd-token'] = localStorage.getItem('kd_token') || ''

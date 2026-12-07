@@ -4,6 +4,7 @@ import { GoogleAuthProvider, FacebookAuthProvider, signInWithPopup } from 'fireb
 import { useStore } from '../store'
 import { registerUser, loginUser } from '../api'
 import { auth } from '../firebase'
+import { startSsoLogin } from '../sso'
 
 export default function LoginModal({ onClose }) {
   const { login } = useStore()
@@ -65,6 +66,13 @@ export default function LoginModal({ onClose }) {
         <p className="text-xs text-gray-400 dark:text-gray-500 mb-4">Dùng chung tài khoản với cả hệ sinh thái tuandv.id.vn.</p>
 
         <div className="space-y-2 mb-4">
+          <button
+            type="button"
+            onClick={() => startSsoLogin().catch((e) => setError(e.message))}
+            className="btn-primary w-full"
+          >
+            Đăng nhập tài khoản tuandv.id.vn (SSO)
+          </button>
           <button
             type="button"
             onClick={() => submitPopup(new GoogleAuthProvider())}

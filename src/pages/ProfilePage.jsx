@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useStore } from '../store'
 import { getMe, updateProfile, changePassword } from '../api'
+import { SSO_ACCOUNT_URL } from '../sso'
 
 const inputCls =
   'w-full px-3 py-2.5 rounded-lg border border-gray-200 dark:border-dark-border bg-white dark:bg-dark-card text-sm text-gray-900 dark:text-gray-100 outline-none focus:border-primary'
@@ -126,7 +127,14 @@ export default function ProfilePage() {
         </div>
       </form>
 
-      {/* Đổi mật khẩu */}
+      {/* Đổi mật khẩu — tài khoản SSO đổi ở trang tài khoản Keycloak */}
+      {user.provider === 'sso' ? (
+        <div className="card p-5 space-y-2">
+          <h2 className="font-semibold text-gray-800 dark:text-gray-100">Mật khẩu</h2>
+          <p className="text-sm text-gray-500 dark:text-gray-400">Bạn đăng nhập bằng tài khoản chung tuandv.id.vn (SSO). Đổi mật khẩu tại trang tài khoản SSO.</p>
+          <a href={SSO_ACCOUNT_URL} target="_blank" rel="noreferrer" className="btn-primary inline-block">Mở trang tài khoản SSO</a>
+        </div>
+      ) : (
       <form onSubmit={savePw} className="card p-5 space-y-3">
         <h2 className="font-semibold text-gray-800 dark:text-gray-100">Đổi mật khẩu</h2>
         <input type="password" className={inputCls} value={oldPw} onChange={(e) => setOldPw(e.target.value)} placeholder="Mật khẩu hiện tại" autoComplete="current-password" />
@@ -137,6 +145,7 @@ export default function ProfilePage() {
           {pwMsg.text && <span className={`text-sm ${pwMsg.ok ? 'text-emerald-600' : 'text-red-500'}`}>{pwMsg.text}</span>}
         </div>
       </form>
+      )}
     </div>
   )
 }

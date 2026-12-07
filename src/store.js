@@ -3,6 +3,7 @@ import { persist } from 'zustand/middleware'
 import { onAuthStateChanged, signOut } from 'firebase/auth'
 import { fetchProgress, setActiveUser, clearActiveUser, fetchProfile, saveLens, getMe } from './api'
 import { auth } from './firebase'
+import { hasSso, ssoLogout, ssoProfile } from './sso'
 
 export const LENS = {
   life: { key: 'life', label: 'Cuộc sống thường ngày', icon: '🌿', field: 'realExample', exampleLabel: '🌍 Ví dụ đời thực' },
@@ -66,7 +67,7 @@ export const useStore = create(
       closeLogin: () => set({ loginOpen: false }),
 
       // ---- Người dùng (chỉ để hiển thị; không cần bảo mật) ----
-      // user: { provider: 'google'|'facebook'|'user'|'firebase', uid, name, email, avatar, isAdmin }
+      // user: { provider: 'google'|'facebook'|'user'|'firebase'|'sso', uid, name, email, avatar, isAdmin }
       user: null,
       login: async (user) => {
         setActiveUser(user.uid)            // tiến độ gắn theo tài khoản
@@ -76,13 +77,40 @@ export const useStore = create(
       },
       updateUser: (patch) => set((s) => (s.user ? { user: { ...s.user, ...patch } } : {})),
       logout: async () => {
+        const wasSso = hasSso()
         if (auth.currentUser) {
           try { await signOut(auth) } catch { /* noop */ }
         }
         clearActiveUser()                  // về danh tính khách
         set({ user: null, firebaseUnlinked: null })
+        if (wasSso) return ssoLogout() // chuyển sang Keycloak để thoát phiên SSO chung
         try { set({ progress: await fetchProgress() }) } catch { /* noop */ }
         get().loadLens()
+      },
+
+      // ---- SSO Keycloak (tuandv.id.vn/auth, realm tuandv) ----
+      // Gọi khi app khởi động. Vừa đăng nhập SSO xong thì thay phiên hiện có; nếu không,
+      // chỉ nhận phiên SSO khi chưa có ai đăng nhập.
+      initSsoAuth: async () => {
+        const justLoggedIn = sessionStorage.getItem('kd_sso_new') === '1'
+        sessionStorage.removeItem('kd_sso_new')
+        if (!hasSso()) return
+        const cur = get().user
+        if (cur && cur.provider !== 'sso' && !justLoggedIn) return
+        try {
+          const me = await getMe()
+          const p = ssoProfile() || {}
+          await get().login({
+            provider: 'sso',
+            uid: `user:${me.username}`,
+            username: me.username,
+            name: me.fullName || p.name || me.username,
+            fullName: me.fullName || null,
+            email: me.email || p.email || null,
+            avatar: null,
+            isAdmin: me.isAdmin,
+          })
+        } catch { /* noop — App sẽ xử lý 401 */ }
       },
 
       // ---- SSO hệ sinh thái tuandv.id.vn (Firebase) ----
