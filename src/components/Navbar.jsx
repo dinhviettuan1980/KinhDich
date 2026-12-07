@@ -16,21 +16,39 @@ export default function Navbar() {
   const location = useLocation()
   const streak = progress?.streak || 0
 
-  const links = [
-    { to: '/', label: 'Trang chủ' },
-    { to: '/map', label: 'Bản đồ' },
-    { to: '/que', label: '📖 64 Quẻ' },
-    { to: '/finger-cpu', label: '🖐️ Finger CPU Lab' },
-    { to: '/chu-dich', label: '📜 Chu Dịch Nguyên Tác' },
-    { to: '/search', label: '🔍 Tra cứu' },
-    { to: '/van-khan', label: '🙏 Văn khấn' },
-    { to: '/observe', label: '👁️ Quan sát' },
-    { to: '/cases', label: '🧩 Tình huống' },
-    { to: '/reflection', label: '🪷 Nhật ký' },
-    { to: '/tutor', label: '🤖 AI Tutor' },
-    { to: '/casting', label: '☯ Gieo Quẻ' },
-    { to: '/additional/chinese', label: '🈶 Hán Tự' },
-    ...(user?.isAdmin ? [{ to: '/admin', label: '👑 Users' }] : []),
+  const groups = [
+    { title: 'Học Kinh Dịch', links: [
+      { to: '/', label: '🏠 Trang chủ' },
+      { to: '/map', label: '🗺️ Bản đồ học' },
+      { to: '/que', label: '📖 64 Quẻ' },
+      { to: '/search', label: '🔍 Tra cứu' },
+      { to: '/additional/chinese', label: '🈶 Hán Tự' },
+      { to: '/tutor', label: '🤖 AI Tutor' },
+    ] },
+    { title: 'Chu Dịch Nguyên Tác', links: [
+      { to: '/chu-dich', label: '📜 Giới thiệu & 64 quẻ' },
+      { to: '/chu-dich/cach-doc', label: '🧭 Cách đọc một quẻ' },
+      { to: '/chu-dich/he-tu', label: '📚 Hệ Từ truyện' },
+      { to: '/chu-dich/bat-quai', label: '☯ Bát quái' },
+      { to: '/chu-dich/danh-ngon', label: '🪶 Danh ngôn' },
+      { to: '/chu-dich/lich-su', label: '🏛️ Lịch sử' },
+    ] },
+    { title: 'Thuật số', links: [
+      { to: '/chu-dich/tu-vi', label: '🌌 Lá số Tử Vi' },
+      { to: '/chu-dich/mai-hoa', label: '🌸 Mai Hoa Dịch Số' },
+      { to: '/chu-dich/ky-mon', label: '🧭 Kỳ Môn Độn Giáp' },
+      { to: '/chu-dich/xem-ngay', label: '📅 Xem ngày tốt xấu' },
+      { to: '/chu-dich/sao-han', label: '⭐ Sao hạn · Tam tai' },
+      { to: '/casting', label: '☯ Gieo Quẻ' },
+    ] },
+    { title: 'Thực hành & khác', links: [
+      { to: '/observe', label: '👁️ Quan sát' },
+      { to: '/cases', label: '🧩 Tình huống' },
+      { to: '/reflection', label: '🪷 Nhật ký' },
+      { to: '/van-khan', label: '🙏 Văn khấn' },
+      { to: '/finger-cpu', label: '🖐️ Finger CPU Lab' },
+      ...(user?.isAdmin ? [{ to: '/admin', label: '👑 Users' }] : []),
+    ] },
   ]
 
   const isActive = (to) => location.pathname === to
@@ -43,23 +61,6 @@ export default function Navbar() {
           <span className="text-2xl">☯</span>
           <span className="font-display font-bold text-lg text-primary hidden sm:block">Kinh Dịch</span>
         </Link>
-
-        {/* Desktop nav */}
-        <div className="hidden md:flex items-center gap-1">
-          {links.map((l) => (
-            <Link
-              key={l.to}
-              to={l.to}
-              className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-colors ${
-                isActive(l.to)
-                  ? 'bg-primary/10 text-primary'
-                  : 'text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-dark-card'
-              }`}
-            >
-              {l.label}
-            </Link>
-          ))}
-        </div>
 
         {/* Right side */}
         <div className="flex items-center gap-2">
@@ -172,32 +173,47 @@ export default function Navbar() {
 
           {/* Mobile menu */}
           <button
-            className="md:hidden w-9 h-9 flex items-center justify-center rounded-lg hover:bg-gray-100 dark:hover:bg-dark-card"
+            className={`h-9 px-2.5 flex items-center gap-1.5 rounded-lg text-sm font-semibold transition-colors ${menuOpen ? 'bg-primary/10 text-primary' : 'text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-dark-card'}`}
             onClick={() => setMenuOpen(!menuOpen)}
+            aria-expanded={menuOpen}
+            aria-label="Mở menu"
           >
-            <span className="text-xl">{menuOpen ? '✕' : '☰'}</span>
+            <span className="text-xl leading-none">{menuOpen ? '✕' : '☰'}</span>
+            <span className="hidden sm:inline">Menu</span>
           </button>
         </div>
       </div>
 
-      {/* Mobile menu */}
+      {/* Dropdown menu */}
       {menuOpen && (
-        <div className="md:hidden border-t border-gray-200 dark:border-dark-border bg-white dark:bg-dark-bg px-4 py-2 flex flex-col gap-1">
-          {links.map((l) => (
-            <Link
-              key={l.to}
-              to={l.to}
-              onClick={() => setMenuOpen(false)}
-              className={`px-3 py-2.5 rounded-lg text-sm font-medium ${
-                isActive(l.to)
-                  ? 'bg-primary/10 text-primary'
-                  : 'text-gray-700 dark:text-gray-200 hover:bg-gray-50 dark:hover:bg-dark-card'
-              }`}
-            >
-              {l.label}
-            </Link>
-          ))}
-        </div>
+        <>
+          <div className="fixed inset-0 top-14 z-40 bg-black/20" onClick={() => setMenuOpen(false)} />
+          <div className="absolute left-0 right-0 top-full z-50 border-b border-gray-200 dark:border-dark-border bg-white dark:bg-dark-bg shadow-lg max-h-[calc(100vh-3.5rem)] overflow-y-auto animate-fade-in">
+            <div className="max-w-5xl mx-auto px-4 py-4 grid gap-x-6 gap-y-4 sm:grid-cols-2 lg:grid-cols-4">
+              {groups.map((g) => (
+                <div key={g.title}>
+                  <div className="text-[11px] font-bold uppercase tracking-wider text-gray-400 dark:text-gray-500 px-3 mb-1">{g.title}</div>
+                  <div className="flex flex-col">
+                    {g.links.map((l) => (
+                      <Link
+                        key={l.to}
+                        to={l.to}
+                        onClick={() => setMenuOpen(false)}
+                        className={`px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
+                          isActive(l.to)
+                            ? 'bg-primary/10 text-primary'
+                            : 'text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-dark-card'
+                        }`}
+                      >
+                        {l.label}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </>
       )}
 
       {loginOpen && <LoginModal onClose={closeLogin} />}
