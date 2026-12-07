@@ -999,4 +999,479 @@ export const BAI_HOC_MO_RONG = {
     ],
   },
 
+  21: {
+    nguyenVan: [
+      {
+        hanzi: '初九：潛龍勿用。……九五：飛龍在天，利見大人。上九：亢龍有悔。用九：見群龍无首，吉。',
+        hanviet: 'Sơ Cửu: Tiềm long vật dụng. … Cửu Ngũ: Phi long tại thiên, lợi kiến đại nhân. Thượng Cửu: Kháng long hữu hối. Dụng Cửu: Kiến quần long vô thủ, cát.',
+        dich: 'Hào 1: rồng còn ẩn, chưa nên dùng. … Hào 5: rồng bay trên trời, lợi gặp bậc đại nhân. Hào 6: rồng bay quá cao, có hối. Dùng hào chín: thấy bầy rồng không con nào làm đầu, tốt.',
+        nguon: 'Hào từ quẻ Càn (1)',
+        link: '/chu-dich/que/1',
+      },
+    ],
+    phan: [
+      {
+        tieuDe: 'Sáu chặng của con rồng',
+        noiDung: [
+          'Hào 1 tiềm long: tài năng còn ẩn, chưa đúng lúc. Văn Ngôn giải: "bất dịch hồ thế, bất thành hồ danh" (không vì đời mà đổi mình, không cần thành danh). Hào 2 hiện long tại điền: rồng hiện ra trên đồng, bắt đầu được thấy, "lợi kiến đại nhân" (nên gặp người có thể giúp). Hào 3: "quân tử chung nhật càn càn, tịch dịch nhược, lệ, vô cữu" (cả ngày gắng gỏi, tối vẫn còn lo, nguy nhưng không lỗi): chặng chuyển tiếp, làm nhiều và lo nhiều.',
+          'Hào 4: "hoặc dược tại uyên" (hoặc nhảy lên, hoặc còn ở vực): lúc chọn lựa, có thể tiến có thể lui. Hào 5 phi long tại thiên: ngôi tốt nhất, vừa cao vừa ở giữa quái trên. Hào 6 kháng long: lên quá cao (bài 8). Sáu hào là một chu trình phát triển trọn vẹn, và mỗi chặng có cách hành xử riêng.',
+        ],
+      },
+      {
+        tieuDe: '"Bầy rồng không đầu": lời khuyên bí ẩn nhất của quẻ Càn',
+        noiDung: [
+          'Chỉ Càn và Khôn có thêm một lời "Dụng" (dùng khi cả sáu hào đều động). Lời của Càn là "kiến quần long vô thủ, cát": thấy bầy rồng mà không con nào đứng đầu thì tốt. Tượng truyện giải: "thiên đức bất khả vi thủ dã" (đức của trời không thể làm đầu). Ý là sức mạnh lớn nhất lại biết không giành vị trí đầu, không phô trương.',
+          'Đọc theo cách khác: một đội gồm toàn người giỏi ("bầy rồng") vận hành tốt khi không ai cố làm "đầu" để lấn người khác, mà mỗi người dẫn dắt ở phần việc của mình.',
+        ],
+      },
+    ],
+    hieuLam: [
+      'Hào 5 mới là ngôi tốt nhất của quẻ Càn, không phải hào 6 (cao nhất).',
+      '"Vật dụng" (勿用) ở hào 1 là "chưa nên dùng", không phải "vô dụng".',
+    ],
+    tuNgam: [
+      'Trong sự nghiệp, bạn đang ở hào nào của quẻ Càn? Hành xử hiện tại của bạn có hợp với hào đó không?',
+      'Có ai trong nhóm của bạn đang ở "hào 1" mà bị đòi hỏi phải hành động như "hào 5"?',
+    ],
+    hocTiep: [
+      { label: 'Quẻ Càn (1): đủ 6 hào và Văn Ngôn', to: '/chu-dich/que/1' },
+      { label: 'Bảng 64 quẻ: Thuần Càn', to: '/que/1' },
+    ],
+  },
+
+  22: {
+    nguyenVan: [
+      {
+        hanzi: '初六：履霜，堅冰至。',
+        hanviet: 'Sơ Lục: Lý sương, kiên băng chí.',
+        dich: 'Hào 1: giẫm lên sương mỏng, biết rằng băng dày sắp đến.',
+        nguon: 'Hào từ quẻ Khôn (2)',
+        link: '/chu-dich/que/2',
+      },
+      {
+        hanzi: '積善之家，必有餘慶；積不善之家，必有餘殃。……其所由來者漸矣。',
+        hanviet: 'Tích thiện chi gia, tất hữu dư khánh; tích bất thiện chi gia, tất hữu dư ương. … Kỳ sở do lai giả tiệm hĩ.',
+        dich: 'Nhà tích điều thiện ắt có phúc thừa; nhà tích điều bất thiện ắt có hoạ thừa. … Nguyên do của nó đã dần dần mà đến.',
+        nguon: 'Văn Ngôn truyện, quẻ Khôn',
+        link: '/chu-dich/que/2#van-ngon',
+      },
+    ],
+    phan: [
+      {
+        tieuDe: '"Giẫm sương biết băng sắp đến"',
+        noiDung: [
+          'Hào đầu tiên của quẻ Khôn là một trong những câu Kinh Dịch được dùng nhiều nhất. Sương mỏng cuối thu là dấu hiệu nhỏ; băng dày giữa đông là hệ quả lớn. Người tinh ý nhìn sương mà biết băng. Văn Ngôn mở rộng: chuyện bề tôi giết vua, con giết cha "phi nhất triêu nhất tịch chi cố" (không phải chuyện một sớm một chiều), mà vì "biện chi bất tảo biện" (không sớm phân biệt).',
+          'Đây là nguyên lý nền của quản trị rủi ro: những sự cố lớn hầu như luôn có dấu hiệu nhỏ từ trước. Câu "tích thiện chi gia, tất hữu dư khánh" (nhà tích thiện ắt có phúc thừa) cũng nằm trong đoạn này: cái tốt và cái xấu đều tích tụ dần.',
+        ],
+      },
+      {
+        tieuDe: 'Hào 2: thẳng, vuông, lớn',
+        noiDung: [
+          'Hào 2 quẻ Khôn là hào chủ của cả quẻ: "trực, phương, đại, bất tập vô bất lợi" (thẳng, vuông, lớn; không cần tập luyện mà không gì không lợi). Văn Ngôn giải: "quân tử kính dĩ trực nội, nghĩa dĩ phương ngoại" (người quân tử dùng kính để giữ thẳng bên trong, dùng nghĩa để giữ vuông vắn bên ngoài). Đức của Khôn không phải mềm yếu, mà là ngay thẳng một cách tự nhiên.',
+        ],
+      },
+      {
+        tieuDe: 'Hào 6: rồng đánh nhau ngoài đồng',
+        noiDung: [
+          'Hào 6 quẻ Khôn: "long chiến vu dã, kỳ huyết huyền hoàng" (rồng đánh nhau ngoài đồng, máu đen máu vàng). Khi âm đã cực thịnh, nó bắt đầu tranh với dương, và cả hai đều tổn thương. Đây là phiên bản "âm cực" của "kháng long hữu hối" ở quẻ Càn. Lời "Dụng Lục" của Khôn là "lợi vĩnh trinh" (lợi ở chỗ giữ chính bền lâu).',
+        ],
+      },
+    ],
+    hieuLam: [
+      'Câu "Địa thế Khôn, quân tử dĩ hậu đức tải vật" là Đại Tượng (lời của phần truyện), không phải lời quẻ Khôn. Lời quẻ (Thoán từ) là "Khôn: nguyên hanh, lợi tẫn mã chi trinh…" (lợi ở sự bền chính của ngựa cái).',
+      '"Thuận" của Khôn là thuận theo lẽ đúng, không phải thuận theo bất cứ ai.',
+    ],
+    tuNgam: [
+      'Đâu là "lớp sương" bạn đang thấy trong công việc hoặc gia đình mà chưa xử lý?',
+      'Điều gì bạn đang "tích" từng chút mỗi ngày, tốt hoặc xấu?',
+    ],
+    hocTiep: [
+      { label: 'Quẻ Khôn (2) và Văn Ngôn', to: '/chu-dich/que/2#van-ngon' },
+      { label: 'Bảng 64 quẻ: Thuần Khôn', to: '/que/2' },
+    ],
+  },
+
+  23: {
+    nguyenVan: [
+      {
+        hanzi: '其初難知，其上易知，本末也。初辭擬之，卒成之終。若夫雜物撰德，辨是與非，則非其中爻不備。',
+        hanviet: 'Kỳ sơ nan tri, kỳ thượng dị tri, bản mạt dã. Sơ từ nghĩ chi, tốt thành chi chung. Nhược phù tạp vật soạn đức, biện thị dữ phi, tắc phi kỳ trung hào bất bị.',
+        dich: 'Hào đầu khó biết, hào trên dễ biết, vì là gốc và ngọn. Lời hào đầu là phỏng định, rốt cuộc thành ở hào cuối. Còn như xen tạp các vật, bày ra đức, phân biệt phải trái, thì không có các hào giữa sẽ không đủ.',
+        nguon: 'Hệ Từ hạ truyện, chương 9',
+        link: '/chu-dich/he-tu#ha-9',
+      },
+      {
+        hanzi: '二與四同功而異位：二多譽，四多懼。……三與五同功而異位：三多凶，五多功。',
+        hanviet: 'Nhị dữ tứ đồng công nhi dị vị: nhị đa dự, tứ đa cụ. … Tam dữ ngũ đồng công nhi dị vị: tam đa hung, ngũ đa công.',
+        dich: 'Hào hai và hào bốn cùng tính chất mà khác ngôi: hào hai thường được khen, hào bốn thường lo sợ. … Hào ba và hào năm cùng tính chất mà khác ngôi: hào ba thường gặp hung, hào năm thường có công.',
+        nguon: 'Hệ Từ hạ truyện, chương 9',
+        link: '/chu-dich/he-tu#ha-9',
+      },
+    ],
+    phan: [
+      {
+        tieuDe: 'Tên gọi của sáu hào',
+        noiDung: [
+          'Mỗi hào được gọi bằng hai chữ: một chữ chỉ vị trí, một chữ chỉ tính chất. Vị trí: Sơ (初, hào 1), Nhị, Tam, Tứ, Ngũ, Thượng (上, hào 6). Tính chất: hào dương gọi là Cửu (九, số 9), hào âm gọi là Lục (六, số 6). Hào 1 và hào 6 đặt chữ vị trí lên trước: Sơ Cửu, Thượng Lục; các hào giữa đặt chữ tính chất lên trước: Cửu Nhị, Lục Tam. Ví dụ "Cửu Ngũ" là hào dương ở vị trí 5.',
+        ],
+      },
+      {
+        tieuDe: 'Hệ Từ chấm điểm các vị trí',
+        noiDung: [
+          'Hệ Từ hạ chương 9 tổng kết kinh nghiệm đọc 384 hào: hào 2 "đa dự" (hay được khen) vì ở giữa quái dưới và xa áp lực; hào 4 "đa cụ" (hay lo sợ) vì ở sát hào 5, như cận thần đứng cạnh vua. Hào 3 "đa hung" vì ở đỉnh quái dưới, lỡ cỡ giữa hai quái; hào 5 "đa công" vì là ngôi tôn, lại ở giữa quái trên.',
+          'Hào 1 "khó biết" vì việc mới manh nha, lời hào chỉ phỏng đoán; hào 6 "dễ biết" vì việc đã đến cuối, kết quả đã rõ. Muốn phân biệt phải trái, phải xem bốn hào giữa: đó là nơi diễn ra phần chính của câu chuyện.',
+        ],
+      },
+      {
+        tieuDe: 'Ba tầng: đất, người, trời',
+        noiDung: [
+          'Sáu hào chia thành ba cặp ứng với "tam tài": hào 1–2 là đất, hào 3–4 là người, hào 5–6 là trời. Hệ Từ gọi sự chuyển động của sáu hào là "tam cực chi đạo" (đạo của ba cực). Vì thế hào 3, 4 thường nói về sự lựa chọn, cố gắng, lo âu của con người, hào 5, 6 nói về thời thế, mệnh trời.',
+        ],
+      },
+    ],
+    hieuLam: [
+      'Cửu và Lục không phải "hào số 9, hào số 6". Đó là tên gọi hào dương, hào âm (theo số 9, 6 trong phép cỏ thi).',
+      '"Hào 5 đa công" là xu hướng thống kê, không phải luật. Có những quẻ hào 5 rất xấu, tuỳ hoàn cảnh quẻ.',
+    ],
+    tuNgam: [
+      'Trong tổ chức của bạn, ai đang ở vị trí "hào 4" (sát người quyết định, nhiều áp lực)? Họ cần gì?',
+      'Việc bạn đang làm đã qua "hào 1" (khó biết) chưa? Bạn đã thấy rõ hướng đi chưa?',
+    ],
+    hocTiep: [
+      { label: 'Hệ Từ hạ, chương 9: bàn về vị trí sáu hào', to: '/chu-dich/he-tu#ha-9' },
+      { label: 'Cách đọc một quẻ', to: '/chu-dich/cach-doc' },
+    ],
+  },
+
+  24: {
+    nguyenVan: [
+      {
+        hanzi: '初九：曳其輪，濡其尾，无咎。……上六：濡其首，厲。',
+        hanviet: 'Sơ Cửu: Duệ kỳ luân, nhu kỳ vĩ, vô cữu. … Thượng Lục: Nhu kỳ thủ, lệ.',
+        dich: 'Hào 1: ghì bánh xe lại, để ướt cái đuôi, không lỗi. … Hào 6: ướt cả đầu, nguy.',
+        nguon: 'Hào từ quẻ Ký Tế (63)',
+        link: '/chu-dich/que/63',
+      },
+    ],
+    phan: [
+      {
+        tieuDe: 'Bốn khái niệm để "chấm" một hào',
+        noiDung: [
+          'Chính (正, đắc vị): hào dương ở vị trí lẻ (1, 3, 5), hào âm ở vị trí chẵn (2, 4, 6). Trung (中): hào ở vị trí 2 hoặc 5, giữa quái dưới hoặc quái trên. Ứng (應): hào 1–4, 2–5, 3–6 là các cặp "ứng"; nếu một âm một dương thì có ứng (hỗ trợ nhau), nếu cùng tính thì "địch" (không ứng). Tỷ (比): hai hào liền kề, nếu một âm một dương thì thân nhau.',
+          'Hào đẹp nhất là "trung chính": hào âm ở vị trí 2 hoặc hào dương ở vị trí 5. Trình Di cho rằng "trung" quan trọng hơn "chính": đã trung thì không trái với chính, còn chính chưa chắc đã trung. Trong Kinh Dịch, đúng mức, vừa phải được đánh giá cao hơn đúng chỗ.',
+        ],
+      },
+      {
+        tieuDe: 'Quẻ Ký Tế: sáu hào đều đúng chỗ mà vẫn lo',
+        noiDung: [
+          'Quẻ 63 Ký Tế ䷾ là quẻ duy nhất có cả sáu hào đắc vị: dương ở 1, 3, 5; âm ở 2, 4, 6. Mọi thứ đã "vào chỗ". Vậy mà Thoán từ nói "sơ cát chung loạn" (đầu tốt, cuối loạn), hào 6 là "ướt cả đầu, nguy". Ngược lại, quẻ 64 Vị Tế có cả sáu hào thất vị nhưng lại là quẻ của hy vọng, vì mọi thứ còn ở phía trước.',
+          'Bài học: đúng vị trí chỉ là một tiêu chí. Một hệ thống "hoàn hảo" dễ sinh chủ quan; một hệ thống còn dở dang lại có động lực tiến lên.',
+        ],
+      },
+    ],
+    hieuLam: [
+      '"Thất vị" không phải là "xấu" chắc chắn. Có rất nhiều hào thất vị mà lời hào tốt, vì có ứng, có trung hoặc hợp thời.',
+      'Hào 2 và hào 5 "ứng" nhau là cặp quan trọng nhất trong quẻ (quan hệ giữa người làm và người quyết định).',
+    ],
+    tuNgam: [
+      'Bạn có đang ở vị trí "đắc vị" (đúng sở trường) không? Nếu không, bạn có "ứng" (người hỗ trợ ở vị trí khác) không?',
+      'Lúc mọi thứ có vẻ "đã xong, đã vào chỗ", bạn có còn giữ được sự cẩn trọng như hào 1 quẻ Ký Tế?',
+    ],
+    hocTiep: [
+      { label: 'Cách đọc quẻ: chính, trung, ứng, tỷ (có ô thử)', to: '/chu-dich/cach-doc' },
+      { label: 'Quẻ Ký Tế (63) và Vị Tế (64)', to: '/chu-dich/que/63' },
+    ],
+  },
+
+  25: {
+    nguyenVan: [
+      {
+        hanzi: '大衍之數五十，其用四十有九，分而為二以象兩，掛一以象三，揲之以四以象四時，歸奇於扐以象閏。',
+        hanviet: 'Đại diễn chi số ngũ thập, kỳ dụng tứ thập hữu cửu, phân nhi vi nhị dĩ tượng lưỡng, quải nhất dĩ tượng tam, thiệt chi dĩ tứ dĩ tượng tứ thời, quy cơ ư lặc dĩ tượng nhuận.',
+        dich: 'Số đại diễn là năm mươi, chỉ dùng bốn mươi chín. Chia làm hai để tượng lưỡng nghi; gác ra một để tượng tam tài; đếm từng bốn để tượng bốn mùa; dồn số lẻ vào kẽ ngón tay để tượng tháng nhuận.',
+        nguon: 'Hệ Từ thượng truyện, chương 9',
+        link: '/chu-dich/he-tu#thuong-9',
+      },
+    ],
+    phan: [
+      {
+        tieuDe: 'Số 6, 7, 8, 9 từ đâu ra?',
+        noiDung: [
+          'Phép cỏ thi trong Hệ Từ dùng 49 cọng cỏ, chia, gác, đếm theo bốn qua ba lượt, cuối cùng còn lại một trong bốn số 6, 7, 8, 9. Số 7 (thiếu dương) và 8 (thiếu âm) là hào tĩnh. Số 9 (lão dương) và 6 (lão âm) là hào động: đã già, đã cực, nên sẽ biến thành hào ngược lại. Đây là lý do hào dương gọi là "Cửu", hào âm gọi là "Lục".',
+          'Xác suất trong phép cỏ thi không đều: lão âm (6) chỉ ra 1/16, lão dương (9) ra 3/16, thiếu dương (7) 5/16, thiếu âm (8) 7/16. Tức là hào âm động hiếm hơn hào dương động. Phép gieo ba đồng xu (đời sau) cho xác suất khác: 6 và 9 cùng 1/8, 7 và 8 cùng 3/8.',
+        ],
+      },
+      {
+        tieuDe: 'Quy tắc đọc hào động của Chu Hy',
+        noiDung: [
+          'Khi có hào động, nên đọc lời nào? Chu Hy trong Dịch học khải mông đưa ra quy tắc được dùng phổ biến nhất. Không có hào động: đọc lời quẻ (Thoán từ) của quẻ gốc. Một hào động: đọc lời của hào đó. Hai hào động: đọc lời hai hào, lấy hào trên làm chính. Ba hào động: đọc lời quẻ gốc và quẻ biến, quẻ gốc làm chính.',
+          'Bốn hào động: đọc lời hai hào tĩnh của quẻ biến, hào dưới làm chính. Năm hào động: đọc lời hào tĩnh duy nhất của quẻ biến. Sáu hào động: với Càn và Khôn đọc lời "Dụng Cửu", "Dụng Lục"; với quẻ khác đọc lời quẻ biến. Logic chung: càng nhiều hào động, trọng tâm càng chuyển từ hiện tại sang tương lai.',
+        ],
+      },
+    ],
+    hieuLam: [
+      'Không phải mọi hào âm, dương đều "sắp biến". Chỉ hào lão (6, 9) mới động.',
+      'Quy tắc của Chu Hy là một trường phái, không phải luật duy nhất. Tả truyện và các nhà khác có cách đọc khác.',
+    ],
+    tuNgam: [
+      'Trong tình huống hiện tại, yếu tố nào đã "già", đã đến cực và sắp đổi chiều?',
+    ],
+    hocTiep: [
+      { label: 'Gieo quẻ (có hào động)', to: '/casting' },
+      { label: 'Quy tắc Chu Hy có ô thử', to: '/chu-dich/cach-doc' },
+    ],
+  },
+
+  26: {
+    nguyenVan: [
+      {
+        hanzi: '六四：觀國之光，利用賓于王。',
+        hanviet: 'Lục Tứ: Quan quốc chi quang, lợi dụng tân vu vương.',
+        dich: 'Hào 4 (âm): ngắm ánh sáng của nước, lợi làm khách của vua (được trọng dụng).',
+        nguon: 'Hào từ quẻ Quan (20); được bói ra trong Tả truyện, Trang công năm 22',
+        link: '/chu-dich/que/20',
+      },
+    ],
+    phan: [
+      {
+        tieuDe: 'Một quẻ biến có thật trong lịch sử',
+        noiDung: [
+          'Tả truyện (Trang công năm 22, tức 672 TCN) chép: một sử quan nhà Chu bói cho Trần Lệ công về người con trai là Kính Trọng (Trần Hoàn), được quẻ Quan ䷓ biến thành Bĩ ䷋ ("ngộ Quan chi Bĩ"). Hào 4 của Quan động, âm đổi thành dương, nên quái trên Tốn đổi thành Càn: Phong Địa Quan thành Thiên Địa Bĩ.',
+          'Sử quan đọc lời hào động "quan quốc chi quang, lợi dụng tân vu vương" và giải thêm từ hai quẻ: con cháu người này sẽ làm khách ở một nước khác và có được nước ấy. Về sau dòng họ Trần chạy sang nước Tề, đổi thành họ Điền và cuối cùng thay họ Khương làm vua Tề. Đây là ví dụ cổ nhất cho cách đọc "bản quái → hào động → chi quái".',
+        ],
+      },
+      {
+        tieuDe: 'Tự tay biến một quẻ',
+        noiDung: [
+          'Cách làm: viết sáu hào của quẻ gốc từ dưới lên; với mỗi hào động, đổi dương thành âm hoặc âm thành dương; hào tĩnh giữ nguyên; tra lại quẻ mới. Ví dụ Quan: hào 1 đến 6 là âm, âm, âm, âm, dương, dương. Đổi hào 4 ta có âm, âm, âm, dương, dương, dương: quái dưới vẫn Khôn, quái trên thành Càn, là Bĩ.',
+          'Đọc nghĩa: Quan (quan sát, được người khác nhìn vào) là hiện trạng; hào 4 (ở gần vua, ngắm ánh sáng của nước) là điểm then chốt; Bĩ (trên dưới không giao) là hướng đi. Ghép lại: người này được trọng ở nơi khác, nhưng sẽ là chuyện của "người ngoài" với chính quyền cũ.',
+        ],
+      },
+    ],
+    hieuLam: [
+      'Quẻ biến không phải "kết quả chắc chắn". Nó là xu hướng nếu yếu tố đang động thực sự chuyển.',
+      '"Chi" (之) trong "Quan chi Bĩ" là "đi đến", không phải trợ từ "của". "Quan chi Bĩ" = Quan đi đến Bĩ.',
+    ],
+    tuNgam: [
+      'Nếu yếu tố then chốt trong việc của bạn đổi chiều, tình huống sẽ thành "quẻ" gì? Bạn có muốn điều đó không?',
+    ],
+    hocTiep: [
+      { label: 'Quẻ Quan (20)', to: '/chu-dich/que/20' },
+      { label: 'Quẻ Bĩ (12)', to: '/chu-dich/que/12' },
+      { label: 'Gieo quẻ và xem quẻ biến', to: '/casting' },
+    ],
+  },
+
+  27: {
+    nguyenVan: [
+      {
+        hanzi: '謙尊而光，卑而不可踰，君子之終也。',
+        hanviet: 'Khiêm tôn nhi quang, ti nhi bất khả du, quân tử chi chung dã.',
+        dich: 'Khiêm thì ở ngôi cao mà càng sáng, ở chỗ thấp mà không ai vượt qua được; đó là chỗ kết thúc tốt đẹp của người quân tử.',
+        nguon: 'Thoán truyện, quẻ Khiêm (15)',
+        link: '/chu-dich/que/15',
+      },
+      {
+        hanzi: '初六：師出以律，否臧，凶。',
+        hanviet: 'Sơ Lục: Sư xuất dĩ luật, phủ tang, hung.',
+        dich: 'Hào 1: quân ra trận phải có kỷ luật; kỷ luật không tốt thì xấu.',
+        nguon: 'Hào từ quẻ Sư (7)',
+        link: '/chu-dich/que/7',
+      },
+    ],
+    phan: [
+      {
+        tieuDe: 'Khiêm: quẻ duy nhất sáu hào đều không xấu',
+        noiDung: [
+          'Quẻ 15 Khiêm (núi ẩn dưới đất) được nhắc đến như quẻ duy nhất mà cả lời quẻ và sáu lời hào đều không có chữ hung, hối, lận: các hào chỉ "cát", "lợi", "vô bất lợi". Đại Tượng: "quân tử dĩ bao đa ích quả, xứng vật bình thí" (bớt chỗ nhiều bù chỗ ít, cân nhắc mà chia cho công bằng). Với người quản lý, đó là hai việc: không giữ hết công lao cho mình, và phân bổ nguồn lực theo nhu cầu thực.',
+        ],
+      },
+      {
+        tieuDe: 'Sư: lãnh đạo khi có xung đột',
+        noiDung: [
+          'Quẻ 7 Sư (quân đội) dạy cách dẫn dắt trong hoàn cảnh khó: hào 1 đặt kỷ luật làm điều kiện đầu tiên; hào 2 là vị tướng ở giữa quân, được vua tin, "tại sư trung, cát"; hào 5 là vua biết giao quyền cho người già dặn và không để kẻ non nớt chen vào ("trưởng tử suất sư, đệ tử dư thi"). Hào 6 dặn: khi xong việc, ban thưởng thì "tiểu nhân vật dụng" (đừng giao việc lớn cho kẻ tiểu nhân dù có công).',
+        ],
+      },
+      {
+        tieuDe: 'Lâm và Quan: hai tư thế của người lãnh đạo',
+        noiDung: [
+          'Quẻ 19 Lâm (đến gần, coi sóc) và 20 Quan (ngắm nhìn, làm gương) là một cặp. Lâm là người lãnh đạo xuống gần người dưới: Đại Tượng "giáo tư vô cùng, dung bảo dân vô cương" (dạy dỗ không cùng, bao dung che chở không bờ). Quan là người lãnh đạo đứng ở nơi mọi người nhìn vào: chính hành xử của mình là bài học. Lãnh đạo tốt cần cả hai: lúc gần, lúc làm gương.',
+        ],
+      },
+    ],
+    hieuLam: [
+      'Khiêm không phải tự hạ thấp mình giả tạo. Thoán truyện nói khiêm thì "tôn nhi quang": càng cao càng sáng.',
+      'Quẻ Sư không cổ vũ chiến tranh. Thoán truyện nhấn mạnh "trinh, trượng nhân cát": phải chính đáng và có người già dặn dẫn dắt.',
+    ],
+    tuNgam: [
+      'Gần đây bạn có giữ công lao của nhóm cho riêng mình không?',
+      'Bạn đang thiếu tư thế nào: "Lâm" (xuống gần người dưới) hay "Quan" (làm gương)?',
+    ],
+    hocTiep: [
+      { label: 'Quẻ Khiêm (15)', to: '/chu-dich/que/15' },
+      { label: 'Quẻ Sư (7)', to: '/chu-dich/que/7' },
+      { label: 'Quẻ Lâm (19) và Quan (20)', to: '/chu-dich/que/19' },
+    ],
+  },
+
+  28: {
+    nguyenVan: [
+      {
+        hanzi: '日中為市，致天下之民，聚天下之貨，交易而退，各得其所，蓋取諸噬嗑。',
+        hanviet: 'Nhật trung vi thị, trí thiên hạ chi dân, tụ thiên hạ chi hoá, giao dịch nhi thoái, các đắc kỳ sở, cái thủ chư Phệ Hạp.',
+        dich: 'Giữa trưa họp chợ, đưa dân thiên hạ tới, gom hàng hoá thiên hạ lại, trao đổi rồi về, ai nấy được thứ mình cần; có lẽ là lấy ý từ quẻ Phệ Hạp.',
+        nguon: 'Hệ Từ hạ truyện, chương 2',
+        link: '/chu-dich/he-tu#ha-2',
+      },
+      {
+        hanzi: '天地節而四時成，節以制度，不傷財，不害民。',
+        hanviet: 'Thiên địa tiết nhi tứ thời thành, tiết dĩ chế độ, bất thương tài, bất hại dân.',
+        dich: 'Trời đất có tiết độ mà bốn mùa thành; tiết chế bằng chế độ thì không hại của, không hại dân.',
+        nguon: 'Thoán truyện, quẻ Tiết (60)',
+        link: '/chu-dich/que/60',
+      },
+    ],
+    phan: [
+      {
+        tieuDe: 'Cái chợ đầu tiên',
+        noiDung: [
+          'Hệ Từ hạ chương 2 kể các phát minh của người xưa và gán mỗi phát minh với một quẻ. Cái chợ được gán với quẻ 21 Phệ Hạp (cắn hợp): Ly (mặt trời, giữa trưa) ở trên, Chấn (động, người đi lại) ở dưới. "Giao dịch nhi thoái, các đắc kỳ sở": trao đổi xong ai về nhà nấy, mỗi người được thứ mình cần. Đây là định nghĩa rất gọn về một giao dịch tốt: hai bên cùng được.',
+          'Hai chữ "giao dịch" (交易) mà ta vẫn dùng có mặt ngay trong câu này, một trong những chỗ dùng sớm nhất còn lại.',
+        ],
+      },
+      {
+        tieuDe: 'Tổn và Ích: bớt dưới thêm trên, bớt trên thêm dưới',
+        noiDung: [
+          'Quẻ 41 Tổn (bớt) và 42 Ích (thêm) là một cặp về phân phối. Thoán truyện Tổn: "tổn hạ ích thượng" (bớt của dưới thêm cho trên), nên là Tổn. Thoán truyện Ích: "tổn thượng ích hạ, dân duyệt vô cương" (bớt của trên thêm cho dưới, dân vui không bờ), nên là Ích. Theo Kinh Dịch, cái "lợi" thật của một tổ chức là khi người ở trên chịu chia cho người ở dưới.',
+        ],
+      },
+      {
+        tieuDe: 'Tiết: tiết chế mà không khắc nghiệt',
+        noiDung: [
+          'Quẻ 60 Tiết (đầm trên có nước: nước vừa đủ không tràn) dạy về ngân sách và giới hạn. Thoán truyện đưa ra hai mặt: "tiết dĩ chế độ, bất thương tài, bất hại dân" (tiết chế bằng quy định thì không hao của, không hại người), nhưng cũng "khổ tiết bất khả trinh" (tiết chế quá khắc khổ thì không giữ được lâu). Cắt giảm chi phí đến mức làm kiệt sức đội ngũ là "khổ tiết".',
+        ],
+      },
+    ],
+    hieuLam: [
+      'Kinh Dịch không chống lại lợi nhuận. Chữ "lợi" xuất hiện khắp kinh văn; điều nó dạy là "lợi giả, nghĩa chi hoà" (lợi là sự hài hoà của điều nghĩa).',
+      'Tổn không luôn xấu, Ích không luôn tốt. Lời quẻ Tổn vẫn là "hữu phu, nguyên cát" (có lòng tin thì rất tốt).',
+    ],
+    tuNgam: [
+      'Giao dịch gần nhất của bạn có phải "các đắc kỳ sở" (hai bên cùng được) không?',
+      'Ở chỗ bạn làm, đang có "khổ tiết" (tiết kiệm quá mức) ở đâu không?',
+    ],
+    hocTiep: [
+      { label: 'Quẻ Phệ Hạp (21)', to: '/chu-dich/que/21' },
+      { label: 'Quẻ Tổn (41) và Ích (42)', to: '/chu-dich/que/41' },
+      { label: 'Quẻ Tiết (60)', to: '/chu-dich/que/60' },
+    ],
+  },
+
+  29: {
+    nguyenVan: [
+      {
+        hanzi: '幾者，動之微，吉之先見者也。君子見幾而作，不俟終日。',
+        hanviet: 'Cơ giả, động chi vi, cát chi tiên hiện giả dã. Quân tử kiến cơ nhi tác, bất sĩ chung nhật.',
+        dich: 'Cơ là chỗ nhỏ nhất của sự động, là dấu hiệu hiện ra trước. Người quân tử thấy cơ thì làm ngay, không đợi hết ngày.',
+        nguon: 'Hệ Từ hạ truyện, chương 5',
+        link: '/chu-dich/he-tu#ha-5',
+      },
+      {
+        hanzi: '水在火上，既濟；君子以思患而預防之。',
+        hanviet: 'Thuỷ tại hoả thượng, Ký Tế; quân tử dĩ tư hoạn nhi dự phòng chi.',
+        dich: 'Nước ở trên lửa là quẻ Ký Tế; người quân tử theo đó mà nghĩ đến tai hoạ để phòng trước.',
+        nguon: 'Đại Tượng, quẻ Ký Tế (63)',
+        link: '/chu-dich/que/63',
+      },
+    ],
+    phan: [
+      {
+        tieuDe: '"Tri cơ": thấy dấu hiệu manh nha',
+        noiDung: [
+          'Chữ "cơ" (幾) là cái manh nha nhỏ nhất của một biến động. Khổng Tử trong Hệ Từ khen "tri cơ kỳ thần hồ" (biết được cơ thì thật là thần). Đây là tinh thần của monitoring và cảnh báo sớm: sương của bài 22 là "cơ" của băng; một chỉ số latency tăng nhẹ, một lỗi lặp lại hai lần, một người giỏi bắt đầu im lặng trong họp, đều là "cơ".',
+          'Vế sau mới quan trọng: "kiến cơ nhi tác, bất sĩ chung nhật" (thấy cơ thì làm ngay, không đợi hết ngày). Có cảnh báo mà không có người hành động thì cảnh báo vô dụng.',
+        ],
+      },
+      {
+        tieuDe: 'Ký Tế: lúc vừa deploy xong',
+        noiDung: [
+          'Quẻ Ký Tế (đã xong) là hình ảnh của hệ thống vừa đưa lên chạy thành công: mọi thứ vào chỗ (sáu hào đắc vị). Đại Tượng chọn đúng lúc này để khuyên "tư hoạn nhi dự phòng" (nghĩ đến sự cố để phòng trước), và Thoán từ cảnh báo "sơ cát chung loạn". Postmortem, runbook, kế hoạch rollback là cách làm cho thời "Ký Tế" kéo dài.',
+        ],
+      },
+      {
+        tieuDe: 'Tốn: thay đổi từng chút và nhắc lại',
+        noiDung: [
+          'Quẻ Tốn (gió nối gió) với lời "thân mệnh hành sự" là hình ảnh của thay đổi từng bước: rollout dần, giải thích lại cho đến khi hiểu, rồi mới làm diện rộng. Thoán từ Tốn là "tiểu hanh" (hanh thông nhỏ): những thay đổi nhỏ, liên tục, có chủ đích thường bền hơn một lần đại tu.',
+        ],
+      },
+    ],
+    hieuLam: [
+      '"Tri cơ" không phải đoán trước tương lai. Đó là nhìn kỹ hiện tại để thấy cái mới nhú.',
+      'Đề phòng không có nghĩa là sợ hãi tê liệt. Hệ Từ: "cụ dĩ chung thuỷ, kỳ yếu vô cữu" (giữ lòng lo từ đầu đến cuối, cốt để không lỗi).',
+    ],
+    tuNgam: [
+      'Hệ thống hoặc dự án của bạn có "cơ" nào đang hiện ra mà chưa ai hành động?',
+      'Lần "Ký Tế" (thành công) gần nhất, bạn đã chuẩn bị gì cho lúc "chung loạn"?',
+    ],
+    hocTiep: [
+      { label: 'Hệ Từ hạ, chương 5: "tri cơ"', to: '/chu-dich/he-tu#ha-5' },
+      { label: 'Quẻ Ký Tế (63)', to: '/chu-dich/que/63' },
+      { label: 'Finger CPU Lab: chế độ Debug', to: '/finger-cpu/debug-mode' },
+    ],
+  },
+
+  30: {
+    nguyenVan: [
+      {
+        hanzi: '易有聖人之道四焉：以言者尚其辭，以動者尚其變，以制器者尚其象，以卜筮者尚其占。',
+        hanviet: 'Dịch hữu thánh nhân chi đạo tứ yên: dĩ ngôn giả thượng kỳ từ, dĩ động giả thượng kỳ biến, dĩ chế khí giả thượng kỳ tượng, dĩ bốc thệ giả thượng kỳ chiêm.',
+        dich: 'Dịch có bốn điều thuộc đạo thánh nhân: dùng để nói thì chuộng lời; dùng để hành động thì chuộng sự biến; dùng để chế tạo đồ vật thì chuộng hình tượng; dùng để bói toán thì chuộng lời chiêm.',
+        nguon: 'Hệ Từ thượng truyện, chương 10',
+        link: '/chu-dich/he-tu#thuong-10',
+      },
+      {
+        hanzi: '加我數年，五十以學易，可以無大過矣。',
+        hanviet: 'Gia ngã sổ niên, ngũ thập dĩ học Dịch, khả dĩ vô đại quá hĩ.',
+        dich: 'Cho ta thêm mấy năm, đến năm mươi tuổi mà học Dịch, thì có thể không mắc lỗi lớn.',
+        nguon: 'Luận Ngữ, thiên Thuật Nhi (chương 17; có bản đánh số 16)',
+      },
+    ],
+    phan: [
+      {
+        tieuDe: 'Bốn cách dùng Kinh Dịch',
+        noiDung: [
+          'Hệ Từ liệt kê bốn cách dùng: lời (để nói, để nghĩ), biến (để hành động), tượng (để sáng tạo, chế tác), chiêm (để bói). Khoá học này chủ yếu dùng ba cách đầu. Khi ra quyết định, cách thứ hai "thượng kỳ biến" là trọng tâm: không hỏi "quẻ này tốt hay xấu" mà hỏi "cái gì đang biến, biến về đâu, mình nên đi theo hay đón đầu".',
+          'Hệ Từ thượng chương 2 tả thói quen của người học Dịch: "cư tắc quan kỳ tượng nhi ngoạn kỳ từ, động tắc quan kỳ biến nhi ngoạn kỳ chiêm" (lúc ở yên thì xem tượng và nghiền ngẫm lời; lúc hành động thì xem sự biến và nghiền ngẫm lời chiêm). Học khi rảnh, dùng khi cần.',
+        ],
+      },
+      {
+        tieuDe: 'Mục đích cuối cùng: "vô đại quá"',
+        noiDung: [
+          'Khổng Tử nói học Dịch để "không mắc lỗi lớn", không phải để biết trước tương lai hay để luôn thắng. Hệ Từ hạ chương 11 kết luận về đạo của Dịch: "cụ dĩ chung thuỷ, kỳ yếu vô cữu" (giữ lòng lo từ đầu đến cuối, cốt yếu là không lỗi). "Vô cữu" (không lỗi) là chữ xuất hiện gần 100 lần trong kinh văn; Hệ Từ thượng chương 3 giải: "vô cữu giả, thiện bổ quá dã" (vô cữu là khéo sửa lỗi).',
+          'Đó là một mục tiêu khiêm tốn mà thực tế: sai sót thì ai cũng có, cái quý là thấy sớm và sửa kịp.',
+        ],
+      },
+      {
+        tieuDe: 'Sau 30 ngày, học gì tiếp?',
+        noiDung: [
+          'Một: đọc nguyên tác từng quẻ trong mục Chu Dịch Nguyên Tác, mỗi ngày một quẻ, chép lại câu Đại Tượng. Hai: đọc Hệ Từ (24 chương), phần triết lý quan trọng nhất của Thập Dực. Ba: ghi "Quan sát" mỗi ngày, gắn một sự việc thật với một quẻ. Bốn: làm các "Tình huống" để luyện tư duy ra quyết định. Hành trình 30 ngày chỉ là mở cửa.',
+        ],
+      },
+    ],
+    hieuLam: [
+      'Kinh Dịch không đưa ra "đáp án đúng". Nó đưa ra câu hỏi đúng và các khả năng để cân nhắc.',
+      'Câu Luận Ngữ có một dị bản (bản Lỗ Luận) đọc chữ 易 là 亦 ("cũng"); nhưng cách đọc "học Dịch" là cách phổ biến từ thời Hán đến nay.',
+    ],
+    tuNgam: [
+      'Một quyết định bạn sắp đưa ra: thời là gì, vị của bạn là gì, cái gì đang biến?',
+      'Sau 30 ngày, điều gì đã đổi trong cách bạn nhìn sự thay đổi?',
+    ],
+    hocTiep: [
+      { label: 'Chu Dịch Nguyên Tác: 64 quẻ', to: '/chu-dich' },
+      { label: 'Hệ Từ truyện (24 chương)', to: '/chu-dich/he-tu' },
+      { label: 'Quan sát hằng ngày', to: '/observe' },
+      { label: 'Tình huống thực hành', to: '/cases' },
+    ],
+  },
+
 }
