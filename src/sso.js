@@ -105,11 +105,9 @@ export async function getSsoToken() {
   return refreshing
 }
 
-// Đăng xuất khỏi Keycloak (cả các app SSO khác) rồi quay về trang chủ KinhDich.
+// Đăng xuất toàn hệ thống tuandv.id.vn: cổng SSO (/oauth2/logout) xoá cookie chung và kết thúc
+// phiên Keycloak (mọi app SSO, kể cả KinhDich), rồi về trang đăng nhập.
 export function ssoLogout() {
-  const s = load()
   clearSso()
-  const q = new URLSearchParams({ client_id: CLIENT_ID, post_logout_redirect_uri: redirectUri() })
-  if (s?.idToken) q.set('id_token_hint', s.idToken)
-  location.assign(`${OIDC}/logout?${q}`)
+  location.assign('/oauth2/logout')
 }

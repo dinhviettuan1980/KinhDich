@@ -146,7 +146,7 @@ export default function Navbar() {
                       onClick={() => { setProfileOpen(false); logout() }}
                       className="w-full text-left text-sm text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 rounded-lg px-2 py-1.5 transition-colors"
                     >
-                      Đăng xuất
+                      Đăng xuất toàn hệ thống
                     </button>
                   </div>
                 </>
