@@ -35,6 +35,7 @@ export default function Navbar() {
     ] },
     { title: 'Thuật số', links: [
       { to: '/chu-dich/tu-vi', label: '🌌 Lá số Tử Vi' },
+      { to: '/chu-dich/bat-tu', label: '🀄 Tứ Trụ · Bát Tự' },
       { to: '/chu-dich/mai-hoa', label: '🌸 Mai Hoa Dịch Số' },
       { to: '/chu-dich/ky-mon', label: '🧭 Kỳ Môn Độn Giáp' },
       { to: '/chu-dich/xem-ngay', label: '📅 Xem ngày tốt xấu' },

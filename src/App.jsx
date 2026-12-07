@@ -41,6 +41,7 @@ import ChuDichKyMonPage from './pages/ChuDichKyMonPage'
 import ChuDichTuViPage from './pages/ChuDichTuViPage'
 import ChuDichXemNgayPage from './pages/ChuDichXemNgayPage'
 import ChuDichSaoHanPage from './pages/ChuDichSaoHanPage'
+import ChuDichBatTuPage from './pages/ChuDichBatTuPage'
 import { useStore } from './store'
 import { getMe } from './api'
 
@@ -117,6 +118,7 @@ export default function App() {
             <Route path="/chu-dich/tu-vi" element={<ChuDichTuViPage />} />
             <Route path="/chu-dich/xem-ngay" element={<ChuDichXemNgayPage />} />
             <Route path="/chu-dich/sao-han" element={<ChuDichSaoHanPage />} />
+            <Route path="/chu-dich/bat-tu" element={<ChuDichBatTuPage />} />
             <Route path="/additional/chinese/:id" element={<ChineseCharPage />} />
           </Routes>
         </main>
