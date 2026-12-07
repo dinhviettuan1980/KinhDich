@@ -500,7 +500,8 @@ export default function ChuDichTuViPage() {
 
       <p className="text-[11px] text-gray-400 text-center">
         Liên quan: <Link to="/chu-dich/ky-mon" className="text-primary hover:underline">Kỳ Môn Độn Giáp</Link> ·{' '}
-        <Link to="/chu-dich/mai-hoa" className="text-primary hover:underline">Mai Hoa Dịch Số</Link>
+        <Link to="/chu-dich/mai-hoa" className="text-primary hover:underline">Mai Hoa Dịch Số</Link> ·{' '}
+        <Link to={`/chu-dich/xem-ngay${ls ? `?tuoi=${ls.am.year}` : ''}`} className="text-primary hover:underline">Xem ngày tốt xấu{ls ? ' theo tuổi này' : ''}</Link>
       </p>
     </div>
   )
