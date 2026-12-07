@@ -236,7 +236,8 @@ export default function ChuDichKyMonPage() {
 
       <p className="text-[11px] text-gray-400 text-center">
         Liên quan: <Link to="/chu-dich/bat-quai" className="text-primary hover:underline">Bát quái & Lạc Thư</Link> ·{' '}
-        <Link to="/chu-dich/mai-hoa" className="text-primary hover:underline">Mai Hoa Dịch Số</Link>
+        <Link to="/chu-dich/mai-hoa" className="text-primary hover:underline">Mai Hoa Dịch Số</Link> ·{' '}
+        <Link to="/chu-dich/tu-vi" className="text-primary hover:underline">Tử Vi Đẩu Số</Link>
       </p>
     </div>
   )

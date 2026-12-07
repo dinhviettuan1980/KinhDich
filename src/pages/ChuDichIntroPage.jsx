@@ -75,7 +75,11 @@ export default function ChuDichIntroPage() {
         </button>
         <button onClick={() => navigate('/chu-dich/ky-mon')} className="card p-4 text-left hover:ring-2 hover:ring-primary/30 transition-all">
           <div className="text-sm font-bold text-gray-900 dark:text-gray-100">🧭 Kỳ Môn Độn Giáp →</div>
-          <p className="text-xs text-gray-500 dark:text-gray-400 mt-1 leading-relaxed">Tam kỳ, bát môn, cửu tinh; Địa bàn theo 18 cục.</p>
+          <p className="text-xs text-gray-500 dark:text-gray-400 mt-1 leading-relaxed">Tam kỳ, bát môn, cửu tinh; lập bàn theo giờ.</p>
+        </button>
+        <button onClick={() => navigate('/chu-dich/tu-vi')} className="card p-4 text-left hover:ring-2 hover:ring-primary/30 transition-all">
+          <div className="text-sm font-bold text-gray-900 dark:text-gray-100">🌌 Tử Vi Đẩu Số →</div>
+          <p className="text-xs text-gray-500 dark:text-gray-400 mt-1 leading-relaxed">Lập lá số 12 cung theo ngày giờ sinh.</p>
         </button>
       </div>
 

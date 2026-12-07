@@ -1,0 +1,204 @@
+import { useState } from 'react'
+import { Link, useNavigate } from 'react-router-dom'
+import { CHI, CAT, SAT, HANH_SAO, laSoTuDuong, lapLaSo } from '../data/tuVi'
+import { solar2lunar } from '../data/amlich'
+
+// Vị trí 12 cung trên lưới 4×4 (Tỵ góc trên trái, đi thuận chiều kim đồng hồ)
+const O = { 5: [1, 1], 6: [1, 2], 7: [1, 3], 8: [1, 4], 9: [2, 4], 10: [3, 4], 11: [4, 4], 0: [4, 3], 1: [4, 2], 2: [4, 1], 3: [3, 1], 4: [2, 1] }
+const MAU_HANH = { Kim: 'text-gray-500 dark:text-gray-300', Mộc: 'text-emerald-600 dark:text-emerald-400', Thuỷ: 'text-sky-700 dark:text-sky-400', Hoả: 'text-rose-600 dark:text-rose-400', Thổ: 'text-amber-700 dark:text-amber-400' }
+const MAU_HOA = { 'Hoá Lộc': 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300', 'Hoá Quyền': 'bg-indigo-100 text-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-300', 'Hoá Khoa': 'bg-sky-100 text-sky-700 dark:bg-sky-900/40 dark:text-sky-300', 'Hoá Kỵ': 'bg-gray-200 text-gray-700 dark:bg-gray-700 dark:text-gray-200' }
+const GIO = CHI.map((c, i) => `${c} (${String((i * 2 + 23) % 24).padStart(2, '0')}–${String((i * 2 + 1) % 24).padStart(2, '0')}h)`)
+
+function Card({ title, children }) {
+  return (
+    <section className="card p-5 space-y-3">
+      <h2 className="text-sm font-bold text-gray-900 dark:text-gray-100">{title}</h2>
+      <div className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed space-y-2">{children}</div>
+    </section>
+  )
+}
+
+function Sao({ ten, hoa, chinh }) {
+  const mau = chinh ? MAU_HANH[HANH_SAO[ten]] : CAT.has(ten) ? 'text-emerald-600 dark:text-emerald-400' : SAT.has(ten) ? 'text-rose-500' : 'text-gray-500 dark:text-gray-400'
+  return (
+    <div className={chinh ? `font-bold text-[12px] ${mau}` : `text-[10px] ${mau}`}>
+      {ten}
+      {hoa && <span className={`ml-0.5 px-1 rounded text-[9px] font-semibold ${MAU_HOA[hoa]}`}>{hoa.replace('Hoá ', '')}</span>}
+    </div>
+  )
+}
+
+function LaSo({ ls, tuoi }) {
+  return (
+    <div className="overflow-x-auto -mx-2 px-2">
+      <div className="grid grid-cols-4 grid-rows-4 gap-px bg-gray-300 dark:bg-gray-700 border border-gray-300 dark:border-gray-700 min-w-[560px]">
+        {ls.cung.map((c) => {
+          const [r, col] = O[c.chi]
+          const hanNay = tuoi >= c.daiHan && tuoi < c.daiHan + 10
+          return (
+            <div key={c.chi} style={{ gridRow: r, gridColumn: col }}
+              className={`p-1.5 min-h-[150px] flex flex-col ${c.chi === ls.menh ? 'bg-amber-50 dark:bg-amber-900/20' : 'bg-white dark:bg-dark-card'} ${hanNay ? 'ring-2 ring-inset ring-primary' : ''}`}>
+              <div className="flex justify-between items-start text-[10px]">
+                <span className="text-gray-400">{c.can} {CHI[c.chi]}</span>
+                <span className="font-semibold text-gray-500">{c.daiHan}</span>
+              </div>
+              <div className="text-center text-[11px] font-bold uppercase tracking-wide text-gray-800 dark:text-gray-100">
+                {c.ten}{c.than && <span className="ml-1 text-[9px] px-1 rounded bg-primary text-white normal-case">Thân</span>}
+              </div>
+              <div className="text-center my-1 space-y-0.5">
+                {c.chinh.length ? c.chinh.map((s) => <Sao key={s} ten={s} hoa={c.hoa[s]} chinh />) : <div className="text-[10px] text-gray-300 italic">vô chính diệu</div>}
+              </div>
+              <div className="flex-1 grid grid-cols-2 gap-x-1 leading-tight">
+                {c.phu.map((s) => <Sao key={s} ten={s} hoa={c.hoa[s]} />)}
+              </div>
+              <div className="flex justify-between text-[9px] text-gray-400 mt-1">
+                <span>{c.ts}</span>
+                {(c.tuan || c.triet) && <span className="font-bold text-gray-600 dark:text-gray-300">{[c.tuan && 'Tuần', c.triet && 'Triệt'].filter(Boolean).join(' · ')}</span>}
+                <span>{c.bs}</span>
+              </div>
+            </div>
+          )
+        })}
+        <div style={{ gridRow: '2 / 4', gridColumn: '2 / 4' }} className="bg-gray-50 dark:bg-dark-card/60 p-3 text-[11px] text-gray-700 dark:text-gray-300 space-y-1 flex flex-col justify-center">
+          <div className="text-center text-base font-display font-bold text-gray-900 dark:text-gray-100">Lá số Tử Vi</div>
+          <div>Năm <strong>{ls.namCanChi}</strong> · {ls.amDuong}</div>
+          <div>Âm lịch: ngày {ls.am.day} tháng {ls.am.month}{ls.am.leap ? ' (nhuận)' : ''}, giờ {CHI[ls.gio]}</div>
+          <div>Bản mệnh: <strong>{ls.banMenh}</strong></div>
+          <div>Cục: <strong>{ls.tenCuc}</strong> ({ls.napMenh})</div>
+          <div>Mệnh tại <strong>{CHI[ls.menh]}</strong>, Thân tại <strong>{CHI[ls.than]}</strong> ({ls.cung[ls.than].ten})</div>
+          <div>Mệnh chủ: {ls.menhChu} · Thân chủ: {ls.thanChu}</div>
+          <div className="text-gray-400">Đại hạn đi {ls.thuan ? 'thuận' : 'nghịch'}, khởi {ls.cuc} tuổi{tuoi ? ` · năm nay ${tuoi} tuổi (âm)` : ''}</div>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+const homNay = new Date()
+const nayAm = solar2lunar(homNay.getDate(), homNay.getMonth() + 1, homNay.getFullYear())
+
+export default function ChuDichTuViPage() {
+  const navigate = useNavigate()
+  const [cheDo, setCheDo] = useState('duong')
+  const [ngay, setNgay] = useState('1990-05-15')
+  const [gio, setGio] = useState('08:00')
+  const [am, setAm] = useState({ day: 1, month: 1, year: 1990, leap: 0, gio: 0 })
+  const [nam, setNam] = useState(true)
+  const [ls, setLs] = useState(null)
+
+  const lap = () => {
+    if (cheDo === 'duong') {
+      const d = new Date(`${ngay}T${gio || '12:00'}`)
+      if (Number.isNaN(d.getTime())) return
+      setLs(laSoTuDuong(d, nam))
+    } else {
+      const a = { day: +am.day, month: +am.month, year: +am.year, leap: am.leap ? 1 : 0 }
+      setLs({ am: a, ...lapLaSo(a, +am.gio, nam) })
+    }
+  }
+  const tuoi = ls ? nayAm.year - ls.am.year + 1 : 0
+  const input = 'px-3 py-2 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-dark-card text-sm'
+
+  return (
+    <div className="max-w-3xl mx-auto px-4 py-6 space-y-5 animate-fade-in">
+      <button onClick={() => navigate('/chu-dich')} className="text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 text-sm">← Chu Dịch Nguyên Tác</button>
+      <div className="text-center space-y-2">
+        <div className="text-4xl">🌌</div>
+        <h1 className="text-2xl font-display font-bold text-gray-900 dark:text-gray-100">Tử Vi Đẩu Số</h1>
+        <p className="text-sm text-gray-500 dark:text-gray-400 max-w-md mx-auto">
+          Lập lá số theo ngày giờ sinh âm lịch: 12 cung, 14 chính tinh, các phụ tinh chính, tứ hoá, Tuần Triệt, Tràng sinh và đại hạn.
+        </p>
+      </div>
+
+      <div className="card p-4 text-xs text-gray-600 dark:text-gray-400 leading-relaxed">
+        <strong>Quan hệ với Kinh Dịch:</strong> Tử Vi dùng âm dương, ngũ hành, can chi và nạp âm, nhưng <em>không</em> dùng quẻ hay lời quẻ của Chu Dịch.
+        Nó là một môn thuật số riêng, giới thiệu ở đây để người học hiểu bối cảnh văn hoá. Lá số chỉ để tham khảo, không phải lời đoán định.
+      </div>
+
+      <Card title="🧮 Lập lá số">
+        <div className="flex gap-2">
+          {[['duong', 'Ngày dương lịch'], ['am', 'Ngày âm lịch']].map(([k, v]) => (
+            <button key={k} onClick={() => setCheDo(k)}
+              className={`flex-1 py-2 rounded-xl text-sm font-semibold ${cheDo === k ? 'bg-primary text-white' : 'bg-gray-100 dark:bg-dark-card text-gray-600 dark:text-gray-300'}`}>{v}</button>
+          ))}
+        </div>
+        {cheDo === 'duong' ? (
+          <div className="grid grid-cols-2 gap-2">
+            <label className="text-xs text-gray-500 space-y-1"><div>Ngày sinh</div><input type="date" value={ngay} onChange={(e) => setNgay(e.target.value)} className={`${input} w-full`} /></label>
+            <label className="text-xs text-gray-500 space-y-1"><div>Giờ sinh (giờ Việt Nam)</div><input type="time" value={gio} onChange={(e) => setGio(e.target.value)} className={`${input} w-full`} /></label>
+          </div>
+        ) : (
+          <div className="grid grid-cols-3 sm:grid-cols-5 gap-2 items-end">
+            {[['day', 'Ngày', 1, 30], ['month', 'Tháng', 1, 12], ['year', 'Năm', 1900, 2100]].map(([k, l, mi, ma]) => (
+              <label key={k} className="text-xs text-gray-500 space-y-1"><div>{l}</div>
+                <input type="number" min={mi} max={ma} value={am[k]} onChange={(e) => setAm({ ...am, [k]: e.target.value })} className={`${input} w-full`} /></label>
+            ))}
+            <label className="text-xs text-gray-500 space-y-1"><div>Giờ</div>
+              <select value={am.gio} onChange={(e) => setAm({ ...am, gio: e.target.value })} className={`${input} w-full`}>
+                {GIO.map((g, i) => <option key={i} value={i}>{g}</option>)}
+              </select></label>
+            <label className="text-xs text-gray-500 flex items-center gap-1.5 pb-2">
+              <input type="checkbox" checked={!!am.leap} onChange={(e) => setAm({ ...am, leap: e.target.checked })} /> Tháng nhuận</label>
+          </div>
+        )}
+        <div className="flex gap-2 items-center">
+          {[[true, 'Nam'], [false, 'Nữ']].map(([k, v]) => (
+            <button key={v} onClick={() => setNam(k)}
+              className={`px-4 py-2 rounded-xl text-sm font-semibold ${nam === k ? 'bg-amber-500 text-white' : 'bg-gray-100 dark:bg-dark-card text-gray-600 dark:text-gray-300'}`}>{v}</button>
+          ))}
+          <button onClick={lap} className="btn-primary flex-1 text-sm">Lập lá số</button>
+        </div>
+        <p className="text-[11px] text-gray-400">Không cần họ tên. Lá số chỉ tính trong trình duyệt, không gửi hay lưu ở đâu.</p>
+      </Card>
+
+      {ls && (
+        <div className="space-y-2">
+          <LaSo ls={ls} tuoi={tuoi} />
+          <p className="text-[11px] text-gray-400 leading-relaxed">
+            Ô nền vàng là cung Mệnh; ô viền tím là đại hạn đang đi ({tuoi} tuổi âm). Số ở góc phải mỗi cung là tuổi bắt đầu đại hạn.
+            Chính tinh tô màu theo hành (Kim xám, Mộc xanh lá, Thuỷ xanh dương, Hoả đỏ, Thổ nâu); phụ tinh tốt màu xanh, sát tinh màu đỏ.
+            Dưới cùng mỗi cung: vòng Tràng sinh (trái) và vòng Bác sĩ (phải).
+          </p>
+        </div>
+      )}
+
+      <Card title="1. Tử Vi là gì">
+        <p>
+          Tử Vi Đẩu Số tương truyền do Trần Đoàn (Hi Di tiên sinh) đời Tống đặt ra; các sách hiện còn như <em>Tử Vi Đẩu Số toàn thư</em> phần lớn
+          được biên soạn từ đời Minh. Ở Việt Nam, Tử Vi phổ biến rộng, có nhiều sách riêng (của Thiên Lương, Vũ Tài Lục…), và cách an sao có chỗ khác
+          sách Trung Hoa.
+        </p>
+        <p>
+          Lá số gồm 12 cung ứng 12 địa chi, mỗi cung chủ một mặt đời sống (Mệnh, Phụ Mẫu, Phúc Đức, Điền Trạch, Quan Lộc, Nô Bộc, Thiên Di, Tật Ách,
+          Tài Bạch, Tử Tức, Phu Thê, Huynh Đệ). Hơn trăm sao được an vào các cung theo năm, tháng, ngày, giờ sinh; người xem luận từ tổ hợp sao ở cung
+          Mệnh, cung Thân và các cung tam hợp, xung chiếu.
+        </p>
+      </Card>
+
+      <Card title="2. Cách an một lá số (tóm tắt)">
+        <ol className="list-decimal ml-5 space-y-1">
+          <li><strong>An Mệnh, Thân</strong>: từ cung Dần đếm thuận đến tháng sinh; từ đó đếm nghịch theo giờ sinh ra Mệnh, đếm thuận ra Thân.</li>
+          <li><strong>Can các cung</strong> theo “ngũ hổ độn” từ can năm (Giáp, Kỷ khởi Bính Dần…).</li>
+          <li><strong>Cục</strong>: lấy nạp âm của can chi cung Mệnh: Thuỷ nhị, Mộc tam, Kim tứ, Thổ ngũ, Hoả lục cục.</li>
+          <li><strong>Sao Tử Vi</strong> an theo cục và ngày sinh; Thiên Phủ đối xứng với Tử Vi qua trục Dần, Thân. Từ hai sao này an đủ 14 chính tinh.</li>
+          <li><strong>Phụ tinh</strong> an theo năm (Lộc Tồn, Kình, Đà, Khôi, Việt, Mã…), tháng (Tả, Hữu), giờ (Xương, Khúc, Không, Kiếp, Hoả, Linh).</li>
+          <li><strong>Tứ hoá</strong> (Lộc, Quyền, Khoa, Kỵ) theo can năm; <strong>Tuần, Triệt</strong> theo can chi năm.</li>
+          <li><strong>Đại hạn</strong>: khởi ở Mệnh bằng số cục, mỗi cung 10 năm; Dương Nam, Âm Nữ đi thuận, Âm Nam, Dương Nữ đi nghịch.</li>
+        </ol>
+      </Card>
+
+      <Card title="3. Phạm vi của công cụ">
+        <ul className="list-disc ml-5 space-y-1 text-xs">
+          <li>Theo cách an phổ biến ở Việt Nam. Giờ Tý từ 23h tính sang ngày hôm sau; người sinh tháng nhuận thì 15 ngày đầu tính theo tháng đó, từ ngày 16 tính sang tháng sau. Các sách xử lý hai chỗ này không giống nhau.</li>
+          <li>Có 14 chính tinh và khoảng 25 phụ tinh thường dùng nhất. Chưa có độ sáng (miếu, vượng, đắc, hãm), tiểu hạn, lưu niên và các sao nhỏ khác.</li>
+          <li>Đổi âm lịch theo múi giờ Việt Nam (thuật toán Hồ Ngọc Đức). Người sinh ở nơi khác nên đổi sang giờ Việt Nam trước, hoặc nhập thẳng ngày âm.</li>
+        </ul>
+      </Card>
+
+      <p className="text-[11px] text-gray-400 text-center">
+        Liên quan: <Link to="/chu-dich/ky-mon" className="text-primary hover:underline">Kỳ Môn Độn Giáp</Link> ·{' '}
+        <Link to="/chu-dich/mai-hoa" className="text-primary hover:underline">Mai Hoa Dịch Số</Link>
+      </p>
+    </div>
+  )
+}
