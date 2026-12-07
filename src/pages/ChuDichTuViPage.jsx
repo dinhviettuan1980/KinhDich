@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import { CHI, CAT, SAT, HANH_SAO, SANG, doSang, laSoTuDuong, lapLaSo, luuNien } from '../data/tuVi'
 import { solar2lunar } from '../data/amlich'
 import { timCachCuc } from '../data/tuViCachCuc'
+import { moTaNam, soTuoi, nhomTuoi } from '../data/tuoiHop'
 import { CUNG_Y, SAO_Y, HOA_Y, TUAN_TRIET, TRUONG_SINH_Y } from '../data/tuViYNghia'
 
 // Vị trí 12 cung trên lưới 4×4 (Tỵ góc trên trái, đi thuận chiều kim đồng hồ)
@@ -242,6 +243,100 @@ function CachCuc({ ls }) {
   )
 }
 
+const MAU_KET = { emerald: 'text-emerald-600 dark:text-emerald-400', amber: 'text-amber-600 dark:text-amber-400', rose: 'text-rose-600 dark:text-rose-400' }
+
+function TuoiHop({ ls }) {
+  const [muc, setMuc] = useState('cuoi')
+  const [namKia, setNamKia] = useState(ls.am.year + (ls.nam ? 3 : -3))
+  const [namKiaGioi, setNamKiaGioi] = useState(!ls.nam)
+  const cuoi = muc === 'cuoi'
+  const toi = moTaNam(ls.am.year, cuoi ? ls.nam : null)
+  const g = nhomTuoi(toi.chi)
+  const ten = (ds) => ds.map((z) => CHI[z]).join(', ')
+  const nk = Number(namKia)
+  const kia = nk > 1800 && nk < 2200 ? moTaNam(nk, cuoi ? (namKiaGioi) : null) : null
+  const so = kia ? soTuoi(toi, kia) : null
+  const bang = []
+  for (let y = ls.am.year - 12; y <= ls.am.year + 12; y++) {
+    const k = moTaNam(y, cuoi ? !ls.nam : null)
+    bang.push({ k, so: soTuoi(toi, k) })
+  }
+  const nut = (on) => `px-3 py-1.5 rounded-xl text-xs font-semibold ${on ? 'bg-primary text-white' : 'bg-gray-100 dark:bg-dark-card text-gray-600 dark:text-gray-300'}`
+  return (
+    <section className="card p-5 space-y-4">
+      <h2 className="text-sm font-bold text-gray-900 dark:text-gray-100">💞 Tuổi hợp và xung</h2>
+      <div className="text-xs text-gray-700 dark:text-gray-300 space-y-1">
+        <p>
+          Tuổi <strong>{toi.canChi}</strong> ({ls.am.year}) · mệnh <strong>{toi.napAm}</strong>
+          {cuoi && <> · cung phi <strong>{toi.quai}</strong> ({toi.nhom})</>}
+        </p>
+        <ul className="list-disc ml-5 space-y-0.5">
+          <li>Tam hợp: <strong className="text-emerald-600">{ten(g.tamHop)}</strong> · Lục hợp: <strong className="text-emerald-600">{CHI[g.lucHop]}</strong></li>
+          <li>Lục xung: <strong className="text-rose-600">{CHI[g.xung]}</strong> · Lục hại: <strong className="text-rose-500">{CHI[g.hai]}</strong>
+            {g.hinh.length > 0 && <> · Tương hình: <strong className="text-rose-500">{ten(g.hinh)}</strong></>}{g.tuHinh && <> · {CHI[toi.chi]} tự hình</>}</li>
+          <li>Tứ hành xung (nhóm bốn tuổi hay xung nhau): {ten(g.tuHanhXung)}</li>
+        </ul>
+      </div>
+
+      <div className="flex gap-2 items-center">
+        <span className="text-xs text-gray-500">Xem để:</span>
+        <button className={nut(cuoi)} onClick={() => setMuc('cuoi')}>Kết hôn</button>
+        <button className={nut(!cuoi)} onClick={() => setMuc('lam')}>Làm ăn, kết bạn</button>
+        <span className="text-[11px] text-gray-400">{cuoi ? 'xét cả cung phi bát trạch' : 'không xét cung phi'}</span>
+      </div>
+
+      <div className="rounded-xl border border-gray-100 dark:border-gray-800 p-3 space-y-2">
+        <div className="flex flex-wrap gap-2 items-center text-sm">
+          <span className="text-xs text-gray-500">So với người sinh năm (âm lịch)</span>
+          <input type="number" value={namKia} onChange={(e) => setNamKia(e.target.value)}
+            className="w-24 px-2 py-1 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-dark-card text-sm text-center" />
+          {cuoi && [[true, 'Nam'], [false, 'Nữ']].map(([v, l]) => (
+            <button key={l} onClick={() => setNamKiaGioi(v)} className={nut(namKiaGioi === v)}>{l}</button>
+          ))}
+        </div>
+        {so && (
+          <div className="space-y-2">
+            <div className="text-sm">
+              {toi.canChi} ({toi.napAm}{cuoi ? `, ${toi.quai}` : ''}) với <strong>{kia.canChi}</strong> ({kia.napAm}{cuoi ? `, ${kia.quai}` : ''}):{' '}
+              <strong className={MAU_KET[so.mau]}>{so.ket}</strong> <span className="text-xs text-gray-400">({so.tong > 0 ? '+' : ''}{so.tong} điểm)</span>
+            </div>
+            <ul className="space-y-1">
+              {so.muc.map((m, i) => (
+                <li key={i} className="text-xs text-gray-700 dark:text-gray-300 flex gap-2">
+                  <span className={`w-8 text-right font-bold shrink-0 ${m.diem > 0 ? 'text-emerald-600' : m.diem < 0 ? 'text-rose-600' : 'text-gray-400'}`}>{m.diem > 0 ? '+' : ''}{m.diem}</span>
+                  <span><strong>{m.nhom} · {m.ten}</strong>: {m.y}</span>
+                </li>
+              ))}
+              {so.muc.every((m) => m.nhom !== 'Địa chi') && <li className="text-xs text-gray-400 ml-10">Địa chi: không hợp, không xung.</li>}
+            </ul>
+          </div>
+        )}
+      </div>
+
+      <div>
+        <div className="text-xs text-gray-500 mb-1">Bảng nhanh các tuổi quanh năm sinh ({cuoi ? `người ${ls.nam ? 'nữ' : 'nam'}` : 'không phân nam nữ'}):</div>
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-1">
+          {bang.map(({ k, so: x }) => (
+            <button key={k.nam} onClick={() => { setNamKia(k.nam); setNamKiaGioi(!ls.nam) }}
+              className={`text-left rounded-lg px-2 py-1 text-[11px] border ${k.nam === nk ? 'border-primary' : 'border-gray-100 dark:border-gray-800'} hover:border-primary/50`}>
+              <div className="font-semibold text-gray-800 dark:text-gray-200">{k.nam} · {k.canChi}</div>
+              <div className={MAU_KET[x.mau]}>{x.ket} ({x.tong > 0 ? '+' : ''}{x.tong})</div>
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <p className="text-[11px] text-gray-400 italic leading-relaxed">
+        Cách xét: địa chi (tam hợp, lục hợp +2; lục xung −2; lục hại, tương hình −1), thiên can (ngũ hợp +1, tương xung −1), ngũ hành nạp âm (tương sinh +2,
+        cùng hành +1, tương khắc −2) và khi xem kết hôn thì thêm cung phi bát trạch (Sinh Khí, Thiên Y, Diên Niên +2, Phục Vị +1; Lục Sát, Hoạ Hại −1; Tuyệt
+        Mệnh, Ngũ Quỷ −2). Điểm chỉ để tóm tắt cho dễ so; các sách không có thang điểm chung, và còn những ngoại lệ như “khắc mà thành” trong nạp âm
+        chưa xét. Năm sinh phải là năm âm lịch (người sinh trước Tết tính theo năm trước). Tuổi hợp hay xung không quyết định được hạnh phúc hay thành bại;
+        hiểu và tôn trọng nhau mới là chính.
+      </p>
+    </section>
+  )
+}
+
 const homNay = new Date()
 const nayAm = solar2lunar(homNay.getDate(), homNay.getMonth() + 1, homNay.getFullYear())
 
@@ -279,7 +374,7 @@ export default function ChuDichTuViPage() {
         <div className="text-4xl">🌌</div>
         <h1 className="text-2xl font-display font-bold text-gray-900 dark:text-gray-100">Tử Vi Đẩu Số</h1>
         <p className="text-sm text-gray-500 dark:text-gray-400 max-w-md mx-auto">
-          Lập lá số theo ngày giờ sinh âm lịch: 12 cung, 14 chính tinh, các phụ tinh chính, độ sáng miếu hãm, tứ hoá, Tuần Triệt, Tràng sinh, đại hạn, tiểu hạn, lưu niên, lưu đại hạn, nguyệt hạn, kèm luận giải cung và cách cục.
+          Lập lá số theo ngày giờ sinh âm lịch: 12 cung, 14 chính tinh, các phụ tinh chính, độ sáng miếu hãm, tứ hoá, Tuần Triệt, Tràng sinh, đại hạn, tiểu hạn, lưu niên, lưu đại hạn, nguyệt hạn, kèm luận giải cung, cách cục và xem tuổi hợp xung.
         </p>
       </div>
 
@@ -347,6 +442,7 @@ export default function ChuDichTuViPage() {
       )}
 
       {ls && <CachCuc ls={ls} />}
+      {ls && <TuoiHop key={`${ls.am.year}-${ls.nam}`} ls={ls} />}
       {ls && chon != null && <LuanGiai ls={ls} ln={ln} chi={chon} />}
 
       <Card title="1. Tử Vi là gì">

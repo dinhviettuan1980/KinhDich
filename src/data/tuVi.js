@@ -8,6 +8,11 @@ const NAP_AM = ['Hải Trung Kim', 'Lư Trung Hoả', 'Đại Lâm Mộc', 'Lộ
   'Bạch Lạp Kim', 'Dương Liễu Mộc', 'Tuyền Trung Thuỷ', 'Ốc Thượng Thổ', 'Tích Lịch Hoả', 'Tùng Bách Mộc', 'Trường Lưu Thuỷ', 'Sa Trung Kim',
   'Sơn Hạ Hoả', 'Bình Địa Mộc', 'Bích Thượng Thổ', 'Kim Bạch Kim', 'Phú Đăng Hoả', 'Thiên Hà Thuỷ', 'Đại Dịch Thổ', 'Thoa Xuyến Kim',
   'Tang Đố Mộc', 'Đại Khê Thuỷ', 'Sa Trung Thổ', 'Thiên Thượng Hoả', 'Thạch Lựu Mộc', 'Đại Hải Thuỷ']
+// Nạp âm của một năm âm lịch
+export function napAm(year) {
+  const c = (year + 6) % 10, z = (year + 8) % 12
+  for (let i = 0; i < 60; i++) if (i % 10 === c && i % 12 === z) return NAP_AM[Math.floor(i / 2)]
+}
 const CUC = { Thuỷ: [2, 'Thuỷ nhị cục'], Mộc: [3, 'Mộc tam cục'], Kim: [4, 'Kim tứ cục'], Thổ: [5, 'Thổ ngũ cục'], Hoả: [6, 'Hoả lục cục'] }
 export const HANH_SAO = {
   'Tử Vi': 'Thổ', 'Thiên Cơ': 'Mộc', 'Thái Dương': 'Hoả', 'Vũ Khúc': 'Kim', 'Thiên Đồng': 'Thuỷ', 'Liêm Trinh': 'Hoả', 'Thiên Phủ': 'Thổ',
