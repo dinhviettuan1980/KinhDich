@@ -1,6 +1,5 @@
 import { useEffect, useState, useCallback } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
-import { useStore } from '../store'
 import {
   fetchHantuList, fetchHantu, fetchHantuQuiz,
   fetchHantuProgress, fetchHantuStats, fetchDailyHantu,
@@ -698,8 +697,7 @@ const TABS = [
 export default function ChineseCharPage() {
   const { id } = useParams()
   const navigate = useNavigate()
-  const { lens } = useStore()
-  const showIT = lens === 'tech'
+  const showIT = false
 
   const [tab, setTab] = useState('daily')
   const [selectedId, setSelectedId] = useState(id ? Number(id) : null)
@@ -730,11 +728,6 @@ export default function ChineseCharPage() {
             <p className="text-xs text-gray-400">Học nhận diện 200 chữ Hán cốt lõi — không cần ghi nhớ, chỉ cần gặp đủ nhiều lần</p>
           </div>
         </div>
-        {!showIT && (
-          <div className="text-xs text-gray-400 bg-gray-50 dark:bg-dark-card px-2 py-1 rounded-lg">
-            💡 Đổi lens → <span className="font-medium text-blue-500">💻 CNTT</span> để xem ví dụ kỹ thuật
-          </div>
-        )}
       </div>
 
       {selectedId ? (

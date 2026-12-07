@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
 import { fetchLesson, saveReflection } from '../api'
-import { useStore, LEVEL_COLORS, LEVEL_NAMES, LENS } from '../store'
+import { LEVEL_COLORS, LEVEL_NAMES, LENS } from '../store'
 import { AllTrigrams, HexagramSVG } from '../components/HexagramSVG'
 import ReadAloudButton from '../components/ReadAloudButton'
 
@@ -24,7 +24,6 @@ const ACCENT = { life: 'border-emerald-400', business: 'border-amber-400', tech:
 export default function LearnPage() {
   const { day } = useParams()
   const navigate = useNavigate()
-  const { lens } = useStore()
   const [lesson, setLesson] = useState(null)
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState(null)
@@ -63,9 +62,9 @@ export default function LearnPage() {
   const colors = LEVEL_COLORS[lesson.level] || LEVEL_COLORS[1]
   const dayNum = Number(day)
 
-  // Ví dụ theo lens: primary mở sẵn, hai góc còn lại trong accordion
+  // Ví dụ đời thường mở sẵn; ví dụ kinh doanh, công nghệ trong accordion
   const exampleText = { life: lesson.realExample, business: lesson.businessExample, tech: lesson.techExample }
-  const activeLens = lens || 'life'
+  const activeLens = 'life'
   const others = ['life', 'business', 'tech'].filter((k) => k !== activeLens && exampleText[k])
 
   const handleSaveReflection = async () => {
@@ -149,7 +148,7 @@ export default function LearnPage() {
             onClick={() => setShowOthers((v) => !v)}
             className="w-full flex items-center justify-between px-4 py-2.5 rounded-xl bg-gray-50 dark:bg-dark-card text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-dark-border transition-colors"
           >
-            <span>👓 Xem góc nhìn khác ({others.map((k) => LENS[k].icon).join(' ')})</span>
+            <span>💡 Xem thêm ví dụ ({others.map((k) => LENS[k].label).join(', ')})</span>
             <span className={`transition-transform ${showOthers ? 'rotate-180' : ''}`}>▾</span>
           </button>
           {showOthers && (

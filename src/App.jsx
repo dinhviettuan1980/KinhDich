@@ -1,7 +1,6 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import { useEffect } from 'react'
 import Navbar from './components/Navbar'
-import LensOnboarding from './components/LensOnboarding'
 import Dashboard from './pages/Dashboard'
 import LearnPage from './pages/LearnPage'
 import QuizPage from './pages/QuizPage'
@@ -46,7 +45,7 @@ import { useStore } from './store'
 import { getMe } from './api'
 
 export default function App() {
-  const { darkMode, loadLens, lensReady, lensChosen, user, logout, initSsoAuth } = useStore()
+  const { darkMode, loadLens, user, logout, initSsoAuth } = useStore()
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', darkMode)
@@ -121,7 +120,6 @@ export default function App() {
             <Route path="/additional/chinese/:id" element={<ChineseCharPage />} />
           </Routes>
         </main>
-        {lensReady && !lensChosen && <LensOnboarding />}
       </div>
     </BrowserRouter>
   )
