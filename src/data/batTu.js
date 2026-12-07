@@ -133,3 +133,106 @@ export const THAP_THAN_Y = {
   'Thiên Ấn': 'Sinh ta, cùng âm dương: học thuật riêng, huyền học, trực giác, cô độc (còn gọi Kiêu thần).',
   'Chính Ấn': 'Sinh ta, khác âm dương: mẹ, học vấn chính quy, sự che chở, bằng cấp, danh tiếng.',
 }
+
+// ---------------- Thần sát ----------------
+// Thiên Ất quý nhân theo can ngày: "Giáp Mậu Canh ngưu dương, Ất Kỷ thử hầu hương,
+// Bính Đinh trư kê vị, Nhâm Quý thố xà tàng, Lục Tân phùng mã hổ"
+const QUY_NHAN = [[1, 7], [0, 8], [11, 9], [11, 9], [1, 7], [0, 8], [1, 7], [2, 6], [3, 5], [3, 5]]
+const VAN_XUONG = [5, 6, 8, 9, 8, 9, 11, 0, 2, 3]
+const LOC = [2, 3, 5, 6, 5, 6, 8, 9, 11, 0]
+const DUONG_NHAN = { 0: 3, 2: 6, 4: 6, 6: 9, 8: 0 }
+// Theo nhóm tam hợp của chi (năm hoặc ngày): nhóm = z % 4 → Thân Tý Thìn(0), Tỵ Dậu Sửu(1), Dần Ngọ Tuất(2), Hợi Mão Mùi(3)
+const DICH_MA = [2, 11, 8, 5], DAO_HOA = [9, 6, 3, 0], HOA_CAI = [4, 1, 10, 7], KIEP_SAT = [5, 2, 11, 8]
+const KHOI_CUONG = ['Canh Thìn', 'Canh Tuất', 'Nhâm Thìn', 'Mậu Tuất']
+
+export const THAN_SAT_Y = {
+  'Thiên Ất quý nhân': 'Cát thần hàng đầu: gặp khó có người giúp, được quý nhân nâng đỡ, hoá giải hung sự.',
+  'Văn Xương': 'Thông minh, ham học, giỏi chữ nghĩa, thi cử thuận.',
+  'Lộc thần': 'Can ngày có "lộc" ở chi (Lâm quan): có gốc rễ, tự lập, cơm áo đủ đầy.',
+  'Dương nhận': 'Can dương quá vượng ở chi (Đế vượng): cương mãnh, quyết đoán, dễ nóng nảy, va chạm; cần Quan Sát chế.',
+  'Dịch mã': 'Di chuyển, thay đổi, đi xa, bôn ba; gặp cát thì thăng tiến nhờ đổi chỗ.',
+  'Đào hoa': 'Duyên dáng, có sức hút, giao thiệp rộng, nghệ thuật; nhiều thì dễ vướng chuyện tình cảm.',
+  'Hoa cái': 'Thiên hướng nghệ thuật, tôn giáo, triết học; thích yên tĩnh, đôi khi cô độc.',
+  'Kiếp sát': 'Hung thần: dễ gặp tổn thất, tranh đoạt bất ngờ; nếu có cát thần đi kèm thì thành người mưu lược, quyết liệt.',
+  'Khôi Cương': 'Trụ ngày là Canh Thìn, Canh Tuất, Nhâm Thìn hoặc Mậu Tuất: tính cương cường, thông minh, có uy; kỵ gặp xung phá.',
+}
+
+export function thanSat(r) {
+  const n = r.nhat, tru = r.tru, kq = []
+  const tim = (ten, chi, goc) => {
+    const o = tru.filter((p) => p.z === chi).map((p) => p.ten)
+    if (o.length) kq.push({ ten, chi: CHI[chi], tru: o, goc })
+  }
+  QUY_NHAN[n].forEach((z) => tim('Thiên Ất quý nhân', z, 'can ngày'))
+  tim('Văn Xương', VAN_XUONG[n], 'can ngày')
+  tim('Lộc thần', LOC[n], 'can ngày')
+  if (n in DUONG_NHAN) tim('Dương nhận', DUONG_NHAN[n], 'can ngày')
+  for (const [goc, z0] of [['chi năm', tru[0].z], ['chi ngày', tru[2].z]]) {
+    const g = z0 % 4
+    tim('Dịch mã', DICH_MA[g], goc); tim('Đào hoa', DAO_HOA[g], goc)
+    tim('Hoa cái', HOA_CAI[g], goc); tim('Kiếp sát', KIEP_SAT[g], goc)
+  }
+  if (KHOI_CUONG.includes(`${tru[2].can} ${tru[2].chi}`)) kq.push({ ten: 'Khôi Cương', chi: tru[2].chi, tru: ['Ngày'], goc: 'trụ ngày' })
+  // Gộp trùng (cùng sao, cùng chi, tính từ cả năm lẫn ngày)
+  const gop = new Map()
+  for (const x of kq) {
+    const k = x.ten + x.chi
+    if (gop.has(k)) { const y = gop.get(k); if (!y.goc.includes(x.goc)) y.goc += ', ' + x.goc } else gop.set(k, { ...x })
+  }
+  return [...gop.values()]
+}
+
+// ---------------- Quan hệ can chi ----------------
+const HOP_HOA = ['Thổ', 'Kim', 'Thuỷ', 'Mộc', 'Hoả'] // Giáp-Kỷ, Ất-Canh, Bính-Tân, Đinh-Nhâm, Mậu-Quý
+const lucHopHoa = (a, b) => ({ '0-1': 'Thổ', '2-11': 'Mộc', '3-10': 'Hoả', '4-9': 'Kim', '5-8': 'Thuỷ', '6-7': 'Hoả/Thổ' })[`${Math.min(a, b)}-${Math.max(a, b)}`]
+const TAM_HOP = [[[8, 0, 4], 'Thuỷ'], [[5, 9, 1], 'Kim'], [[2, 6, 10], 'Hoả'], [[11, 3, 7], 'Mộc']]
+const TAM_HOI = [[[2, 3, 4], 'Mộc', 'Đông'], [[5, 6, 7], 'Hoả', 'Nam'], [[8, 9, 10], 'Kim', 'Tây'], [[11, 0, 1], 'Thuỷ', 'Bắc']]
+const PHA = ['0-9', '3-6', '5-8', '2-11', '1-4', '7-10']
+
+export const QUAN_HE_Y = {
+  'Ngũ hợp': 'Hai can hợp nhau: gắn bó, kéo nhau lại; có thể "hợp hoá" thành hành mới nếu lệnh tháng trợ.',
+  'Can xung': 'Hai can cách 7 ngôi (dương khắc dương, âm khắc âm): va chạm, giằng co trong việc thể hiện ra ngoài.',
+  'Lục hợp': 'Hai chi hợp: hoà thuận, có người giúp, việc dễ kết nối.',
+  'Lục xung': 'Hai chi đối nhau: biến động, thay đổi, chia lìa; xung trụ ngày–tháng hay trụ năm–ngày thường được chú ý nhất.',
+  'Lục hại': 'Hai chi hại nhau (vì xung phá chi hợp của nhau): ngấm ngầm tổn hại, hiểu lầm, thị phi.',
+  'Tương phá': 'Hai chi phá nhau: việc dễ dở dang, hao tổn nhỏ.',
+  'Tam hình': 'Hình phạt: Dần–Tỵ–Thân (vô ân), Sửu–Tuất–Mùi (cậy thế), Tý–Mão (vô lễ). Dễ kiện tụng, va chạm, tai nạn nhỏ.',
+  'Tự hình': 'Thìn, Ngọ, Dậu, Hợi gặp chính nó: tự làm khó mình, nội tâm giằng co.',
+  'Tam hợp cục': 'Ba chi hợp thành một cục ngũ hành mạnh, làm hành đó nổi trội trong lá số.',
+  'Bán hợp': 'Hai trong ba chi của tam hợp (có chi giữa): lực hợp nửa phần.',
+  'Tam hội': 'Ba chi cùng phương hội lại: lực ngũ hành rất mạnh, mạnh hơn tam hợp.',
+}
+
+// ds: [{ten, c, z}] — các trụ cần xét (có thể thêm đại vận, lưu niên)
+export function quanHe(ds) {
+  const kq = []
+  const them = (loai, tru, chu, hoa) => kq.push({ loai, tru, chu, hoa })
+  for (let i = 0; i < ds.length; i++) for (let j = i + 1; j < ds.length; j++) {
+    const a = ds[i], b = ds[j], tr = [a.ten, b.ten]
+    const dc = (b.c - a.c + 10) % 10, dz = (b.z - a.z + 12) % 12
+    if (dc === 5) them('Ngũ hợp', tr, `${CAN[a.c]}–${CAN[b.c]}`, HOP_HOA[Math.min(a.c, b.c) % 5])
+    if (dc === 6 || dc === 4) { const lo = Math.min(a.c, b.c), hi = Math.max(a.c, b.c); if (hi - lo === 6 && lo < 4) them('Can xung', tr, `${CAN[a.c]}–${CAN[b.c]}`) }
+    if ((a.z + b.z) % 12 === 1) them('Lục hợp', tr, `${CHI[a.z]}–${CHI[b.z]}`, lucHopHoa(a.z, b.z))
+    if (dz === 6) them('Lục xung', tr, `${CHI[a.z]}–${CHI[b.z]}`)
+    if ((a.z + b.z) % 12 === 7) them('Lục hại', tr, `${CHI[a.z]}–${CHI[b.z]}`)
+    if (PHA.includes(`${Math.min(a.z, b.z)}-${Math.max(a.z, b.z)}`)) them('Tương phá', tr, `${CHI[a.z]}–${CHI[b.z]}`)
+    if (a.z === b.z && [4, 6, 9, 11].includes(a.z)) them('Tự hình', tr, `${CHI[a.z]}–${CHI[b.z]}`)
+    const cap = [a.z, b.z].sort((x, y) => x - y).join('-')
+    if (cap === '0-3') them('Tam hình', tr, 'Tý–Mão (vô lễ)')
+  }
+  // Hình ba chi và tam hợp / tam hội
+  const co = (z) => ds.filter((p) => p.z === z).map((p) => p.ten)
+  for (const [bo, ten] of [[[2, 5, 8], 'Dần–Tỵ–Thân (vô ân)'], [[1, 10, 7], 'Sửu–Tuất–Mùi (cậy thế)']]) {
+    const g = bo.filter((z) => co(z).length)
+    if (g.length >= 2) them('Tam hình', g.flatMap(co), g.length === 3 ? ten : `${g.map((z) => CHI[z]).join('–')} (thuộc ${ten.split(' ')[0]})`)
+  }
+  for (const [bo, hanh] of TAM_HOP) {
+    const g = bo.filter((z) => co(z).length)
+    if (g.length === 3) them('Tam hợp cục', g.flatMap(co), bo.map((z) => CHI[z]).join('–'), hanh)
+    else if (g.length === 2 && g.includes(bo[1])) them('Bán hợp', g.flatMap(co), g.map((z) => CHI[z]).join('–'), hanh)
+  }
+  for (const [bo, hanh, phuong] of TAM_HOI) {
+    if (bo.every((z) => co(z).length)) them('Tam hội', bo.flatMap(co), `${bo.map((z) => CHI[z]).join('–')} (phương ${phuong})`, hanh)
+  }
+  return kq
+}

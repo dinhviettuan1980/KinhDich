@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
-import { lapTuTru, truNam, HANH, hanhCan, HANH_CHI, NHAT_CHU_Y, THAP_THAN_Y, CHI } from '../data/batTu'
+import { lapTuTru, truNam, HANH, hanhCan, HANH_CHI, NHAT_CHU_Y, THAP_THAN_Y, CHI, thanSat, THAN_SAT_Y, quanHe, QUAN_HE_Y } from '../data/batTu'
 
 const MAU_HANH = [
   'text-emerald-600 dark:text-emerald-400',
@@ -113,6 +113,56 @@ function NguHanh({ r }) {
   )
 }
 
+const HOP = new Set(['Ngũ hợp', 'Lục hợp', 'Tam hợp cục', 'Bán hợp', 'Tam hội'])
+function DongQuanHe({ q }) {
+  const hop = HOP.has(q.loai)
+  return (
+    <li className="flex gap-2 items-start">
+      <span className={`flex-shrink-0 text-[11px] font-bold px-2 py-0.5 rounded-full ${hop ? 'bg-emerald-50 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-300' : 'bg-rose-50 text-rose-700 dark:bg-rose-900/30 dark:text-rose-300'}`}>{q.loai}</span>
+      <span>
+        <strong>{q.chu}</strong>{q.hoa ? <> → hoá {q.hoa}</> : null}{' '}
+        <span className="text-gray-500 dark:text-gray-400">({[...new Set(q.tru)].map((t) => /^\d/.test(t) ? `năm ${t}` : t.startsWith('Vận') ? 'đại vận' : `trụ ${t}`).join(' · ')})</span>
+      </span>
+    </li>
+  )
+}
+
+function ThanSat({ r }) {
+  const ds = thanSat(r)
+  return (
+    <Card title="✨ Thần sát">
+      {ds.length === 0 ? <p>Không có thần sát nào trong bảng tra cơ bản rơi vào tứ trụ này.</p> : (
+        <ul className="space-y-2">
+          {ds.map((t) => (
+            <li key={t.ten + t.chi}>
+              <strong>{t.ten}</strong> tại <strong>{t.chi}</strong> <span className="text-gray-500 dark:text-gray-400">(trụ {t.tru.join(', ')} · tra theo {t.goc})</span>
+              <div className="text-gray-600 dark:text-gray-400 text-xs">{THAN_SAT_Y[t.ten]}</div>
+            </li>
+          ))}
+        </ul>
+      )}
+      <p className="text-xs text-gray-500 dark:text-gray-400">
+        Tra theo can ngày: Thiên Ất quý nhân, Văn Xương, Lộc thần, Dương nhận (chỉ can dương). Tra theo chi năm và chi ngày (nhóm tam hợp): Dịch mã, Đào hoa, Hoa cái, Kiếp sát. Thần sát chỉ là phần phụ; Tử Bình chân thuyên coi trọng cách cục và ngũ hành hơn.
+      </p>
+    </Card>
+  )
+}
+
+function QuanHe({ r }) {
+  const ds = quanHe(r.tru)
+  const loai = [...new Set(ds.map((q) => q.loai))]
+  return (
+    <Card title="🔗 Hợp – xung – hình – hại giữa bốn trụ">
+      {ds.length === 0 ? <p>Bốn trụ không có hợp, xung, hình, hại, phá nào đáng kể với nhau: lá số khá "tĩnh".</p> : <ul className="space-y-1.5">{ds.map((q, i) => <DongQuanHe key={i} q={q} />)}</ul>}
+      {loai.length > 0 && (
+        <div className="text-xs text-gray-500 dark:text-gray-400 space-y-1 pt-1">
+          {loai.map((l) => <div key={l}><strong>{l}</strong>: {QUAN_HE_Y[l]}</div>)}
+        </div>
+      )}
+    </Card>
+  )
+}
+
 function DaiVan({ r, namNay }) {
   const hienTai = r.daiVan.findIndex((v, i) => namNay >= v.nam && (i === r.daiVan.length - 1 || namNay < r.daiVan[i + 1].nam))
   const ln = truNam(namNay, r.nhat)
@@ -138,6 +188,17 @@ function DaiVan({ r, namNay }) {
         <strong className={MAU_HANH[HANH_CHI[ln.z]]}>{ln.chi}</strong>, can năm là <strong>{ln.than}</strong> của Nhật chủ.
         {hienTai >= 0 && <> Đang ở vận {r.daiVan[hienTai].can} {r.daiVan[hienTai].chi} ({r.daiVan[hienTai].than}).</>}
       </p>
+      {(() => {
+        const them = [ln, ...(hienTai >= 0 ? [r.daiVan[hienTai]] : [])].map((x) => x.ten)
+        const ds = quanHe([...r.tru, ln, ...(hienTai >= 0 ? [r.daiVan[hienTai]] : [])])
+          .filter((q) => q.tru.some((t) => them.includes(t)))
+        return ds.length > 0 && (
+          <div>
+            <div className="text-xs font-semibold text-gray-500 dark:text-gray-400 mb-1">Đại vận hiện tại và năm {namNay} tác động vào lá số:</div>
+            <ul className="space-y-1.5 text-xs">{ds.map((q, i) => <DongQuanHe key={i} q={q} />)}</ul>
+          </div>
+        )
+      })()}
     </Card>
   )
 }
@@ -225,6 +286,8 @@ export default function ChuDichBatTuPage() {
             })()}
           </Card>
 
+          <ThanSat r={r} />
+          <QuanHe r={r} />
           <DaiVan r={r} namNay={namNay} />
         </>
       )}
