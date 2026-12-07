@@ -41,6 +41,19 @@ export const VIEC = {
   'Chữa bệnh': ['Trừ', 'Phá'],
 }
 
+// Nhị thập bát tú: tên, thất diệu, con vật, tốt/xấu. Sao của ngày = (JDN + 11) mod 28, bắt đầu từ Giác.
+// Kiểm chứng: sao thuộc Nhật luôn rơi Chủ nhật, Nguyệt thứ Hai… (thất diệu khớp thứ trong tuần).
+export const TU = [
+  ['Giác', 'Mộc', 'Giao', true], ['Cang', 'Kim', 'Long', false], ['Đê', 'Thổ', 'Lạc', false], ['Phòng', 'Nhật', 'Thố', true],
+  ['Tâm', 'Nguyệt', 'Hồ', false], ['Vĩ', 'Hoả', 'Hổ', true], ['Cơ', 'Thuỷ', 'Báo', true], ['Đẩu', 'Mộc', 'Giải', true],
+  ['Ngưu', 'Kim', 'Ngưu', false], ['Nữ', 'Thổ', 'Bức', false], ['Hư', 'Nhật', 'Thử', false], ['Nguy', 'Nguyệt', 'Yến', false],
+  ['Thất', 'Hoả', 'Trư', true], ['Bích', 'Thuỷ', 'Du', true], ['Khuê', 'Mộc', 'Lang', false], ['Lâu', 'Kim', 'Cẩu', true],
+  ['Vị', 'Thổ', 'Trĩ', true], ['Mão', 'Nhật', 'Kê', false], ['Tất', 'Nguyệt', 'Ô', true], ['Chuỷ', 'Hoả', 'Hầu', false],
+  ['Sâm', 'Thuỷ', 'Viên', true], ['Tỉnh', 'Mộc', 'Hãn', true], ['Quỷ', 'Kim', 'Dương', false], ['Liễu', 'Thổ', 'Chương', false],
+  ['Tinh', 'Nhật', 'Mã', false], ['Trương', 'Nguyệt', 'Lộc', true], ['Dực', 'Hoả', 'Xà', false], ['Chẩn', 'Thuỷ', 'Dẫn', true],
+]
+export const PHUONG_TU = ['Đông (Thanh Long)', 'Bắc (Huyền Vũ)', 'Tây (Bạch Hổ)', 'Nam (Chu Tước)']
+
 const HY_THAN = ['Đông Bắc', 'Tây Bắc', 'Tây Nam', 'Chính Nam', 'Đông Nam'] // Giáp Kỷ, Ất Canh, Bính Tân, Đinh Nhâm, Mậu Quý
 const TAI_THAN = ['Đông Nam', 'Đông Nam', 'Chính Đông', 'Chính Đông', 'Chính Bắc', 'Chính Nam', 'Tây Nam', 'Tây Nam', 'Chính Tây', 'Tây Bắc']
 const DUONG_CONG = { 1: [13], 2: [11], 3: [9], 4: [7], 5: [5], 6: [3], 7: [8, 29], 8: [27], 9: [25], 10: [23], 11: [21], 12: [19] }
@@ -67,10 +80,12 @@ export function xemNgay(y, m, d, chiTuoi = null) {
   if (!am.leap && DUONG_CONG[am.month].includes(am.day)) ky.push(['Dương công kỵ nhật', 'Một trong 13 ngày kỵ của Dương Công: tránh khởi công, cưới hỏi, xuất hành xa.'])
   const xung = chiTuoi != null && (chi - chiTuoi + 12) % 12 === 6
   const gioHoangDao = CHI.map((_, z) => z).filter((z) => thanCua(chi, z)[1])
-  const diem = (than[1] ? 1 : -1) + (truc.tot ? 1 : -1) - ky.length * 1 - (xung ? 2 : 0)
+  const iTu = (J + 11) % 28
+  const tu = { ten: TU[iTu][0], dieu: TU[iTu][1], vat: TU[iTu][2], tot: TU[iTu][3], phuong: PHUONG_TU[Math.floor(iTu / 7)] }
+  const diem = (than[1] ? 1 : -1) + (truc.tot ? 1 : -1) + (tu.tot ? 0.5 : -0.5) - ky.length * 1 - (xung ? 2 : 0)
   const danhGia = diem >= 2 ? 'tot' : diem >= 0 ? 'binh' : 'xau'
   return {
-    y, m, d, am, can, chi, canChi: `${CAN[can]} ${CHI[chi]}`, than, truc, ky, xung, gioHoangDao, danhGia,
+    y, m, d, am, can, chi, canChi: `${CAN[can]} ${CHI[chi]}`, than, truc, tu, ky, xung, gioHoangDao, danhGia,
     hyThan: HY_THAN[can % 5], taiThan: TAI_THAN[can],
   }
 }

@@ -29,6 +29,11 @@ function ChiTiet({ n }) {
           Trực <strong className={n.truc.tot ? 'text-emerald-600' : 'text-rose-600'}>{n.truc.ten}</strong>:
           <span className="text-xs"> nên {n.truc.nen}; tránh {n.truc.tranh}.</span>
         </li>
+        <li>
+          Sao <strong className={n.tu.tot ? 'text-emerald-600' : 'text-rose-600'}>{n.tu.ten}</strong> ({n.tu.ten} {n.tu.dieu} {n.tu.vat}) — nhị thập bát tú,
+          chòm phương {n.tu.phuong}.{' '}
+          <span className="text-xs text-gray-500">{n.tu.tot ? 'Sao tốt: thuận cho phần lớn việc.' : 'Sao xấu: việc lớn nên cân nhắc.'}</span>
+        </li>
         {n.ky.map(([t, y]) => <li key={t}><strong className="text-rose-600">{t}</strong>: <span className="text-xs">{y}</span></li>)}
         {n.xung && <li><strong className="text-rose-600">Xung tuổi</strong>: <span className="text-xs">ngày {CHI[n.chi]} xung với tuổi của bạn, tránh việc quan trọng.</span></li>}
         <li>
@@ -68,7 +73,7 @@ export default function ChuDichXemNgayPage() {
         <div className="text-4xl">📅</div>
         <h1 className="text-2xl font-display font-bold text-gray-900 dark:text-gray-100">Xem ngày tốt xấu</h1>
         <p className="text-sm text-gray-500 dark:text-gray-400 max-w-md mx-auto">
-          Hoàng đạo, hắc đạo, 12 trực, ngày kỵ dân gian, giờ hoàng đạo và hướng xuất hành theo lịch truyền thống.
+          Hoàng đạo, hắc đạo, 12 trực, nhị thập bát tú, ngày kỵ dân gian, giờ hoàng đạo và hướng xuất hành theo lịch truyền thống.
         </p>
       </div>
 
@@ -114,14 +119,14 @@ export default function ChuDichXemNgayPage() {
                 <span className={`text-sm font-bold ${homNay ? 'text-primary' : 'text-gray-900 dark:text-gray-100'}`}>{n.d}</span>
                 <span className="text-gray-400">{n.am.day === 1 ? `${n.am.day}/${n.am.month}` : n.am.day}</span>
                 <span className={n.than[1] ? 'text-emerald-600' : 'text-gray-400'}>{n.than[1] ? '● HĐ' : '○'}</span>
-                <span className="text-gray-500">{n.truc.ten}</span>
+                <span className="text-gray-500">{n.truc.ten} · <span className={n.tu.tot ? 'text-emerald-600' : ''}>{n.tu.ten}</span></span>
                 {(n.xung || n.ky.length > 0) && <span className="text-rose-500 font-semibold">{n.xung ? 'xung' : 'kỵ'}</span>}
               </button>
             )
           })}
         </div>
         <p className="text-[11px] text-gray-400">
-          Ô xanh: ngày tốt · ô đỏ: ngày xấu · ● HĐ: hoàng đạo · số nhỏ: ngày âm · chữ dưới cùng: trực. Bấm một ngày để xem chi tiết.
+          Ô xanh: ngày tốt · ô đỏ: ngày xấu · ● HĐ: hoàng đạo · số nhỏ: ngày âm · chữ dưới cùng: trực · sao nhị thập bát tú (xanh là sao tốt). Bấm một ngày để xem chi tiết.
         </p>
       </div>
 
@@ -140,9 +145,14 @@ export default function ChuDichXemNgayPage() {
             “Trừ, Nguy, Định, Chấp, Thành, Khai” là các trực tốt. Ngày giao tiết thì trực lặp lại.
           </li>
           <li><strong>Ngày kỵ dân gian</strong>: Tam nương (3, 7, 13, 18, 22, 27), Nguyệt kỵ (5, 14, 23) và 13 ngày Dương công kỵ nhật, đều tính theo ngày âm.</li>
-          <li><strong>Đánh giá</strong> ghép từ hoàng đạo/hắc đạo, trực tốt/xấu, ngày kỵ và xung tuổi; đây là cách tóm tắt của công cụ, không phải một bảng cổ.</li>
           <li>
-            Lịch vạn niên còn dùng nhiều yếu tố khác (nhị thập bát tú, sao tốt xấu theo ngày như Thiên Đức, Nguyệt Đức, Sát chủ, Thọ tử…) chưa có ở đây,
+            <strong>Nhị thập bát tú</strong>: 28 chòm sao (Giác, Cang, Đê, Phòng… Chẩn) luân phiên trực mỗi ngày, chu kỳ 28 ngày. Mỗi sao gắn một trong
+            thất diệu (Mộc, Kim, Thổ, Nhật, Nguyệt, Hoả, Thuỷ) trùng với thứ trong tuần: sao thuộc Nhật luôn vào Chủ nhật, Nguyệt vào thứ Hai… 14 sao tốt:
+            Giác, Phòng, Vĩ, Cơ, Đẩu, Thất, Bích, Lâu, Vị, Tất, Sâm, Tỉnh, Trương, Chẩn; vài sách xếp một số sao khác đi.
+          </li>
+          <li><strong>Đánh giá</strong> ghép từ hoàng đạo/hắc đạo, trực tốt/xấu, sao nhị thập bát tú (nhẹ hơn), ngày kỵ và xung tuổi; đây là cách tóm tắt của công cụ, không phải một bảng cổ.</li>
+          <li>
+            Lịch vạn niên còn dùng nhiều yếu tố khác (sao tốt xấu theo ngày như Thiên Đức, Nguyệt Đức, Sát chủ, Thọ tử…) chưa có ở đây,
             và các sách có chỗ khác nhau. Chọn ngày chỉ là tham khảo theo phong tục; sự chuẩn bị chu đáo mới quyết định việc thành.
           </li>
         </ul>
