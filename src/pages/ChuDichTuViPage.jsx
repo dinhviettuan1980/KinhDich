@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { CHI, CAT, SAT, HANH_SAO, laSoTuDuong, lapLaSo } from '../data/tuVi'
+import { CHI, CAT, SAT, HANH_SAO, SANG, doSang, laSoTuDuong, lapLaSo } from '../data/tuVi'
 import { solar2lunar } from '../data/amlich'
 
 // Vị trí 12 cung trên lưới 4×4 (Tỵ góc trên trái, đi thuận chiều kim đồng hồ)
@@ -18,11 +18,14 @@ function Card({ title, children }) {
   )
 }
 
-function Sao({ ten, hoa, chinh }) {
+const MAU_SANG = { M: 'text-emerald-600 dark:text-emerald-400', V: 'text-emerald-600 dark:text-emerald-400', Đ: 'text-sky-600 dark:text-sky-400', B: 'text-gray-400', H: 'text-rose-500' }
+
+function Sao({ ten, hoa, chinh, sang }) {
   const mau = chinh ? MAU_HANH[HANH_SAO[ten]] : CAT.has(ten) ? 'text-emerald-600 dark:text-emerald-400' : SAT.has(ten) ? 'text-rose-500' : 'text-gray-500 dark:text-gray-400'
   return (
     <div className={chinh ? `font-bold text-[12px] ${mau}` : `text-[10px] ${mau}`}>
       {ten}
+      {sang && <span title={SANG[sang]} className={`ml-0.5 font-semibold ${chinh ? 'text-[10px]' : 'text-[9px]'} ${MAU_SANG[sang]}`}>({sang})</span>}
       {hoa && <span className={`ml-0.5 px-1 rounded text-[9px] font-semibold ${MAU_HOA[hoa]}`}>{hoa.replace('Hoá ', '')}</span>}
     </div>
   )
@@ -46,10 +49,10 @@ function LaSo({ ls, tuoi }) {
                 {c.ten}{c.than && <span className="ml-1 text-[9px] px-1 rounded bg-primary text-white normal-case">Thân</span>}
               </div>
               <div className="text-center my-1 space-y-0.5">
-                {c.chinh.length ? c.chinh.map((s) => <Sao key={s} ten={s} hoa={c.hoa[s]} chinh />) : <div className="text-[10px] text-gray-300 italic">vô chính diệu</div>}
+                {c.chinh.length ? c.chinh.map((s) => <Sao key={s} ten={s} hoa={c.hoa[s]} sang={doSang(s, c.chi)} chinh />) : <div className="text-[10px] text-gray-300 italic">vô chính diệu</div>}
               </div>
               <div className="flex-1 grid grid-cols-2 gap-x-1 leading-tight">
-                {c.phu.map((s) => <Sao key={s} ten={s} hoa={c.hoa[s]} />)}
+                {c.phu.map((s) => <Sao key={s} ten={s} hoa={c.hoa[s]} sang={doSang(s, c.chi)} />)}
               </div>
               <div className="flex justify-between text-[9px] text-gray-400 mt-1">
                 <span>{c.ts}</span>
@@ -106,7 +109,7 @@ export default function ChuDichTuViPage() {
         <div className="text-4xl">🌌</div>
         <h1 className="text-2xl font-display font-bold text-gray-900 dark:text-gray-100">Tử Vi Đẩu Số</h1>
         <p className="text-sm text-gray-500 dark:text-gray-400 max-w-md mx-auto">
-          Lập lá số theo ngày giờ sinh âm lịch: 12 cung, 14 chính tinh, các phụ tinh chính, tứ hoá, Tuần Triệt, Tràng sinh và đại hạn.
+          Lập lá số theo ngày giờ sinh âm lịch: 12 cung, 14 chính tinh, các phụ tinh chính, độ sáng miếu hãm, tứ hoá, Tuần Triệt, Tràng sinh và đại hạn.
         </p>
       </div>
 
@@ -157,6 +160,7 @@ export default function ChuDichTuViPage() {
           <p className="text-[11px] text-gray-400 leading-relaxed">
             Ô nền vàng là cung Mệnh; ô viền tím là đại hạn đang đi ({tuoi} tuổi âm). Số ở góc phải mỗi cung là tuổi bắt đầu đại hạn.
             Chính tinh tô màu theo hành (Kim xám, Mộc xanh lá, Thuỷ xanh dương, Hoả đỏ, Thổ nâu); phụ tinh tốt màu xanh, sát tinh màu đỏ.
+            Chữ trong ngoặc là độ sáng của sao tại cung: <strong>M</strong> miếu, <strong>V</strong> vượng, <strong>Đ</strong> đắc, <strong>B</strong> bình hoà, <strong>H</strong> hãm.
             Dưới cùng mỗi cung: vòng Tràng sinh (trái) và vòng Bác sĩ (phải).
           </p>
         </div>
@@ -190,7 +194,13 @@ export default function ChuDichTuViPage() {
       <Card title="3. Phạm vi của công cụ">
         <ul className="list-disc ml-5 space-y-1 text-xs">
           <li>Theo cách an phổ biến ở Việt Nam. Giờ Tý từ 23h tính sang ngày hôm sau; người sinh tháng nhuận thì 15 ngày đầu tính theo tháng đó, từ ngày 16 tính sang tháng sau. Các sách xử lý hai chỗ này không giống nhau.</li>
-          <li>Có 14 chính tinh và khoảng 25 phụ tinh thường dùng nhất. Chưa có độ sáng (miếu, vượng, đắc, hãm), tiểu hạn, lưu niên và các sao nhỏ khác.</li>
+          <li>Có 14 chính tinh và khoảng 25 phụ tinh thường dùng nhất. Chưa có tiểu hạn, lưu niên và các sao nhỏ khác.</li>
+          <li>
+            Độ sáng (miếu, vượng, đắc, bình hoà, hãm) ghi cho 13 chính tinh và Kình Dương, Đà La, Hoả Tinh, Linh Tinh, Địa Không, Địa Kiếp, theo bảng
+            của phần mềm mã nguồn mở <a href="https://github.com/doanguyen/lasotuvi" target="_blank" rel="noreferrer" className="text-primary hover:underline">lasotuvi</a>.
+            Thiên Phủ chưa ghi vì các tài liệu xếp không thống nhất (có nơi cho miếu ở Dần Thân Tý Ngọ, có nơi ở Thìn Tuất Sửu Mùi). Bảng độ sáng
+            giữa các sách cũng có chỗ khác nhau.
+          </li>
           <li>Đổi âm lịch theo múi giờ Việt Nam (thuật toán Hồ Ngọc Đức). Người sinh ở nơi khác nên đổi sang giờ Việt Nam trước, hoặc nhập thẳng ngày âm.</li>
         </ul>
       </Card>

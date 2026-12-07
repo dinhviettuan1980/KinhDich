@@ -33,6 +33,18 @@ const THAN_CHU = ['Linh Tinh', 'Thiên Tướng', 'Thiên Lương', 'Thiên Đ�
 export const CAT = new Set(['Văn Xương', 'Văn Khúc', 'Tả Phù', 'Hữu Bật', 'Thiên Khôi', 'Thiên Việt', 'Lộc Tồn', 'Thiên Mã', 'Hồng Loan', 'Thiên Hỷ', 'Đào Hoa'])
 export const SAT = new Set(['Kình Dương', 'Đà La', 'Hoả Tinh', 'Linh Tinh', 'Địa Không', 'Địa Kiếp', 'Thiên Khốc', 'Thiên Hư'])
 
+// Độ sáng theo cung Tý → Hợi: M miếu, V vượng, Đ đắc, B bình hoà, H hãm.
+// Nguồn: bảng đắc tính trong lasotuvi (doanguyen/lasotuvi, MIT). Thiên Phủ các sách xếp khác nhau nên không ghi.
+const DO_SANG = {
+  'Tử Vi': 'BĐMBVMMĐMBVB', 'Liêm Trinh': 'VĐVHMHVĐVHMH', 'Thiên Đồng': 'VHMĐHĐHHMHHĐ', 'Vũ Khúc': 'VMVĐMHVMVĐMH',
+  'Thái Dương': 'HĐVVVMMĐHHHH', 'Thiên Cơ': 'ĐĐHMMVĐĐVMMH', 'Thái Âm': 'VĐHHHHHĐVMMM', 'Tham Lang': 'HMĐHVHHMĐHVH',
+  'Cự Môn': 'VHVMHHVHĐMHĐ', 'Thiên Tướng': 'VĐMHVĐVĐMHVĐ', 'Thiên Lương': 'VĐVVMHMĐVHMH', 'Thất Sát': 'MĐMHHVMĐMHHV',
+  'Phá Quân': 'MVHHĐHMVHHĐH', 'Kình Dương': 'HĐHHĐHHĐHHĐH', 'Đà La': 'HĐHHĐHHĐHHĐH', 'Hoả Tinh': 'HHĐĐĐĐĐHHHHH',
+  'Linh Tinh': 'HHĐĐĐĐĐHHHHH', 'Địa Không': 'HHĐHHĐHHĐHHĐ', 'Địa Kiếp': 'HHĐHHĐHHĐHHĐ',
+}
+export const SANG = { M: 'Miếu', V: 'Vượng', Đ: 'Đắc', B: 'Bình hoà', H: 'Hãm' }
+export const doSang = (sao, chi) => DO_SANG[sao]?.[chi] || null
+
 const m12 = (n) => ((n % 12) + 12) % 12
 const tamHop = (z) => z % 4 // 0: Thân Tý Thìn, 1: Tỵ Dậu Sửu, 2: Dần Ngọ Tuất, 3: Hợi Mão Mùi
 export const gioChi = (h) => Math.floor((h + 1) / 2) % 12
