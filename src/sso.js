@@ -36,9 +36,6 @@ function save(tok) {
 export function clearSso() {
   localStorage.removeItem(KEY)
 }
-export function hasSso() {
-  return !!load()?.refresh
-}
 // Thông tin hiển thị từ id_token (tên, email, username Keycloak).
 export function ssoProfile() {
   const s = load()

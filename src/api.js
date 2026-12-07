@@ -1,4 +1,3 @@
-import { auth } from './firebase'
 import { getSsoToken } from './sso'
 
 export const BASE = '/api/kinhdich'
@@ -21,23 +20,16 @@ export function setActiveUser(uid) {
 export function clearActiveUser() {
   const guest = crypto.randomUUID()
   localStorage.setItem('kd_user_id', guest)
-  localStorage.removeItem('kd_token')
   return guest
 }
 
 // ---- Hồ sơ tài khoản ----
-// Ưu tiên SSO Keycloak (tuandv.id.vn/auth), rồi Firebase, cuối cùng token cũ.
+// Đăng nhập duy nhất: SSO Keycloak tuandv.id.vn (token Bearer).
 async function authHeaders(json) {
   const h = {}
   if (json) h['Content-Type'] = 'application/json'
   const sso = await getSsoToken()
-  if (sso) {
-    h['Authorization'] = `Bearer ${sso}`
-  } else if (auth.currentUser) {
-    h['Authorization'] = `Bearer ${await auth.currentUser.getIdToken()}`
-  } else {
-    h['x-kd-token'] = localStorage.getItem('kd_token') || ''
-  }
+  if (sso) h['Authorization'] = `Bearer ${sso}`
   return h
 }
 export async function getMe() {
@@ -56,26 +48,6 @@ export async function updateProfile({ fullName, address, birthday }) {
   if (!res.ok) throw new Error(data.error || 'Lỗi lưu hồ sơ')
   return data
 }
-export async function changePassword(oldPassword, newPassword) {
-  const res = await fetch(`${BASE}/me/password`, { method: 'POST', headers: await authHeaders(true), body: JSON.stringify({ oldPassword, newPassword }) })
-  const data = await res.json()
-  if (!res.ok) throw new Error(data.error || 'Lỗi đổi mật khẩu')
-  return data
-}
-
-// Liên kết tài khoản Kinh Dịch cũ (username/password) với phiên Firebase đang đăng nhập.
-export async function linkFirebaseAccount(username, password) {
-  if (!auth.currentUser) throw new Error('Chưa đăng nhập hệ sinh thái')
-  const res = await fetch(`${BASE}/me/link-firebase`, {
-    method: 'POST',
-    headers: await authHeaders(true),
-    body: JSON.stringify({ username, password }),
-  })
-  const data = await res.json()
-  if (!res.ok) throw new Error(data.error || 'Liên kết thất bại')
-  return data // { username, linked }
-}
-
 // ---- Văn khấn ----
 export async function fetchVanKhanList() {
   const res = await fetch(`${BASE}/vankhan`)
@@ -100,36 +72,12 @@ export async function deleteVanKhan(id) {
   const d = await res.json(); if (!res.ok) throw new Error(d.error || 'Lỗi'); return d
 }
 
-// Admin: danh sách user (gửi token qua header)
+// Admin: danh sách user (backend kiểm tra quyền admin từ token SSO)
 export async function listUsers() {
-  const res = await fetch(`${BASE}/users`, {
-    headers: { 'x-kd-token': localStorage.getItem('kd_token') || '' },
-  })
+  const res = await fetch(`${BASE}/users`, { headers: await authHeaders() })
   const data = await res.json()
-  if (!res.ok) throw new Error(data.error || 'Không tải được danh sách user')
+  if (!res.ok) throw new Error(data.error || data.message || 'Không tải được danh sách user')
   return data.users
-}
-
-export async function registerUser(username, password) {
-  const res = await fetch(`${BASE}/register`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ username, password }),
-  })
-  const data = await res.json()
-  if (!res.ok) throw new Error(data.error || 'Đăng ký thất bại')
-  return data // { username, isAdmin }
-}
-
-export async function loginUser(username, password) {
-  const res = await fetch(`${BASE}/login`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ username, password }),
-  })
-  const data = await res.json()
-  if (!res.ok) throw new Error(data.error || 'Đăng nhập thất bại')
-  return data // { username, isAdmin }
 }
 
 // ---- Learning Lens (profile) ----

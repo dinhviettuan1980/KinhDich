@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useStore } from '../store'
-import { getMe, updateProfile, changePassword } from '../api'
+import { getMe, updateProfile } from '../api'
 import { SSO_ACCOUNT_URL } from '../sso'
 
 const inputCls =
@@ -17,11 +17,6 @@ export default function ProfilePage() {
   const [savingInfo, setSavingInfo] = useState(false)
   const [infoMsg, setInfoMsg] = useState({ ok: false, text: '' })
 
-  const [oldPw, setOldPw] = useState('')
-  const [newPw, setNewPw] = useState('')
-  const [confirmPw, setConfirmPw] = useState('')
-  const [savingPw, setSavingPw] = useState(false)
-  const [pwMsg, setPwMsg] = useState({ ok: false, text: '' })
 
   useEffect(() => {
     if (!user) return
@@ -73,24 +68,6 @@ export default function ProfilePage() {
     }
   }
 
-  const savePw = async (e) => {
-    e.preventDefault()
-    setPwMsg({ ok: false, text: '' })
-    if (!oldPw) return setPwMsg({ ok: false, text: 'Nhập mật khẩu hiện tại' })
-    if (newPw.length < 4) return setPwMsg({ ok: false, text: 'Mật khẩu mới tối thiểu 4 ký tự' })
-    if (newPw !== confirmPw) return setPwMsg({ ok: false, text: 'Xác nhận mật khẩu không khớp' })
-    setSavingPw(true)
-    try {
-      await changePassword(oldPw, newPw)
-      setPwMsg({ ok: true, text: 'Đổi mật khẩu thành công ✓' })
-      setOldPw(''); setNewPw(''); setConfirmPw('')
-    } catch (err) {
-      setPwMsg({ ok: false, text: err.message })
-    } finally {
-      setSavingPw(false)
-    }
-  }
-
   return (
     <div className="max-w-lg mx-auto px-4 py-6 space-y-5">
       <div className="flex items-center gap-3">
@@ -127,25 +104,12 @@ export default function ProfilePage() {
         </div>
       </form>
 
-      {/* Đổi mật khẩu — tài khoản SSO đổi ở trang tài khoản Keycloak */}
-      {user.provider === 'sso' ? (
-        <div className="card p-5 space-y-2">
-          <h2 className="font-semibold text-gray-800 dark:text-gray-100">Mật khẩu</h2>
-          <p className="text-sm text-gray-500 dark:text-gray-400">Bạn đăng nhập bằng tài khoản chung tuandv.id.vn (SSO). Đổi mật khẩu tại trang tài khoản SSO.</p>
-          <a href={SSO_ACCOUNT_URL} target="_blank" rel="noreferrer" className="btn-primary inline-block">Mở trang tài khoản SSO</a>
-        </div>
-      ) : (
-      <form onSubmit={savePw} className="card p-5 space-y-3">
-        <h2 className="font-semibold text-gray-800 dark:text-gray-100">Đổi mật khẩu</h2>
-        <input type="password" className={inputCls} value={oldPw} onChange={(e) => setOldPw(e.target.value)} placeholder="Mật khẩu hiện tại" autoComplete="current-password" />
-        <input type="password" className={inputCls} value={newPw} onChange={(e) => setNewPw(e.target.value)} placeholder="Mật khẩu mới (tối thiểu 4 ký tự)" autoComplete="new-password" />
-        <input type="password" className={inputCls} value={confirmPw} onChange={(e) => setConfirmPw(e.target.value)} placeholder="Nhập lại mật khẩu mới" autoComplete="new-password" />
-        <div className="flex items-center gap-3">
-          <button type="submit" disabled={savingPw} className="btn-primary disabled:opacity-60">{savingPw ? 'Đang đổi...' : 'Đổi mật khẩu'}</button>
-          {pwMsg.text && <span className={`text-sm ${pwMsg.ok ? 'text-emerald-600' : 'text-red-500'}`}>{pwMsg.text}</span>}
-        </div>
-      </form>
-      )}
+      {/* Mật khẩu do Keycloak quản lý */}
+      <div className="card p-5 space-y-2">
+        <h2 className="font-semibold text-gray-800 dark:text-gray-100">Mật khẩu</h2>
+        <p className="text-sm text-gray-500 dark:text-gray-400">Bạn đăng nhập bằng tài khoản chung tuandv.id.vn (SSO). Đổi mật khẩu tại trang tài khoản SSO.</p>
+        <a href={SSO_ACCOUNT_URL} target="_blank" rel="noreferrer" className="btn-primary inline-block">Mở trang tài khoản SSO</a>
+      </div>
     </div>
   )
 }

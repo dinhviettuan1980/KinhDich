@@ -1,18 +1,14 @@
 import { Link, useLocation } from 'react-router-dom'
 import { useState } from 'react'
 import { useStore, LENS } from '../store'
-import LoginModal from './LoginModal'
-import LinkAccountModal from './LinkAccountModal'
 
 export default function Navbar() {
   const {
     darkMode, toggleDark, progress, user, logout, lens, setLens,
-    loginOpen, openLogin, closeLogin, firebaseUnlinked,
   } = useStore()
   const [menuOpen, setMenuOpen] = useState(false)
   const [profileOpen, setProfileOpen] = useState(false)
   const [lensOpen, setLensOpen] = useState(false)
-  const [linkOpen, setLinkOpen] = useState(false)
   const location = useLocation()
   const streak = progress?.streak || 0
 
@@ -132,7 +128,7 @@ export default function Navbar() {
                     <div className="flex items-center gap-2 pb-2 mb-2 border-b border-gray-100 dark:border-dark-border">
                       <div className="min-w-0">
                         <div className="text-sm font-semibold text-gray-800 dark:text-gray-100 truncate">{user.name}</div>
-                        <div className="text-xs text-gray-400 truncate">{user.email || ({ google: 'Google', facebook: 'Facebook', firebase: 'Hệ sinh thái', sso: 'SSO tuandv.id.vn', user: 'Tài khoản' }[user.provider])}</div>
+                        <div className="text-xs text-gray-400 truncate">{user.email || 'SSO tuandv.id.vn'}</div>
                       </div>
                     </div>
                     <Link
@@ -140,7 +136,7 @@ export default function Navbar() {
                       onClick={() => setProfileOpen(false)}
                       className="block w-full text-left text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-dark-border rounded-lg px-2 py-1.5 transition-colors mb-1"
                     >
-                      👤 Hồ sơ & mật khẩu
+                      👤 Hồ sơ
                     </Link>
                     <button
                       onClick={() => { setProfileOpen(false); logout() }}
@@ -152,19 +148,7 @@ export default function Navbar() {
                 </>
               )}
             </div>
-          ) : (
-            <div className="flex items-center gap-1.5">
-              {firebaseUnlinked && (
-                <button
-                  onClick={() => setLinkOpen(true)}
-                  className="hidden sm:block px-2.5 py-1.5 rounded-lg text-xs font-medium text-gray-500 dark:text-gray-400 border border-gray-200 dark:border-dark-border hover:bg-gray-50 dark:hover:bg-dark-card transition-colors"
-                  title="Đã đăng nhập hệ sinh thái tuandv.id.vn — liên kết với tài khoản Kinh Dịch cũ để giữ tiến độ"
-                >
-                  Liên kết tài khoản cũ
-                </button>
-              )}
-            </div>
-          )}
+          ) : null}
 
           {/* Mobile menu */}
           <button
@@ -207,19 +191,10 @@ export default function Navbar() {
                 </div>
               ))}
             </div>
-            {!user && (
-              <div className="max-w-5xl mx-auto px-4 pb-4 -mt-1 text-xs text-gray-400 dark:text-gray-500">
-                Mọi trang đều xem tự do, không cần đăng nhập.{' '}
-                <button onClick={() => { setMenuOpen(false); openLogin() }} className="text-primary hover:underline">Đăng nhập</button>
-                {' '}(tuỳ chọn) để đồng bộ tiến độ giữa các máy.
-              </div>
-            )}
           </div>
         </>
       )}
 
-      {loginOpen && <LoginModal onClose={closeLogin} />}
-      {linkOpen && <LinkAccountModal onClose={() => setLinkOpen(false)} />}
     </nav>
   )
 }
