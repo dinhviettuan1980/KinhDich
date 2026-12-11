@@ -11,8 +11,8 @@ android {
         applicationId = "vn.tuandv.lechua"
         minSdk = 26 // Android 8+: adaptive icon, không cần ảnh PNG dự phòng
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "1.0.1"
     }
 
     buildTypes {
