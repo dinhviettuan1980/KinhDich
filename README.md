@@ -169,3 +169,19 @@ scp -r dist/* <server>:/var/www/kinhdich/
 ```
 
 Nginx vhost `kinhdich.tuandv.id.vn` serve static (`try_files … /index.html`) + proxy `/kinhdich` → `127.0.0.1:8001`. HTTPS qua certbot (tự gia hạn).
+
+---
+
+## App Android (`android/`)
+
+App WebView mở https://tuandv.id.vn/kinhdich/ (luôn chạy bản web mới nhất, đăng nhập SSO ngay trong app).
+Tải: https://tuandv.id.vn/download/KinhDich.apk (nút trên trang chính và menu "Tải app").
+
+```bash
+cd android
+JAVA_HOME=~/Library/Java/JavaVirtualMachines/jbr-17.0.14/Contents/Home ./gradlew assembleRelease
+cp app/build/outputs/apk/release/app-release.apk ~/tuandv-landing/download/KinhDich.apk   # rồi push repo tuandv
+```
+
+Ký bằng debug key của Mac build (giống Tra Số VN): bản sau phải build trên cùng máy mới cài đè được.
+Chỉ build lại APK khi đổi phần native (icon, tên, quyền); đổi web thì không cần.
