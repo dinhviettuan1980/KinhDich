@@ -107,3 +107,14 @@ nên sau này có thể nhúng sang chỗ khác.
 - Mosquitto trong compose mở cổng 1883 không TLS. Khi triển khai thật, bật listener 8883 + chứng chỉ và đóng 1883 ra ngoài.
 - URL tải audio hết hạn sau 1 giờ. Thiết bị offline lâu hơn thời gian đó trước giờ phát cần admin bấm "Gửi lại job".
 - Đặt nhiều đền dùng chung 1 giờ hẹn và 1 gói lễ dùng chung (gói riêng chỉ chọn được khi đặt 1 đền).
+
+## App Android (`android/`)
+
+App WebView mở https://tuandv.id.vn/le-chua/ (luôn chạy bản web mới nhất, đăng nhập SSO ngay trong app).
+Tải: https://tuandv.id.vn/download/LeChua.apk.
+
+```bash
+cd linh-dia-viet/android
+JAVA_HOME=~/Library/Java/JavaVirtualMachines/jbr-17.0.14/Contents/Home ./gradlew assembleRelease
+cp app/build/outputs/apk/release/app-release.apk ~/tuandv-landing/download/LeChua.apk   # rồi push repo tuandv
+```

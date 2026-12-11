@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chùa ba tầng mái cong, màu vàng đồng trên nền đỏ trầm (màu của trang Lễ chùa). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#E8B84A"
+        android:pathData="M54,27 L56,33 L52,33 Z" />
+    <!-- mái trên -->
+    <path android:fillColor="#E8B84A"
+        android:pathData="M40,40 Q46,38 49,33 L59,33 Q62,38 68,40 Q64,42 60,41 L48,41 Q44,42 40,40 Z" />
+    <path android:fillColor="#F3D58A" android:pathData="M49,41 H59 V47 H49 Z" />
+    <!-- mái giữa -->
+    <path android:fillColor="#E8B84A"
+        android:pathData="M34,53 Q41,51 45,47 L63,47 Q67,51 74,53 Q69,55 65,54 L43,54 Q39,55 34,53 Z" />
+    <path android:fillColor="#F3D58A" android:pathData="M45,54 H63 V61 H45 Z" />
+    <!-- mái dưới -->
+    <path android:fillColor="#E8B84A"
+        android:pathData="M28,67 Q36,65 41,61 L67,61 Q72,65 80,67 Q74,69 70,68 L38,68 Q34,69 28,67 Z" />
+    <path android:fillColor="#F3D58A" android:pathData="M40,68 H68 V80 H40 Z" />
+    <path android:fillColor="#7A1F1F" android:pathData="M50,80 V73 Q54,69 58,73 V80 Z" />
+    <path android:fillColor="#E8B84A" android:pathData="M34,80 H74 V83 H34 Z" />
+</vector>
