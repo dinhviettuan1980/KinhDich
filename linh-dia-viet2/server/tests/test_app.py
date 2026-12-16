@@ -11,7 +11,7 @@ os.environ["APP_ENV_FILE"] = ""
 def app_env(tmp_path, monkeypatch):
     monkeypatch.setenv("DATABASE_URL", f"sqlite:///{tmp_path}/t.db")
     monkeypatch.setenv("DATA_DIR", str(tmp_path / "data"))
-    monkeypatch.setenv("APP_PREFIX", "/le-chua2")
+    monkeypatch.setenv("APP_PREFIX", "/le-chua/v2")
     from app import config, db as dbmod
     config.get_settings.cache_clear()
     dbmod.engine = None
@@ -37,7 +37,7 @@ def make_client(app_env):
     return TestClient(app_env[0])
 
 
-P = "/le-chua2"
+P = "/le-chua/v2"
 
 
 def csrf(c, path):

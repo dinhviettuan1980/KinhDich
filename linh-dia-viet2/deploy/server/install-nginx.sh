@@ -3,10 +3,10 @@
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
 SITE=/etc/nginx/sites-enabled/tuandv.id.vn
-sudo cp "$HERE/le-chua2.conf" /etc/nginx/snippets/le-chua2.conf
-if ! sudo grep -q "snippets/le-chua2.conf" "$SITE"; then
+sudo cp "$HERE/le-chua-v2.conf" /etc/nginx/snippets/le-chua-v2.conf
+if ! sudo grep -q "snippets/le-chua-v2.conf" "$SITE"; then
   sudo cp "$SITE" "$HOME/tuandv.id.vn.nginx.bak-$(date +%Y%m%d%H%M%S)"
-  sudo sed -i 's#^\(\s*\)include /etc/nginx/snippets/le-chua.conf;#&\n\1include /etc/nginx/snippets/le-chua2.conf;#' "$SITE"
+  sudo sed -i 's#^\(\s*\)include /etc/nginx/snippets/le-chua.conf;#&\n\1include /etc/nginx/snippets/le-chua-v2.conf;#' "$SITE"
 fi
 sudo nginx -t && sudo systemctl reload nginx
-echo "Xong: https://tuandv.id.vn/le-chua2/"
+echo "Xong: https://tuandv.id.vn/le-chua/v2/"

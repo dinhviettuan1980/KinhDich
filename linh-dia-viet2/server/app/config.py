@@ -20,7 +20,7 @@ class Settings(BaseSettings):
     secret_key: str = "dev-secret-change-me"
     database_url: str = "sqlite:///./data/daomau.db"
     data_dir: Path = Path("./data")
-    app_prefix: str = "/le-chua2"
+    app_prefix: str = "/le-chua/v2"
     public_base_url: str = "http://localhost:8000"
     session_https_only: bool = False
     default_timezone: str = "Asia/Ho_Chi_Minh"

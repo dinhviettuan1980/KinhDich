@@ -45,6 +45,9 @@ def create_app() -> FastAPI:
         max_age=14 * 24 * 3600,
     )
     p = settings.prefix
+    if settings.v2_upstream:
+        from .v2_proxy import V2Proxy
+        app.add_middleware(V2Proxy, prefix=f"{p}/v2", upstream=settings.v2_upstream)
     app.mount(f"{p}/static", StaticFiles(directory=str(BASE_DIR / "static")), name="static")
     for r in (public.router, places.router, knowledge.router, auth.router, booking.router, orders.router, admin.router, device_api.router, thu_nhang.router):
         app.include_router(r, prefix=p)

@@ -2,7 +2,7 @@
 
 Phiên bản 2 của Linh Địa Việt, dựng theo hai tài liệu `Dao_Mau_11_man_hinh_Phu_Chinh.pptx` (11 màn hình mobile) và
 `Dao_Mau_Tong_hop_Phu_Chinh.docx` (tóm tắt dự án). Nền tảng số Hybrid: **thủ nhang làm trung tâm**, di sản làm nền tảng,
-công nghệ là phương tiện. Chạy tại `https://tuandv.id.vn/le-chua2/`.
+công nghệ là phương tiện. Chạy tại `https://tuandv.id.vn/le-chua/v2/`.
 
 FastAPI + Jinja2 + SQLAlchemy (SQLite). Không cần broker, không có thiết bị: v2 không phát loa tại đền như v1;
 nghi lễ do nhà đền thực hiện trực tiếp, nền tảng chỉ tiếp nhận, điều phối và xác nhận.
@@ -57,7 +57,7 @@ cd linh-dia-viet2
 uv venv -p 3.12 .venv && uv pip install --python .venv/bin/python -r server/requirements-dev.txt
 cd server
 APP_ENV_FILE= ../.venv/bin/python -m app.seed
-APP_ENV_FILE= ../.venv/bin/uvicorn app.main:app --reload --port 8000   # http://localhost:8000/le-chua2/
+APP_ENV_FILE= ../.venv/bin/uvicorn app.main:app --reload --port 8000   # http://localhost:8000/le-chua/v2/
 ../.venv/bin/python -m pytest -q
 ```
 
@@ -69,4 +69,4 @@ Bảng được tạo bằng `create_all` (chưa dùng Alembic); thêm cột m�
   (mẫu: `.env.example`).
 - `deploy/server/update.sh` được gọi từ `~/deploy-kinhdich.sh` sau mỗi lần push lên `main`: cài thư viện, sao lưu DB
   vào `~/backups/daomau-*.db` (giữ 15 bản), seed, restart (lần đầu tự `pm2 start`).
-- nginx: chạy một lần `bash deploy/server/install-nginx.sh` (cần sudo) để thêm `snippets/le-chua2.conf`.
+- nginx: chạy một lần `bash deploy/server/install-nginx.sh` (cần sudo) để thêm `snippets/le-chua-v2.conf` (không bắt buộc: khi chưa có, app v1 tự chuyển tiếp `/le-chua/v2/` sang :8043).

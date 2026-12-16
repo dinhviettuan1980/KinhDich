@@ -29,6 +29,9 @@ class Settings(BaseSettings):
     default_timezone: str = "Asia/Ho_Chi_Minh"
     home_url: str = ""  # link "về trang chính" ở header (vd trang Kinh Dịch)
     home_label: str = "Kinh Dịch"
+    # Bản 2 (Đạo Mẫu, thư mục linh-dia-viet2) chạy ở <APP_PREFIX>/v2. Đặt vd http://127.0.0.1:8043 để app này chuyển tiếp
+    # khi nginx chưa có location riêng cho /le-chua/v2/. Để trống = tắt.
+    v2_upstream: str = ""
 
     # Admin khởi tạo khi seed
     admin_email: str = "admin@example.com"
