@@ -66,6 +66,16 @@ def test_public_pages(client):
     assert "Hoa Trượng hội" in client.get(P + "/lich-tiec?m=3&y=2026").text
 
 
+def test_search_without_diacritics(client):
+    for q, expect in [("phu day", "Lễ hội Phủ Dầy"), ("PHỦ CHÍNH", "Phủ Chính"), ("hoang muoi", "Ông Hoàng Mười"),
+                      ("Lie\u0303u", "Mẫu Đệ Nhất Thượng Thiên"), ("lieu hanh", "Mẫu Đệ Nhất Thượng Thiên"),
+                      ("tran thi hue", "Trần Thị Huệ"), ("hoa truong", "Hoa Trượng hội"), ("dao mau thuong ngan", None)]:
+        html = client.get(P + "/tim-kiem", params={"q": q}).text
+        if expect:
+            assert expect in html and "Không tìm thấy" not in html, q
+    assert "Không tìm thấy" in client.get(P + "/tim-kiem", params={"q": "xyzxyz"}).text
+
+
 def test_csrf_required(client):
     r = client.post(P + "/dang-nhap", data={"login": "x", "password": "y"})
     assert r.status_code == 403

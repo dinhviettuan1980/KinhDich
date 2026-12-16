@@ -10,6 +10,7 @@
   {% if res.festivals %}<h2 class="sec">Lịch lễ</h2><div class="list">{% for f in res.festivals %}{{ row(u('/le-hoi/' ~ f.id), f.name, f.lunar_day ~ '/' ~ f.lunar_month ~ ' âm lịch') }}{% endfor %}</div>{% endif %}
   {% if res.keepers %}<h2 class="sec">Thủ nhang</h2><div class="list">{% for k in res.keepers %}{{ row(u('/diem-tho/' ~ k.temple.slug ~ '/thu-nhang/' ~ k.id), k.name, k.temple.name) }}{% endfor %}</div>{% endif %}
 {% else %}
+  <p class="muted small">Gõ có dấu hay không dấu đều được, ví dụ “lieu hanh”, “hoang muoi”, “phu day”.</p>
   <div class="chips">{% for s in ['Liễu Hạnh','Thượng Ngàn','Hoàng Mười','Phủ Dầy','Hoa Trượng','Chầu Bé'] %}<a href="?q={{ s|urlencode }}">{{ s }}</a>{% endfor %}</div>
 {% endif %}
 {% endblock %}

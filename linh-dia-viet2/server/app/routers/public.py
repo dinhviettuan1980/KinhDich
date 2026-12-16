@@ -1,9 +1,10 @@
 """Di sản: trang chủ, thần linh, điểm thờ, thủ nhang (Người Giữ Lửa), lịch tiệc Thánh, tìm kiếm, giới thiệu dự án."""
+import unicodedata
 from datetime import date
 
 from fastapi import APIRouter, Depends, HTTPException, Request
 from fastapi.responses import Response
-from sqlalchemy import or_, select
+from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from .. import content, lunar, vietqr
@@ -54,20 +55,34 @@ def heritage(request: Request, db: Session = Depends(get_db)):
     return render(request, "public/heritage.html", {"temples": temples})
 
 
+def fold(text: str | None) -> str:
+    """Bỏ dấu tiếng Việt + chữ thường + gom khoảng trắng: 'PHỦ Dầy' / 'phu day' / dấu tổ hợp (NFD) đều về 'phu day'."""
+    t = unicodedata.normalize("NFD", text or "").replace("đ", "d").replace("Đ", "D")
+    t = "".join(ch for ch in t if unicodedata.category(ch) != "Mn")
+    return " ".join(t.lower().split())
+
+
+def _match(words: list[str], *fields) -> bool:
+    hay = fold(" ".join(f or "" for f in fields))
+    return all(w in hay for w in words)
+
+
 @router.get("/tim-kiem")
 def search(request: Request, q: str = "", db: Session = Depends(get_db)):
+    """Tìm không cần gõ dấu, không phân biệt hoa thường; mọi từ đều phải có mặt (dữ liệu nhỏ nên lọc trong Python)."""
     q = q.strip()[:80]
     res = {"deities": [], "temples": [], "festivals": [], "keepers": []}
-    if q:
-        like = f"%{q}%"
-        res["deities"] = db.scalars(select(Deity).where(or_(Deity.name.ilike(like), Deity.alt_names.ilike(like),
-                                                            Deity.summary.ilike(like), Deity.places.ilike(like)))
-                                    .order_by(Deity.sort)).all()
-        res["temples"] = db.scalars(select(Temple).where(or_(Temple.name.ilike(like), Temple.cluster.ilike(like),
-                                                             Temple.address.ilike(like)))).all()
-        res["festivals"] = db.scalars(select(Festival).where(or_(Festival.name.ilike(like), Festival.description.ilike(like)))).all()
-        res["keepers"] = db.scalars(select(Keeper).where(Keeper.publish_scope == "public",
-                                                         or_(Keeper.name.ilike(like), Keeper.alias.ilike(like)))).all()
+    words = fold(q).split()
+    if words:
+        res["deities"] = [d for d in db.scalars(select(Deity).order_by(Deity.sort))
+                          if _match(words, d.name, d.alt_names, d.summary, d.places, d.tiec, content.GROUP_MAP[d.group][1])]
+        res["temples"] = [t for t in db.scalars(select(Temple).order_by(Temple.sort))
+                          if _match(words, t.name, t.cluster, t.address, t.tagline, t.kind)]
+        res["festivals"] = [f for f in db.scalars(select(Festival).order_by(Festival.lunar_month, Festival.lunar_day))
+                            if _match(words, f.name, f.description, f.temple.name if f.temple else "",
+                                      f.temple.cluster if f.temple else "")]
+        res["keepers"] = [k for k in db.scalars(select(Keeper).where(Keeper.publish_scope == "public"))
+                          if _match(words, k.name, k.alias, k.temple.name)]
     return render(request, "public/search.html", {"q": q, "res": res, "total": sum(len(v) for v in res.values())})
 
 
