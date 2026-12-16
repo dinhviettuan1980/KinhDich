@@ -34,6 +34,7 @@ def seed(db) -> None:
             temples[t.slug] = t
     db.flush()
     pc = temples["phu-chinh"]
+    _rename_tien_huong(db)
 
     have = set(db.scalars(select(Deity.slug)))
     for i, (slug, group, name, alt, phu, summary, body, places, tiec, variants) in enumerate(content.DEITIES):
@@ -68,6 +69,14 @@ def seed(db) -> None:
     if not db.scalar(select(func.count()).select_from(ServiceRequest)):
         _seed_requests(db, pc, users)
     db.commit()
+
+
+def _rename_tien_huong(db) -> None:
+    """2026-12-16: thống nhất gọi "Phủ Chính", bỏ tên "Phủ Tiên Hương" trong dữ liệu đã seed."""
+    for t in db.scalars(select(Temple)):
+        t.history = t.history.replace("Phủ Chính (còn gọi Phủ Tiên Hương)", "Phủ Chính").replace("Phủ Tiên Hương", "Phủ Chính")
+    for n in db.scalars(select(Nomination)):
+        n.reason = n.reason.replace("Phủ Tiên Hương", "Phủ Chính")
 
 
 def _seed_requests(db, pc, users) -> None:

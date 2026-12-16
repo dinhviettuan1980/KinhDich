@@ -70,3 +70,16 @@ Bảng được tạo bằng `create_all` (chưa dùng Alembic); thêm cột m�
 - `deploy/server/update.sh` được gọi từ `~/deploy-kinhdich.sh` sau mỗi lần push lên `main`: cài thư viện, sao lưu DB
   vào `~/backups/daomau-*.db` (giữ 15 bản), seed, restart (lần đầu tự `pm2 start`).
 - nginx: chạy một lần `bash deploy/server/install-nginx.sh` (cần sudo) để thêm `snippets/le-chua-v2.conf` (không bắt buộc: khi chưa có, app v1 tự chuyển tiếp `/le-chua/v2/` sang :8043).
+
+## App Android (`android/`)
+
+App WebView "Đạo Mẫu" (gói `vn.tuandv.daomau`) mở https://tuandv.id.vn/le-chua/v2/: luôn chạy bản web mới nhất,
+đăng nhập SSO ngay trong app, chọn/chụp ảnh cho ô tải ảnh xác nhận, micro/camera cho gọi thoại trong khung chat.
+Tải: https://tuandv.id.vn/download/DaoMau.apk.
+
+```bash
+cd linh-dia-viet2/android
+JAVA_HOME=~/Library/Java/JavaVirtualMachines/jbr-17.0.14/Contents/Home ./gradlew assembleRelease
+cp app/build/outputs/apk/release/app-release.apk ~/tuandv-landing/download/DaoMau.apk   # rồi push repo tuandv
+```
+Ký bằng debug key của máy Mac này (như các app khác): bản sau phải build trên cùng máy mới cài đè được.

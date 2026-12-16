@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo Đạo Mẫu (vòng ngũ sắc trên khay vàng, từ bộ thiết kế Phủ Chính), thu vào vùng an toàn của adaptive icon. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/logo_fg"
+    android:insetLeft="20dp" android:insetRight="20dp" android:insetTop="19dp" android:insetBottom="21dp" />

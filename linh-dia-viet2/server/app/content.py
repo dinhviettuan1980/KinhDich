@@ -122,7 +122,7 @@ PHU_CHINH = dict(
     tagline="Không gian thờ tự, lễ hội và thực hành tín ngưỡng thờ Mẫu.",
     image="phu-chinh.jpg", network_status="hat_nhan", verified=False, sort=1,
     history=(
-        "Phủ Chính (còn gọi Phủ Tiên Hương) nằm trong cụm di tích Phủ Dầy, nơi gắn với truyền thuyết về sự giáng sinh của "
+        "Phủ Chính nằm trong cụm di tích Phủ Dầy, nơi gắn với truyền thuyết về sự giáng sinh của "
         "Thánh Mẫu Liễu Hạnh ở vùng Vân Cát – Thiên Hương.\n\n"
         "Năm 2016, \"Thực hành Tín ngưỡng thờ Mẫu Tam phủ của người Việt\" được UNESCO ghi danh là Di sản văn hóa phi vật thể "
         "đại diện của nhân loại; Phủ Dầy là một trong những trung tâm của thực hành này.\n\n"
@@ -189,7 +189,7 @@ INTERVIEW_QUESTIONS = [
 ]
 
 NOMINATIONS = [
-    ("Điểm thờ đề cử 1", "đền", "Hà Nội (minh họa)", "Thủ nhang Phủ Tiên Hương giới thiệu", "khao_sat"),
+    ("Điểm thờ đề cử 1", "đền", "Hà Nội (minh họa)", "Thủ nhang Phủ Chính giới thiệu", "khao_sat"),
     ("Điểm thờ đề cử 2", "phủ", "Thanh Hóa (minh họa)", "Đa dạng loại hình, có điều phối viên tại chỗ", "de_cu"),
     ("Điểm thờ đề cử 3", "điện", "Hải Phòng (minh họa)", "Điện tư gia có nhu cầu dịch vụ ổn định", "de_cu"),
     ("Điểm thờ đề cử 4", "đền", "Lạng Sơn (minh họa)", "Thuận tiện khảo sát", "de_cu"),
