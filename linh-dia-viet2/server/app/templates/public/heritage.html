@@ -1,0 +1,17 @@
+{% extends "base.html" %}{% from "_macros.html" import icon, row with context %}
+{% block title %}Di sản{% endblock %}{% block htitle %}Di sản{% endblock %}{% block hsub %}Kho tri thức Đạo Mẫu{% endblock %}
+{% block nav %}heritage{% endblock %}
+{% block content %}
+<form class="search" action="{{ u('/tim-kiem') }}" role="search">{{ icon('search', 22) }}<input name="q" placeholder="Tìm vị Thánh, điểm thờ, lịch lễ..." aria-label="Tìm kiếm"></form>
+<div class="list">
+  {{ row(u('/than-linh'), 'Thần linh', 'Các hàng Thánh Tam Phủ – Tứ Phủ', '#b31d27') }}
+  {{ row(u('/diem-tho'), 'Điểm thờ', 'Hồ sơ di sản các phủ, đền, điện', '#a87a14') }}
+  {{ row(u('/diem-tho/phu-chinh/thu-nhang'), 'Thủ nhang – Người Giữ Lửa', 'Các thế hệ gìn giữ và trao truyền', '#24732f') }}
+  {{ row(u('/lich-tiec'), 'Lịch tiệc Thánh', 'Lễ hội và tuần tiết theo âm lịch', '#1574ad') }}
+  {{ row(u('/gioi-thieu'), 'Về dự án Đạo Mẫu', 'Mô hình Hybrid: con người làm chủ, AI hỗ trợ', '#b31d27') }}
+</div>
+<h2 class="sec">Điểm thờ</h2>
+<div class="list">
+{% for t in temples %}{{ row(u('/diem-tho/' ~ t.slug), t.name, t.cluster or t.address, badge=('Hạt nhân' if t.network_status == 'hat_nhan' else None), badge_cls='red') }}{% endfor %}
+</div>
+{% endblock %}

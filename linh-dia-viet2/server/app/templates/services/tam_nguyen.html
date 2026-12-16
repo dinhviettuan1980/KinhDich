@@ -1,0 +1,19 @@
+{% extends "base.html" %}{% from "_macros.html" import csrf with context %}{% from "services/_common.html" import temple_select, contact, consent, submit_or_login with context %}
+{% block title %}Tâm nguyện{% endblock %}{% block theme %}green{% endblock %}{% block htitle %}Tâm nguyện{% endblock %}{% block hsub %}Gửi lời cầu, hỏi đáp{% endblock %}
+{% block nav %}services{% endblock %}
+{% block content %}
+<form method="post" action="{{ u('/dich-vu/gui') }}">{{ csrf() }}<input type="hidden" name="type" value="tam_nguyen">
+  <h2 class="sec">Gửi tâm nguyện riêng tư</h2>
+  <p class="lead">Lời cầu nguyện được chuyển tới nhà đền; câu hỏi về thực hành tín ngưỡng được thủ nhang hoặc người được phân công trả lời.</p>
+  {{ temple_select(temples, chosen) }}
+  <div class="list" style="margin-top:14px">
+  {% for k, v in kinds.items() %}<label class="opt"><input type="radio" name="subtype" value="{{ k }}" {{ 'checked' if loop.first }}><span class="row"><b>{{ v }}</b><span>{{ 'Nhà đền tiếp nhận và chuyển lời' if k == 'loi_cau' else 'Hướng dẫn thực hành, chuẩn bị lễ' }}</span><i class="chev"></i></span></label>{% endfor %}
+  </div>
+  <label class="lb" for="pt">Nội dung</label>
+  <textarea class="in" id="pt" name="private_text" maxlength="3000" required placeholder="Nhập nội dung riêng tư..."></textarea>
+  {{ consent(True) }}
+  {{ contact(user) }}
+  <p class="foot-note">Nền tảng không phán căn, không cam kết hiệu nghiệm. Khi cần, nhà đền sẽ mời bạn trao đổi trực tiếp.</p>
+  {{ submit_or_login(user, 'Gửi tâm nguyện') }}
+</form>
+{% endblock %}

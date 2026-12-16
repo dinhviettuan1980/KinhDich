@@ -1,0 +1,2 @@
+<h2 class="sec">Nhật ký</h2>
+<ul class="tl">{% for lg in r.logs %}<li><time>{{ fmt_local(lg.at) }}</time><b>{{ lg.actor_name }}</b>: {{ lg.note }}</li>{% endfor %}</ul>

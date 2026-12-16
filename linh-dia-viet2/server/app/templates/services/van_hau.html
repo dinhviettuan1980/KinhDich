@@ -1,0 +1,20 @@
+{% extends "base.html" %}{% from "_macros.html" import csrf with context %}{% from "services/_common.html" import temple_select, contact, submit_or_login with context %}
+{% block title %}Vấn hầu{% endblock %}{% block theme %}blue{% endblock %}{% block htitle %}Vấn hầu{% endblock %}{% block hsub %}Đăng ký và chuẩn bị từ xa{% endblock %}
+{% block nav %}services{% endblock %}
+{% block content %}
+<div class="photo"><img src="{{ u('/static/img/van-hau.jpg') }}" alt="Vấn hầu" style="aspect-ratio:692/294"></div>
+<form method="post" action="{{ u('/dich-vu/gui') }}">{{ csrf() }}<input type="hidden" name="type" value="van_hau">
+  {{ temple_select(temples, chosen) }}
+  <label class="lb" for="d">Ngày dự kiến</label>
+  <div class="two"><input class="in" type="date" id="d" name="preferred_date" min="{{ today.isoformat() }}" required>
+    <select class="in" name="preferred_slot" aria-label="Khung giờ"><option value="">Khung giờ</option><option>Buổi sáng</option><option>Buổi chiều</option><option>Buổi tối</option></select></div>
+  <h2 class="sec">Nhu cầu hỗ trợ</h2>
+  {% for k, v in needs.items() %}<label class="chk"><input type="checkbox" name="needs" value="{{ k }}"><span>{{ v }}</span></label>{% endfor %}
+  <label class="lb" for="pt">Ghi chú cho nhà đền (không bắt buộc)</label>
+  <textarea class="in" id="pt" name="private_text" maxlength="3000" placeholder="Số giá dự kiến, người hầu dâng đi cùng, yêu cầu riêng..." style="min-height:90px"></textarea>
+  <input type="hidden" name="private_consent" value="1">
+  {{ contact(user) }}
+  <p class="foot-note">Nhà đền xác nhận lịch và điều kiện thực hành. Nghi lễ diễn ra trực tiếp tại điểm thờ; nền tảng không đặt mua từng giá đồng.</p>
+  {{ submit_or_login(user, 'Gửi yêu cầu đăng ký') }}
+</form>
+{% endblock %}

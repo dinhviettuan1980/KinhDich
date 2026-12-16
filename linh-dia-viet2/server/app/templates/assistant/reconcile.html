@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Đối soát{% endblock %}{% block theme %}green{% endblock %}{% block htitle %}Đối soát{% endblock %}{% block hsub %}{{ t.name }} • chi phí dịch vụ{% endblock %}
+{% block nav %}me{% endblock %}
+{% block content %}
+<div class="grid2">
+  <div class="tile" style="--theme:var(--gold)"><b style="font-size:20px">{{ fmt_vnd(sums.cho or 0) }}</b><span>Chờ khách chuyển</span></div>
+  <div class="tile" style="--theme:var(--blue)"><b style="font-size:20px">{{ fmt_vnd(sums.khach_bao or 0) }}</b><span>Khách báo đã chuyển</span></div>
+  <div class="tile"><b style="font-size:20px">{{ fmt_vnd(sums.da_nhan or 0) }}</b><span>Nhà đền đã nhận</span></div>
+</div>
+<h2 class="sec">Chi tiết</h2>
+<table class="tb"><tr><th>Mã</th><th>Khách</th><th>Chi phí</th><th>Trạng thái</th></tr>
+{% for r in rows %}<tr><td><a href="{{ u('/nha-den/yeu-cau/' ~ r.code) }}">{{ r.code }}</a></td><td>{{ r.contact_name }}</td><td>{{ fmt_vnd(r.cost_vnd) }}</td><td>{{ payment[r.payment] }}</td></tr>
+{% else %}<tr><td colspan="4" class="muted">Chưa có khoản nào.</td></tr>{% endfor %}
+</table>
+<p class="foot-note">Chỉ đối soát chi phí dịch vụ mà khách chuyển trực tiếp cho nhà đền. Công đức tự nguyện không đi qua nền tảng nên không có ở đây.</p>
+<p class="foot-note"><a href="{{ u('/nha-den') }}">← Trợ lý nhà đền</a></p>
+{% endblock %}

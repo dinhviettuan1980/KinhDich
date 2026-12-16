@@ -1,0 +1,31 @@
+{% extends "base.html" %}{% from "_macros.html" import csrf, row with context %}
+{% block title %}Hồ sơ di sản{% endblock %}{% block theme %}green{% endblock %}{% block htitle %}Hồ sơ di sản{% endblock %}{% block hsub %}{{ t.name }} • nhà đền biên tập{% endblock %}
+{% block nav %}me{% endblock %}
+{% block content %}
+<form method="post" action="{{ u('/nha-den/ho-so') }}">{{ csrf() }}
+  <label class="lb">Giới thiệu ngắn</label><input class="in" name="tagline" value="{{ t.tagline }}" maxlength="255">
+  <label class="lb">Địa chỉ</label><input class="in" name="address" value="{{ t.address }}" maxlength="255">
+  <label class="lb">Lịch sử & thần tích</label><textarea class="in" name="history" style="min-height:180px">{{ t.history }}</textarea>
+  <label class="lb">Kiến trúc & ban thờ</label><textarea class="in" name="architecture" style="min-height:140px">{{ t.architecture }}</textarea>
+  <label class="lb">Lễ hội & nghi lễ</label><textarea class="in" name="festivals" style="min-height:140px">{{ t.festivals }}</textarea>
+  <label class="lb">Nguồn tư liệu</label><textarea class="in" name="sources" style="min-height:80px">{{ t.sources }}</textarea>
+  <div class="two"><div><label class="lb">Điện thoại</label><input class="in" name="phone" value="{{ t.phone }}"></div><div><label class="lb">Zalo</label><input class="in" name="zalo" value="{{ t.zalo }}"></div></div>
+  <h2 class="sec">Tài khoản công đức</h2>
+  <p class="small muted">Tài khoản đứng tên chủ thể hợp lệ của điểm thờ. Đổi tài khoản → phải xác minh lại trước khi hiển thị QR.</p>
+  <div class="two"><div><label class="lb">Mã BIN ngân hàng</label><input class="in" name="bank_bin" value="{{ t.bank_bin }}" placeholder="vd 970418"></div><div><label class="lb">Tên ngân hàng</label><input class="in" name="bank_name" value="{{ t.bank_name }}"></div></div>
+  <label class="lb">Số tài khoản</label><input class="in" name="bank_account" value="{{ t.bank_account }}">
+  <label class="lb">Chủ tài khoản</label><input class="in" name="bank_owner" value="{{ t.bank_owner }}">
+  {% if user.is_admin %}<label class="chk"><input type="checkbox" name="bank_verified" value="1" {{ 'checked' if t.bank_verified }}><span>Đã xác minh chủ thể, tài khoản và quyền đối soát</span></label>{% else %}<p><span class="badge {{ 'ok' if t.bank_verified else 'warn' }}">{{ 'Đã xác minh' if t.bank_verified else 'Chưa xác minh' }}</span></p>{% endif %}
+  <h2 class="sec">Trạng thái</h2>
+  <label class="chk"><input type="checkbox" name="services_open" value="1" {{ 'checked' if t.services_open }}><span>Mở nhận yêu cầu từ xa</span></label>
+  <label class="chk"><input type="checkbox" name="verified" value="1" {{ 'checked' if t.verified }}><span>Nhà đền đã xác nhận nội dung hồ sơ<small>Bỏ nhãn “chờ xác nhận” trên trang công khai.</small></span></label>
+  <button class="btn">Lưu hồ sơ</button>
+</form>
+<h2 class="sec" id="tu-lieu">Thủ nhang & tư liệu truyền khẩu</h2>
+<div class="list">
+  {% for k in t.keepers %}{{ row(u('/nha-den/thu-nhang/' ~ k.id), k.name, ('Đương nhiệm • ' if k.current else '') ~ k.verification, '#24732f') }}{% endfor %}
+  {% for o in oral %}{{ row(u('/nha-den/tu-lieu/' ~ o.id), o.title, {'draft':'Nháp','reviewed':'Đã rà soát','public':'Công khai'}[o.status] ~ (' • ' ~ o.teller if o.teller else ''), '#1574ad') }}{% endfor %}
+</div>
+<div class="two" style="margin-top:6px"><a class="btn line sm" style="width:100%" href="{{ u('/nha-den/thu-nhang/0') }}">+ Hồ sơ thủ nhang</a><a class="btn line sm" style="width:100%" href="{{ u('/nha-den/tu-lieu/0') }}">+ Tư liệu</a></div>
+<p class="foot-note"><a href="{{ u('/diem-tho/' ~ t.slug) }}">Xem trang công khai</a> • <a href="{{ u('/nha-den') }}">← Trợ lý nhà đền</a></p>
+{% endblock %}

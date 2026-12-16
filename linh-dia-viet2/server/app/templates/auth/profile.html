@@ -1,0 +1,26 @@
+{% extends "base.html" %}{% from "_macros.html" import csrf, row, icon, status_badge with context %}
+{% block title %}Cá nhân{% endblock %}{% block htitle %}Cá nhân{% endblock %}{% block hsub %}{{ user.name }} • {{ user.role_label }}{% endblock %}
+{% block nav %}me{% endblock %}
+{% block content %}
+{% if user.is_staff or user.is_admin %}
+<div class="list" style="margin-bottom:10px">
+  {{ row(u('/nha-den'), 'Trợ lý nhà đền', (user.temple.name if user.temple else 'Tất cả điểm thờ') ~ ' • bảng điều hành', '#24732f') }}
+  {% if user.is_admin %}{{ row(u('/quan-tri'), 'Quản trị', 'Người dùng, phân quyền, đề cử điểm thờ', '#b31d27') }}{% endif %}
+</div>
+{% endif %}
+<h2 class="sec">Yêu cầu của tôi</h2>
+{% if reqs %}
+<div class="list">
+{% for r in reqs %}<a class="row" href="{{ u('/yeu-cau/' ~ r.code) }}" style="--bar:{{ r.color }}"><b>{{ r.type_label }}{% if r.subtype_label %} – {{ r.subtype_label }}{% endif %}</b><span>#{{ r.code }} • {{ r.temple.name }} • {{ fmt_local(r.created_at, '%d/%m/%Y') }}</span><span class="badge-wrap">{{ status_badge(r) }}</span><i class="chev">{{ icon('chev', 20) }}</i></a>{% endfor %}
+</div>
+{% else %}
+<div class="note">Bạn chưa gửi yêu cầu nào. <a href="{{ u('/dich-vu') }}">Xem dịch vụ</a>.</div>
+{% endif %}
+<h2 class="sec">Thông tin liên hệ</h2>
+<form method="post" action="{{ u('/ca-nhan') }}">{{ csrf() }}
+  <label class="lb" for="nm">Họ tên</label><input class="in" id="nm" name="name" value="{{ user.name }}" maxlength="120">
+  <label class="lb" for="ph">Điện thoại / Zalo</label><input class="in" id="ph" name="phone" value="{{ user.phone }}" maxlength="30">
+  <button class="btn line">Lưu</button>
+</form>
+<form method="post" action="{{ u('/dang-xuat') }}">{{ csrf() }}<button class="btn link">Đăng xuất</button></form>
+{% endblock %}

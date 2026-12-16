@@ -1,0 +1,31 @@
+{% extends "base.html" %}{% from "_macros.html" import row, icon with context %}
+{% block title %}Mạng lưới{% endblock %}{% block theme %}green{% endblock %}{% block htitle %}Mạng lưới{% endblock %}{% block hsub %}Kiến tạo mạng lưới Đạo Mẫu{% endblock %}
+{% block nav %}network{% endblock %}
+{% block content %}
+<h2 class="sec">Các hạt nhân phát triển</h2>
+<p class="lead">Một cụm Phủ Dầy và bốn điểm liên kết được giới thiệu, khảo sát và lựa chọn tự nguyện.</p>
+{% set four = noms[:4] %}
+<div class="net">
+  <svg class="lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M22 22L50 50M78 22L50 50M22 78L50 50M78 78L50 50" stroke="#c9a54e" stroke-width=".4" fill="none" vector-effect="non-scaling-stroke" style="stroke-width:1.5px"/></svg>
+  <div class="g">
+    {% for n in four[:2] %}<div class="node" style="grid-row:1;grid-column:{{ 1 if loop.first else 3 }}">{{ n.name|replace('Điểm thờ đề cử','Điểm thờ') }}<small>{{ n.status_label }}</small></div>{% endfor %}
+    <a class="node hub" href="{{ u('/diem-tho/phu-chinh') }}">PHỦ DẦY<small>Hạt nhân khởi tạo</small></a>
+    {% for n in four[2:4] %}<div class="node" style="grid-row:3;grid-column:{{ 1 if loop.first else 3 }}">{{ n.name|replace('Điểm thờ đề cử','Điểm thờ') }}<small>{{ n.status_label }}</small></div>{% endfor %}
+  </div>
+</div>
+<h2 class="sec">Cơ chế kết nối</h2>
+<div class="list">
+  <details class="box" style="margin:0"><summary>Giới thiệu điểm thờ <span class="muted small">— Thủ nhang Phủ Tiên Hương</span></summary><p>Thủ nhang hạt nhân đề cử 6–8 điểm thờ phù hợp và kết nối trực tiếp. Đội dự án khảo sát, chọn 4 điểm chính thức và dự phòng.</p><a class="btn sm" href="{{ u('/mang-luoi/gioi-thieu') }}">Gửi phiếu giới thiệu</a></details>
+  <details class="box" style="margin:0"><summary>Khảo sát & đồng thuận <span class="muted small">— Từng đơn vị tự quyết định</span></summary><p>Điều kiện: tự nguyện và có thẩm quyền hợp lệ; có điều phối viên được phân quyền và người thay thế; nhu cầu dịch vụ ổn định; đa dạng loại hình, địa bàn và thuận tiện khảo sát.</p></details>
+  <details class="box" style="margin:0"><summary>Trở thành hạt nhân <span class="muted small">— Thủ nhang Phủ Chính</span></summary><p>Mỗi đơn vị Pilot sau khi vận hành hiệu quả sẽ trở thành hạt nhân kết nối, hướng dẫn và chia sẻ kinh nghiệm với các điểm thờ mới.</p></details>
+</div>
+<h2 class="sec">Điểm thờ trong mạng lưới</h2>
+<div class="list">
+{% for t in hub %}{{ row(u('/diem-tho/' ~ t.slug), t.name, 'Hạt nhân • ' ~ t.cluster, '#b31d27') }}{% endfor %}
+{% for t in cluster %}{{ row(u('/diem-tho/' ~ t.slug), t.name, (t.cluster or t.address) ~ (' • giới thiệu bởi ' ~ t.introduced_by.name if t.introduced_by else ''), '#24732f') }}{% endfor %}
+</div>
+<h2 class="sec">Ứng viên được đề cử</h2>
+<div class="list">{% for n in noms %}<div class="row" style="padding-right:18px;--bar:#a87a14"><b>{{ n.name }}</b><span>{{ n.kind|capitalize }} • {{ n.address }}{% if n.from_temple %} • đề cử bởi {{ n.from_temple.name }}{% endif %}</span><span class="badge {{ 'ok' if n.status in ('dong_thuan','chinh_thuc') else 'warn' }}">{{ n.status_label }}</span></div>{% endfor %}</div>
+<a class="btn" href="{{ u('/mang-luoi/gioi-thieu') }}">Giới thiệu điểm thờ</a>
+<p class="foot-note small">Mạng lưới đề xuất • chưa xác nhận đối tác. Đường nối biểu thị giới thiệu, không phải cấp bậc.</p>
+{% endblock %}

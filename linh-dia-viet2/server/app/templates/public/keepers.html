@@ -1,0 +1,19 @@
+{% extends "base.html" %}{% from "_macros.html" import row with context %}
+{% block title %}Thủ nhang – {{ t.name }}{% endblock %}{% block htitle %}Thủ nhang{% endblock %}{% block hsub %}Những người gìn giữ và trao truyền{% endblock %}
+{% block nav %}heritage{% endblock %}
+{% block content %}
+<div class="photo"><img src="{{ u('/static/img/thu-nhang.jpg') }}" alt="Thủ nhang" style="aspect-ratio:692/324"></div>
+<h2 class="big-title">{{ t.name }}</h2>
+<p class="muted" style="margin:0;font-size:17px">Hồ sơ các thế hệ thủ nhang • Người Giữ Lửa</p>
+<h2 class="sec">Hồ sơ đương nhiệm</h2>
+<div class="list">{% for k in current %}{{ row(u('/diem-tho/' ~ t.slug ~ '/thu-nhang/' ~ k.id), k.name ~ (' (' ~ k.alias ~ ')' if k.alias else ''), k.verification, '#b31d27', badge=('Nội bộ' if k.publish_scope != 'public' else None)) }}{% else %}<div class="note">Chưa có hồ sơ.</div>{% endfor %}</div>
+<h2 class="sec">Các thế hệ thủ nhang</h2>
+<div class="list">{% for k in former %}{{ row(u('/diem-tho/' ~ t.slug ~ '/thu-nhang/' ~ k.id), k.name ~ (' (' ~ k.alias ~ ')' if k.alias else ''), k.verification, '#a87a14', badge=('Nội bộ' if k.publish_scope != 'public' else None)) }}{% else %}<div class="note">Chưa có hồ sơ.</div>{% endfor %}</div>
+<h2 class="sec">Người Giữ Lửa</h2>
+<div class="tile"><b style="font-size:20px">Lời kể &nbsp;•&nbsp; Hình ảnh &nbsp;•&nbsp; Tư liệu</b><span>Chân dung và niên đại chờ xác nhận</span></div>
+{% if oral %}<div class="list" style="margin-top:12px">{% for o in oral %}<div class="row" style="padding-right:18px"><b>{{ o.title }}</b><span>{{ {'loi_ke':'Lời kể','hinh_anh':'Hình ảnh','tu_lieu':'Tư liệu'}[o.kind] }}{% if o.teller %} • {{ o.teller }}{% endif %}{% if o.recorded_on %} • {{ o.recorded_on }}{% endif %}{% if o.status != 'public' %} • <i>{{ 'Nháp' if o.status == 'draft' else 'Đã rà soát' }}</i>{% endif %}</span>{% if o.content %}<div class="small" style="margin-top:6px">{{ o.content|truncate(260) }}</div>{% endif %}</div>{% endfor %}</div>{% endif %}
+<figure class="fig"><img src="{{ u('/static/img/so-do-nguoi-giu-lua.png') }}" alt="Tiền nhân – Các thế hệ – Đương nhiệm – Kế tiếp"><figcaption>Dòng thời gian sẽ được bổ sung sau khi xác minh tư liệu</figcaption></figure>
+<details class="box"><summary>Câu hỏi dành cho thủ nhang</summary><ol>{% for q in questions %}<li>{{ q }}</li>{% endfor %}</ol></details>
+{% if staff %}<div class="two"><a class="btn line sm" style="width:100%" href="{{ u('/nha-den/thu-nhang/0') }}">+ Hồ sơ thủ nhang</a><a class="btn line sm" style="width:100%" href="{{ u('/nha-den/tu-lieu/0') }}">+ Tư liệu</a></div>{% endif %}
+<p class="foot-note">Lưu ý: chưa có danh sách các thế hệ được xác minh. Hồ sơ này là khung thu thập, không phải danh sách lịch sử chính thức; không tự suy diễn phả hệ, niên đại hoặc quyền kế nhiệm.</p>
+{% endblock %}

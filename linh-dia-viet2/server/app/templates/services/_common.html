@@ -1,0 +1,25 @@
+{% from "_macros.html" import csrf with context %}
+{% macro temple_select(temples, chosen) %}
+<label class="lb" for="temple">Điểm thờ</label>
+{% if temples %}
+<select class="in" id="temple" name="temple_id" required>{% for t in temples %}<option value="{{ t.id }}" {{ 'selected' if chosen and t.id == chosen.id }}>{{ t.name }}</option>{% endfor %}</select>
+{% else %}<div class="note warn">Chưa có điểm thờ nào mở nhận yêu cầu.</div>{% endif %}
+{% endmacro %}
+{% macro contact(user) %}
+{% if user %}
+<details class="box"><summary>Người liên hệ: {{ user.name }}{% if user.phone %} • {{ user.phone }}{% endif %}</summary>
+  <label class="lb">Họ tên</label><input class="in" name="contact_name" value="{{ user.name }}" maxlength="120">
+  <label class="lb">Điện thoại / Zalo</label><input class="in" name="contact_phone" value="{{ user.phone }}" maxlength="30" inputmode="tel">
+</details>
+{% endif %}
+{% endmacro %}
+{% macro consent(required_text=False) %}
+<label class="chk"><input type="checkbox" name="private_consent" value="1" {{ 'required' if required_text }}><span>Tôi đồng ý để nhà đền đọc nội dung riêng tư này<small>Chỉ bạn và nhà đền được xem; nhà đền ghi nhật ký mỗi lần mở. Nội dung tự xóa {{ settings().private_retention_days }} ngày sau khi yêu cầu kết thúc; bạn có thể xóa bất cứ lúc nào. Không dùng để quảng cáo hay huấn luyện AI.</small></span></label>
+{% endmacro %}
+{% macro media() %}
+<label class="chk"><input type="checkbox" name="allow_media" value="1"><span>Nhận ảnh xác nhận khi hoàn tất<small>Chỉ khi nhà đền cho phép chụp. Mặc định chỉ xác nhận bằng trạng thái.</small></span></label>
+{% endmacro %}
+{% macro submit_or_login(user, label) %}
+{% if user %}<button class="btn" type="submit">{{ label }}</button>
+{% else %}<a class="btn" href="{{ u('/dang-nhap') }}?next={{ request.url.path|urlencode }}">Đăng nhập để gửi yêu cầu</a>{% endif %}
+{% endmacro %}

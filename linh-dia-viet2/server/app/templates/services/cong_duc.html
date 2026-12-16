@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Công đức{% endblock %}{% block theme %}gold{% endblock %}{% block htitle %}Công đức{% endblock %}{% block hsub %}Chuyển trực tiếp đến đơn vị tiếp nhận{% endblock %}
+{% block nav %}services{% endblock %}
+{% block content %}
+<h2 class="sec">Đóng góp tự nguyện</h2>
+<p class="lead">Công đức được chuyển <b>thẳng vào tài khoản hợp lệ của điểm thờ</b>. Nền tảng không thu hộ, không giữ tiền và không hưởng tỷ lệ công đức.</p>
+<div class="chips">{% for x in temples %}<a href="?d={{ x.slug }}" class="{{ 'on' if t and x.id == t.id }}">{{ x.name }}</a>{% endfor %}</div>
+{% if t and t.bank_account %}
+  {% if not t.bank_verified %}<div class="note warn"><b>Tài khoản minh họa – chưa xác minh.</b> Vui lòng KHÔNG chuyển tiền. Chủ thể, tài khoản và QR phải được đội dự án xác minh cùng nhà đền trước khi công bố.</div>{% endif %}
+  <div class="qr" style="{{ 'opacity:.45;filter:grayscale(1)' if not t.bank_verified }}">{{ qr|safe }}<p class="small muted" style="margin:6px 0 0">Quét bằng ứng dụng ngân hàng (VietQR)</p></div>
+  <dl class="kv" style="margin-top:14px">
+    <div><dt>Đơn vị tiếp nhận</dt><dd>{{ t.name }}</dd></div>
+    <div><dt>Ngân hàng</dt><dd>{{ t.bank_name }}</dd></div>
+    <div><dt>Số tài khoản</dt><dd>{{ t.bank_account }}</dd></div>
+    <div><dt>Chủ tài khoản</dt><dd>{{ t.bank_owner }}</dd></div>
+  </dl>
+{% else %}
+  <div class="note">{{ t.name if t else 'Điểm thờ' }} chưa công bố tài khoản tiếp nhận công đức. Bạn có thể công đức trực tiếp tại điểm thờ.</div>
+{% endif %}
+<p class="foot-note">Công đức tách biệt với chi phí dịch vụ (dâng lễ, vấn hầu). Quản lý tiền công đức theo Thông tư 04/2023/TT-BTC ở phạm vi phù hợp; nguồn pháp lý cần rà soát lại trước khi vận hành.</p>
+{% endblock %}

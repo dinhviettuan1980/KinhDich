@@ -1,0 +1,13 @@
+{% extends "base.html" %}{% from "_macros.html" import csrf with context %}
+{% block title %}Đăng ký{% endblock %}{% block htitle %}Đăng ký{% endblock %}{% block hsub %}Tài khoản khách lễ{% endblock %}
+{% block nav %}me{% endblock %}
+{% block content %}
+<form method="post" action="{{ u('/dang-ky') }}">{{ csrf() }}<input type="hidden" name="next" value="{{ next }}">
+  <label class="lb" for="nm">Họ tên</label><input class="in" id="nm" name="name" required maxlength="120" autocomplete="name">
+  <label class="lb" for="lg">Email hoặc số điện thoại (dùng để đăng nhập)</label><input class="in" id="lg" name="login" required maxlength="120" autocomplete="username">
+  <label class="lb" for="ph">Số điện thoại / Zalo để nhà đền liên hệ</label><input class="in" id="ph" name="phone" maxlength="30" inputmode="tel">
+  <label class="lb" for="pw">Mật khẩu (ít nhất 6 ký tự)</label><input class="in" id="pw" type="password" name="password" required minlength="6" autocomplete="new-password">
+  <p class="small muted">Thông tin chỉ dùng để nhà đền liên hệ về yêu cầu của bạn. Không dùng để quảng cáo.</p>
+  <button class="btn">Đăng ký</button>
+</form>
+{% endblock %}

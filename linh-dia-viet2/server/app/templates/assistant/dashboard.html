@@ -1,0 +1,33 @@
+{% extends "base.html" %}{% from "_macros.html" import icon, status_badge with context %}
+{% block title %}Trợ lý nhà đền{% endblock %}{% block theme %}green{% endblock %}{% block htitle %}Trợ lý nhà đền{% endblock %}{% block hsub %}{{ t.name }} • {{ user.role_label }}{% endblock %}
+{% block hact %}<a class="act" href="{{ u('/ca-nhan') }}" aria-label="Cá nhân">{{ icon('user', 26) }}</a>{% endblock %}
+{% block nav %}me{% endblock %}
+{% block content %}
+{% include "assistant/_temple_switch.html" %}
+<h2 class="sec">Tổng quan hôm nay</h2>
+<div class="grid2">
+  <a class="tile num" href="{{ u('/nha-den/yeu-cau?loc=can-xu-ly') }}" style="--theme:var(--red)"><b>{{ '%02d' % c.moi }}</b><span>Yêu cầu mới</span></a>
+  <a class="tile num" href="{{ u('/nha-den/yeu-cau?loc=cho-khach') }}" style="--theme:var(--gold)"><b>{{ '%02d' % c.cho_duyet }}</b><span>Chờ duyệt / phản hồi</span></a>
+  <a class="tile num" href="{{ u('/nha-den/lich') }}" style="--theme:var(--blue)"><b>{{ '%02d' % c.van_hau }}</b><span>Vấn hầu</span></a>
+  <a class="tile num" href="{{ u('/nha-den/yeu-cau?loc=da-dong') }}"><b>{{ '%02d' % c.hoan_tat }}</b><span>Hoàn tất</span></a>
+</div>
+<h2 class="sec">Yêu cầu cần xử lý</h2>
+<div class="list">
+{% for r in todo %}<a class="row" href="{{ u('/nha-den/yeu-cau/' ~ r.code) }}" style="--bar:{{ r.color }}"><b>{% if r.type == 'van_hau' %}Đăng ký vấn hầu{% elif r.type == 'dang_le' %}Dâng lễ {{ r.date_label|lower }}{% else %}{{ r.subtype_label or 'Gửi lời tâm nguyện' }}{% endif %}</b><span>#{{ r.code }} • {{ 'Mới tiếp nhận' if r.status == 'moi' else ('Chờ xác nhận lịch' if r.type == 'van_hau' else 'Chờ duyệt lễ vật' if r.type == 'dang_le' else 'Đang xem xét') }} • {{ fmt_local(r.created_at, '%d/%m') }}</span><i class="chev">{{ icon('chev', 20) }}</i></a>
+{% else %}<div class="note ok">Không còn yêu cầu nào cần xử lý.</div>{% endfor %}
+</div>
+{% if upcoming %}
+<h2 class="sec">Lịch đã xác nhận</h2>
+<div class="list">{% for r in upcoming %}<a class="row" href="{{ u('/nha-den/yeu-cau/' ~ r.code) }}" style="--bar:{{ r.color }}"><b>{{ r.type_label }} • {{ r.contact_name }}</b><span>{{ fmt_date(r.confirmed_date) if r.confirmed_date else r.date_label }}{% if r.confirmed_slot %} • {{ r.confirmed_slot }}{% endif %}</span><i class="chev">{{ icon('chev', 20) }}</i></a>{% endfor %}</div>
+{% endif %}
+<h2 class="sec">Công cụ quản lý</h2>
+<div class="grid2">
+  <a class="tile" href="{{ u('/nha-den/lich') }}"><b>Lịch nhà đền</b></a>
+  <a class="tile" href="{{ u('/nha-den/ho-so') }}"><b>Hồ sơ di sản</b></a>
+  <a class="tile" href="{{ u('/nha-den/doi-soat') }}"><b>Đối soát</b></a>
+  <a class="tile" href="{{ u('/nha-den/bao-cao') }}"><b>Báo cáo</b></a>
+</div>
+<h2 class="sec">Điều phối viên & người thay thế</h2>
+<dl class="kv">{% for s in staff %}<div><dt>{{ s.role_label }}{% if s.is_backup %} (người thay thế){% endif %}</dt><dd>{{ s.name }}{% if s.phone %} • {{ s.phone }}{% endif %}</dd></div>{% else %}<div><dd>Chưa phân công. Quản trị viên phân quyền tại trang Quản trị.</dd></div>{% endfor %}</dl>
+<p class="foot-note">Thủ nhang duyệt nghiệp vụ tín ngưỡng; điều phối viên tiếp nhận, nhắc lịch và cập nhật trạng thái.</p>
+{% endblock %}

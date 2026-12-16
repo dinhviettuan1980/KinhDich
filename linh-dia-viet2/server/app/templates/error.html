@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Lỗi {{ code }}{% endblock %}
+{% block htitle %}{{ 'Không tìm thấy' if code == 404 else 'Chưa thực hiện được' }}{% endblock %}
+{% block hsub %}Mã {{ code }}{% endblock %}
+{% block content %}
+<div class="note warn">{{ detail or 'Đã có lỗi xảy ra.' }}</div>
+<a class="btn" href="{{ u('/') }}">Về trang chủ</a>
+<button class="btn line" onclick="history.back()">Quay lại</button>
+{% endblock %}

@@ -1,0 +1,16 @@
+{% extends "base.html" %}{% from "_macros.html" import icon with context %}
+{% block title %}Dịch vụ{% endblock %}{% block htitle %}Dịch vụ{% endblock %}{% block hsub %}Bốn nhóm hỗ trợ từ xa{% endblock %}
+{% block nav %}services{% endblock %}
+{% block content %}
+{% set d = request.query_params.get('d') %}{% set q = '?d=' ~ d if d else '' %}
+<h2 class="sec">Nhà đền đồng hành cùng bạn</h2>
+<p class="lead">Gửi yêu cầu từ xa; người thực hành tại điểm thờ trực tiếp tiếp nhận và quyết định.</p>
+<div class="list">
+  <a class="row big" href="{{ u('/dich-vu/van-hau') }}{{ q }}" style="--bar:var(--blue)"><span class="thumb"><img src="{{ u('/static/img/van-hau-thumb.jpg') }}" alt=""></span><div><b>VẤN HẦU</b><span>Đăng ký lịch, hỗ trợ chuẩn bị</span></div><i class="chev">{{ icon('chev', 22) }}</i></a>
+  <a class="row big" href="{{ u('/dich-vu/dang-le') }}{{ q }}" style="--bar:var(--red)"><span class="thumb bg-red">{{ icon('incense', 44) }}</span><div><b>DÂNG LỄ</b><span>Dâng sớ, lễ vật từ xa</span></div><i class="chev">{{ icon('chev', 22) }}</i></a>
+  <a class="row big" href="{{ u('/dich-vu/tam-nguyen') }}{{ q }}" style="--bar:var(--green)"><span class="thumb bg-green">{{ icon('heart', 44) }}</span><div><b>TÂM NGUYỆN</b><span>Gửi lời cầu, hỏi đáp</span></div><i class="chev">{{ icon('chev', 22) }}</i></a>
+  <a class="row big" href="{{ u('/dich-vu/cong-duc') }}{{ q }}" style="--bar:var(--gold)"><span class="thumb bg-gold">{{ icon('lotus', 44) }}</span><div><b>CÔNG ĐỨC</b><span>Chuyển trực tiếp đến đơn vị tiếp nhận</span></div><i class="chev">{{ icon('chev', 22) }}</i></a>
+</div>
+{% if user %}<a class="btn line" href="{{ u('/ca-nhan') }}">Yêu cầu của tôi</a>{% endif %}
+<p class="foot-note">Nền tảng chỉ hỗ trợ đăng ký, nhắc lịch và điều phối. Nghi lễ do nhà đền thực hiện trực tiếp tại điểm thờ.</p>
+{% endblock %}

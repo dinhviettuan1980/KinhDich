@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Về dự án{% endblock %}{% block htitle %}Đạo Mẫu{% endblock %}{% block hsub %}Tóm tắt dự án • Nền tảng số Hybrid{% endblock %}
+{% block nav %}heritage{% endblock %}
+{% block content %}
+<p class="lead">Nền tảng số chuyên biệt về tín ngưỡng thờ Mẫu của người Việt, lấy <b>thủ nhang làm trung tâm</b>, di sản làm nền tảng, công nghệ và AI làm công cụ hỗ trợ. Kết nối nhà đền, thanh đồng, cung văn, nghệ nhân và khách lễ trong và ngoài nước.</p>
+<div class="status-box" style="--theme:var(--red)">Con người là chủ thể. Di sản là nền tảng. Công nghệ là phương tiện.</div>
+<figure class="fig"><img src="{{ u('/static/img/so-do-he-sinh-thai.png') }}" alt="Hệ sinh thái lấy thủ nhang làm trung tâm"><figcaption>Hệ sinh thái lấy thủ nhang làm trung tâm tại từng điểm thờ</figcaption></figure>
+<h2 class="sec">Mô hình Hybrid</h2>
+<dl class="kv">
+  <div><dt>Con người</dt><dd>Thủ nhang duyệt và thực hành; nghệ nhân, thanh đồng, cung văn trao truyền tri thức.</dd></div>
+  <div><dt>AI</dt><dd>Truy xuất tri thức có nguồn, phiên âm, dịch thuật, hỗ trợ nghiệp vụ; không phán căn.</dd></div>
+  <div><dt>Công nghệ</dt><dd>Hồ sơ, lịch, yêu cầu dịch vụ, QR, bảo mật, đối soát và kết nối.</dd></div>
+</dl>
+<p class="foot-note">AI không thực hành nghi lễ, không cam kết hiệu nghiệm và không thay thế thẩm quyền quản lý di tích.</p>
+<h2 class="sec">Quy trình dịch vụ từ xa</h2>
+<figure class="fig"><img src="{{ u('/static/img/so-do-quy-trinh.png') }}" alt="Tiếp nhận – Nhà đền duyệt – Thực hiện – Xác nhận"><figcaption>Nhà đền duyệt và thực hiện; vấn hầu diễn ra trực tiếp tại điểm thờ</figcaption></figure>
+<h2 class="sec">Dòng tiền độc lập, minh bạch</h2>
+<figure class="fig"><img src="{{ u('/static/img/so-do-dong-tien.png') }}" alt="Dòng tiền"><figcaption>Nền tảng không giữ tiền công đức, không thu hộ hoặc hưởng tỷ lệ công đức</figcaption></figure>
+<h2 class="sec">Mạng lưới hạt nhân</h2>
+<figure class="fig"><img src="{{ u('/static/img/so-do-mang-luoi.png') }}" alt="Mạng lưới"><figcaption>Đường nối biểu thị giới thiệu, không phải cấp bậc</figcaption></figure>
+<h2 class="sec">Lộ trình Pilot</h2>
+<figure class="fig"><img src="{{ u('/static/img/so-do-lo-trinh.png') }}" alt="Lộ trình"><figcaption>Tháng 1–2 đồng thiết kế • Tháng 3–5 vận hành 90 ngày • Tháng 6 đánh giá GO/HOLD/NO-GO</figcaption></figure>
+<h2 class="sec">Bảo vệ dữ liệu</h2>
+<div class="prose"><p>Xin đồng ý riêng cho tâm nguyện; phân quyền và ghi nhật ký truy cập; phân biệt hồ sơ giao dịch và lời tâm nguyện riêng tư; tự xóa nội dung riêng tư sau {{ settings().private_retention_days }} ngày kể từ khi yêu cầu kết thúc. Không dùng dữ liệu nhạy cảm để quảng cáo hoặc huấn luyện AI.</p></div>
+<p class="foot-note">Bản thử nghiệm: dữ liệu, lịch, yêu cầu, đối tác và chỉ số là minh họa. Ảnh lễ hội và hầu đồng do người dùng cung cấp; danh tính và quyền công bố cần xác minh.</p>
+{% endblock %}

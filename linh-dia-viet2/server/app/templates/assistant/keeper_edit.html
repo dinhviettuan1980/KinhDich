@@ -1,0 +1,20 @@
+{% extends "base.html" %}{% from "_macros.html" import csrf with context %}
+{% block title %}Hồ sơ thủ nhang{% endblock %}{% block theme %}green{% endblock %}{% block htitle %}Thủ nhang{% endblock %}{% block hsub %}{{ t.name }} • khung hồ sơ{% endblock %}
+{% block nav %}me{% endblock %}
+{% block content %}
+<form method="post" action="{{ u('/nha-den/thu-nhang') }}">{{ csrf() }}<input type="hidden" name="id" value="{{ k.id or '' }}">
+  <label class="lb">Họ tên</label><input class="in" name="name" value="{{ k.name or '' }}" required maxlength="160">
+  <label class="lb">Tên thường gọi</label><input class="in" name="alias" value="{{ k.alias or '' }}">
+  <label class="chk"><input type="checkbox" name="current" value="1" {{ 'checked' if k.current }}><span>Thủ nhang đương nhiệm</span></label>
+  <div class="two"><div><label class="lb">Thời gian phụng sự</label><input class="in" name="period" value="{{ k.period or '' }}"></div><div><label class="lb">Năm sinh / mất</label><input class="in" name="life" value="{{ k.life or '' }}"></div></div>
+  <label class="lb">Đóng góp và trao truyền</label><textarea class="in" name="contributions">{{ k.contributions or '' }}</textarea>
+  <label class="lb">Câu chuyện và ký ức</label><textarea class="in" name="memories">{{ k.memories or '' }}</textarea>
+  <label class="lb">Tình trạng xác minh</label><input class="in" name="verification" value="{{ k.verification or 'Chờ xác nhận' }}">
+  <label class="lb">Người xác nhận (gia đình, nhân chứng, nhà đền...)</label><input class="in" name="verified_by" value="{{ k.verified_by or '' }}">
+  <label class="lb">Phạm vi công bố</label><select class="in" name="publish_scope"><option value="public">Công khai</option><option value="internal" {{ 'selected' if k.publish_scope == 'internal' }}>Chỉ nội bộ nhà đền</option></select>
+  <label class="lb">Ghi chú</label><input class="in" name="note" value="{{ k.note or '' }}">
+  <button class="btn">Lưu hồ sơ</button>
+  {% if k.id %}<button class="btn link" name="delete" value="1" onclick="return confirm('Xóa hồ sơ này?')">Xóa hồ sơ</button>{% endif %}
+</form>
+<p class="foot-note">Không tự suy diễn phả hệ, niên đại hoặc quyền kế nhiệm. Ghi rõ dữ liệu chưa xác nhận.</p>
+{% endblock %}

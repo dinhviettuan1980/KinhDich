@@ -1,0 +1,34 @@
+{% extends "base.html" %}{% from "_macros.html" import icon with context %}
+{% block nav %}home{% endblock %}
+{% block content %}
+<form class="search" action="{{ u('/tim-kiem') }}" role="search">{{ icon('search', 22) }}<input name="q" placeholder="Tìm vị Thánh, điểm thờ, lịch lễ..." aria-label="Tìm kiếm"></form>
+<a class="hero" href="{{ u('/lich-tiec?m=3') }}"><img src="{{ u('/static/img/le-hoi-phu-day.jpg') }}" alt="Lễ hội Phủ Dầy"><div class="cap">Sắc màu lễ hội Phủ Dầy</div></a>
+
+<h2 class="sec">Dịch vụ hỗ trợ</h2>
+<div class="svc4">
+  <a href="{{ u('/dich-vu/van-hau') }}"><span class="ic bg-blue">{{ icon('drum', 30) }}</span><b class="c-blue">VẤN HẦU</b></a>
+  <a href="{{ u('/dich-vu/dang-le') }}"><span class="ic bg-red">{{ icon('incense', 30) }}</span><b class="c-red">DÂNG LỄ</b></a>
+  <a href="{{ u('/dich-vu/tam-nguyen') }}"><span class="ic bg-green">{{ icon('heart', 30) }}</span><b class="c-green">TÂM NGUYỆN</b></a>
+  <a href="{{ u('/dich-vu/cong-duc') }}"><span class="ic bg-gold">{{ icon('lotus', 30) }}</span><b class="c-gold">CÔNG ĐỨC</b></a>
+</div>
+
+<h2 class="sec">Khám phá Đạo Mẫu</h2>
+<div class="grid2">
+  <a class="tile" href="{{ u('/than-linh') }}"><b>Thần linh</b><span>Tam Phủ – Tứ Phủ</span></a>
+  <a class="tile" href="{{ u('/diem-tho/phu-chinh') }}"><b>Điểm thờ</b><span>Hồ sơ di sản</span></a>
+  <a class="tile" href="{{ u('/diem-tho/phu-chinh/thu-nhang') }}"><b>Thủ nhang</b><span>Các thế hệ</span></a>
+  <a class="tile" href="{{ u('/lich-tiec') }}"><b>Lịch tiệc Thánh</b><span>Lễ hội và tuần tiết</span></a>
+</div>
+
+{% if upcoming %}
+<h2 class="sec">Sắp tới</h2>
+<div class="list">
+{% for f, d in upcoming %}
+  <a class="row" href="{{ u('/le-hoi/' ~ f.id) }}" style="--bar:{{ '#b31d27' if f.kind in ('hoi','tiec') else '#a87a14' }}"><b>{{ f.name }}</b><span>{{ f.lunar_day }}{% if f.lunar_day_end %}–{{ f.lunar_day_end }}{% endif %}/{{ f.lunar_month }} âm lịch • {{ d.strftime('%d/%m/%Y') }}</span><i class="chev">{{ icon('chev', 20) }}</i></a>
+{% endfor %}
+</div>
+{% endif %}
+
+<p class="tagline">Gìn giữ di sản • Kiến tạo mạng lưới • Phục vụ cộng đồng</p>
+<p class="small muted" style="text-align:center">Bản thử nghiệm • dữ liệu minh họa, chờ nhà đền xác nhận • <a href="{{ u('/gioi-thieu') }}">Về dự án</a>{% if settings().home_url %} • <a href="{{ settings().home_url }}">← {{ settings().home_label }}</a>{% endif %}</p>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% from "_macros.html" import row with context %}
+{% block title %}{{ g[1] }}{% endblock %}{% block htitle %}{{ g[1] }}{% endblock %}{% block hsub %}{{ g[2] }}{% endblock %}
+{% block nav %}heritage{% endblock %}
+{% block content %}
+<p class="lead">{{ intro }}</p>
+<div class="list">
+{% for d in items %}{{ row(u('/than-linh/' ~ d.slug), d.name, d.alt_names or d.summary, PHU[d.phu][1] if d.phu else g[3]) }}{% endfor %}
+</div>
+<p class="foot-note">Danh sách theo tư liệu phổ biến; thứ tự và tên gọi có thể khác nhau giữa các bản văn, các vùng. <a href="{{ u('/than-linh') }}">← Các hàng Thánh</a></p>
+{% endblock %}

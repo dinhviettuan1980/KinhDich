@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% from "_macros.html" import csrf with context %}
+{% block title %}Phiếu giới thiệu điểm thờ{% endblock %}{% block theme %}green{% endblock %}{% block htitle %}Giới thiệu{% endblock %}{% block hsub %}Phiếu giới thiệu điểm thờ{% endblock %}
+{% block nav %}network{% endblock %}
+{% block content %}
+<p class="lead">Giới thiệu một điểm thờ phù hợp. Đội dự án sẽ liên hệ khảo sát; điểm thờ được giới thiệu tự quyết định tham gia.</p>
+<form method="post" action="{{ u('/mang-luoi/gioi-thieu') }}">{{ csrf() }}
+  <label class="lb">Tên điểm thờ</label><input class="in" name="name" required maxlength="160">
+  <div class="two"><div><label class="lb">Loại hình</label><select class="in" name="kind"><option>đền</option><option>phủ</option><option>điện</option><option>miếu</option><option>điện tư gia</option></select></div>
+  <div><label class="lb">Tỉnh / thành</label><input class="in" name="address" maxlength="255"></div></div>
+  <label class="lb">Thủ nhang / người phụ trách</label><input class="in" name="keeper_name" maxlength="160">
+  <label class="lb">Đầu mối liên hệ</label><input class="in" name="contact" maxlength="120" placeholder="Điện thoại / Zalo">
+  <label class="lb">Vì sao phù hợp?</label><textarea class="in" name="reason" placeholder="Nhu cầu dịch vụ, có điều phối viên và người thay thế, loại hình, địa bàn..."></textarea>
+  <button class="btn">Gửi phiếu giới thiệu</button>
+</form>
+{% endblock %}

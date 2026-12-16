@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% from "_macros.html" import row with context %}
+{% block title %}Điểm thờ{% endblock %}{% block htitle %}Điểm thờ{% endblock %}{% block hsub %}Hồ sơ di sản{% endblock %}
+{% block nav %}heritage{% endblock %}
+{% block content %}
+<div class="list">
+{% for t in temples %}{{ row(u('/diem-tho/' ~ t.slug), t.name, (t.cluster ~ ' • ' if t.cluster else '') ~ t.tagline, badge=('Đã xác nhận' if t.verified else 'Hồ sơ chờ xác nhận'), badge_cls=('ok' if t.verified else 'warn')) }}{% endfor %}
+</div>
+<p class="foot-note">Muốn giới thiệu một điểm thờ? <a href="{{ u('/mang-luoi/gioi-thieu') }}">Gửi phiếu giới thiệu</a>.</p>
+{% endblock %}

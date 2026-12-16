@@ -1,0 +1,33 @@
+{% extends "base.html" %}{% from "_macros.html" import row with context %}
+{% block title %}Lịch tiệc Thánh{% endblock %}{% block htitle %}Lịch tiệc Thánh{% endblock %}{% block hsub %}Lịch lễ hội và tuần tiết{% endblock %}
+{% block nav %}heritage{% endblock %}
+{% block content %}
+{% set mname = {1:'Giêng',12:'Chạp'}.get(m, m) %}
+<div class="cal-nav"><a href="?m={{ m-1 }}&y={{ y }}" aria-label="Tháng trước">‹ Trước</a><a href="{{ u('/lich-tiec') }}">Hôm nay</a><a href="?m={{ m+1 }}&y={{ y }}" aria-label="Tháng sau">Sau ›</a></div>
+<h2 class="cal-title">Tháng {{ mname }} âm lịch</h2>
+<p class="muted" style="margin:2px 0 14px">Năm {{ year_name }} • {{ start.strftime('%d/%m') }} – {{ end.strftime('%d/%m/%Y') }} dương lịch</p>
+<div class="cal">
+  <div class="wk">{% for w in ['T2','T3','T4','T5','T6','T7','CN'] %}<div>{{ w }}</div>{% endfor %}</div>
+  <div class="days">
+    {% for _ in range(lead) %}<span></span>{% endfor %}
+    {% for d in days %}
+      {% set strong = d.marks|selectattr('lunar_day_end', 'none')|list or d.marks|selectattr('lunar_day', 'equalto', d.d)|list %}{% set cls = (('ev ' if strong else 'evr ') if d.marks else '') ~ ('tuan ' if d.tuan else '') ~ ('now' if d.today else '') %}
+      {% if d.marks %}<a class="{{ cls }}" href="{{ u('/le-hoi/' ~ d.marks[0].id) }}" title="{{ d.marks|map(attribute='name')|join(', ') }}">{{ d.d }}<small>{{ d.solar.strftime('%d/%m') }}</small></a>
+      {% else %}<span class="{{ cls }}">{{ d.d }}<small>{{ d.solar.strftime('%d/%m') }}</small></span>{% endif %}
+    {% endfor %}
+  </div>
+  <div class="legend"><span><i class="dot"></i>Tiệc / lễ hội</span><span><i class="dot" style="background:#f3cfd1"></i>Mùa lễ hội</span><span><i class="dot" style="background:var(--gold)"></i>Mùng 1, Rằm</span><span>Số nhỏ: ngày dương</span></div>
+</div>
+{% if featured %}
+  {% if featured.image %}<div class="photo" style="margin-top:18px"><img src="{{ u('/static/img/' ~ featured.image) }}" alt="{{ featured.name }}" style="aspect-ratio:692/314"></div>{% endif %}
+  <h2 class="sec" style="font-size:26px;margin-top:14px">{{ featured.name }}</h2>
+  <p class="muted" style="margin:-6px 0 8px;font-size:17px">{{ featured.temple.cluster if featured.temple else 'Tín ngưỡng thờ Mẫu' }} • {{ featured.lunar_day }}{% if featured.lunar_day_end %}–{{ featured.lunar_day_end }}{% endif %}/{{ featured.lunar_month }} âm lịch</p>
+  <p class="lead">{{ featured.description }}</p>
+  <a class="btn" href="{{ u('/le-hoi/' ~ featured.id) }}">Xem hồ sơ sự kiện</a>
+{% endif %}
+{% if fests|length > 1 %}<h2 class="sec">Trong tháng</h2><div class="list">{% for f in fests %}{{ row(u('/le-hoi/' ~ f.id), f.name, f.lunar_day ~ ('–' ~ f.lunar_day_end if f.lunar_day_end else '') ~ '/' ~ f.lunar_month ~ (' • ' ~ f.temple.name if f.temple else '')) }}{% endfor %}</div>{% endif %}
+{% if not fests %}<div class="note" style="margin-top:14px">Tháng này chưa có ngày tiệc trong dữ liệu. Ngày Mùng 1 và Rằm vẫn là ngày tuần tiết.</div>{% endif %}
+<h2 class="sec">Sắp tới</h2>
+<div class="list">{% for f, d in upcoming %}{{ row(u('/le-hoi/' ~ f.id), f.name, f.lunar_day ~ '/' ~ f.lunar_month ~ ' âm lịch • ' ~ d.strftime('%d/%m/%Y')) }}{% endfor %}</div>
+<p class="foot-note small">Lịch minh họa theo tư liệu phổ biến, không dùng để đặt lịch thực tế. Ngày lễ chính thức do nhà đền công bố.</p>
+{% endblock %}

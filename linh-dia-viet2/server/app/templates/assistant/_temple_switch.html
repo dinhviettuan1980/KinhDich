@@ -1,0 +1,1 @@
+{% if temples %}<div class="chips" style="margin-bottom:8px">{% for x in temples %}<a href="?den={{ x.slug }}" class="{{ 'on' if x.id == t.id }}">{{ x.name }}</a>{% endfor %}</div>{% endif %}

@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}{{ k.name }}{% endblock %}{% block htitle %}Thủ nhang{% endblock %}{% block hsub %}{{ t.name }} • Người Giữ Lửa{% endblock %}
+{% block nav %}heritage{% endblock %}
+{% block content %}
+<h2 class="big-title" style="font-size:30px">{{ k.name }}</h2>
+{% if k.alias %}<p class="muted" style="margin:0">Tên thường gọi: {{ k.alias }}</p>{% endif %}
+<p><span class="badge {{ 'red' if k.current else 'warn' }}">{{ 'Đương nhiệm' if k.current else 'Thế hệ trước' }}</span> <span class="badge warn">{{ k.verification }}</span></p>
+<dl class="kv">
+  <div><dt>Danh tính và thời kỳ</dt><dd>{{ k.period or 'Chờ thu thập' }}{% if k.life %} • {{ k.life }}{% endif %}</dd></div>
+  <div><dt>Đóng góp và trao truyền</dt><dd>{{ k.contributions or 'Chờ thu thập: tu bổ, bảo tồn nghi lễ, tư liệu, người được hướng dẫn.' }}</dd></div>
+  <div><dt>Câu chuyện và ký ức</dt><dd>{{ k.memories or 'Chờ thu thập.' }}</dd></div>
+  <div><dt>Xác nhận</dt><dd>{{ k.verification }}{% if k.verified_by %} • {{ k.verified_by }}{% endif %}</dd></div>
+  {% if k.note %}<div><dt>Ghi chú</dt><dd>{{ k.note }}</dd></div>{% endif %}
+</dl>
+{% for o in oral %}<details class="box"><summary>{{ o.title }}</summary>{{ o.content|paras }}<p class="small muted">Nguồn: {{ o.source or '—' }} • Quyền sử dụng: {{ o.rights }} • Rà soát: {{ o.reviewer or '—' }}</p></details>{% endfor %}
+{% if can_manage(user, t.id) %}<a class="btn line" href="{{ u('/nha-den/thu-nhang/' ~ k.id) }}">Sửa hồ sơ</a>{% endif %}
+<p class="foot-note"><a href="{{ u('/diem-tho/' ~ t.slug ~ '/thu-nhang') }}">← Các thế hệ thủ nhang</a></p>
+{% endblock %}

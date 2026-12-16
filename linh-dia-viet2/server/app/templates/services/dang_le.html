@@ -1,0 +1,25 @@
+{% extends "base.html" %}{% from "_macros.html" import csrf, icon with context %}{% from "services/_common.html" import temple_select, contact, consent, media, submit_or_login with context %}
+{% block title %}Dâng lễ{% endblock %}{% block htitle %}Dâng lễ{% endblock %}{% block hsub %}Đăng ký dâng lễ, dâng sớ{% endblock %}
+{% block nav %}services{% endblock %}
+{% block content %}
+<form method="post" action="{{ u('/dich-vu/gui') }}">{{ csrf() }}<input type="hidden" name="type" value="dang_le">
+  <h2 class="sec">Gửi lễ về nhà đền</h2>
+  {{ temple_select(temples, chosen) }}
+  <label class="lb" for="dh">Ngày dự kiến</label>
+  <select class="in" id="dh" name="date_hint">{% for k, v in hints.items() %}<option value="{{ k }}">{{ v }}</option>{% endfor %}</select>
+  <input class="in" type="date" name="preferred_date" min="{{ today.isoformat() }}" style="margin-top:8px" aria-label="Chọn ngày cụ thể (không bắt buộc)">
+  <h2 class="sec">Hình thức đăng ký</h2>
+  <div class="list">
+  {% for k, v in forms.items() %}<label class="opt"><input type="radio" name="subtype" value="{{ k }}" required {{ 'checked' if form_sel == k }}><span class="row"><b>{{ v }}</b><span>Nhà đền xem xét và báo chi phí</span><i class="chev"></i></span></label>{% endfor %}
+  </div>
+  <label class="lb" for="of">Lễ vật mong muốn (không bắt buộc)</label>
+  <input class="in" id="of" name="offerings" maxlength="1000" placeholder="Hương hoa, quả, oản... hoặc để nhà đền gợi ý">
+  <h2 class="sec">Thông tin và tâm nguyện</h2>
+  <textarea class="in" name="private_text" maxlength="3000" placeholder="Nhập nội dung riêng tư..."></textarea>
+  {{ consent() }}
+  {{ media() }}
+  {{ contact(user) }}
+  <p class="foot-note">Chi phí được thông báo trước khi xác nhận. Công đức là khoản tự nguyện riêng.</p>
+  {{ submit_or_login(user, 'Gửi nhà đền xem xét') }}
+</form>
+{% endblock %}

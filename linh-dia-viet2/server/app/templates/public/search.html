@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% from "_macros.html" import icon, row with context %}
+{% block title %}Tìm kiếm{% endblock %}{% block htitle %}Tìm kiếm{% endblock %}{% block hsub %}Vị Thánh, điểm thờ, lịch lễ, thủ nhang{% endblock %}
+{% block nav %}heritage{% endblock %}
+{% block content %}
+<form class="search" action="{{ u('/tim-kiem') }}" role="search">{{ icon('search', 22) }}<input name="q" value="{{ q }}" placeholder="Tìm vị Thánh, điểm thờ, lịch lễ..." autofocus aria-label="Tìm kiếm"></form>
+{% if q %}
+  {% if not total %}<div class="note">Không tìm thấy kết quả cho “{{ q }}”. Thử tên khác, ví dụ “Liễu Hạnh”, “Hoàng Mười”, “Phủ Dầy”.</div>{% endif %}
+  {% if res.deities %}<h2 class="sec">Thần linh</h2><div class="list">{% for d in res.deities %}{{ row(u('/than-linh/' ~ d.slug), d.name, d.alt_names or d.summary, PHU[d.phu][1] if d.phu else None) }}{% endfor %}</div>{% endif %}
+  {% if res.temples %}<h2 class="sec">Điểm thờ</h2><div class="list">{% for t in res.temples %}{{ row(u('/diem-tho/' ~ t.slug), t.name, t.cluster) }}{% endfor %}</div>{% endif %}
+  {% if res.festivals %}<h2 class="sec">Lịch lễ</h2><div class="list">{% for f in res.festivals %}{{ row(u('/le-hoi/' ~ f.id), f.name, f.lunar_day ~ '/' ~ f.lunar_month ~ ' âm lịch') }}{% endfor %}</div>{% endif %}
+  {% if res.keepers %}<h2 class="sec">Thủ nhang</h2><div class="list">{% for k in res.keepers %}{{ row(u('/diem-tho/' ~ k.temple.slug ~ '/thu-nhang/' ~ k.id), k.name, k.temple.name) }}{% endfor %}</div>{% endif %}
+{% else %}
+  <div class="chips">{% for s in ['Liễu Hạnh','Thượng Ngàn','Hoàng Mười','Phủ Dầy','Hoa Trượng','Chầu Bé'] %}<a href="?q={{ s|urlencode }}">{{ s }}</a>{% endfor %}</div>
+{% endif %}
+{% endblock %}

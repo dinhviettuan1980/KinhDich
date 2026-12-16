@@ -1,0 +1,23 @@
+{% extends "base.html" %}{% from "_macros.html" import csrf, icon, status_badge with context %}
+{% block title %}Lịch nhà đền{% endblock %}{% block theme %}green{% endblock %}{% block htitle %}Lịch nhà đền{% endblock %}{% block hsub %}{{ t.name }}{% endblock %}
+{% block nav %}me{% endblock %}
+{% block content %}
+<h2 class="sec">Lịch sắp tới</h2>
+{% for d, rs in days %}
+  <h3 style="margin:16px 0 8px;font-size:16px">{{ fmt_date(d) }}</h3>
+  <div class="list">{% for r in rs %}<a class="row" href="{{ u('/nha-den/yeu-cau/' ~ r.code) }}" style="--bar:{{ r.color }}"><b>{{ r.type_label }} • {{ r.contact_name }}</b><span>#{{ r.code }}{% if r.confirmed_slot or r.preferred_slot %} • {{ r.confirmed_slot or r.preferred_slot }}{% endif %}</span>{{ status_badge(r) }}<i class="chev">{{ icon('chev', 20) }}</i></a>{% endfor %}</div>
+{% else %}<div class="note">Chưa có lịch nào có ngày cụ thể.</div>{% endfor %}
+{% if undated %}<h2 class="sec">Chưa có ngày cụ thể</h2><div class="list">{% for r in undated %}<a class="row" href="{{ u('/nha-den/yeu-cau/' ~ r.code) }}" style="--bar:{{ r.color }}"><b>{{ r.type_label }} • {{ r.contact_name }}</b><span>#{{ r.code }} • {{ r.date_label }}</span>{{ status_badge(r) }}<i class="chev">{{ icon('chev', 20) }}</i></a>{% endfor %}</div>{% endif %}
+<h2 class="sec">Ngày lễ của nhà đền</h2>
+<dl class="kv">{% for f in fests|sort(attribute='lunar_month') %}<div><dt>{{ f.lunar_day }}{% if f.lunar_day_end %}–{{ f.lunar_day_end }}{% endif %}/{{ f.lunar_month }} âm lịch{% if not f.temple_id %} • chung{% endif %}</dt><dd>{{ f.name }}{% if not f.verified %} <span class="badge warn">chờ xác nhận</span>{% endif %}</dd></div>{% endfor %}</dl>
+<details class="box"><summary>+ Thêm ngày lễ của nhà đền</summary>
+<form method="post" action="{{ u('/nha-den/lich/tiec') }}">{{ csrf() }}
+  <label class="lb">Tên ngày lễ</label><input class="in" name="name" required maxlength="200">
+  <div class="two"><div><label class="lb">Tháng (âm)</label><input class="in" type="number" name="lunar_month" min="1" max="12" required></div>
+  <div><label class="lb">Ngày (âm)</label><input class="in" type="number" name="lunar_day" min="1" max="30" required></div></div>
+  <label class="lb">Đến ngày (nếu kéo dài)</label><input class="in" type="number" name="lunar_day_end" min="1" max="30">
+  <label class="lb">Mô tả</label><textarea class="in" name="description" style="min-height:70px"></textarea>
+  <button class="btn">Thêm vào Lịch tiệc Thánh</button>
+</form></details>
+<p class="foot-note"><a href="{{ u('/nha-den') }}">← Trợ lý nhà đền</a></p>
+{% endblock %}

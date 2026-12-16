@@ -1,0 +1,46 @@
+{% extends "base.html" %}{% from "_macros.html" import csrf with context %}
+{% block title %}Phê duyệt {{ r.code }}{% endblock %}{% block theme %}green{% endblock %}{% block htitle %}Phê duyệt{% endblock %}{% block hsub %}Trợ lý nhà đền • {{ r.temple.name }}{% endblock %}
+{% block nav %}me{% endblock %}
+{% block content %}
+<h2 class="sec">Yêu cầu #{{ r.code }}</h2>
+<div class="status-box">{{ r.type_label }}{% if r.subtype_label %} – {{ r.subtype_label }}{% endif %} • {{ r.status_label }}</div>
+{% if r.private_text %}<div class="note warn small">Yêu cầu có nội dung riêng tư. Mỗi lần mở được ghi vào nhật ký truy cập; không chia sẻ ra ngoài.</div>{% endif %}
+{% include "services/_request_info.html" %}
+{% if r.temple_note %}<div class="note"><b>Ghi chú nhà đền đã gửi:</b> {{ r.temple_note }}</div>{% endif %}
+
+{% if r.status in moves.xac_nhan %}
+<form method="post" action="{{ u('/nha-den/yeu-cau/' ~ r.code ~ '/xu-ly') }}">{{ csrf() }}
+  {% if r.type != 'tam_nguyen' %}
+  <label class="lb">Lịch nhà đền xác nhận</label>
+  <div class="two"><input class="in" type="date" name="confirmed_date" value="{{ (r.confirmed_date or r.preferred_date).isoformat() if (r.confirmed_date or r.preferred_date) }}">
+  <input class="in" name="confirmed_slot" value="{{ r.confirmed_slot or r.preferred_slot }}" placeholder="Giờ / buổi" maxlength="40"></div>
+  <label class="lb">Chi phí (VND, để trống nếu không phát sinh)</label>
+  <div class="two"><input class="in" name="cost_vnd" inputmode="numeric" value="{{ r.cost_vnd or '' }}" placeholder="vd 500000">
+  <input class="in" name="cost_note" value="{{ r.cost_note }}" placeholder="Gồm những gì" maxlength="255"></div>
+  {% endif %}
+  <h2 class="sec">Ghi chú nhà đền</h2>
+  <textarea class="in" name="note" placeholder="{{ 'Nội dung trả lời / hướng dẫn...' if r.type == 'tam_nguyen' else 'Nhập nội dung điều chỉnh...' }}"></textarea>
+  <button class="btn" name="action" value="xac_nhan">{{ 'Xác nhận đã tiếp nhận' if r.type == 'tam_nguyen' else 'Xác nhận yêu cầu' }}</button>
+  {% if r.type != 'tam_nguyen' %}<button class="btn line" name="action" value="dieu_chinh">Đề nghị điều chỉnh</button>{% endif %}
+  <button class="btn link" name="action" value="tu_choi" onclick="return this.form.note.value.trim() ? confirm('Từ chối yêu cầu này?') : (alert('Vui lòng ghi lý do từ chối vào ô Ghi chú.'), false)">Từ chối yêu cầu</button>
+</form>
+{% elif r.status == 'xac_nhan' %}
+<h2 class="sec">Xác nhận hoàn tất</h2>
+{% if r.allow_media %}
+<form method="post" action="{{ u('/nha-den/yeu-cau/' ~ r.code ~ '/anh') }}" enctype="multipart/form-data">{{ csrf() }}
+  <label class="lb">Ảnh xác nhận (khách đã đồng ý nhận)</label><input class="in" type="file" name="photo" accept="image/jpeg,image/png,image/webp" required>
+  <button class="btn line sm">Gửi ảnh</button>
+</form>
+{% endif %}
+<form method="post" action="{{ u('/nha-den/yeu-cau/' ~ r.code ~ '/xu-ly') }}">{{ csrf() }}
+  <textarea class="in" name="note" placeholder="vd: Nhà đền đã dâng sớ trong buổi lễ sáng Rằm." style="min-height:90px"></textarea>
+  <button class="btn" name="action" value="hoan_tat">Xác nhận hoàn tất</button>
+  <button class="btn link" name="action" value="tu_choi" onclick="return this.form.note.value.trim() ? confirm('Hủy lịch đã xác nhận?') : (alert('Vui lòng ghi lý do vào ô ghi chú.'), false)">Hủy lịch (từ chối)</button>
+</form>
+{% endif %}
+{% if r.payment in ('cho', 'khach_bao') %}
+<form method="post" action="{{ u('/nha-den/yeu-cau/' ~ r.code ~ '/xu-ly') }}">{{ csrf() }}<button class="btn line" name="action" value="da_nhan">Nhà đền đã nhận {{ fmt_vnd(r.cost_vnd) }}</button></form>
+{% endif %}
+{% include "services/_log.html" %}
+<p class="foot-note"><a href="{{ u('/nha-den') }}">← Trợ lý nhà đền</a></p>
+{% endblock %}

@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}{{ f.name }}{% endblock %}{% block htitle %}Lịch tiệc Thánh{% endblock %}{% block hsub %}Hồ sơ sự kiện{% endblock %}
+{% block nav %}heritage{% endblock %}
+{% block content %}
+{% if f.image %}<div class="photo"><img src="{{ u('/static/img/' ~ f.image) }}" alt="{{ f.name }}" style="aspect-ratio:692/314"></div>{% endif %}
+<h2 class="sec" style="font-size:26px;margin-top:16px">{{ f.name }}</h2>
+<p><span class="badge {{ 'ok' if f.verified else 'warn' }}">{{ 'Nhà đền đã xác nhận' if f.verified else 'Tư liệu tham khảo – chờ nhà đền xác nhận' }}</span></p>
+<p class="lead">{{ f.description }}</p>
+<dl class="kv">
+  <div><dt>Ngày âm lịch</dt><dd>{{ f.lunar_day }}{% if f.lunar_day_end %}–{{ f.lunar_day_end }}{% endif %} tháng {{ {1:'Giêng',12:'Chạp'}.get(f.lunar_month, f.lunar_month) }}</dd></div>
+  {% for y, d in dates %}{% if d %}<div><dt>Năm {{ can_chi(y) }}</dt><dd>{{ fmt_date(d) }}</dd></div>{% endif %}{% endfor %}
+  <div><dt>Nơi tổ chức</dt><dd>{% if f.temple %}<a href="{{ u('/diem-tho/' ~ f.temple.slug) }}">{{ f.temple.name }}</a>{% if f.temple.cluster %} • {{ f.temple.cluster }}{% endif %}{% else %}Nhiều điểm thờ{% endif %}</dd></div>
+</dl>
+<a class="btn" href="{{ u('/dich-vu/dang-le') }}{% if f.temple %}?d={{ f.temple.slug }}{% endif %}">Đăng ký dâng lễ</a>
+<a class="btn line" href="{{ u('/lich-tiec?m=' ~ f.lunar_month) }}">Xem lịch tháng {{ f.lunar_month }}</a>
+{% endblock %}

@@ -1,0 +1,39 @@
+{% from "_macros.html" import icon with context %}<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{% block title %}Đạo Mẫu{% endblock %} · Tam Phủ Công Đồng – Tứ Phủ Vạn Linh</title>
+  <meta name="description" content="Đạo Mẫu: gìn giữ di sản, kiến tạo mạng lưới, phục vụ cộng đồng. Tra cứu thần linh, điểm thờ, lịch tiệc Thánh; vấn hầu, dâng lễ, tâm nguyện, công đức từ xa.">
+  <link rel="icon" type="image/png" href="{{ u('/static/icons/favicon-64.png') }}">
+  <link rel="apple-touch-icon" href="{{ u('/static/icons/apple-touch-icon.png') }}">
+  <link rel="manifest" href="{{ u('/manifest.webmanifest') }}">
+  {% set theme = self.theme()|trim or 'red' %}
+  <meta name="theme-color" content="{{ {'red':'#b31d27','blue':'#1574ad','green':'#24732f','gold':'#a87a14'}[theme] }}">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Đạo Mẫu">
+  <link rel="stylesheet" href="{{ asset('/static/dm.css') }}">
+</head>
+<body>
+<div class="app t-{{ theme }}">
+  <header class="hd">
+    <a class="logo" href="{{ u('/') }}" aria-label="Trang chủ Đạo Mẫu"><img src="{{ u('/static/icons/logo.png') }}" alt=""></a>
+    <div class="tit"><h1>{% block htitle %}Đạo Mẫu{% endblock %}</h1><div class="sub">{% block hsub %}Tam Phủ Công Đồng – Tứ Phủ Vạn Linh{% endblock %}</div></div>
+    {% block hact %}<a class="act" href="{{ u('/tim-kiem') }}" aria-label="Tìm kiếm">{{ icon('search', 26) }}</a>{% endblock %}
+  </header>
+  <main>
+    {% for kind, msg in pop_flash(request) %}<div class="flash {{ kind }}">{{ msg }}</div>{% endfor %}
+    {% block content %}{% endblock %}
+  </main>
+  {% set nav = self.nav()|trim %}
+  <nav class="nav" aria-label="Điều hướng chính">
+    <a href="{{ u('/') }}" class="{{ 'on' if nav == 'home' }}">{{ icon('home') }}Trang chủ</a>
+    <a href="{{ u('/di-san') }}" class="{{ 'on' if nav == 'heritage' }}">{{ icon('book') }}Di sản</a>
+    <a href="{{ u('/dich-vu') }}" class="{{ 'on' if nav == 'services' }}">{{ icon('hands') }}Dịch vụ</a>
+    <a href="{{ u('/mang-luoi') }}" class="{{ 'on' if nav == 'network' }}">{{ icon('net') }}Mạng lưới</a>
+    <a href="{{ u('/nha-den') if user and (user.is_staff or user.is_admin) else u('/ca-nhan') }}" class="{{ 'on' if nav == 'me' }}">{{ icon('user') }}Cá nhân</a>
+  </nav>
+</div>
+</body>
+</html>
+{%- if false %}{% block theme %}red{% endblock %}{% block nav %}{% endblock %}{% endif -%}

@@ -1,0 +1,30 @@
+{% extends "base.html" %}{% from "_macros.html" import csrf with context %}
+{% block title %}Quản trị{% endblock %}{% block htitle %}Quản trị{% endblock %}{% block hsub %}Người dùng, phân quyền, mạng lưới{% endblock %}
+{% block nav %}me{% endblock %}
+{% block content %}
+<div class="chips"><a href="#nguoi-dung">Người dùng</a><a href="#de-cu">Đề cử</a><a href="{{ u('/nha-den') }}">Trợ lý nhà đền</a></div>
+<h2 class="sec" id="nguoi-dung">Người dùng ({{ users|length }})</h2>
+{% for x in users %}
+<details class="box"><summary>{{ x.name }} <span class="muted small">— {{ x.role_label }}{% if x.temple %} • {{ x.temple.name }}{% endif %}{% if not x.active %} • đã khóa{% endif %}</span></summary>
+<form method="post" action="{{ u('/quan-tri/nguoi-dung/' ~ x.id) }}">{{ csrf() }}
+  <p class="small muted">{{ x.login }}{% if x.phone %} • {{ x.phone }}{% endif %} • tạo {{ fmt_local(x.created_at, '%d/%m/%Y') }}</p>
+  <div class="two"><select class="in" name="role">{% for k, v in roles.items() %}<option value="{{ k }}" {{ 'selected' if x.role == k }}>{{ v }}</option>{% endfor %}</select>
+  <select class="in" name="temple_id"><option value="">— điểm thờ —</option>{% for t in temples %}<option value="{{ t.id }}" {{ 'selected' if x.temple_id == t.id }}>{{ t.name }}</option>{% endfor %}</select></div>
+  <label class="chk"><input type="checkbox" name="is_backup" value="1" {{ 'checked' if x.is_backup }}><span>Người thay thế</span></label>
+  <label class="chk"><input type="checkbox" name="active" value="1" {{ 'checked' if x.active }}><span>Đang hoạt động</span></label>
+  <button class="btn sm">Lưu</button>
+</form></details>
+{% endfor %}
+<h2 class="sec" id="de-cu">Phiếu đề cử điểm thờ</h2>
+{% for n in noms %}
+<details class="box"><summary>{{ n.name }} <span class="muted small">— {{ n.status_label }}</span></summary>
+  <p class="small">{{ n.kind }} • {{ n.address }}{% if n.keeper_name %} • {{ n.keeper_name }}{% endif %}{% if n.contact %} • {{ n.contact }}{% endif %}</p>
+  {% if n.reason %}<p class="small muted">{{ n.reason }}</p>{% endif %}
+  <form method="post" action="{{ u('/quan-tri/de-cu/' ~ n.id) }}">{{ csrf() }}
+    <select class="in" name="status">{% for k, v in nstatuses.items() %}<option value="{{ k }}" {{ 'selected' if n.status == k }}>{{ v }}</option>{% endfor %}</select>
+    <textarea class="in" name="survey_note" placeholder="Ghi chú khảo sát" style="min-height:70px;margin-top:8px">{{ n.survey_note }}</textarea>
+    <button class="btn sm">Cập nhật</button>
+  </form>
+</details>
+{% endfor %}
+{% endblock %}

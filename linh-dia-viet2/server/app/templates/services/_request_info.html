@@ -1,0 +1,14 @@
+<dl class="kv">
+  <div><dt>Điểm thờ</dt><dd>{{ r.temple.name }}</dd></div>
+  {% if r.subtype_label %}<div><dt>Hình thức</dt><dd>{{ r.subtype_label }}</dd></div>{% endif %}
+  <div><dt>Người đăng ký</dt><dd>{{ r.contact_name }}{% if r.contact_phone %} • <a href="tel:{{ r.contact_phone }}">{{ r.contact_phone }}</a>{% endif %}</dd></div>
+  {% if r.type != 'tam_nguyen' %}<div><dt>Ngày dự kiến</dt><dd>{{ r.date_label }}</dd></div>{% endif %}
+  {% if r.confirmed_date or r.confirmed_slot %}<div><dt>Lịch nhà đền xác nhận</dt><dd>{{ fmt_date(r.confirmed_date) }}{% if r.confirmed_slot %} • {{ r.confirmed_slot }}{% endif %}</dd></div>{% endif %}
+  {% if r.type == 'van_hau' %}<div><dt>Nhu cầu hỗ trợ</dt><dd>{{ r.needs_label }}</dd></div>{% endif %}
+  {% if r.offerings %}<div><dt>Lễ vật mong muốn</dt><dd>{{ r.offerings }}</dd></div>{% endif %}
+  <div><dt>Chi phí</dt><dd>{% if r.cost_vnd %}{{ fmt_vnd(r.cost_vnd) }}{% if r.cost_note %} — {{ r.cost_note }}{% endif %}{% elif r.status in ('xac_nhan','hoan_tat') %}Không phát sinh{% else %}Chưa thống nhất{% endif %}</dd></div>
+  {% if r.cost_vnd %}<div><dt>Thanh toán</dt><dd>{{ payment[r.payment] }}</dd></div>{% endif %}
+  <div><dt>Nội dung riêng tư</dt><dd>{% if r.private_purged %}<i class="muted">Đã xóa theo chính sách lưu trữ</i>{% elif r.private_text %}{{ r.private_text }}{% else %}<i class="muted">Không có</i>{% endif %}</dd></div>
+  <div><dt>Ảnh xác nhận</dt><dd>{{ 'Khách đồng ý nhận ảnh' if r.allow_media else 'Chỉ xác nhận trạng thái' }}</dd></div>
+</dl>
+{% if r.evidence %}<div class="grid2" style="margin-top:12px">{% for name in r.evidence %}<a href="{{ u('/yeu-cau/' ~ r.code ~ '/anh/' ~ name) }}" target="_blank"><img src="{{ u('/yeu-cau/' ~ r.code ~ '/anh/' ~ name) }}" alt="Ảnh xác nhận" style="border-radius:12px;aspect-ratio:1;object-fit:cover"></a>{% endfor %}</div>{% endif %}

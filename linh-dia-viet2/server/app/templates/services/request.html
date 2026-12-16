@@ -1,0 +1,27 @@
+{% extends "base.html" %}{% from "_macros.html" import csrf, status_badge with context %}
+{% block title %}Yêu cầu {{ r.code }}{% endblock %}
+{% block theme %}{{ {'van_hau':'blue','dang_le':'red','tam_nguyen':'green'}[r.type] }}{% endblock %}
+{% block htitle %}{{ r.type_label }}{% endblock %}{% block hsub %}Yêu cầu #{{ r.code }}{% endblock %}
+{% block nav %}me{% endblock %}
+{% block content %}
+<div class="status-box">{{ r.type_label }} • {{ r.status_label }}</div>
+{% if r.temple_note %}<div class="note {{ 'warn' if r.status in ('dieu_chinh','tu_choi') else 'ok' }}"><b>Ghi chú nhà đền:</b> {{ r.temple_note }}</div>{% endif %}
+{% if r.completion_note and r.status == 'hoan_tat' %}<div class="note ok"><b>Xác nhận hoàn tất:</b> {{ r.completion_note }}</div>{% endif %}
+{% include "services/_request_info.html" %}
+
+{% if r.status == 'dieu_chinh' %}
+<form method="post" action="{{ u('/yeu-cau/' ~ r.code ~ '/dong_y') }}">{{ csrf() }}<button class="btn">Đồng ý phương án của nhà đền</button></form>
+{% endif %}
+{% if r.payment == 'cho' and r.cost_vnd %}
+  <div class="note">Chi phí dịch vụ chuyển <b>trực tiếp cho nhà đền</b> theo hướng dẫn của nhà đền{% if r.temple.bank_account and r.temple.bank_verified %} (tài khoản {{ r.temple.bank_name }} {{ r.temple.bank_account }}){% endif %}. Nền tảng không thu hộ.</div>
+  <form method="post" action="{{ u('/yeu-cau/' ~ r.code ~ '/da-chuyen') }}">{{ csrf() }}<button class="btn line">Tôi đã chuyển khoản</button></form>
+{% endif %}
+{% if r.status in ('moi','dang_xem','dieu_chinh') %}
+<form method="post" action="{{ u('/yeu-cau/' ~ r.code ~ '/huy') }}" onsubmit="return confirm('Hủy yêu cầu này?')">{{ csrf() }}<button class="btn link">Hủy yêu cầu</button></form>
+{% endif %}
+{% if r.private_text and not r.private_purged %}
+<form method="post" action="{{ u('/yeu-cau/' ~ r.code ~ '/xoa-rieng-tu') }}" onsubmit="return confirm('Xóa vĩnh viễn nội dung riêng tư?')">{{ csrf() }}<button class="btn link" style="color:var(--muted)">Xóa nội dung riêng tư</button></form>
+{% endif %}
+{% include "services/_log.html" %}
+<p class="foot-note"><a href="{{ u('/ca-nhan') }}">← Yêu cầu của tôi</a></p>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% from "_macros.html" import icon, status_badge with context %}
+{% block title %}Yêu cầu – Trợ lý nhà đền{% endblock %}{% block theme %}green{% endblock %}{% block htitle %}Yêu cầu{% endblock %}{% block hsub %}{{ t.name }} • {{ filters[loc][0] if loc in filters else '' }}{% endblock %}
+{% block nav %}me{% endblock %}
+{% block content %}
+<div class="chips">{% for k, (label, _) in filters.items() %}<a href="?loc={{ k }}{% if loai %}&loai={{ loai }}{% endif %}" class="{{ 'on' if k == loc }}">{{ label }}</a>{% endfor %}</div>
+<div class="chips"><a href="?loc={{ loc }}" class="{{ 'on' if not loai }}">Tất cả</a>{% for k, v in types.items() %}<a href="?loc={{ loc }}&loai={{ k }}" class="{{ 'on' if loai == k }}">{{ v[0] }}</a>{% endfor %}</div>
+<div class="list" style="margin-top:10px">
+{% for r in rows %}<a class="row" href="{{ u('/nha-den/yeu-cau/' ~ r.code) }}" style="--bar:{{ r.color }}"><b>#{{ r.code }} • {{ r.type_label }}{% if r.subtype_label %} – {{ r.subtype_label }}{% endif %}</b><span>{{ r.contact_name }} • {{ r.date_label if r.type != 'tam_nguyen' else fmt_local(r.created_at, '%d/%m/%Y') }}</span>{{ status_badge(r) }}<i class="chev">{{ icon('chev', 20) }}</i></a>
+{% else %}<div class="note">Không có yêu cầu nào.</div>{% endfor %}
+</div>
+<p class="foot-note"><a href="{{ u('/nha-den') }}">← Trợ lý nhà đền</a></p>
+{% endblock %}

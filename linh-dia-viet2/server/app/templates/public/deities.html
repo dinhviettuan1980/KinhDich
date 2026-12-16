@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% from "_macros.html" import icon, row with context %}
+{% block title %}Thần linh{% endblock %}{% block htitle %}Thần linh{% endblock %}{% block hsub %}Khám phá hệ thống Tam Phủ – Tứ Phủ{% endblock %}
+{% block nav %}heritage{% endblock %}
+{% block content %}
+<form class="search" action="{{ u('/tim-kiem') }}" role="search">{{ icon('search', 22) }}<input name="q" placeholder="Tìm tên vị Thánh..." aria-label="Tìm tên vị Thánh"></form>
+<h2 class="sec">Các hàng Thánh</h2>
+<div class="list">
+{% for key, name, sub, color in groups %}{{ row(u('/than-linh/hang/' ~ key), name, sub ~ (' • ' ~ counts[key] ~ ' hồ sơ' if counts.get(key) else ''), color) }}{% endfor %}
+</div>
+<h2 class="sec">Tứ phủ</h2>
+<div class="grid2">
+{% for k, (name, color) in PHU.items() %}<div class="tile" style="--theme:{{ color }}"><b style="font-size:18px">{{ name }}</b><span>{{ {'thien':'Miền trời • sắc đỏ','nhac':'Núi rừng • sắc xanh','thoai':'Sông nước • sắc trắng','dia':'Đất đai • sắc vàng'}[k] }}</span></div>{% endfor %}
+</div>
+<p class="foot-note">Tri thức được trình bày theo nguồn và dị bản; không xếp hạng mức độ linh thiêng.</p>
+{% endblock %}

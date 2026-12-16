@@ -1,0 +1,21 @@
+{% extends "base.html" %}{% from "_macros.html" import csrf with context %}
+{% block title %}Đăng nhập{% endblock %}{% block htitle %}Đăng nhập{% endblock %}{% block hsub %}Khách lễ, thủ nhang, điều phối viên{% endblock %}
+{% block nav %}me{% endblock %}
+{% block content %}
+<form method="post" action="{{ u('/dang-nhap') }}">{{ csrf() }}<input type="hidden" name="next" value="{{ next }}">
+  <label class="lb" for="lg">Email hoặc số điện thoại</label><input class="in" id="lg" name="login" required autocomplete="username">
+  <label class="lb" for="pw">Mật khẩu</label><input class="in" id="pw" type="password" name="password" required autocomplete="current-password">
+  <button class="btn">Đăng nhập</button>
+</form>
+<a class="btn line" href="{{ u('/dang-ky') }}{% if next %}?next={{ next|urlencode }}{% endif %}">Tạo tài khoản mới</a>
+{% if demo %}
+<h2 class="sec">Dùng thử nhanh</h2>
+<p class="muted small">Tài khoản demo để trình diễn (mật khẩu chung: demo123). Dữ liệu minh họa.</p>
+<div class="list">
+{% for login, name, role, _, _ in demo %}
+<form method="post" action="{{ u('/dang-nhap/demo') }}">{{ csrf() }}<input type="hidden" name="login" value="{{ login }}">
+  <button class="row" style="width:100%;text-align:left;font:inherit;cursor:pointer;--bar:{{ {'customer':'#1574ad','keeper':'#24732f','coordinator':'#a87a14'}[role] }}"><b>{{ name }}</b><span>{{ login }}</span></button></form>
+{% endfor %}
+</div>
+{% endif %}
+{% endblock %}

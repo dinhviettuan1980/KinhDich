@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% from "_macros.html" import row with context %}
+{% block title %}{{ title }} – {{ t.name }}{% endblock %}{% block htitle %}{{ t.name }}{% endblock %}{% block hsub %}{{ title }}{% endblock %}
+{% block nav %}heritage{% endblock %}
+{% block content %}
+<h2 class="sec">{{ title }}</h2>
+<p class="muted" style="margin-top:-6px">{{ sub }}</p>
+{% if text %}<div class="prose">{{ text|paras }}</div>{% else %}<div class="note">Nội dung đang được thu thập cùng nhà đền.</div>{% endif %}
+{% if fests %}
+<h2 class="sec">Lịch tiệc tại {{ t.name }}</h2>
+<div class="list">{% for f in fests %}{{ row(u('/le-hoi/' ~ f.id), f.name, f.lunar_day ~ ('–' ~ f.lunar_day_end if f.lunar_day_end else '') ~ '/' ~ f.lunar_month ~ ' âm lịch') }}{% endfor %}</div>
+{% endif %}
+{% if t.sources %}<h2 class="sec">Nguồn</h2><div class="prose small" style="word-break:break-word">{{ t.sources|paras }}</div>{% endif %}
+<p class="foot-note">{% if not t.verified %}Chưa được nhà đền xác nhận. {% endif %}Các nguồn pháp lý, lịch sử kế thừa chưa được tái xác minh. <a href="{{ u('/diem-tho/' ~ t.slug) }}">← Hồ sơ {{ t.name }}</a></p>
+{% endblock %}

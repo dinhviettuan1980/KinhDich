@@ -1,0 +1,18 @@
+{% extends "base.html" %}{% from "_macros.html" import csrf with context %}
+{% block title %}Tư liệu truyền khẩu{% endblock %}{% block theme %}green{% endblock %}{% block htitle %}Tư liệu{% endblock %}{% block hsub %}{{ t.name }} • Oral History{% endblock %}
+{% block nav %}me{% endblock %}
+{% block content %}
+<form method="post" action="{{ u('/nha-den/tu-lieu') }}">{{ csrf() }}<input type="hidden" name="id" value="{{ o.id or '' }}">
+  <label class="lb">Tiêu đề</label><input class="in" name="title" value="{{ o.title or '' }}" required maxlength="200">
+  <div class="two"><div><label class="lb">Loại</label><select class="in" name="kind">{% for k, v in {'loi_ke':'Lời kể','hinh_anh':'Hình ảnh','tu_lieu':'Tư liệu'}.items() %}<option value="{{ k }}" {{ 'selected' if o.kind == k }}>{{ v }}</option>{% endfor %}</select></div>
+  <div><label class="lb">Gắn với thủ nhang</label><select class="in" name="keeper_id"><option value="">—</option>{% for k in keepers %}<option value="{{ k.id }}" {{ 'selected' if o.keeper_id == k.id }}>{{ k.name }}</option>{% endfor %}</select></div></div>
+  <div class="two"><div><label class="lb">Người kể</label><input class="in" name="teller" value="{{ o.teller or '' }}"></div><div><label class="lb">Ngày ghi nhận</label><input class="in" name="recorded_on" value="{{ o.recorded_on or '' }}"></div></div>
+  <label class="lb">Nội dung (bản gốc; ghi rõ dị bản nếu có)</label><textarea class="in" name="content" style="min-height:200px">{{ o.content or '' }}</textarea>
+  <label class="lb">Nguồn</label><input class="in" name="source" value="{{ o.source or '' }}">
+  <label class="lb">Quyền sử dụng</label><input class="in" name="rights" value="{{ o.rights or '' }}">
+  <label class="lb">Người rà soát</label><input class="in" name="reviewer" value="{{ o.reviewer or '' }}">
+  <label class="lb">Trạng thái</label><select class="in" name="status">{% for k, v in {'draft':'Nháp','reviewed':'Đã rà soát (nội bộ)','public':'Công khai'}.items() %}<option value="{{ k }}" {{ 'selected' if o.status == k }}>{{ v }}</option>{% endfor %}</select>
+  <button class="btn">Lưu tư liệu</button>
+</form>
+<p class="foot-note">Chỉ công khai khi có người rà soát và văn bản đồng ý sử dụng tư liệu.</p>
+{% endblock %}

@@ -1,0 +1,18 @@
+{% extends "base.html" %}{% from "_macros.html" import row with context %}
+{% block title %}{{ d.name }}{% endblock %}{% block htitle %}{{ g[1] }}{% endblock %}{% block hsub %}{{ d.name }}{% endblock %}
+{% block nav %}heritage{% endblock %}
+{% block content %}
+<h2 class="big-title" style="color:{{ PHU[d.phu][1] if d.phu else 'var(--red)' }};font-size:30px">{{ d.name }}</h2>
+{% if d.alt_names %}<p class="muted" style="margin:0 0 6px">Tên gọi khác: {{ d.alt_names }}</p>{% endif %}
+<p><span class="badge warn">Tư liệu tham khảo – chờ rà soát</span>{% if d.phu %} <span class="badge">{{ PHU[d.phu][0] }}</span>{% endif %}</p>
+<p class="lead">{{ d.summary }}</p>
+<div class="prose">{{ d.body|paras }}</div>
+<dl class="kv" style="margin-top:14px">
+  {% if d.places %}<div><dt>Nơi thờ tiêu biểu</dt><dd>{{ d.places }}</dd></div>{% endif %}
+  {% if d.tiec %}<div><dt>Ngày tiệc</dt><dd>{{ d.tiec }}</dd></div>{% endif %}
+  <div><dt>Dị bản</dt><dd>{{ d.variants or 'Chưa ghi nhận; mời nhà đền, nghệ nhân bổ sung.' }}</dd></div>
+  <div><dt>Nguồn</dt><dd>{{ d.sources }}</dd></div>
+</dl>
+{% if siblings %}<h2 class="sec">Cùng hàng {{ g[1] }}</h2><div class="list">{% for s in siblings %}{{ row(u('/than-linh/' ~ s.slug), s.name, s.alt_names, PHU[s.phu][1] if s.phu else None) }}{% endfor %}</div>{% endif %}
+<p class="foot-note">AI và nền tảng không phán căn, không cam kết hiệu nghiệm. Khi thiếu căn cứ, xin hỏi trực tiếp thủ nhang, nghệ nhân.</p>
+{% endblock %}

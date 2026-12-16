@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Báo cáo{% endblock %}{% block theme %}green{% endblock %}{% block htitle %}Báo cáo{% endblock %}{% block hsub %}{{ t.name }} • chỉ số Pilot{% endblock %}
+{% block nav %}me{% endblock %}
+{% block content %}
+<div class="grid2">
+  <div class="tile num"><b>{{ total }}</b><span>Tổng yêu cầu</span></div>
+  <div class="tile num" style="--theme:var(--blue)"><b>{{ customers }}</b><span>Khách duy nhất</span></div>
+  <div class="tile num" style="--theme:var(--gold)"><b>{{ '%.0f' % median if median is not none else '—' }}{% if median is not none %}<small style="font-size:16px"> giờ</small>{% endif %}</b><span>Trung vị thời gian xác nhận</span></div>
+  <div class="tile num" style="--theme:var(--red)"><b>{{ done }}</b><span>Hoàn tất</span></div>
+</div>
+<h2 class="sec">Theo nhóm dịch vụ</h2>
+{% for k, v in types.items() %}{% set n = by_type.get(k, 0) %}
+<div style="margin:8px 0"><div style="display:flex;justify-content:space-between"><span>{{ v[0] }}</span><b>{{ n }}</b></div><div class="bar"><i style="width:{{ (100 * n / total) if total else 0 }}%;background:{{ v[2] }}"></i></div></div>
+{% endfor %}
+<h2 class="sec">Theo trạng thái</h2>
+<table class="tb">{% for k, v in statuses.items() %}<tr><td>{{ v }}</td><td style="text-align:right"><b>{{ by_status.get(k, 0) }}</b></td></tr>{% endfor %}</table>
+<h2 class="sec">Theo tháng</h2>
+<table class="tb">{% for m, n in by_month %}<tr><td>{{ m }}</td><td style="text-align:right"><b>{{ n }}</b></td></tr>{% endfor %}</table>
+<p class="foot-note">Ngưỡng KPI Pilot đề xuất: ≥300 yêu cầu hợp lệ; ≥95% hoàn tất đúng cam kết; giảm ≥30% thời gian xử lý trung vị; ≥25% khách quay lại trong 90 ngày.</p>
+<p class="foot-note"><a href="{{ u('/nha-den') }}">← Trợ lý nhà đền</a></p>
+{% endblock %}
