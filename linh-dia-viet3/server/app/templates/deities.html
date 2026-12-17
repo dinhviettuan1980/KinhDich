@@ -1,7 +1,7 @@
-{% extends "base.html" %}{% from "_m.html" import verify with context %}{% block title %}Các vị thần{% endblock %}{% block h1 %}Các vị thần trong mạng lưới{% endblock %}
+{% extends "base.html" %}{% from "_m.html" import verify with context %}{% block title %}{{ _('Các vị thần') }}{% endblock %}{% block h1 %}{{ _('Các vị thần trong mạng lưới') }}{% endblock %}
 {% block content %}
-{% for d in deities if d.is_main %}<a class="card feature chev" href="{{ u('/vi-than/' ~ d.slug) }}"><b>{{ d.name }}</b><span>{{ d.rank }} · {{ counts.get(d.id, 0) }} điểm thờ</span></a>{% endfor %}
-<h2>Vị thần khác được ghi nhận phối thờ</h2>
-<p class="muted small">Theo cột "Vị thần khác ghi nhận" của danh mục V1.2 – chờ xác nhận.</p>
+{% for d in deities if d.is_main %}<a class="card feature chev" href="{{ u('/vi-than/' ~ d.slug) }}"><b>{{ d.name }}</b><span>{{ _(d.rank) }} · {{ _('{n} điểm thờ', n=counts.get(d.id, 0)) }}</span></a>{% endfor %}
+<h2>{{ _('Vị thần khác được ghi nhận phối thờ') }}</h2>
+<p class="muted small">{{ _('Theo cột "Vị thần khác ghi nhận" của danh mục V1.2 – chờ xác nhận.') }}</p>
 <div class="tags">{% for d in deities if not d.is_main %}<a class="chip" href="{{ u('/vi-than/' ~ d.slug) }}">{{ d.name }} ({{ counts.get(d.id, 0) }})</a>{% endfor %}</div>
 {% endblock %}

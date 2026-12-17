@@ -1,25 +1,25 @@
-{% extends "base.html" %}{% from "_m.html" import csrf, status with context %}{% block title %}Yêu cầu {{ r.code }}{% endblock %}{% block h1 %}{{ r.kind_label }}{% endblock %}
+{% extends "base.html" %}{% from "_m.html" import csrf, status with context %}{% block title %}{{ _('Yêu cầu') }} {{ r.code }}{% endblock %}{% block h1 %}{{ _(r.kind_label) }}{% endblock %}
 {% block content %}
 <div class="tags"><span class="badge">{{ r.code }}</span>{{ status(r) }}</div>
-<div class="flow">{% for st in FLOW %}<div class="{{ 'cur' if loop.index0 == step else ('done' if loop.index0 < step else '') }}">{{ ['Đăng ký','Xác nhận','Thực hiện','Hoàn thành'][loop.index0] }}</div>{% endfor %}</div>
-<div class="card"><b>{{ r.shrine.name }}</b><span>Gửi lúc {{ fmt_local(r.created_at) }}{% if r.wanted_date %} · mong muốn: {{ r.wanted_date }}{% endif %}</span>
-{% if r.topics %}<div class="tags">{% for t in r.topics %}<span class="badge">{{ t }}</span>{% endfor %}</div>{% endif %}</div>
-<div class="box"><h3 style="margin-top:0">Thông tin riêng tư</h3>
-{% if r.purged %}<p class="muted">Nội dung riêng tư đã được xóa.</p>{% else %}
-<p><b style="display:inline">Họ tên trên sớ:</b> {{ r.so_name or '—' }}</p><p>{{ r.content or '—' }}</p>
-{% if is_owner %}<form method="post" action="{{ u('/yeu-cau/' ~ r.code ~ '/xoa-rieng-tu') }}">{{ csrf() }}<button class="btn sm ghost">Xóa nội dung riêng tư</button></form>{% endif %}{% endif %}</div>
-<div class="card"><b>Chi phí do nhà đền xác nhận</b><span>{{ fmt_vnd(r.fee) if r.fee is not none else 'Chưa xác nhận' }}</span>
-{% if r.fee and r.status in ('xac_nhan','thuc_hien') %}<span class="small">{% if r.shrine.merit_account and r.shrine.merit_verified %}Chuyển thẳng tới tài khoản nhà đền: {{ r.shrine.merit_account }}{% else %}Nhà đền sẽ hướng dẫn cách thanh toán; tài khoản trên nền tảng chưa được xác minh – không chuyển tiền theo thông tin chưa xác minh.{% endif %}</span>{% endif %}
-{% if r.temple_note %}<span class="small">Nhà đền: {{ r.temple_note }}</span>{% endif %}</div>
+<div class="flow">{% for st in FLOW %}<div class="{{ 'cur' if loop.index0 == step else ('done' if loop.index0 < step else '') }}">{{ _(['Đăng ký','Xác nhận','Thực hiện','Hoàn thành'][loop.index0]) }}</div>{% endfor %}</div>
+<div class="card"><b>{{ r.shrine.name }}</b><span>{{ _('Gửi lúc') }} {{ fmt_local(r.created_at) }}{% if r.wanted_date %} · {{ _('mong muốn:') }} {{ r.wanted_date }}{% endif %}</span>
+{% if r.topics %}<div class="tags">{% for t in r.topics %}<span class="badge">{{ _(t) }}</span>{% endfor %}</div>{% endif %}</div>
+<div class="box"><h3 style="margin-top:0">{{ _('Thông tin riêng tư') }}</h3>
+{% if r.purged %}<p class="muted">{{ _('Nội dung riêng tư đã được xóa.') }}</p>{% else %}
+<p><b style="display:inline">{{ _('Họ tên trên sớ:') }}</b> {{ r.so_name or '—' }}</p><p>{{ r.content or '—' }}</p>
+{% if is_owner %}<form method="post" action="{{ u('/yeu-cau/' ~ r.code ~ '/xoa-rieng-tu') }}">{{ csrf() }}<button class="btn sm ghost">{{ _('Xóa nội dung riêng tư') }}</button></form>{% endif %}{% endif %}</div>
+<div class="card"><b>{{ _('Chi phí do nhà đền xác nhận') }}</b><span>{{ fmt_vnd(r.fee) if r.fee is not none else _('Chưa xác nhận') }}</span>
+{% if r.fee and r.status in ('xac_nhan','thuc_hien') %}<span class="small">{% if r.shrine.merit_account and r.shrine.merit_verified %}{{ _('Chuyển thẳng tới tài khoản nhà đền:') }} {{ r.shrine.merit_account }}{% else %}{{ _('Nhà đền sẽ hướng dẫn cách thanh toán; tài khoản trên nền tảng chưa được xác minh – không chuyển tiền theo thông tin chưa xác minh.') }}{% endif %}</span>{% endif %}
+{% if r.temple_note %}<span class="small">{{ _('Nhà đền:') }} {{ r.temple_note }}</span>{% endif %}</div>
 {% if can_manage and r.status not in ('hoan_thanh','tu_choi','huy') %}
-<form class="box" method="post" action="{{ u('/yeu-cau/' ~ r.code ~ '/chuyen') }}">{{ csrf() }}<h3 style="margin-top:0">Ban quản lý xử lý</h3>
-{% if r.status == 'dang_ky' %}<label for="fee">Chi phí lễ vật (đồng, để trống nếu không thu)</label><input id="fee" type="text" name="fee" inputmode="numeric">{% endif %}
-<label for="note">Ghi chú gửi khách</label><textarea id="note" name="note" maxlength="1000"></textarea>
-<div class="btns">{% if r.status == 'dang_ky' %}<button class="btn" name="to" value="xac_nhan">Xác nhận</button>{% endif %}
-{% if r.status == 'xac_nhan' %}<button class="btn" name="to" value="thuc_hien">Bắt đầu thực hiện</button>{% endif %}
-{% if r.status in ('xac_nhan','thuc_hien') %}<button class="btn gold" name="to" value="hoan_thanh">Thông báo hoàn thành</button>{% endif %}
-{% if r.status in ('dang_ky','xac_nhan') %}<button class="btn ghost" name="to" value="tu_choi">Từ chối</button>{% endif %}</div></form>{% endif %}
-{% if is_owner and r.status in ('dang_ky','xac_nhan') %}<form method="post" action="{{ u('/yeu-cau/' ~ r.code ~ '/chuyen') }}">{{ csrf() }}<button class="btn ghost" name="to" value="huy">Hủy đăng ký</button></form>{% endif %}
-<h2>Nhật ký</h2>
-{% for l in r.logs %}<p class="small">{{ fmt_local(l.at) }} – {{ STATUS.get(l.action, l.action) }}{% if l.actor %} ({{ l.actor.full_name or l.actor.username }}){% endif %}{% if l.note %}: {{ l.note }}{% endif %}</p>{% endfor %}
+<form class="box" method="post" action="{{ u('/yeu-cau/' ~ r.code ~ '/chuyen') }}">{{ csrf() }}<h3 style="margin-top:0">{{ _('Ban quản lý xử lý') }}</h3>
+{% if r.status == 'dang_ky' %}<label for="fee">{{ _('Chi phí lễ vật (đồng, để trống nếu không thu)') }}</label><input id="fee" type="text" name="fee" inputmode="numeric">{% endif %}
+<label for="note">{{ _('Ghi chú gửi khách') }}</label><textarea id="note" name="note" maxlength="1000"></textarea>
+<div class="btns">{% if r.status == 'dang_ky' %}<button class="btn" name="to" value="xac_nhan">{{ _('Xác nhận') }}</button>{% endif %}
+{% if r.status == 'xac_nhan' %}<button class="btn" name="to" value="thuc_hien">{{ _('Bắt đầu thực hiện') }}</button>{% endif %}
+{% if r.status in ('xac_nhan','thuc_hien') %}<button class="btn gold" name="to" value="hoan_thanh">{{ _('Thông báo hoàn thành') }}</button>{% endif %}
+{% if r.status in ('dang_ky','xac_nhan') %}<button class="btn ghost" name="to" value="tu_choi">{{ _('Từ chối') }}</button>{% endif %}</div></form>{% endif %}
+{% if is_owner and r.status in ('dang_ky','xac_nhan') %}<form method="post" action="{{ u('/yeu-cau/' ~ r.code ~ '/chuyen') }}">{{ csrf() }}<button class="btn ghost" name="to" value="huy">{{ _('Hủy đăng ký') }}</button></form>{% endif %}
+<h2>{{ _('Nhật ký') }}</h2>
+{% for l in r.logs %}<p class="small">{{ fmt_local(l.at) }} – {{ _(STATUS.get(l.action, l.action)) }}{% if l.actor %} ({{ l.actor.full_name or l.actor.username }}){% endif %}{% if l.note %}: {{ l.note }}{% endif %}</p>{% endfor %}
 {% endblock %}

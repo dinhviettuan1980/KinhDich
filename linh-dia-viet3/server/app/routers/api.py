@@ -375,7 +375,7 @@ def heritage(kind: str | None = None, q: str = "", db: Session = Depends(get_db)
 
 @router.get("/festivals")
 def festivals(db: Session = Depends(get_db)):
-    return [{"date": i["date"].isoformat() if i["date"] else None, "title": i["title"], "kind": i["kind"],
+    return [{"date": i["date"].isoformat() if i["date"] else None, "title": i["title"].format(**i.get("title_kw", {})), "kind": i["kind"],
              "shrine_code": i["shrine"].code if i["shrine"] else None,
              "date_lunar": i["festival"].date_lunar if i["festival"] else None,
              "confirmed": i["festival"].confirmed if i["festival"] else None} for i in S.upcoming(db)]
@@ -393,10 +393,11 @@ def portals(db: Session = Depends(get_db)):
 
 class Ask(BaseModel):
     question: str = Field(..., min_length=1, max_length=500)
+    lang: Literal["vi", "en", "ko", "ja"] = "vi"  # EXT: ngôn ngữ trả lời
 
 
 @router.post("/assistant", dependencies=[Depends(rate_limit("assistant", 30, 60))])
 def assistant(body: Ask, db: Session = Depends(get_db)):
-    a = answer(db, body.question)
+    a = answer(db, body.question, body.lang)
     return {"answer": a.text, "sources": a.sources, "actions": [{"label": l, "url": x} for l, x in a.actions],
             "forward_to_temple": a.forward}

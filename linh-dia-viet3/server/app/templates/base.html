@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="vi">
+<html lang="{{ lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>{% block title %}Trang chủ{% endblock %} · Linh Địa Việt – Triệu Việt Vương</title>
-  <meta name="description" content="Linh Địa Việt – Triệu Việt Vương: gìn giữ di sản, kết nối điểm thờ, phục vụ cộng đồng.">
+  <title>{% block title %}{{ _('Trang chủ') }}{% endblock %} · {{ _('Linh Địa Việt – Triệu Việt Vương') }}</title>
+  <meta name="description" content="{{ _('Linh Địa Việt – Triệu Việt Vương: gìn giữ di sản, kết nối điểm thờ, phục vụ cộng đồng.') }}">
   <link rel="icon" type="image/png" href="{{ u('/static/icons/icon-64.png') }}">
   <link rel="apple-touch-icon" href="{{ u('/static/icons/icon-180.png') }}">
   <link rel="manifest" href="{{ u('/manifest.webmanifest') }}">
@@ -12,27 +12,31 @@
   <link rel="stylesheet" href="{{ asset('/static/tvv.css') }}">
   {% block head %}{% endblock %}
 </head>
-<body>
+<body class="l-{{ lang }}">
 <div class="app">
   <header class="hd">
     <div class="row-top">
-      <a class="crumb" href="{{ u('/') }}">Linh Địa Việt / Triệu Việt Vương</a>
-      {% if user %}<a class="act" href="{{ u('/quan-tri') if user.is_editor else u('/dong-hanh') }}">{{ user.full_name or user.username }}</a>
-      {% else %}<a class="act" href="{{ u('/dang-nhap') }}">Đăng nhập</a>{% endif %}
+      <a class="crumb" href="{{ u('/') }}">{{ _('Linh Địa Việt / Triệu Việt Vương') }}</a>
+      <span class="hd-right">
+        <details class="langs"><summary aria-label="Language">{{ {'vi':'VI','en':'EN','ko':'한','ja':'日'}[lang] }} ▾</summary>
+          <div>{% for code, name in LANGS.items() %}<a href="?lang={{ code }}" hreflang="{{ code }}" class="{{ 'on' if code == lang }}">{{ name }}</a>{% endfor %}</div></details>
+        {% if user %}<a class="act who" href="{{ u('/quan-tri') if user.is_editor else u('/dong-hanh') }}" title="{{ user.full_name or '' }} · {{ _(user.role_label) }}">👤 {{ user.username }}</a>
+        {% else %}<a class="act" href="{{ u('/dang-nhap') }}">{{ _('Đăng nhập') }}</a>{% endif %}
+      </span>
     </div>
-    <h1>{% block h1 %}Trang chủ{% endblock %}</h1>
+    <h1>{% block h1 %}{{ _('Trang chủ') }}{% endblock %}</h1>
   </header>
   <main>
     {% for kind, msg in pop_flash(request) %}<div class="flash {{ kind }}">{{ msg }}</div>{% endfor %}
     {% block content %}{% endblock %}
-    <div class="foot">BẢN TRÌNH DIỄN • V1.6 • Dữ liệu chờ nhà đền xác nhận · <a href="{{ u('/gioi-thieu') }}">Giới thiệu</a> · <a href="{{ u('/api/docs') }}">API</a></div>
+    <div class="foot">{{ _('BẢN TRÌNH DIỄN • V1.6 • Dữ liệu chờ nhà đền xác nhận') }} · <a href="{{ u('/gioi-thieu') }}">{{ _('Giới thiệu') }}</a> · <a href="{{ u('/api/docs') }}">API</a></div>
   </main>
-  <nav class="nav" aria-label="Điều hướng chính">
-    <a href="{{ u('/') }}" class="{{ 'on' if nav == 'home' }}"><i>⌂</i>Trang chủ</a>
-    <a href="{{ u('/diem-tho') }}" class="{{ 'on' if nav == 'shrines' }}"><i>⛩</i>Điểm thờ</a>
-    <a href="{{ u('/ban-do') }}" class="{{ 'on' if nav == 'map' }}"><i>⌖</i>Bản đồ</a>
-    <a href="{{ u('/tro-ly') }}" class="{{ 'on' if nav == 'ai' }}"><i>✦</i>Trợ lý AI</a>
-    <a href="{{ u('/quan-tri') if user and user.is_editor else u('/dong-hanh') }}" class="{{ 'on' if nav == 'me' }}"><i>◉</i>{{ 'Quản trị' if user and user.is_editor else 'Đồng hành' }}</a>
+  <nav class="nav" aria-label="{{ _('Điều hướng chính') }}">
+    <a href="{{ u('/') }}" class="{{ 'on' if nav == 'home' }}"><i>⌂</i>{{ _('Trang chủ') }}</a>
+    <a href="{{ u('/diem-tho') }}" class="{{ 'on' if nav == 'shrines' }}"><i>⛩</i>{{ _('Điểm thờ') }}</a>
+    <a href="{{ u('/ban-do') }}" class="{{ 'on' if nav == 'map' }}"><i>⌖</i>{{ _('Bản đồ') }}</a>
+    <a href="{{ u('/tro-ly') }}" class="{{ 'on' if nav == 'ai' }}"><i>✦</i>{{ _('Trợ lý AI') }}</a>
+    <a href="{{ u('/quan-tri') if user and user.is_editor else u('/dong-hanh') }}" class="{{ 'on' if nav == 'me' }}"><i>◉</i>{{ _('Quản trị') if user and user.is_editor else _('Đồng hành') }}</a>
   </nav>
 </div>
 {% block scripts %}{% endblock %}

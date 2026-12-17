@@ -1,5 +1,5 @@
-{% extends "base.html" %}{% from "_m.html" import verify with context %}{% block title %}{{ HERITAGE_KINDS[kind][0] }}{% endblock %}{% block h1 %}{{ HERITAGE_KINDS[kind][0] }}{% endblock %}
-{% block content %}<p class="muted">{{ HERITAGE_KINDS[kind][1] }}</p>
-{% for d in docs %}<a class="card chev" href="{{ u('/kho-di-san/' ~ kind ~ '/' ~ d.slug) }}"><b>{{ d.title }}</b><span>{{ d.body[:130] }}…</span><span class="small">{{ verify(d.verify_status) }} · {{ d.source }}</span></a>
-{% else %}<div class="note">Chưa có tư liệu. Nhà đền và cộng đồng có thể <a href="{{ u('/dong-hanh') }}#dong-gop">đóng góp tư liệu</a>.</div>{% endfor %}
-<a class="btn ghost" href="{{ u('/kho-di-san') }}">‹ Kho dữ liệu</a>{% endblock %}
+{% extends "base.html" %}{% from "_m.html" import verify with context %}{% block title %}{{ _(HERITAGE_KINDS[kind][0]) }}{% endblock %}{% block h1 %}{{ _(HERITAGE_KINDS[kind][0]) }}{% endblock %}
+{% block content %}<p class="muted">{{ _(HERITAGE_KINDS[kind][1]) }}</p>
+{% for d in docs %}<a class="card chev" href="{{ u('/kho-di-san/' ~ kind ~ '/' ~ d.slug) }}"><b>{{ _(d.title) }}</b><span>{{ _(d.body)|truncate(130) }}</span><span class="small">{{ verify(d.verify_status) }} · {{ _(d.source) }}</span></a>
+{% else %}<div class="note">{{ _('Chưa có tư liệu. Nhà đền và cộng đồng có thể') }} <a href="{{ u('/dong-hanh') }}#dong-gop">{{ _('đóng góp tư liệu') }}</a>.</div>{% endfor %}
+<a class="btn ghost" href="{{ u('/kho-di-san') }}">‹ {{ _('Kho dữ liệu di sản') }}</a>{% endblock %}

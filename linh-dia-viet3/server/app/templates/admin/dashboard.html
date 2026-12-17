@@ -1,32 +1,32 @@
-{% extends "base.html" %}{% from "_m.html" import csrf, status, verify with context %}{% block title %}Hệ thống quản trị{% endblock %}{% block h1 %}Hệ thống quản trị{% endblock %}
+{% extends "base.html" %}{% from "_m.html" import csrf, status, verify with context %}{% block title %}{{ _('Hệ thống quản trị') }}{% endblock %}{% block h1 %}{{ _('Hệ thống quản trị') }}{% endblock %}
 {% block content %}
-<div class="card feature"><b>{{ user.full_name or user.username }}</b><span>{{ user.role_label }}{% if user.portal %} · {{ user.portal.name }}{% endif %}</span>
-<span class="small">{% if user.is_admin %}Toàn quyền mạng lưới.{% elif user.portal %}Chỉ quản lý di tích thuộc địa bàn; không truy cập dữ liệu của địa phương khác.{% else %}Biên tập hồ sơ công khai của mạng lưới; không xem dữ liệu khách lễ.{% endif %}</span></div>
-<div class="stats"><div class="stat"><b>{{ stats.shrines }}</b><span>Di tích trong phạm vi</span></div><div class="stat"><b>{{ stats.open_reqs }}</b><span>Yêu cầu đang xử lý</span></div><div class="stat"><b>{{ stats.unanswered }}</b><span>Câu hỏi chờ trả lời</span></div>
-<div class="stat"><b>{{ stats.done }}</b><span>Lễ hoàn thành</span></div><div class="stat"><b>{{ fmt_vnd(stats.fees) or '0 ₫' }}</b><span>Chi phí lễ vật đã xác nhận</span></div><div class="stat"><b>{{ stats.contribs }}</b><span>Đóng góp mới</span></div></div>
-{% if user.is_admin %}<div class="btns"><a class="btn sm" href="{{ u('/quan-tri/tai-khoan') }}">Tài khoản nhà đền</a><a class="btn sm ghost" href="{{ u('/api/docs') }}">API</a></div>{% endif %}
+{% include "_whoami.html" %}
+<div class="card feature"><b>{{ _(user.role_label) }}{% if user.portal %} · {{ _(user.portal.name) }}{% endif %}</b>
+<span class="small">{% if user.is_admin %}{{ _('Toàn quyền mạng lưới.') }}{% elif user.portal %}{{ _('Chỉ quản lý di tích thuộc địa bàn; không truy cập dữ liệu của địa phương khác.') }}{% else %}{{ _('Biên tập hồ sơ công khai của mạng lưới; không xem dữ liệu khách lễ.') }}{% endif %}</span></div>
+<div class="stats"><div class="stat"><b>{{ stats.shrines }}</b><span>{{ _('Di tích trong phạm vi') }}</span></div><div class="stat"><b>{{ stats.open_reqs }}</b><span>{{ _('Yêu cầu đang xử lý') }}</span></div><div class="stat"><b>{{ stats.unanswered }}</b><span>{{ _('Câu hỏi chờ trả lời') }}</span></div>
+<div class="stat"><b>{{ stats.done }}</b><span>{{ _('Lễ hoàn thành') }}</span></div><div class="stat"><b>{{ fmt_vnd(stats.fees) or '0 ₫' }}</b><span>{{ _('Chi phí lễ vật đã xác nhận') }}</span></div><div class="stat"><b>{{ stats.contribs }}</b><span>{{ _('Đóng góp mới') }}</span></div></div>
+{% if user.is_admin %}<div class="btns"><a class="btn sm" href="{{ u('/quan-tri/tai-khoan') }}">{{ _('Tài khoản nhà đền') }}</a><a class="btn sm ghost" href="{{ u('/api/docs') }}">API</a></div>{% endif %}
 {% if user.is_admin or user.portal %}
-<h2>Yêu cầu dịch vụ</h2>
-{% for r in reqs %}<a class="item chev" href="{{ u('/yeu-cau/' ~ r.code) }}"><b>{{ r.kind_label }} – {{ r.shrine.name }}</b><span>{{ r.code }} · {{ r.user.full_name or r.user.username }} · {{ fmt_local(r.created_at) }} · {{ status(r) }}</span></a>{% else %}<p class="muted small">Chưa có yêu cầu.</p>{% endfor %}
-<h2 id="cau-hoi">Câu hỏi gửi nhà đền</h2>
-{% for q in qs %}<div class="box"><p><b style="display:inline">{{ q.user.username if q.user else 'Khách' }}:</b> {{ q.text }}</p>
-{% if q.answer %}<p class="small muted">Đã trả lời: {{ q.answer }}</p>{% else %}<form method="post" action="{{ u('/quan-tri/cau-hoi/' ~ q.id) }}">{{ csrf() }}<textarea name="answer" required maxlength="2000" placeholder="Trả lời…"></textarea><button class="btn sm" style="margin-top:6px">Trả lời</button></form>{% endif %}</div>
-{% else %}<p class="muted small">Chưa có câu hỏi.</p>{% endfor %}{% endif %}
-<h2 id="dong-gop">Đóng góp tư liệu</h2>
-{% for c in contribs %}<div class="box"><b>{{ c.title }}</b> <span class="badge">{{ {'moi':'Mới','da_nhan':'Đã tiếp nhận','khong_dung':'Không dùng'}[c.status] }}</span><p class="small">{{ c.body }}</p>{% if c.link %}<p class="small">{{ source_link(c.link) }}</p>{% endif %}
-{% if c.status == 'moi' %}<form method="post" action="{{ u('/quan-tri/dong-gop/' ~ c.id) }}" class="btns">{{ csrf() }}<button class="btn sm" name="status" value="da_nhan">Tiếp nhận</button><button class="btn sm ghost" name="status" value="khong_dung">Không dùng</button></form>{% endif %}</div>
-{% else %}<p class="muted small">Chưa có đóng góp.</p>{% endfor %}
-<h2>Di tích trong phạm vi ({{ shrines|length }})</h2>
-<div class="scroll"><table><tr><th>Mã</th><th>Tên</th><th>Tỉnh</th><th>Trạng thái</th><th></th></tr>
-{% for s in shrines[:80] %}<tr><td>{{ s.code }}</td><td>{{ s.name }}{% if s.services_enabled %} <span class="badge ok">dịch vụ</span>{% endif %}</td><td>{{ s.province.name if s.province }}</td><td>{{ verify(s.verify_status) }}</td><td><a href="{{ u('/quan-tri/diem-tho/' ~ s.code) }}">Sửa</a></td></tr>{% endfor %}</table></div>
-{% if shrines|length > 80 %}<p class="small muted">Hiện 80 điểm đầu; tìm điểm khác ở <a href="{{ u('/diem-tho') }}">Hệ thống điểm thờ</a> rồi bấm "Sửa hồ sơ".</p>{% endif %}
-<h2 id="cong">Cổng quản lý địa phương</h2>
-{% for p in portals %}<div class="card"><b>{{ p.name }}</b><span>{{ p.authority }} · {{ 'Đang mở' if p.is_open else 'Tạm đóng' }}</span>
-{% if user.is_admin %}<form method="post" action="{{ u('/quan-tri/cong/' ~ p.id ~ '/dong-mo') }}">{{ csrf() }}<button class="btn sm ghost">{{ 'Tạm đóng cổng' if p.is_open else 'Mở lại cổng' }}</button></form>{% endif %}</div>{% endfor %}
-{% if user.is_admin %}<form class="box" method="post" action="{{ u('/quan-tri/cong') }}">{{ csrf() }}<h3 style="margin-top:0">Mở cổng cho địa phương mới</h3>
-<label>Tên cổng</label><input type="text" name="name" required placeholder="Cổng xã …"><label>Đơn vị có thẩm quyền</label><input type="text" name="authority" required placeholder="UBND xã …"><label>Mã (không dấu)</label><input type="text" name="slug" required>
-<button class="btn" style="margin-top:10px">Mở cổng</button></form>{% endif %}
-<div class="card"><b>Điểm thờ chưa mở cổng</b><span>Chỉ hiển thị hồ sơ công khai, bản đồ và chỉ đường.</span></div>
-<div class="card"><b>Mạng lưới liên kết</b><span>Tra cứu công khai; không quản trị ngoài địa bàn.</span></div>
-<form method="post" action="{{ u('/dang-xuat') }}">{{ csrf() }}<button class="btn sm ghost">Đăng xuất</button></form>
+<h2>{{ _('Yêu cầu dịch vụ') }}</h2>
+{% for r in reqs %}<a class="item chev" href="{{ u('/yeu-cau/' ~ r.code) }}"><b>{{ _(r.kind_label) }} – {{ r.shrine.name }}</b><span>{{ r.code }} · {{ r.user.full_name or r.user.username }} · {{ fmt_local(r.created_at) }} · {{ status(r) }}</span></a>{% else %}<p class="muted small">{{ _('Chưa có yêu cầu.') }}</p>{% endfor %}
+<h2 id="cau-hoi">{{ _('Câu hỏi gửi nhà đền') }}</h2>
+{% for q in qs %}<div class="box"><p><b style="display:inline">{{ q.user.username if q.user else _('Khách') }}:</b> {{ q.text }}</p>
+{% if q.answer %}<p class="small muted">{{ _('Đã trả lời:') }} {{ q.answer }}</p>{% else %}<form method="post" action="{{ u('/quan-tri/cau-hoi/' ~ q.id) }}">{{ csrf() }}<textarea name="answer" required maxlength="2000" placeholder="{{ _('Trả lời…') }}"></textarea><button class="btn sm" style="margin-top:6px">{{ _('Trả lời') }}</button></form>{% endif %}</div>
+{% else %}<p class="muted small">{{ _('Chưa có câu hỏi.') }}</p>{% endfor %}{% endif %}
+<h2 id="dong-gop">{{ _('Đóng góp tư liệu') }}</h2>
+{% for c in contribs %}<div class="box"><b>{{ c.title }}</b> <span class="badge">{{ _({'moi':'Mới','da_nhan':'Đã tiếp nhận','khong_dung':'Không dùng'}[c.status]) }}</span><p class="small">{{ c.body }}</p>{% if c.link %}<p class="small">{{ source_link(c.link) }}</p>{% endif %}
+{% if c.status == 'moi' %}<form method="post" action="{{ u('/quan-tri/dong-gop/' ~ c.id) }}" class="btns">{{ csrf() }}<button class="btn sm" name="status" value="da_nhan">{{ _('Tiếp nhận') }}</button><button class="btn sm ghost" name="status" value="khong_dung">{{ _('Không dùng') }}</button></form>{% endif %}</div>
+{% else %}<p class="muted small">{{ _('Chưa có đóng góp.') }}</p>{% endfor %}
+<h2>{{ _('Di tích trong phạm vi') }} ({{ shrines|length }})</h2>
+<div class="scroll"><table><tr><th>{{ _('Mã') }}</th><th>{{ _('Tên') }}</th><th>{{ _('Tỉnh') }}</th><th>{{ _('Trạng thái') }}</th><th></th></tr>
+{% for s in shrines[:80] %}<tr><td>{{ s.code }}</td><td>{{ s.name }}{% if s.services_enabled %} <span class="badge ok">{{ _('dịch vụ') }}</span>{% endif %}</td><td>{{ s.province.name if s.province }}</td><td>{{ verify(s.verify_status) }}</td><td><a href="{{ u('/quan-tri/diem-tho/' ~ s.code) }}">{{ _('Sửa') }}</a></td></tr>{% endfor %}</table></div>
+{% if shrines|length > 80 %}<p class="small muted">{{ _('Hiện 80 điểm đầu; tìm điểm khác ở Hệ thống điểm thờ rồi bấm "Sửa hồ sơ".') }}</p>{% endif %}
+<h2 id="cong">{{ _('Cổng quản lý địa phương') }}</h2>
+{% for p in portals %}<div class="card"><b>{{ _(p.name) }}</b><span>{{ _(p.authority) }} · {{ _('Đang mở') if p.is_open else _('Tạm đóng') }}</span>
+{% if user.is_admin %}<form method="post" action="{{ u('/quan-tri/cong/' ~ p.id ~ '/dong-mo') }}">{{ csrf() }}<button class="btn sm ghost">{{ _('Tạm đóng cổng') if p.is_open else _('Mở lại cổng') }}</button></form>{% endif %}</div>{% endfor %}
+{% if user.is_admin %}<form class="box" method="post" action="{{ u('/quan-tri/cong') }}">{{ csrf() }}<h3 style="margin-top:0">{{ _('Mở cổng cho địa phương mới') }}</h3>
+<label>{{ _('Tên cổng') }}</label><input type="text" name="name" required placeholder="{{ _('Cổng xã …') }}"><label>{{ _('Đơn vị có thẩm quyền') }}</label><input type="text" name="authority" required placeholder="{{ _('UBND xã …') }}"><label>{{ _('Mã (không dấu)') }}</label><input type="text" name="slug" required>
+<button class="btn" style="margin-top:10px">{{ _('Mở cổng') }}</button></form>{% endif %}
+<div class="card"><b>{{ _('Điểm thờ chưa mở cổng') }}</b><span>{{ _('Chỉ hiển thị hồ sơ công khai, bản đồ và chỉ đường.') }}</span></div>
+<div class="card"><b>{{ _('Mạng lưới liên kết') }}</b><span>{{ _('Tra cứu công khai; không quản trị ngoài địa bàn.') }}</span></div>
 {% endblock %}

@@ -1,8 +1,8 @@
-{% extends "base.html" %}{% from "_m.html" import verify with context %}{% block title %}Kho dữ liệu di sản{% endblock %}{% block h1 %}Kho dữ liệu di sản{% endblock %}
+{% extends "base.html" %}{% from "_m.html" import verify with context %}{% block title %}{{ _('Kho dữ liệu di sản') }}{% endblock %}{% block h1 %}{{ _('Kho dữ liệu di sản') }}{% endblock %}
 {% block content %}
-<form class="search" method="get"><input type="search" name="q" value="{{ q }}" placeholder="Tìm trong tư liệu…" aria-label="Tìm tư liệu"><button class="btn">Tìm</button></form>
-{% if q %}<h2>Kết quả cho "{{ q }}"</h2>{% for d in hits %}<a class="card chev" href="{{ u('/kho-di-san/' ~ d.kind ~ '/' ~ d.slug) }}"><b>{{ d.title }}</b><span>{{ HERITAGE_KINDS[d.kind][0] }} · {{ d.source }}</span></a>{% else %}<p class="muted">Không có tư liệu phù hợp.</p>{% endfor %}{% endif %}
+<form class="search" method="get"><input type="search" name="q" value="{{ q }}" placeholder="{{ _('Tìm trong tư liệu…') }}" aria-label="{{ _('Tìm tư liệu') }}"><button class="btn">{{ _('Tìm') }}</button></form>
+{% if q %}<h2>{{ _('Kết quả cho "{q}"', q=q) }}</h2>{% for d in hits %}<a class="card chev" href="{{ u('/kho-di-san/' ~ d.kind ~ '/' ~ d.slug) }}"><b>{{ _(d.title) }}</b><span>{{ _(HERITAGE_KINDS[d.kind][0]) }} · {{ _(d.source) }}</span></a>{% else %}<p class="muted">{{ _('Không có tư liệu phù hợp.') }}</p>{% endfor %}{% endif %}
 <div class="grid2">{% for k, (title, sub) in HERITAGE_KINDS.items() %}
-<a class="card" href="{{ u('/kho-di-san/' ~ k) }}"><span class="num">{{ '%02d'|format(loop.index) }}</span><b>{{ title }}</b><span>{{ sub }}</span><span class="small">{{ counts[k] }} tư liệu</span></a>{% endfor %}</div>
-<div class="note">Kho tri thức có nguồn gốc, phiên đọc và thẩm định. Mỗi tư liệu ghi rõ nguồn và trạng thái; Trợ lý AI chỉ trả lời dựa trên kho này.</div>
+<a class="card" href="{{ u('/kho-di-san/' ~ k) }}"><span class="num">{{ '%02d'|format(loop.index) }}</span><b>{{ _(title) }}</b><span>{{ _(sub) }}</span><span class="small">{{ _('{n} tư liệu', n=counts[k]) }}</span></a>{% endfor %}</div>
+<div class="note">{{ _('Kho tri thức có nguồn gốc, phiên đọc và thẩm định. Mỗi tư liệu ghi rõ nguồn và trạng thái; Trợ lý AI chỉ trả lời dựa trên kho này.') }}</div>
 {% endblock %}

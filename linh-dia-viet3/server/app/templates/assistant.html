@@ -1,17 +1,17 @@
-{% extends "base.html" %}{% from "_m.html" import csrf with context %}{% block title %}Trợ lý Di sản AI{% endblock %}{% block h1 %}Trợ lý Di sản AI{% endblock %}
+{% extends "base.html" %}{% from "_m.html" import csrf with context %}{% block title %}{{ _('Trợ lý Di sản AI') }}{% endblock %}{% block h1 %}{{ _('Trợ lý Di sản AI') }}{% endblock %}
 {% block content %}
-<div class="card"><b>Xin kính chào quý khách!</b><span>Tôi hỗ trợ tìm hiểu di sản, điểm thờ và dịch vụ nhà đền. Câu trả lời lấy từ tư liệu có nguồn; câu hỏi về nghi lễ sẽ được chuyển tới ban quản lý.</span></div>
+<div class="card"><b>{{ _('Xin kính chào quý khách!') }}</b><span>{{ _('Tôi hỗ trợ tìm hiểu di sản, điểm thờ và dịch vụ nhà đền. Câu trả lời lấy từ tư liệu có nguồn; câu hỏi về nghi lễ sẽ được chuyển tới ban quản lý.') }}</span></div>
 <div class="chat">
 {% for c in chat %}<div class="bubble q">{{ c.q }}</div>
 <div class="bubble a">{{ c.a.text }}
-{% if c.a.sources %}<div class="src">Nguồn: {% for s in c.a.sources %}<a href="{{ s.url }}">{{ s.title }}</a> ({{ s.source }}; {{ s.status }}){{ '; ' if not loop.last }}{% endfor %}</div>{% endif %}
+{% if c.a.sources %}<div class="src">{{ _('Nguồn:') }} {% for s in c.a.sources %}<a href="{{ s.url }}">{{ s.title }}</a> ({{ s.source }}; {{ s.status }}){{ '; ' if not loop.last }}{% endfor %}</div>{% endif %}
 {% if c.a.actions %}<div class="btns">{% for l, href in c.a.actions %}<a class="btn sm ghost" href="{{ href }}">{{ l }}</a>{% endfor %}</div>{% endif %}
-{% if c.a.forward and loop.last %}<form method="post" action="{{ u('/tro-ly/chuyen-nha-den') }}" class="btns">{{ csrf() }}<input type="hidden" name="q" value="{{ c.q }}"><button class="btn sm gold">Chuyển câu hỏi tới nhà đền</button></form>{% endif %}
+{% if c.a.forward and loop.last %}<form method="post" action="{{ u('/tro-ly/chuyen-nha-den') }}" class="btns">{{ csrf() }}<input type="hidden" name="q" value="{{ c.q }}"><button class="btn sm gold">{{ _('Chuyển câu hỏi tới nhà đền') }}</button></form>{% endif %}
 </div>{% endfor %}
 </div>
 <span id="cuoi"></span>
-{% if not chat %}{% for s in suggestions %}<form method="post" action="{{ u('/tro-ly') }}">{{ csrf() }}<input type="hidden" name="q" value="{{ s }}"><button class="card chev" style="width:100%;text-align:left;font:inherit;cursor:pointer"><b>{{ s }}</b></button></form>{% endfor %}{% endif %}
-<form method="post" action="{{ u('/tro-ly') }}" class="search" style="margin-top:12px">{{ csrf() }}<input type="text" name="q" placeholder="Nhập câu hỏi…" aria-label="Câu hỏi" maxlength="500" required><button class="btn">Gửi</button></form>
-{% if chat %}<form method="post" action="{{ u('/tro-ly/xoa') }}">{{ csrf() }}<button class="btn sm ghost">Bắt đầu cuộc trò chuyện mới</button></form>{% endif %}
-<div class="note">Trợ lý không dự đoán, không phán truyền kết quả tâm linh và không thay thế ý kiến của nhà đền.</div>
+{% if not chat %}{% for s in suggestions %}<form method="post" action="{{ u('/tro-ly') }}">{{ csrf() }}<input type="hidden" name="q" value="{{ _(s) }}"><button class="card chev" style="width:100%;text-align:left;font:inherit;cursor:pointer"><b>{{ _(s) }}</b></button></form>{% endfor %}{% endif %}
+<form method="post" action="{{ u('/tro-ly') }}" class="search" style="margin-top:12px">{{ csrf() }}<input type="text" name="q" placeholder="{{ _('Nhập câu hỏi…') }}" aria-label="{{ _('Câu hỏi') }}" maxlength="500" required><button class="btn">{{ _('Gửi') }}</button></form>
+{% if chat %}<form method="post" action="{{ u('/tro-ly/xoa') }}">{{ csrf() }}<button class="btn sm ghost">{{ _('Bắt đầu cuộc trò chuyện mới') }}</button></form>{% endif %}
+<div class="note">{{ _('Trợ lý không dự đoán, không phán truyền kết quả tâm linh và không thay thế ý kiến của nhà đền.') }}</div>
 {% endblock %}

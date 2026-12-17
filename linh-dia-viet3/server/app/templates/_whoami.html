@@ -1,0 +1,2 @@
+{% if user %}<div class="whoami"><span>{{ _('Đang đăng nhập:') }} <b>{{ user.username }}</b>{% if user.full_name and user.full_name != user.username %} · {{ user.full_name }}{% endif %} · {{ _(user.role_label) }}{% if user.portal %} · {{ _(user.portal.name) }}{% endif %}</span>
+<form method="post" action="{{ u('/dang-xuat') }}"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><button class="btn sm ghost">{{ _('Đăng xuất') }}</button></form></div>{% endif %}

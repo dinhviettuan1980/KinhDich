@@ -1,32 +1,32 @@
-{% extends "base.html" %}{% block title %}Bản đồ số{% endblock %}{% block h1 %}Bản đồ số – Chỉ dẫn địa lý{% endblock %}
+{% extends "base.html" %}{% block title %}{{ _('Bản đồ số') }}{% endblock %}{% block h1 %}{{ _('Bản đồ số – Chỉ dẫn địa lý') }}{% endblock %}
 {% block head %}<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">{% endblock %}
 {% block content %}
-<div class="chips" id="flt"><button class="chip on" data-d="">Tất cả</button>{% for d in main_deities %}<button class="chip" data-d="{{ d.id }}">{{ d.name }}</button>{% endfor %}</div>
-<div id="map" role="region" aria-label="Bản đồ điểm thờ"></div>
-<p class="small muted">{{ n_points }}/{{ total }} điểm có tọa độ (từ Plus Code – cần kiểm tra). Các điểm còn lại tra trong <a href="{{ u('/diem-tho') }}?toa_do=chua">danh sách chưa có tọa độ</a>.</p>
-<div class="btns"><button class="btn" id="near">Tìm điểm thờ gần tôi</button><button class="btn ghost" id="trip" disabled>Lập hành trình (<span id="nsel">0</span>)</button></div>
-<p class="small muted">Lập hành trình: bấm vào điểm trên bản đồ → "Thêm vào hành trình", rồi mở chỉ đường nhiều điểm.</p>
+<div class="chips" id="flt"><button class="chip on" data-d="">{{ _('Tất cả') }}</button>{% for d in main_deities %}<button class="chip" data-d="{{ d.id }}">{{ d.name }}</button>{% endfor %}</div>
+<div id="map" role="region" aria-label="{{ _('Bản đồ điểm thờ') }}"></div>
+<p class="small muted">{{ _('{n}/{total} điểm có tọa độ (từ Plus Code – cần kiểm tra). Các điểm còn lại tra trong', n=n_points, total=total) }} <a href="{{ u('/diem-tho') }}?toa_do=chua">{{ _('danh sách chưa có tọa độ') }}</a>.</p>
+<div class="btns"><button class="btn" id="near">{{ _('Tìm điểm thờ gần tôi') }}</button><button class="btn ghost" id="trip" disabled>{{ _('Lập hành trình') }} (<span id="nsel">0</span>)</button></div>
+<p class="small muted">{{ _('Lập hành trình: bấm vào điểm trên bản đồ → "Thêm vào hành trình", rồi mở chỉ đường nhiều điểm.') }}</p>
 <div id="list"></div>
-<h2>Lễ hội gần đây</h2>
-{% for i in fest %}<div class="card"><b>{{ i.title }}</b><span>{{ i.shrine.name }} · {{ i.festival.date_lunar }}{% if i.date %} · {{ fmt_date(i.date) }}{% endif %}</span></div>
-{% else %}<p class="muted">Chưa có lễ hội trong 90 ngày tới. <a href="{{ u('/lich-le-hoi') }}">Lịch lễ hội</a></p>{% endfor %}
+<h2>{{ _('Lễ hội gần đây') }}</h2>
+{% for i in fest %}<div class="card"><b>{{ _(i.title) }}</b><span>{{ i.shrine.name }} · {{ _(i.festival.date_lunar) }}{% if i.date %} · {{ fmt_date(i.date) }}{% endif %}</span></div>
+{% else %}<p class="muted">{{ _('Chưa có lễ hội trong 90 ngày tới.') }} <a href="{{ u('/lich-le-hoi') }}">{{ _('Lịch lễ hội') }}</a></p>{% endfor %}
 {% endblock %}
 {% block scripts %}
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script>
 (function () {
-  var P = {{ points_json|safe }}, DETAIL = "{{ u('/diem-tho/') }}", trip = [], markers = [], filter = "";
+  var T = {{ js_t|tojson }}, P = {{ points_json|safe }}, DETAIL = "{{ u('/diem-tho/') }}", trip = [], markers = [], filter = "";
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); };
   var map = L.map("map", { scrollWheelZoom: false }).setView([20.9, 106.0], 8);
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 18, attribution: "© OpenStreetMap" }).addTo(map);
   // Chủ quyền: luôn hiện nhãn hai quần đảo của Việt Nam
-  [[16.5, 112.0, "Quần đảo Hoàng Sa"], [10.0, 114.0, "Quần đảo Trường Sa"]].forEach(function (i) {
-    L.marker([i[0], i[1]], { interactive: false, icon: L.divIcon({ className: "ld-island", html: "<b>" + i[2] + "</b><span>(Việt Nam)</span>", iconSize: [150, 30] }) }).addTo(map);
+  [[16.5, 112.0, T.hs], [10.0, 114.0, T.ts]].forEach(function (i) {
+    L.marker([i[0], i[1]], { interactive: false, icon: L.divIcon({ className: "ld-island", html: "<b>" + i[2] + "</b><span>(" + T.vn + ")</span>", iconSize: [150, 30] }) }).addTo(map);
   });
   function popup(p) {
     return "<b>" + esc(p.n) + "</b><br><span>" + esc(p.p) + " · " + esc(p.a) + "</span><br><small>" + esc(p.st || "") + "</small><br>" +
-      '<a href="' + DETAIL + p.c + '">Xem hồ sơ</a> · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=' + p.lat + "," + p.lng + '">Chỉ đường</a> · ' +
-      '<a href="#" data-add="' + p.c + '">Thêm vào hành trình</a>';
+      '<a href="' + DETAIL + p.c + '">' + T.profile + '</a> · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=' + p.lat + "," + p.lng + '">' + T.dir + '</a> · ' +
+      '<a href="#" data-add="' + p.c + '">' + T.add + '</a>';
   }
   function draw() {
     markers.forEach(function (m) { map.removeLayer(m); }); markers = [];
@@ -45,7 +45,7 @@
   map.on("popupopen", function (e) {
     var a = e.popup.getElement().querySelector("[data-add]");
     if (a) a.onclick = function (ev) { ev.preventDefault(); var c = a.dataset.add; if (trip.indexOf(c) < 0) trip.push(c);
-      document.getElementById("nsel").textContent = trip.length; document.getElementById("trip").disabled = false; a.textContent = "Đã thêm ✓"; };
+      document.getElementById("nsel").textContent = trip.length; document.getElementById("trip").disabled = false; a.textContent = T.added; };
   });
   document.getElementById("trip").onclick = function () {
     var pts = trip.map(function (c) { return P.filter(function (p) { return p.c === c; })[0]; });
@@ -56,17 +56,17 @@
     var h = Math.pow(Math.sin(dLa / 2), 2) + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.pow(Math.sin(dLn / 2), 2); return 12742 * Math.asin(Math.sqrt(h)); }
   function near() {
     var out = document.getElementById("list");
-    if (!navigator.geolocation) { out.innerHTML = '<div class="note">Trình duyệt không hỗ trợ định vị.</div>'; return; }
-    out.innerHTML = '<p class="muted">Đang định vị…</p>';
+    if (!navigator.geolocation) { out.innerHTML = '<div class="note">' + T.nogeo + '</div>'; return; }
+    out.innerHTML = '<p class="muted">' + T.locating + '</p>';
     navigator.geolocation.getCurrentPosition(function (pos) {
       var me = { lat: pos.coords.latitude, lng: pos.coords.longitude };
-      L.circleMarker([me.lat, me.lng], { radius: 8, color: "#2a5d8f", fillColor: "#2a5d8f", fillOpacity: .8 }).addTo(map).bindPopup("Vị trí của bạn");
+      L.circleMarker([me.lat, me.lng], { radius: 8, color: "#2a5d8f", fillColor: "#2a5d8f", fillOpacity: .8 }).addTo(map).bindPopup(T.you);
       var s = P.map(function (p) { return { p: p, d: km(me, p) }; }).sort(function (a, b) { return a.d - b.d; }).slice(0, 5);
       map.fitBounds(L.latLngBounds([[me.lat, me.lng]].concat(s.map(function (x) { return [x.p.lat, x.p.lng]; }))), { padding: [30, 30] });
-      out.innerHTML = "<h2>Gần bạn nhất</h2>" + s.map(function (x) {
+      out.innerHTML = "<h2>" + T.nearest + "</h2>" + s.map(function (x) {
         return '<a class="item chev" href="' + DETAIL + x.p.c + '"><b>' + esc(x.p.n) + "</b><span>" + (x.d < 1 ? Math.round(x.d * 1000) + " m" : x.d.toFixed(1) + " km") + " · " + esc(x.p.a) + "</span></a>";
       }).join("");
-    }, function () { out.innerHTML = '<div class="note">Không lấy được vị trí. Hãy cho phép định vị trong trình duyệt.</div>'; }, { timeout: 10000 });
+    }, function () { out.innerHTML = '<div class="note">' + T.denied + '</div>'; }, { timeout: 10000 });
   }
   document.getElementById("near").onclick = near;
   if (location.search.indexOf("near=1") >= 0) near();

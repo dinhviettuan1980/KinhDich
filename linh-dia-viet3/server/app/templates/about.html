@@ -1,21 +1,21 @@
-{% extends "base.html" %}{% block title %}Giới thiệu{% endblock %}{% block h1 %}Giới thiệu nền tảng{% endblock %}
+{% extends "base.html" %}{% block title %}{{ _('Giới thiệu') }}{% endblock %}{% block h1 %}{{ _('Giới thiệu nền tảng') }}{% endblock %}
 {% block content %}
-<p><b>Linh Địa Việt – Triệu Việt Vương</b>: gìn giữ di sản • kết nối điểm thờ • phục vụ cộng đồng. Chủ đầu tư đề xuất: UBND xã Triệu Việt Vương, tỉnh Hưng Yên.</p>
-<figure class="hero" style="margin:0"><img style="aspect-ratio:auto;object-fit:contain;background:#fff" src="{{ u('/static/img/so-do-quan-tri.png') }}" alt="Sơ đồ liên kết chức năng và quản trị phân quyền"></figure>
-<p class="cap">Hình 1. Sơ đồ liên kết chức năng và quản trị phân quyền theo địa phương.</p>
-<h2>Nguyên tắc</h2>
+<p>{{ _('Linh Địa Việt – Triệu Việt Vương: gìn giữ di sản • kết nối điểm thờ • phục vụ cộng đồng. Chủ đầu tư đề xuất: UBND xã Triệu Việt Vương, tỉnh Hưng Yên.') }}</p>
+<figure class="hero" style="margin:0"><img style="aspect-ratio:auto;object-fit:contain;background:#fff" src="{{ u('/static/img/so-do-quan-tri.png') }}" alt="{{ _('Sơ đồ liên kết chức năng và quản trị phân quyền theo địa phương.') }}"></figure>
+<p class="cap">{{ _('Hình 1. Sơ đồ liên kết chức năng và quản trị phân quyền theo địa phương.') }}{% if lang != 'vi' %} {{ _('(Sơ đồ bằng tiếng Việt.)') }}{% endif %}</p>
+<h2>{{ _('Nguyên tắc') }}</h2>
 <ul>
-<li><b>Human-led, AI-assisted.</b> AI trả lời dựa trên dữ liệu được thẩm định, không phán truyền.</li>
-<li>Nhà đền xác nhận dịch vụ; công đức, chi phí lễ vật và phí nền tảng được tách bạch. Nền tảng không giữ tiền công đức.</li>
-<li>Xã chỉ quản lý di tích thuộc địa bàn; địa phương khác tự quyết định mở cổng riêng.</li>
-<li>Điểm thờ không mở cổng vẫn có hồ sơ công khai, bản đồ, chỉ dẫn; không có dịch vụ từ xa.</li>
+<li><b>Human-led, AI-assisted.</b> {{ _('AI trả lời dựa trên dữ liệu được thẩm định, không phán truyền.') }}</li>
+<li>{{ _('Nhà đền xác nhận dịch vụ; công đức, chi phí lễ vật và phí nền tảng được tách bạch. Nền tảng không giữ tiền công đức.') }}</li>
+<li>{{ _('Xã chỉ quản lý di tích thuộc địa bàn; địa phương khác tự quyết định mở cổng riêng.') }}</li>
+<li>{{ _('Điểm thờ không mở cổng vẫn có hồ sơ công khai, bản đồ, chỉ dẫn; không có dịch vụ từ xa.') }}</li>
 </ul>
-<div class="scroll"><table><tr><th>Chức năng</th><th>Thông tin</th><th>Quản trị</th><th>Dịch vụ</th></tr>
-<tr><td>Hồ sơ, bản đồ</td><td>Có</td><td>Có</td><td>Có</td></tr>
-<tr><td>Cổng địa phương</td><td>Không</td><td>Có</td><td>Có</td></tr>
-<tr><td>Cập nhật nội dung</td><td>Không</td><td>Có</td><td>Có</td></tr>
-<tr><td>Đăng ký từ xa</td><td>Không</td><td>Không</td><td>Theo phê duyệt</td></tr>
-<tr><td>Thanh toán, đối soát</td><td>Không</td><td>Không</td><td>Theo phê duyệt</td></tr></table></div>
-<h2>Cho nhà phát triển</h2>
-<p>API REST theo tài liệu API_Documentation.md và phần bổ sung: <a href="{{ u('/api/docs') }}">{{ u('/api/docs') }}</a>.</p>
+<div class="scroll"><table><tr><th>{{ _('Chức năng') }}</th><th>{{ _('Thông tin') }}</th><th>{{ _('Quản trị') }}</th><th>{{ _('Dịch vụ') }}</th></tr>
+<tr><td>{{ _('Hồ sơ, bản đồ') }}</td><td>{{ _('Có') }}</td><td>{{ _('Có') }}</td><td>{{ _('Có') }}</td></tr>
+<tr><td>{{ _('Cổng địa phương') }}</td><td>{{ _('Không') }}</td><td>{{ _('Có') }}</td><td>{{ _('Có') }}</td></tr>
+<tr><td>{{ _('Cập nhật nội dung') }}</td><td>{{ _('Không') }}</td><td>{{ _('Có') }}</td><td>{{ _('Có') }}</td></tr>
+<tr><td>{{ _('Đăng ký từ xa') }}</td><td>{{ _('Không') }}</td><td>{{ _('Không') }}</td><td>{{ _('Theo phê duyệt') }}</td></tr>
+<tr><td>{{ _('Thanh toán, đối soát') }}</td><td>{{ _('Không') }}</td><td>{{ _('Không') }}</td><td>{{ _('Theo phê duyệt') }}</td></tr></table></div>
+<h2>{{ _('Cho nhà phát triển') }}</h2>
+<p>{{ _('API REST theo tài liệu API_Documentation.md và phần bổ sung:') }} <a href="{{ u('/api/docs') }}">{{ u('/api/docs') }}</a></p>
 {% endblock %}

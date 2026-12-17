@@ -121,7 +121,14 @@ def map_page(request: Request, db: Session = Depends(get_db), user: User | None 
     pts = [{"c": s.code, "n": s.name, "lat": s.lat, "lng": s.lng, "a": s.address, "p": s.province.name if s.province else "",
             "d": [d.id for d in s.deities], "st": s.coord_status} for s in allsh if s.has_coords]
     fest = [i for i in S.upcoming(db, days=90) if i["kind"] != "le_ky"][:4]
-    return render(request, "map.html", {
+    from ..i18n import req_lang, t
+    lang = req_lang(request)
+    js_t = {k: t(lang, v) for k, v in {
+        "hs": "Quần đảo Hoàng Sa", "ts": "Quần đảo Trường Sa", "vn": "Việt Nam", "profile": "Xem hồ sơ",
+        "dir": "Chỉ đường", "add": "Thêm vào hành trình", "added": "Đã thêm ✓", "nogeo": "Trình duyệt không hỗ trợ định vị.",
+        "locating": "Đang định vị…", "you": "Vị trí của bạn", "nearest": "Gần bạn nhất",
+        "denied": "Không lấy được vị trí. Hãy cho phép định vị trong trình duyệt."}.items()}
+    return render(request, "map.html", {"js_t": js_t,
         "points_json": json.dumps(pts, ensure_ascii=False), "n_points": len(pts), "total": len(allsh),
         "main_deities": S.main_deities(db), "fest": fest, "nav": "map"})
 
@@ -130,7 +137,8 @@ def map_page(request: Request, db: Session = Depends(get_db), user: User | None 
 @router.get("/kho-di-san")
 def heritage(request: Request, q: str = "", db: Session = Depends(get_db), user: User | None = Depends(current_user)):
     counts = {k: db.query(HeritageDoc).filter_by(kind=k).count() for k in HERITAGE_KINDS}
-    hits = [d for d, _ in S.search_heritage(db, q, limit=20)] if q else []
+    from ..i18n import req_lang
+    hits = [d for d, _ in S.search_heritage(db, q, limit=20, lang=req_lang(request))] if q else []
     return render(request, "heritage.html", {"counts": counts, "q": q, "hits": hits, "nav": "home"})
 
 
@@ -155,7 +163,9 @@ def heritage_doc(kind: str, slug: str, request: Request, db: Session = Depends(g
 @router.get("/tro-ly")
 def assistant_page(request: Request, db: Session = Depends(get_db), user: User | None = Depends(current_user)):
     # Phiên chỉ lưu câu hỏi (cookie nhỏ); câu trả lời tra cứu lại mỗi lần hiển thị → luôn theo dữ liệu mới nhất
-    chat = [{"q": q, "a": answer(db, q)} for q in request.session.get("chat", [])]
+    from ..i18n import req_lang
+    lang = req_lang(request)
+    chat = [{"q": q, "a": answer(db, q, lang)} for q in request.session.get("chat", [])]
     return render(request, "assistant.html", {"chat": chat, "suggestions": SUGGESTIONS, "nav": "ai"})
 
 

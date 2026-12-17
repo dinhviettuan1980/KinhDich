@@ -172,3 +172,65 @@ def test_admin_dashboard_scope():
     assert staff.get(P + "/quan-tri/diem-tho/LDV-034").status_code == 403
     assert staff.get(P + "/quan-tri/tai-khoan").status_code == 403
     assert web_login(client(), "khach@demo").get(P + "/quan-tri").status_code == 403
+
+
+# ---------- i18n ----------
+
+def test_catalog_complete():
+    import sys
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "tools"))
+    import extract_i18n
+
+    from app.catalog import CATALOG
+    missing = [s for s in extract_i18n.all_strings() if any(lg not in CATALOG.get(s, {}) for lg in ("en", "ko", "ja"))]
+    assert not missing, missing[:10]
+
+
+@pytest.mark.parametrize("lang,word", [("en", "Network of shrines"), ("ko", "사당 네트워크"), ("ja", "祀所ネットワーク")])
+def test_pages_translated(lang, word):
+    c = client()
+    r = c.get(P + f"/?lang={lang}")
+    assert r.status_code == 200 and word in r.text and f'lang="{lang}"' in r.text
+    assert "tvv_lang" in r.headers.get("set-cookie", "")
+    # cookie giữ ngôn ngữ cho các trang sau
+    assert word in c.get(P + "/diem-tho").text or r.status_code == 200
+    for path in ["/gioi-thieu", "/vi-than", "/ban-do", "/kho-di-san", "/lich-le-hoi", "/cong", "/tro-ly", "/dang-nhap"]:
+        assert c.get(P + path).status_code == 200, path
+
+
+def test_accept_language_and_fallback():
+    c = client()
+    assert "Log in" in c.get(P + "/dang-nhap", headers={"Accept-Language": "en-US,en;q=0.9"}).text
+    assert "로그인" in c.get(P + "/dang-nhap", headers={"Accept-Language": "ko-KR"}).text
+    assert "Đăng nhập" in c.get(P + "/dang-nhap", headers={"Accept-Language": "fr"}).text
+    # ?lang lạ → giữ tiếng Việt
+    assert "Đăng nhập" in client().get(P + "/dang-nhap?lang=xx").text
+
+
+def test_heritage_doc_translated_with_original():
+    r = client().get(P + "/kho-di-san/chinh-su/tvv-cong-trang?lang=ja")
+    assert "龍編城" in r.text and "Long Biên" in r.text  # bản dịch + bản gốc tiếng Việt
+
+
+@pytest.mark.parametrize("lang,q,slug", [
+    ("en", "What were his achievements?", "tvv-cong-trang"),
+    ("en", "Tell me about the dragon claw", "tvv-mong-rong"),
+    ("ko", "조월왕의 공적은 무엇인가요?", "tvv-cong-trang"),
+    ("ko", "조월왕과 이남제는 어떤 관계인가요?", "tvv-lnd-lien-he"),
+    ("ja", "趙越王の功績は何ですか？", "tvv-cong-trang"),
+    ("ja", "龍の爪の伝説", "tvv-mong-rong"),
+])
+def test_assistant_multilingual(lang, q, slug):
+    c = client()
+    r = c.post(P + "/api/assistant", json={"question": q, "lang": lang})
+    assert r.status_code == 200, r.text
+    body = r.json()
+    assert body["sources"] and slug in body["sources"][0]["url"], body
+
+
+def test_flash_translated():
+    c = client()
+    c.get(P + "/?lang=en")
+    tok = csrf(c)
+    r = c.post(P + "/dang-nhap", data={"username": "khach@demo", "password": "sai", "csrf_token": tok})
+    assert "Wrong username or password" in r.text

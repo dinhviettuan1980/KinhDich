@@ -86,8 +86,9 @@ class LoginRequired(Exception):
     pass
 
 
-def flash(request: Request, msg: str, kind: str = "ok") -> None:
-    request.session.setdefault("flash", []).append([kind, msg])
+def flash(request: Request, msg: str, kind: str = "ok", **kw) -> None:
+    from .i18n import req_lang, t
+    request.session.setdefault("flash", []).append([kind, t(req_lang(request), msg, **kw)])
 
 
 def pop_flash(request: Request) -> list:
@@ -102,7 +103,12 @@ templates.env.filters["paras"] = paragraphs
 
 
 def render(request: Request, name: str, ctx: dict | None = None, status_code: int = 200):
+    from functools import partial
+
+    from .i18n import LANGS, fmt_date as i18n_date, req_lang, t
     ctx = dict(ctx or {})
+    lang = req_lang(request)
+    ctx.update(lang=lang, LANGS=LANGS, _=partial(t, lang), fmt_date=partial(i18n_date, lang))
     ctx.setdefault("user", getattr(request.state, "user", None))
     ctx["csrf_token"] = csrf_token(request)
     return templates.TemplateResponse(request, name, ctx, status_code=status_code)

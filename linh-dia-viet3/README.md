@@ -51,3 +51,10 @@ APP_ENV_FILE= ../.venv/bin/uvicorn app.main:app --reload --port 8000   # http://
 
 VPS: pm2 `linhdia3-api` 127.0.0.1:8044, dữ liệu `~/linh-dia-viet3-data/tvv.db`, `deploy/server/update.sh` (gọi từ
 `~/deploy-kinhdich.sh`). v1 chuyển tiếp `/le-chua/v3/*` khi `V3_UPSTREAM=http://127.0.0.1:8044` trong `.env` của v1.
+
+## Đa ngôn ngữ (vi / en / ko / ja)
+
+- Chọn ngôn ngữ: `?lang=en|ko|ja|vi` (lưu cookie `tvv_lang`) → cookie → `Accept-Language` → mặc định `vi`. App Android theo ngôn ngữ máy.
+- Bản dịch khóa theo câu tiếng Việt: `server/app/catalog_ui.py` (giao diện, mỗi dòng `vi|en|ko|ja`) và `server/app/catalog_content.py` (tư liệu, khóa lấy từ `content.py`; `KEYWORDS` đa ngữ cho Trợ lý). Thiếu bản dịch thì hiện tiếng Việt.
+- Thêm chuỗi mới trong template: bọc `_('…')`, rồi chạy `cd server && PYTHONPATH=. python ../tools/extract_i18n.py` để liệt kê chuỗi thiếu (test `test_catalog_complete` sẽ báo đỏ nếu thiếu).
+- Tên riêng giữ tiếng Việt; bản ko/ja kèm chữ Hán (趙越王, 李南帝, 萬春…). Sớ vẫn viết bằng tiếng Việt theo lệ nhà đền.

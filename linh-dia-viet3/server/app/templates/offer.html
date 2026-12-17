@@ -1,14 +1,14 @@
-{% extends "base.html" %}{% from "_m.html" import csrf with context %}{% block title %}Dâng lễ{% endblock %}{% block h1 %}Dâng lễ – Dịch vụ từ xa{% endblock %}
+{% extends "base.html" %}{% from "_m.html" import csrf with context %}{% block title %}{{ _('Dâng lễ') }}{% endblock %}{% block h1 %}{{ _('Dâng lễ – Dịch vụ từ xa') }}{% endblock %}
 {% block content %}
 <form class="box" method="post" action="{{ u('/yeu-cau') }}">{{ csrf() }}
-<div class="grid2">{% for k, (title, sub) in kinds.items() %}<label class="topic"><input type="radio" name="kind" value="{{ k }}" required {{ 'checked' if k == loai or (not loai and loop.first) }}><span><small style="color:var(--gold)">{{ '%02d'|format(loop.index) }}</small><br>{{ title }}<br><small style="font-weight:400">{{ sub }}</small></span></label>{% endfor %}</div>
+<div class="grid2">{% for k, (title, sub) in kinds.items() %}<label class="topic"><input type="radio" name="kind" value="{{ k }}" required {{ 'checked' if k == loai or (not loai and loop.first) }}><span><small style="color:var(--gold)">{{ '%02d'|format(loop.index) }}</small><br>{{ _(title) }}<br><small style="font-weight:400">{{ _(sub) }}</small></span></label>{% endfor %}</div>
 {% include "_svc_head.html" %}
-<label for="wanted_date">Ngày mong muốn (âm hoặc dương lịch)</label><input id="wanted_date" type="text" name="wanted_date" maxlength="40" placeholder="VD: Rằm tháng Giêng, hoặc 15/02/2027">
-<label for="so_name">Họ tên ghi trên sớ (nếu đăng ký sớ)</label><input id="so_name" type="text" name="so_name" maxlength="255">
-<label for="content">Ghi chú cho nhà đền</label><textarea id="content" name="content" maxlength="4000"></textarea>
+<label for="wanted_date">{{ _('Ngày mong muốn (âm hoặc dương lịch)') }}</label><input id="wanted_date" type="text" name="wanted_date" maxlength="40" placeholder="{{ _('VD: Rằm tháng Giêng, hoặc 15/02/2027') }}">
+<label for="so_name">{{ _('Họ tên ghi trên sớ (nếu đăng ký sớ)') }}</label><input id="so_name" type="text" name="so_name" maxlength="255">
+<label for="content">{{ _('Ghi chú cho nhà đền') }}</label><textarea id="content" name="content" maxlength="4000"></textarea>
 {% include "_privacy.html" %}
-<button class="btn block" style="margin-top:12px" {{ 'disabled' if not shrines }}>Đăng ký</button>
+<button class="btn block" style="margin-top:12px" {{ 'disabled' if not shrines }}>{{ _('Đăng ký') }}</button>
 </form>
-<div class="flow"><div>Đăng ký</div><div>Xác nhận</div><div>Thực hiện</div><div>Hoàn thành</div></div>
-<div class="card"><b>Chi phí và thời gian do nhà đền xác nhận</b><span>Chi phí lễ vật, công đức tự nguyện và phí nền tảng (nếu có) được tách bạch. Quý khách chuyển thẳng cho nhà đền sau khi nhà đền xác nhận; nền tảng không giữ tiền và không cam kết kết quả tâm linh.</span></div>
+<div class="flow"><div>{{ _('Đăng ký') }}</div><div>{{ _('Xác nhận') }}</div><div>{{ _('Thực hiện') }}</div><div>{{ _('Hoàn thành') }}</div></div>
+<div class="card"><b>{{ _('Chi phí và thời gian do nhà đền xác nhận') }}</b><span>{{ _('Chi phí lễ vật, công đức tự nguyện và phí nền tảng (nếu có) được tách bạch. Quý khách chuyển thẳng cho nhà đền sau khi nhà đền xác nhận; nền tảng không giữ tiền và không cam kết kết quả tâm linh.') }}</span></div>
 {% endblock %}

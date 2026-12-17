@@ -1,37 +1,37 @@
 {% extends "base.html" %}{% from "_m.html" import verify, csrf with context %}{% block title %}{{ s.name }}{% endblock %}{% block h1 %}{{ s.name }}{% endblock %}
 {% block content %}
 {% if s.media %}<figure class="hero" style="margin:0 0 6px"><img src="{{ s.media[1].url if s.media|length > 1 else s.media[0].url }}" alt="{{ s.name }}"></figure>{% endif %}
-<div class="tags"><span class="badge">{{ s.code }}</span>{% if s.category %}<span class="badge">{{ s.category.name }}</span>{% endif %}{{ verify(s.verify_status) }}
-{% if s.is_managed %}<span class="badge ok">{{ s.portal.name }}</span>{% else %}<span class="badge">Chưa mở cổng quản lý</span>{% endif %}</div>
-<div class="card"><b>{% if s.code == 'LDV-001' %}Xã Triệu Việt Vương, Hưng Yên{% else %}{{ s.province.name if s.province }}{% endif %}</b>
-<span>Địa chỉ theo tư liệu: {{ s.address }}{% if s.old_province and s.province and s.old_province != s.province.name %} (tỉnh cũ: {{ s.old_province }}){% endif %}</span></div>
-<div class="card"><b>Chỉ đường • Liên hệ • Lịch lễ</b>
-<div class="btns">{% if s.directions_url %}<a class="btn sm" target="_blank" rel="noopener" href="{{ s.directions_url }}">Chỉ đường</a>{% endif %}
-{% if s.phone %}<a class="btn sm ghost" href="tel:{{ s.phone }}">Gọi {{ s.phone }}</a>{% else %}<span class="small muted">Số liên hệ: chờ nhà đền công bố</span>{% endif %}
-<a class="btn sm ghost" href="{{ u('/lich-le-hoi') }}">Lịch lễ</a></div>
-<span class="small" style="margin-top:6px">{% if s.has_coords %}Tọa độ {{ '%.5f'|format(s.lat) }}, {{ '%.5f'|format(s.lng) }} – {{ s.coord_status }}{% else %}Chưa có tọa độ xác minh: chỉ đường bằng tìm kiếm tên + địa chỉ.{% endif %}</span></div>
-{% if s.intro %}<p>{{ s.intro }}</p>{% endif %}
-{% for key, title, body, src in sections %}<div class="card"><b>{{ title }}</b><span>{{ body }}</span><span class="small">Nguồn: {{ src }}</span></div>{% endfor %}
-<div class="card"><b>Các vị thần được thờ phụng</b>
+<div class="tags"><span class="badge">{{ s.code }}</span>{% if s.category %}<span class="badge">{{ _(s.category.name) }}</span>{% endif %}{{ verify(s.verify_status) }}
+{% if s.is_managed %}<span class="badge ok">{{ _(s.portal.name) }}</span>{% else %}<span class="badge">{{ _('Chưa mở cổng quản lý') }}</span>{% endif %}</div>
+<div class="card"><b>{% if s.code == 'LDV-001' %}{{ _('Xã Triệu Việt Vương, Hưng Yên') }}{% else %}{{ s.province.name if s.province }}{% endif %}</b>
+<span>{{ _('Địa chỉ theo tư liệu:') }} {{ s.address }}{% if s.old_province and s.province and s.old_province != s.province.name %} ({{ _('tỉnh cũ:') }} {{ s.old_province }}){% endif %}</span></div>
+<div class="card"><b>{{ _('Chỉ đường • Liên hệ • Lịch lễ') }}</b>
+<div class="btns">{% if s.directions_url %}<a class="btn sm" target="_blank" rel="noopener" href="{{ s.directions_url }}">{{ _('Chỉ đường') }}</a>{% endif %}
+{% if s.phone %}<a class="btn sm ghost" href="tel:{{ s.phone }}">{{ _('Gọi') }} {{ s.phone }}</a>{% else %}<span class="small muted">{{ _('Số liên hệ: chờ nhà đền công bố') }}</span>{% endif %}
+<a class="btn sm ghost" href="{{ u('/lich-le-hoi') }}">{{ _('Lịch lễ') }}</a></div>
+<span class="small" style="margin-top:6px">{% if s.has_coords %}{{ _('Tọa độ') }} {{ '%.5f'|format(s.lat) }}, {{ '%.5f'|format(s.lng) }} – {{ _(s.coord_status) }}{% else %}{{ _('Chưa có tọa độ xác minh: chỉ đường bằng tìm kiếm tên + địa chỉ.') }}{% endif %}</span></div>
+{% if s.intro %}<p>{{ _(s.intro) }}</p>{% endif %}
+{% for key, title, body, src in sections %}<div class="card"><b>{{ _(title) }}</b><span>{{ _(body) }}</span><span class="small">{{ _('Nguồn:') }} {{ _(src) }}</span></div>{% endfor %}
+<div class="card"><b>{{ _('Các vị thần được thờ phụng') }}</b>
 <div class="tags">{% for d in s.deities %}<a class="chip" href="{{ u('/vi-than/' ~ d.slug) }}">{{ d.name }}</a>{% endfor %}</div>
-{% if s.other_deities %}<span class="small">Ghi nhận theo danh mục: {{ s.other_deities }}</span>{% endif %}</div>
-{% if docs %}<h2>Thần tích • Sắc phong • Tư liệu</h2>{% for x in docs %}<a class="card chev" href="{{ u('/kho-di-san/' ~ x.kind ~ '/' ~ x.slug) }}"><b>{{ x.title }}</b><span>{{ HERITAGE_KINDS[x.kind][0] }} · {{ VERIFY[x.verify_status] }}</span></a>{% endfor %}{% endif %}
-<h2>Nghi lễ – Lễ hội</h2>
-{% for f in s.festivals %}<div class="card"><b>{{ f.festival_name }}</b><span>{{ f.date_lunar }}{% if not f.confirmed %} · chờ nhà đền xác nhận{% endif %}</span>{% if f.description %}<span class="small">{{ f.description }}</span>{% endif %}</div>
-{% else %}<p class="muted">Chưa có lịch lễ hội được ghi nhận. Lễ kỳ rằm và mùng một theo lệ chung.</p>{% endfor %}
-<h2>Dâng lễ từ xa • Công đức</h2>
+{% if s.other_deities %}<span class="small">{{ _('Ghi nhận theo danh mục:') }} {{ s.other_deities }}</span>{% endif %}</div>
+{% if docs %}<h2>{{ _('Thần tích • Sắc phong • Tư liệu') }}</h2>{% for x in docs %}<a class="card chev" href="{{ u('/kho-di-san/' ~ x.kind ~ '/' ~ x.slug) }}"><b>{{ _(x.title) }}</b><span>{{ _(HERITAGE_KINDS[x.kind][0]) }} · {{ _(VERIFY[x.verify_status]) }}</span></a>{% endfor %}{% endif %}
+<h2>{{ _('Nghi lễ – Lễ hội') }}</h2>
+{% for f in s.festivals %}<div class="card"><b>{{ _(f.festival_name) }}</b><span>{{ _(f.date_lunar) }}{% if not f.confirmed %} · {{ _('chờ nhà đền xác nhận') }}{% endif %}</span>{% if f.description %}<span class="small">{{ _(f.description) }}</span>{% endif %}</div>
+{% else %}<p class="muted">{{ _('Chưa có lịch lễ hội được ghi nhận. Lễ kỳ rằm và mùng một theo lệ chung.') }}</p>{% endfor %}
+<h2>{{ _('Dâng lễ từ xa • Công đức') }}</h2>
 {% if s.services_enabled and s.is_managed %}
-<div class="note">Dịch vụ thí điểm (trình diễn) – chi phí và thời gian do nhà đền xác nhận. Không cam kết kết quả tâm linh.</div>
-<div class="btns"><a class="btn" href="{{ u('/dang-le') }}?diem={{ s.code }}">Đăng ký dâng lễ</a><a class="btn ghost" href="{{ u('/tam-nguyen') }}?diem={{ s.code }}">Gửi tâm nguyện</a></div>
-{% else %}<p class="muted">Điểm thờ chưa mở dịch vụ từ xa. Hồ sơ chỉ mang tính thông tin, bản đồ và chỉ dẫn.</p>{% endif %}
-<p class="small">Công đức: {% if s.merit_account and s.merit_verified %}chuyển thẳng tới tài khoản nhà đền đã xác minh: <b style="display:inline">{{ s.merit_account }}</b>. Nền tảng không giữ tiền.{% else %}chưa có tài khoản được phép tiếp nhận. Vui lòng không chuyển tiền theo thông tin chưa được xác minh.{% endif %}</p>
+<div class="note">{{ _('Dịch vụ thí điểm (trình diễn) – chi phí và thời gian do nhà đền xác nhận. Không cam kết kết quả tâm linh.') }}</div>
+<div class="btns"><a class="btn" href="{{ u('/dang-le') }}?diem={{ s.code }}">{{ _('Đăng ký dâng lễ') }}</a><a class="btn ghost" href="{{ u('/tam-nguyen') }}?diem={{ s.code }}">{{ _('Gửi tâm nguyện') }}</a></div>
+{% else %}<p class="muted">{{ _('Điểm thờ chưa mở dịch vụ từ xa. Hồ sơ chỉ mang tính thông tin, bản đồ và chỉ dẫn.') }}</p>{% endif %}
+<p class="small">{% if s.merit_account and s.merit_verified %}{{ _('Công đức: chuyển thẳng tới tài khoản nhà đền đã xác minh:') }} <b style="display:inline">{{ s.merit_account }}</b>. {{ _('Nền tảng không giữ tiền.') }}{% else %}{{ _('Công đức: chưa có tài khoản được phép tiếp nhận. Vui lòng không chuyển tiền theo thông tin chưa được xác minh.') }}{% endif %}</p>
 <div class="btns">
-<form class="inline" method="post" action="{{ u('/diem-tho/' ~ s.code ~ '/yeu-thich') }}">{{ csrf() }}<button class="btn sm ghost">{{ '★ Bỏ yêu thích' if fav else '☆ Yêu thích' }}</button></form>
-<form class="inline" method="post" action="{{ u('/diem-tho/' ~ s.code ~ '/nhan-lich') }}">{{ csrf() }}<button class="btn sm ghost">{{ 'Hủy nhận lịch lễ' if sub else 'Nhận thông báo lịch lễ' }}</button></form>
-{% if user and user.can_edit_shrine(s) %}<a class="btn sm gold" href="{{ u('/quan-tri/diem-tho/' ~ s.code) }}">Sửa hồ sơ</a>{% endif %}</div>
-{% if s.media|length > 2 %}<h2>Hình ảnh</h2><div class="pics">{% for m in s.media %}<figure><img src="{{ m.url }}" alt="{{ m.caption }}" loading="lazy"><figcaption class="cap">{{ m.caption }}</figcaption></figure>{% endfor %}</div>
-<p class="cap">Ảnh do người dùng cung cấp; quyền sử dụng chờ xác nhận.</p>{% endif %}
-<h2>Nguồn tư liệu</h2>
-<ul class="small">{% for x in s.sources %}<li>{{ source_link(x) }}</li>{% else %}<li class="muted">Chưa có</li>{% endfor %}
-{% if s.map_url %}<li><a href="{{ s.map_url }}" target="_blank" rel="noopener">Tra cứu trên Google Maps</a></li>{% endif %}</ul>
+<form class="inline" method="post" action="{{ u('/diem-tho/' ~ s.code ~ '/yeu-thich') }}">{{ csrf() }}<button class="btn sm ghost">{{ _('★ Bỏ yêu thích') if fav else _('☆ Yêu thích') }}</button></form>
+<form class="inline" method="post" action="{{ u('/diem-tho/' ~ s.code ~ '/nhan-lich') }}">{{ csrf() }}<button class="btn sm ghost">{{ _('Hủy nhận lịch lễ') if sub else _('Nhận thông báo lịch lễ') }}</button></form>
+{% if user and user.can_edit_shrine(s) %}<a class="btn sm gold" href="{{ u('/quan-tri/diem-tho/' ~ s.code) }}">{{ _('Sửa hồ sơ') }}</a>{% endif %}</div>
+{% if s.media|length > 2 %}<h2>{{ _('Hình ảnh') }}</h2><div class="pics">{% for m in s.media %}<figure><img src="{{ m.url }}" alt="{{ _(m.caption) }}" loading="lazy"><figcaption class="cap">{{ _(m.caption) }}</figcaption></figure>{% endfor %}</div>
+<p class="cap">{{ _('Ảnh do người dùng cung cấp; quyền sử dụng chờ xác nhận.') }}</p>{% endif %}
+<h2>{{ _('Nguồn tư liệu') }}</h2>
+<ul class="small">{% for x in s.sources %}<li>{{ source_link(x) }}</li>{% else %}<li class="muted">{{ _('Chưa có') }}</li>{% endfor %}
+{% if s.map_url %}<li><a href="{{ s.map_url }}" target="_blank" rel="noopener">{{ _('Tra cứu trên Google Maps') }}</a></li>{% endif %}</ul>
 {% endblock %}

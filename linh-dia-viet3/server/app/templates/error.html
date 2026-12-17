@@ -1,2 +1,2 @@
-{% extends "base.html" %}{% block title %}Lỗi {{ code }}{% endblock %}{% block h1 %}{{ {403:'Không có quyền',404:'Không tìm thấy',429:'Thao tác quá nhanh'}.get(code, 'Không thực hiện được') }}{% endblock %}
-{% block content %}<div class="note red">{{ detail }}</div><a class="btn" href="{{ u('/') }}">Về trang chủ</a>{% endblock %}
+{% extends "base.html" %}{% block title %}{{ _('Lỗi') }} {{ code }}{% endblock %}{% block h1 %}{{ _({403:'Không có quyền',404:'Không tìm thấy',429:'Thao tác quá nhanh'}.get(code, 'Không thực hiện được')) }}{% endblock %}
+{% block content %}<div class="note red">{{ detail }}</div><a class="btn" href="{{ u('/') }}">{{ _('Về trang chủ') }}</a>{% endblock %}

@@ -43,7 +43,7 @@ async def submit(request: Request, db: Session = Depends(get_db), user: User = D
     topics = [t for t in form.getlist("topics") if t in WISH_TOPICS]
     r = S.create_request(db, user, shrine, kind, topics, str(form.get("so_name", "")), str(form.get("content", "")),
                          form.get("consent") == "1", str(form.get("wanted_date", "")))
-    flash(request, f"Đã gửi đăng ký {r.code}. Nhà đền sẽ xác nhận chi phí và thời gian.")
+    flash(request, "Đã gửi đăng ký {code}. Nhà đền sẽ xác nhận chi phí và thời gian.", code=r.code)
     return RedirectResponse(u(f"/yeu-cau/{r.code}"), 303)
 
 
@@ -67,7 +67,8 @@ def request_move(code: str, request: Request, to: str = Form(...), note: str = F
     r = _get_request(db, code, user)
     fee_v = int(fee.replace(".", "").replace(",", "")) if fee.strip().replace(".", "").replace(",", "").isdigit() else None
     S.transition(db, r, user, to, note or None, fee_v)
-    flash(request, f"Đã cập nhật: {r.status_label}")
+    from ..i18n import req_lang, t
+    flash(request, "Đã cập nhật: {status}", status=t(req_lang(request), r.status_label))
     return RedirectResponse(u(f"/yeu-cau/{r.code}"), 303)
 
 

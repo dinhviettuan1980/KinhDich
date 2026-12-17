@@ -13,6 +13,7 @@ from starlette.middleware.sessions import SessionMiddleware
 from . import db as dbmod
 from .config import BASE_DIR, get_settings
 from .routers import admin, api, auth, me, public
+from .i18n import LangMiddleware
 from .web import LoginRequired, render, u
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
@@ -36,6 +37,7 @@ def create_app() -> FastAPI:
                   docs_url=f"{p}/api/docs", redoc_url=None, openapi_url=f"{p}/api/openapi.json")
     app.add_middleware(SessionMiddleware, secret_key=settings.secret_key, session_cookie="tvv_session",
                        path=p or "/", same_site="lax", https_only=settings.session_https_only, max_age=14 * 24 * 3600)
+    app.add_middleware(LangMiddleware)
     origins = [o.strip() for o in settings.cors_origins.split(",") if o.strip()]
     if origins:
         app.add_middleware(CORSMiddleware, allow_origins=origins, allow_credentials=False,
@@ -78,7 +80,9 @@ def create_app() -> FastAPI:
                 and exc.status_code in (400, 403, 404, 409, 429)):
             if not hasattr(request.state, "user"):
                 request.state.user = None
-            return render(request, "error.html", {"code": exc.status_code, "detail": exc.detail}, status_code=exc.status_code)
+            from .i18n import req_lang, t
+            detail = t(req_lang(request), str(exc.detail))
+            return render(request, "error.html", {"code": exc.status_code, "detail": detail}, status_code=exc.status_code)
         return await http_exception_handler(request, exc)
 
     return app

@@ -126,7 +126,7 @@ def upcoming(db: Session, days: int = 120, shrine_ids: set[int] | None = None) -
             if d and (d - t).days <= days and not any(i["date"] == d and i["kind"] == "le_ky" for i in items):
                 lu = lunar.solar_to_lunar(d)
                 items.append({"date": d, "festival": None, "shrine": None, "kind": "le_ky",
-                              "title": f"{name} tháng {lu.month} – lễ kỳ"})
+                              "title": name + " tháng {m} – lễ kỳ", "title_kw": {"m": lu.month}})
     items.sort(key=lambda i: (i["date"] is None, i["date"] or date.max))
     return items
 
@@ -200,20 +200,27 @@ def purge_expired(db: Session) -> int:
 
 # ---------- Tra cứu tư liệu ----------
 
-def search_heritage(db: Session, q: str, limit: int = 5) -> list[tuple[HeritageDoc, int]]:
+def search_heritage(db: Session, q: str, limit: int = 5, lang: str = "vi") -> list[tuple[HeritageDoc, int]]:
+    """Chấm điểm theo từ khóa + tiêu đề + nội dung; với en/ko/ja dùng thêm bản dịch và từ khóa đa ngữ (KEYWORDS)."""
+    from .catalog import KEYWORDS
+    from .i18n import t
     from .web import plain
-    words = [w for w in plain(q).split() if len(w) > 1]
+    pq = plain(q)
+    words = [w for w in pq.split() if len(w) > 1]
     scored = []
     for d in db.scalars(select(HeritageDoc).options(selectinload(HeritageDoc.deity))):
         kw = plain(d.keywords)
         title, body = plain(d.title), plain(d.body)
+        if lang != "vi":
+            title += " " + plain(t(lang, d.title))
+            body += " " + plain(t(lang, d.body))
         score = 0
         for w in words:
             score += 3 * (w in kw) + 2 * (w in title) + (w in body)
-        # cụm từ khóa trùng trọn vẹn
-        for phrase in (d.keywords or "").split(";"):
-            p = plain(phrase)
-            if p and p in plain(q):
+        phrases = (d.keywords or "").split(";") + KEYWORDS.get(d.slug, [])
+        for phrase in phrases:
+            ph = plain(phrase)
+            if ph and ph in pq:
                 score += 6
         if score:
             scored.append((d, score))
