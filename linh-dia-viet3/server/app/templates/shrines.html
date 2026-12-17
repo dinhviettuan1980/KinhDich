@@ -1,0 +1,19 @@
+{% extends "base.html" %}{% from "_m.html" import shrine_item with context %}{% block title %}Hệ thống điểm thờ{% endblock %}{% block h1 %}Hệ thống điểm thờ{% endblock %}
+{% block content %}
+<form class="search" method="get"><input type="search" name="q" value="{{ q }}" placeholder="Tìm tên điểm thờ, địa danh, mã LDV…" aria-label="Tìm điểm thờ">
+{% if vi_than %}<input type="hidden" name="vi_than" value="{{ vi_than }}">{% endif %}{% if tinh %}<input type="hidden" name="tinh" value="{{ tinh }}">{% endif %}
+<button class="btn">Tìm</button></form>
+<div class="chips"><a class="chip {{ 'on' if not (tinh or vi_than or loai or toa_do) }}" href="{{ u('/diem-tho') }}{% if q %}?q={{ q|urlencode }}{% endif %}">Tất cả</a>
+{% for d in main_deities %}<a class="chip {{ 'on' if vi_than == d.id }}" href="{{ u('/diem-tho') }}{{ qs(vi_than=(d.id if vi_than != d.id else '')) }}">{{ d.name }}</a>{% endfor %}</div>
+<details {{ 'open' if tinh or loai or toa_do }}><summary>Lọc theo địa phương, loại di tích, tọa độ</summary>
+<div class="chips">{% for p in provinces %}<a class="chip {{ 'on' if tinh == p }}" href="{{ u('/diem-tho') }}{{ qs(tinh=(p if tinh != p else '')) }}">{{ p }}</a>{% endfor %}</div>
+<div class="chips">{% for c in categories %}<a class="chip {{ 'on' if loai == c.id }}" href="{{ u('/diem-tho') }}{{ qs(loai=(c.id if loai != c.id else '')) }}">{{ c.name }}</a>{% endfor %}</div>
+<div class="chips"><a class="chip {{ 'on' if toa_do == 'co' }}" href="{{ u('/diem-tho') }}{{ qs(toa_do=('co' if toa_do != 'co' else '')) }}">Có tọa độ</a><a class="chip {{ 'on' if toa_do == 'chua' }}" href="{{ u('/diem-tho') }}{{ qs(toa_do=('chua' if toa_do != 'chua' else '')) }}">Chưa có tọa độ</a></div>
+</details>
+<p class="muted small">{{ items|length }} / {{ total }} điểm thờ · Danh mục V1.2 (dữ liệu nghiên cứu, chờ xác nhận)</p>
+{% for s in items[:60] %}{{ shrine_item(s) }}{% else %}<div class="note">Không có điểm thờ phù hợp. Thử bỏ bớt bộ lọc hoặc tìm không dấu.</div>{% endfor %}
+{% if items|length > 60 %}<p class="muted center small">Đang hiện 60 điểm đầu – hãy tìm hoặc lọc để thu hẹp.</p>{% endif %}
+<div class="pics"><figure><img src="{{ u('/static/img/den-ly-nam-de.jpg') }}" alt="Đền thờ Lý Nam Đế"><figcaption class="cap">Đền thờ Lý Nam Đế</figcaption></figure>
+<figure><img src="{{ u('/static/img/tuong-ly-nam-de.jpg') }}" alt="Tượng thờ Lý Nam Đế"><figcaption class="cap">Tượng thờ Lý Nam Đế</figcaption></figure></div>
+<p class="cap">Ảnh minh họa; chưa xác định địa điểm chụp cụ thể.</p>
+{% endblock %}

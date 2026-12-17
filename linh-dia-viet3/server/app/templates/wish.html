@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% from "_m.html" import csrf with context %}{% block title %}Tâm nguyện{% endblock %}{% block h1 %}Tâm nguyện{% endblock %}
+{% block content %}
+<form class="box" method="post" action="{{ u('/yeu-cau') }}">{{ csrf() }}<input type="hidden" name="kind" value="tam_nguyen">
+<div class="grid4">{% for t in topics %}<label class="topic"><input type="checkbox" name="topics" value="{{ t }}"><span>{{ t }}</span></label>{% endfor %}</div>
+{% include "_svc_head.html" %}
+<label for="so_name">Họ tên ghi trên sớ (không bắt buộc)</label><input id="so_name" type="text" name="so_name" maxlength="255" placeholder="Theo lệ nhà đền">
+<label for="content">Nội dung tâm nguyện</label><textarea id="content" name="content" maxlength="4000" placeholder="Nội dung tâm nguyện…"></textarea>
+{% include "_privacy.html" %}
+<button class="btn block" style="margin-top:12px" {{ 'disabled' if not shrines }}>Gửi lời tâm nguyện – Đăng ký sớ</button>
+</form>
+<div class="note">Sớ được đăng ký theo lệ từng điểm thờ. Nền tảng không cam kết kết quả tâm linh.</div>
+{% endblock %}

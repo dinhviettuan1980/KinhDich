@@ -1,0 +1,13 @@
+{% extends "base.html" %}{% from "_m.html" import csrf with context %}{% block title %}Tài khoản{% endblock %}{% block h1 %}Tài khoản và phân quyền{% endblock %}
+{% block content %}
+<div class="scroll"><table><tr><th>Tên đăng nhập</th><th>Vai trò</th><th>Cổng</th><th></th></tr>
+{% for x in users %}<tr><td>{{ x.username }}<br><small class="muted">{{ x.full_name or '' }}</small></td><td>{{ x.role_label }}</td><td>{{ x.portal.name if x.portal else '—' }}</td>
+<td>{% if x.id != user.id %}<form method="post" action="{{ u('/quan-tri/tai-khoan/' ~ x.id ~ '/khoa') }}">{{ csrf() }}<button class="btn sm ghost">{{ 'Khóa' if x.active else 'Mở khóa' }}</button></form>{% endif %}</td></tr>{% endfor %}</table></div>
+<form class="box" method="post" style="margin-top:12px">{{ csrf() }}<h3 style="margin-top:0">Tạo tài khoản nhà đền / biên tập</h3>
+<label>Tên đăng nhập</label><input type="text" name="username" required><label>Mật khẩu</label><input type="password" name="password" required minlength="6">
+<label>Họ tên / đơn vị</label><input type="text" name="full_name">
+<label>Vai trò</label><select name="role">{% for r in roles %}<option value="{{ r }}">{{ r }}</option>{% endfor %}</select>
+<label>Cổng (cho Ban quản lý di tích)</label><select name="portal_id"><option value="">— Không (toàn mạng lưới) —</option>{% for p in portals %}<option value="{{ p.id }}">{{ p.name }}</option>{% endfor %}</select>
+<button class="btn" style="margin-top:10px">Tạo</button></form>
+<a class="btn ghost" href="{{ u('/quan-tri') }}">‹ Quản trị</a>
+{% endblock %}

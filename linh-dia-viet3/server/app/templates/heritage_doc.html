@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% from "_m.html" import verify with context %}{% block title %}{{ d.title }}{% endblock %}{% block h1 %}{{ d.title }}{% endblock %}
+{% block content %}
+<div class="tags"><span class="badge {{ 'blue' if d.kind == 'chinh-su' else ('warn' if d.kind == 'than-tich' else '') }}">{{ HERITAGE_KINDS[d.kind][0] }}</span>{{ verify(d.verify_status) }}</div>
+{% if d.kind == 'than-tich' %}<div class="note">Đây là huyền tích / thần tích – truyền thuyết dân gian và sử cũ chép lại, cần phân biệt với chính sử.</div>{% endif %}
+{% if d.kind == 'hinh-anh' %}{% if d.deity and d.deity.slug == 'ly-nam-de' %}<div class="pics"><img src="{{ u('/static/img/den-ly-nam-de.jpg') }}" alt=""><img src="{{ u('/static/img/tuong-ly-nam-de.jpg') }}" alt=""></div>
+{% elif 'cong' in d.slug %}<div class="pics"><img src="{{ u('/static/img/cong-chinh-dien.jpg') }}" alt=""><img src="{{ u('/static/img/cong-goc-nghieng.jpg') }}" alt=""></div>
+{% else %}<div class="pics"><img src="{{ u('/static/img/le-hoi.jpg') }}" alt=""><img src="{{ u('/static/img/hau-cung.jpg') }}" alt=""></div>{% endif %}{% endif %}
+<div class="box">{{ d.body|paras }}
+{% if d.original %}<h3>Bản gốc</h3>{{ d.original|paras }}{% endif %}{% if d.reading %}<h3>Phiên đọc</h3>{{ d.reading|paras }}{% endif %}{% if d.translation %}<h3>Dịch nghĩa</h3>{{ d.translation|paras }}{% endif %}
+<div class="src">Nguồn: {{ d.source or 'chưa ghi' }}{% if d.deity %} · Vị thần: <a href="{{ u('/vi-than/' ~ d.deity.slug) }}">{{ d.deity.name }}</a>{% endif %}{% if d.shrine %} · Điểm thờ: <a href="{{ u('/diem-tho/' ~ d.shrine.code) }}">{{ d.shrine.name }}</a>{% endif %}</div></div>
+<a class="btn ghost" href="{{ u('/kho-di-san/' ~ d.kind) }}">‹ {{ HERITAGE_KINDS[d.kind][0] }}</a>
+{% endblock %}

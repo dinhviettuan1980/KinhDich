@@ -9,9 +9,10 @@ HOP = {b"host", b"connection", b"keep-alive", b"transfer-encoding", b"upgrade", 
 
 
 class V2Proxy:
-    def __init__(self, app, prefix: str, upstream: str):
+    def __init__(self, app, prefix: str, upstream: str, label: str = "Đạo Mẫu (v2)"):
         self.app = app
         self.prefix = prefix.rstrip("/")
+        self.label = label
         self.client = httpx.AsyncClient(base_url=upstream.rstrip("/"), timeout=60.0, follow_redirects=False)
 
     async def __call__(self, scope, receive, send):
@@ -35,7 +36,7 @@ class V2Proxy:
         except httpx.HTTPError:
             await send({"type": "http.response.start", "status": 502,
                         "headers": [(b"content-type", b"text/plain; charset=utf-8")]})
-            await send({"type": "http.response.body", "body": "Đạo Mẫu (v2) tạm thời không phản hồi.".encode()})
+            await send({"type": "http.response.body", "body": f"{self.label} tạm thời không phản hồi.".encode()})
             return
         out = [(k, v) for k, v in r.headers.raw if k.lower() not in HOP and k.lower() != b"content-encoding"]
         content = r.content

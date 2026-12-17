@@ -1,0 +1,5 @@
+{% if not shrines %}<div class="note red">Hiện chưa có điểm thờ nào mở dịch vụ từ xa.</div>{% endif %}
+{% if not user %}<div class="note">Cần <a href="{{ u('/dang-nhap') }}?next={{ request.url.path }}">đăng nhập</a> hoặc <a href="{{ u('/dang-ky') }}">tạo tài khoản</a> để gửi đăng ký và theo dõi trạng thái.</div>{% endif %}
+<label for="diem">Điểm thờ</label>
+<select id="diem" name="diem">{% for s in shrines %}<option value="{{ s.code }}" {{ 'selected' if s.code == diem }}>{{ s.name }} ({{ s.portal.name }})</option>{% endfor %}</select>
+<p class="small muted">Chỉ hiện điểm thờ có cổng quản lý và dịch vụ đã được chấp thuận.</p>

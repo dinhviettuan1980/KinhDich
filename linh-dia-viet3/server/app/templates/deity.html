@@ -1,0 +1,27 @@
+{% extends "base.html" %}{% from "_m.html" import verify, shrine_item with context %}{% block title %}{{ d.name }}{% endblock %}
+{% block h1 %}{% if d.slug == 'trieu-viet-vuong' %}Đức Thánh Triệu Việt Vương{% else %}{{ d.name }}{% endif %}{% endblock %}
+{% block content %}
+{% if d.slug == 'trieu-viet-vuong' %}<figure class="hero" style="margin:0 0 10px"><img src="{{ u('/static/img/hau-cung.jpg') }}" alt="Không gian thờ tự"></figure>
+{% elif d.slug == 'ly-nam-de' %}<figure class="hero" style="margin:0 0 10px"><img src="{{ u('/static/img/tuong-ly-nam-de.jpg') }}" alt="Tượng thờ Lý Nam Đế"><figcaption>Ảnh minh họa; chưa xác định địa điểm chụp cụ thể.</figcaption></figure>{% endif %}
+<div class="box">
+  {% if d.aliases %}<p class="small muted">Danh xưng khác: {{ d.aliases }}</p>{% endif %}
+  {% if d.rank %}<p class="small"><b style="display:inline">Tước vị:</b> {{ d.rank }}</p>{% endif %}
+  <p>{{ d.description or 'Chưa có mô tả.' }}</p>
+</div>
+{% set ns = namespace(cs=[], tt=[], other=[]) %}
+{% for x in docs %}{% if x.kind == 'chinh-su' %}{% set ns.cs = ns.cs + [x] %}{% elif x.kind == 'than-tich' %}{% set ns.tt = ns.tt + [x] %}{% else %}{% set ns.other = ns.other + [x] %}{% endif %}{% endfor %}
+{% if ns.cs %}<h2>Chính sử <span class="badge blue">sử cũ chép</span></h2>
+{% for x in ns.cs %}<a class="card chev" href="{{ u('/kho-di-san/' ~ x.kind ~ '/' ~ x.slug) }}"><b>{{ x.title }}</b><span>{{ x.body[:140] }}…</span><span class="small">{{ verify(x.verify_status) }}</span></a>{% endfor %}{% endif %}
+{% if ns.tt %}<h2>Huyền tích và thần tích <span class="badge warn">truyền thuyết</span></h2>
+{% for x in ns.tt %}<a class="card chev" href="{{ u('/kho-di-san/' ~ x.kind ~ '/' ~ x.slug) }}"><b>{{ x.title }}</b><span>{{ x.body[:140] }}…</span><span class="small">{{ verify(x.verify_status) }}</span></a>{% endfor %}{% endif %}
+{% if ns.other %}<h2>Sắc phong và tư liệu khác</h2>
+{% for x in ns.other %}<a class="card chev" href="{{ u('/kho-di-san/' ~ x.kind ~ '/' ~ x.slug) }}"><b>{{ x.title }}</b><span>{{ HERITAGE_KINDS[x.kind][0] }}</span></a>{% endfor %}{% endif %}
+{% if rels %}<h2>Các vị thần liên quan</h2>
+{% for r in rels %}<a class="card chev" href="{{ u('/vi-than/' ~ r.related.slug) }}"><b>{{ r.related.name }}</b><span>{{ r.relation }}</span><span class="small">Nguồn: {{ r.source }}</span></a>{% endfor %}{% endif %}
+<h2>Ngày lễ và lễ hội</h2>
+{% for i in fest[:5] %}<div class="card"><b>{{ i.title }}</b><span>{{ i.shrine.name }} · {{ i.festival.date_lunar }}{% if i.date %} · lần tới {{ fmt_date(i.date) }}{% endif %}</span></div>
+{% else %}<p class="muted">Chưa có lịch lễ được ghi nhận. <a href="{{ u('/lich-le-hoi') }}">Xem lịch lễ hội</a></p>{% endfor %}
+<h2>Hệ thống điểm thờ ({{ shrines|length }})</h2>
+{% for s in shrines[:8] %}{{ shrine_item(s) }}{% endfor %}
+{% if shrines|length > 8 %}<a class="btn ghost block" href="{{ u('/diem-tho') }}?vi_than={{ d.id }}">Xem tất cả {{ shrines|length }} điểm thờ</a>{% endif %}
+{% endblock %}

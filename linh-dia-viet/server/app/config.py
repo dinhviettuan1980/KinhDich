@@ -32,6 +32,8 @@ class Settings(BaseSettings):
     # Bản 2 (Đạo Mẫu, thư mục linh-dia-viet2) chạy ở <APP_PREFIX>/v2. Đặt vd http://127.0.0.1:8043 để app này chuyển tiếp
     # khi nginx chưa có location riêng cho /le-chua/v2/. Để trống = tắt.
     v2_upstream: str = ""
+    # Bản 3 (Triệu Việt Vương, thư mục linh-dia-viet3) ở <APP_PREFIX>/v3, vd http://127.0.0.1:8044. Trống = tắt.
+    v3_upstream: str = ""
 
     # Admin khởi tạo khi seed
     admin_email: str = "admin@example.com"

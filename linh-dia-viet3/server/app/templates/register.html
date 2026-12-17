@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% from "_m.html" import csrf with context %}{% block title %}Tạo tài khoản{% endblock %}{% block h1 %}Tạo tài khoản khách lễ{% endblock %}
+{% block content %}
+<form class="box" method="post" action="{{ u('/dang-ky') }}">{{ csrf() }}
+<label for="fn">Họ tên (không bắt buộc)</label><input id="fn" type="text" name="full_name" maxlength="255" autocomplete="name">
+<label for="un">Tên đăng nhập</label><input id="un" type="text" name="username" required minlength="3" maxlength="50" autocomplete="username">
+<label for="pw">Mật khẩu (≥ 6 ký tự)</label><input id="pw" type="password" name="password" required minlength="6" autocomplete="new-password">
+<button class="btn block" style="margin-top:12px">Tạo tài khoản</button></form>
+<p class="small muted">Chúng tôi chỉ lưu thông tin cần thiết để bạn theo dõi đăng ký. Không chia sẻ cho bên thứ ba.</p>
+{% endblock %}

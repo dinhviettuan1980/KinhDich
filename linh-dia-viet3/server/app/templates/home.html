@@ -1,0 +1,22 @@
+{% extends "base.html" %}{% block h1 %}Trang chủ{% endblock %}
+{% block content %}
+<figure class="hero" style="margin:0 0 12px"><img src="{{ u('/static/img/cong-chinh-dien.jpg') }}" alt="Cổng đền Triệu Việt Vương"></figure>
+<a class="card feature chev" href="{{ u('/diem-tho/LDV-001') }}"><b>Đền Triệu Việt Vương</b><span>Điểm thờ trung tâm · xã Triệu Việt Vương, Hưng Yên</span></a>
+<a class="card chev" href="{{ u('/diem-tho') }}"><b>Hệ thống điểm thờ Triệu Việt Vương và các vị thần liên quan</b><span>Khám phá mạng lưới {{ total }} điểm thờ ở {{ provinces }} tỉnh, thành</span></a>
+<div class="grid3" style="margin-top:10px">
+  <a class="card" href="{{ u('/diem-tho') }}"><span class="num">01</span><b>Tìm kiếm</b></a>
+  <a class="card" href="{{ u('/ban-do') }}"><span class="num">02</span><b>Điểm thờ</b></a>
+  <a class="card" href="{{ u('/tam-nguyen') }}"><span class="num">03</span><b>Tâm nguyện</b></a>
+  <a class="card" href="{{ u('/dang-le') }}"><span class="num">04</span><b>Dâng lễ</b></a>
+  <a class="card" href="{{ u('/dong-hanh') }}"><span class="num">05</span><b>Đồng hành</b></a>
+  <a class="card" href="{{ u('/tro-ly') }}"><span class="num">06</span><b>Trợ lý Di sản AI</b></a>
+</div>
+<h2>Tìm hiểu</h2>
+<div class="grid2">
+  <a class="card" href="{{ u('/vi-than/trieu-viet-vuong') }}"><b>Đức Thánh Triệu Việt Vương</b><span>Chính sử • Huyền tích • Sắc phong</span></a>
+  <a class="card" href="{{ u('/kho-di-san') }}"><b>Kho dữ liệu di sản</b><span>Tư liệu có nguồn và thẩm định</span></a>
+  <a class="card" href="{{ u('/lich-le-hoi') }}"><b>Lịch lễ hội</b><span>Âm lịch • nhắc lịch theo đăng ký</span></a>
+  <a class="card" href="{{ u('/cong') }}"><b>Cổng địa phương</b><span>Quản trị theo địa bàn</span></a>
+</div>
+<div class="note">Ảnh do người dùng cung cấp; bản đồ, số liệu là mô phỏng. Nguồn gốc và quyền sử dụng ảnh cần xác nhận trước khi công bố. Dịch vụ chỉ mở khi được chấp thuận.</div>
+{% endblock %}

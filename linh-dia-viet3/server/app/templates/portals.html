@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block title %}Cổng địa phương{% endblock %}{% block h1 %}Cổng quản lý địa phương{% endblock %}
+{% block content %}
+{% for p in portals %}<div class="card feature"><b>{{ p.name }}</b><span>{{ p.authority }} · {{ counts[p.id] }} di tích thuộc địa bàn · {{ 'Đang mở' if p.is_open else 'Tạm đóng' }}</span><span class="small">{{ p.description }}</span></div>{% endfor %}
+<div class="card"><b>Cổng địa phương khác</b><span>Tự nguyện mở; tài khoản, phân quyền và vùng dữ liệu độc lập.</span></div>
+<div class="card"><b>Điểm thờ chưa mở cổng ({{ total - counts.values()|sum }})</b><span>Chỉ hiển thị hồ sơ công khai có nguồn, bản đồ và chỉ đường; không có dịch vụ từ xa hoặc giao dịch.</span></div>
+<a class="btn ghost" href="{{ u('/gioi-thieu') }}">Xem sơ đồ quản trị phân quyền</a>
+{% endblock %}

@@ -1,0 +1,16 @@
+{% extends "base.html" %}{% from "_m.html" import csrf with context %}{% block title %}Lịch lễ hội{% endblock %}{% block h1 %}Lịch lễ hội{% endblock %}
+{% block content %}
+<figure class="hero" style="margin:0 0 10px"><img src="{{ u('/static/img/le-hoi.jpg') }}" alt="Hoạt động lễ hội"></figure>
+{% for kind, label in FESTIVAL_KIND.items() %}
+{% set rows = items|selectattr('kind', 'equalto', kind)|list %}
+<h2>{{ label }}</h2>
+{% for i in rows[:6] %}<div class="card"><b>{{ i.title }}</b>
+<span>{% if i.shrine %}<a href="{{ u('/diem-tho/' ~ i.shrine.code) }}">{{ i.shrine.name }}</a> · {{ i.festival.date_lunar }}{% else %}Theo lệ từng điểm thờ{% endif %}</span>
+{% if i.date %}<span class="small">{{ fmt_date(i.date) }}</span>{% endif %}
+{% if i.festival %}<span class="small">{{ 'Nhà đền đã xác nhận' if i.festival.confirmed else 'Lịch chờ nhà đền xác nhận' }}</span>{% endif %}</div>
+{% else %}<p class="muted small">{% if kind == 'thong_bao' %}Chưa có thông báo của nhà đền.{% else %}Chưa có lịch được ghi nhận.{% endif %}</p>{% endfor %}
+{% endfor %}
+<h2>Đăng ký nhận thông báo lịch lễ</h2>
+<div class="box"><p class="small">Nhận nhắc lịch lễ của {{ central.name }} trong mục Đồng hành → Lịch lễ của tôi.</p>
+<form method="post" action="{{ u('/diem-tho/' ~ central.code ~ '/nhan-lich') }}">{{ csrf() }}<button class="btn">{{ 'Đang nhận thông báo – bấm để hủy' if central.id in subs else 'Đăng ký nhận thông báo' }}</button></form></div>
+{% endblock %}

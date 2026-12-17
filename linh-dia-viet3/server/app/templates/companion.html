@@ -1,0 +1,32 @@
+{% extends "base.html" %}{% from "_m.html" import csrf, status with context %}{% block title %}Đồng hành – Công đức{% endblock %}{% block h1 %}Đồng hành – Công đức{% endblock %}
+{% block content %}
+<figure class="hero" style="margin:0 0 10px"><img src="{{ u('/static/img/cong-goc-nghieng.jpg') }}" alt="Đền Triệu Việt Vương"></figure>
+<div class="card"><b>Công đức từ xa</b><span>{% if central.merit_account and central.merit_verified %}Tới tài khoản được phép tiếp nhận của {{ central.name }}: <b style="display:inline">{{ central.merit_account }}</b>{% else %}Tới tài khoản được phép tiếp nhận – {{ central.name }} chưa công bố tài khoản đã xác minh. Vui lòng không chuyển tiền theo thông tin chưa xác minh.{% endif %}</span>
+<span class="small">Công đức là tự nguyện, tách khỏi chi phí lễ vật; nền tảng không giữ tiền.</span></div>
+{% if not user %}
+<div class="note"><a href="{{ u('/dang-nhap') }}?next={{ u('/dong-hanh') }}">Đăng nhập</a> hoặc <a href="{{ u('/dang-ky') }}">tạo tài khoản</a> để lưu điểm thờ yêu thích, theo dõi đăng ký, nhận lịch lễ và đóng góp tư liệu.</div>
+{% else %}
+<h2>Điểm thờ yêu thích</h2>
+{% for f in favs %}<a class="item chev" href="{{ u('/diem-tho/' ~ f.shrine.code) }}"><b>{{ f.shrine.name }}</b><span>{{ f.shrine.address }}</span></a>{% else %}<p class="muted small">Chưa có. Bấm "☆ Yêu thích" trong hồ sơ điểm thờ.</p>{% endfor %}
+<h2>Lịch sử đăng ký</h2>
+{% for r in reqs %}<a class="item chev" href="{{ u('/yeu-cau/' ~ r.code) }}"><b>{{ r.kind_label }} – {{ r.shrine.name }}</b><span>{{ r.code }} · {{ fmt_local(r.created_at, '%d/%m/%Y') }} · {{ status(r) }}</span></a>{% else %}<p class="muted small">Chưa có đăng ký. <a href="{{ u('/dang-le') }}">Dâng lễ</a> · <a href="{{ u('/tam-nguyen') }}">Tâm nguyện</a></p>{% endfor %}
+<h2>Lịch lễ của tôi</h2>
+{% for i in my_cal %}<div class="card"><b>{{ i.title }}</b><span>{{ i.shrine.name }} · {{ i.festival.date_lunar }}{% if i.date %} · {{ fmt_date(i.date) }}{% endif %}</span></div>
+{% else %}<p class="muted small">{% if subs %}Các điểm thờ bạn theo dõi chưa có lịch lễ cụ thể.{% else %}Chưa đăng ký nhận lịch lễ điểm thờ nào.{% endif %} <a href="{{ u('/lich-le-hoi') }}">Lịch lễ hội</a></p>{% endfor %}
+{% if subs %}<p class="small muted">Đang theo dõi: {% for s in subs %}{{ s.shrine.name }}{{ ', ' if not loop.last }}{% endfor %}</p>{% endif %}
+<h2 id="dong-gop">Đóng góp tư liệu</h2>
+<form class="box" method="post" action="{{ u('/dong-hanh/dong-gop') }}">{{ csrf() }}
+<label for="t">Tiêu đề</label><input id="t" type="text" name="title" required maxlength="255" placeholder="VD: Ảnh sắc phong năm Khải Định…">
+<label for="b">Nội dung / mô tả nguồn gốc</label><textarea id="b" name="body" required maxlength="5000"></textarea>
+<label for="l">Đường dẫn ảnh, tài liệu (nếu có)</label><input id="l" type="text" name="link" maxlength="500">
+<label for="dm">Mã điểm thờ (nếu có)</label><input id="dm" type="text" name="diem" maxlength="20" placeholder="LDV-001">
+<button class="btn" style="margin-top:10px">Gửi đóng góp</button></form>
+{% for c in contribs %}<p class="small">{{ c.title }} – {{ {'moi':'Đang chờ rà soát','da_nhan':'Đã tiếp nhận','khong_dung':'Không sử dụng'}[c.status] }}</p>{% endfor %}
+<h2 id="ket-noi">Kết nối nhà đền</h2>
+<form class="box" method="post" action="{{ u('/dong-hanh/hoi') }}">{{ csrf() }}
+<label for="q">Câu hỏi / phản hồi gửi ban quản lý {{ central.name }}</label><textarea id="q" name="text" required maxlength="1000"></textarea>
+<button class="btn" style="margin-top:10px">Gửi</button></form>
+{% for q in questions %}<div class="card"><b>{{ q.text }}</b><span>{% if q.answer %}Nhà đền trả lời: {{ q.answer }}{% else %}Đang chờ nhà đền trả lời{% endif %}</span></div>{% endfor %}
+<form method="post" action="{{ u('/dang-xuat') }}">{{ csrf() }}<button class="btn sm ghost">Đăng xuất ({{ user.username }})</button></form>
+{% endif %}
+{% endblock %}

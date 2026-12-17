@@ -48,6 +48,9 @@ def create_app() -> FastAPI:
     if settings.v2_upstream:
         from .v2_proxy import V2Proxy
         app.add_middleware(V2Proxy, prefix=f"{p}/v2", upstream=settings.v2_upstream)
+    if settings.v3_upstream:
+        from .v2_proxy import V2Proxy
+        app.add_middleware(V2Proxy, prefix=f"{p}/v3", upstream=settings.v3_upstream, label="Triệu Việt Vương (v3)")
     app.mount(f"{p}/static", StaticFiles(directory=str(BASE_DIR / "static")), name="static")
     for r in (public.router, places.router, knowledge.router, auth.router, booking.router, orders.router, admin.router, device_api.router, thu_nhang.router):
         app.include_router(r, prefix=p)

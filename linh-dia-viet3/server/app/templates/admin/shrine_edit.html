@@ -1,0 +1,18 @@
+{% extends "base.html" %}{% from "_m.html" import csrf with context %}{% block title %}Sửa {{ s.name }}{% endblock %}{% block h1 %}Sửa hồ sơ: {{ s.name }}{% endblock %}
+{% block content %}
+<p class="small muted">{{ s.code }} · <a href="{{ u('/diem-tho/' ~ s.code) }}">Xem trang công khai</a></p>
+<form class="box" method="post">{{ csrf() }}
+<label>Địa chỉ</label><input type="text" name="address" value="{{ s.address }}" required>
+<label>Giới thiệu ngắn</label><textarea name="intro">{{ s.intro or '' }}</textarea>
+<label>Điện thoại liên hệ</label><input type="text" name="phone" value="{{ s.phone or '' }}">
+<div class="grid2"><div><label>Vĩ độ</label><input type="text" name="lat" value="{{ s.lat if s.lat is not none else '' }}" inputmode="decimal"></div><div><label>Kinh độ</label><input type="text" name="lng" value="{{ s.lng if s.lng is not none else '' }}" inputmode="decimal"></div></div>
+<label>Trạng thái tọa độ</label><input type="text" name="coord_status" value="{{ s.coord_status or '' }}" placeholder="VD: Đã xác minh tại thực địa">
+<label>Trạng thái thẩm định hồ sơ</label><select name="verify_status">{% for k, v in VERIFY.items() %}<option value="{{ k }}" {{ 'selected' if k == s.verify_status }}>{{ v }}</option>{% endfor %}</select>
+<label>Tài khoản công đức của nhà đền</label><input type="text" name="merit_account" value="{{ s.merit_account or '' }}" placeholder="Ngân hàng – Số TK – Tên chủ TK">
+<p class="small">{{ 'Đã được quản trị xác minh' if s.merit_verified else 'Chưa xác minh – công khai sẽ ghi "không chuyển tiền"' }}. Đổi số tài khoản sẽ mất xác minh.</p>
+{% if user.is_admin %}<label>Cổng quản lý</label><select name="portal_id"><option value="">— Chưa mở cổng —</option>{% for p in portals %}<option value="{{ p.id }}" {{ 'selected' if p.id == s.portal_id }}>{{ p.name }}</option>{% endfor %}</select>
+<label class="check"><input type="checkbox" name="services_enabled" value="1" {{ 'checked' if s.services_enabled }}> <span>Kích hoạt dịch vụ từ xa (đã được đơn vị có thẩm quyền chấp thuận)</span></label>{% endif %}
+<button class="btn block" style="margin-top:12px">Lưu</button></form>
+{% if user.is_admin and s.merit_account and not s.merit_verified %}<form method="post" action="{{ u('/quan-tri/diem-tho/' ~ s.code ~ '/xac-minh-cong-duc') }}">{{ csrf() }}<button class="btn gold">Xác minh tài khoản công đức</button></form>{% endif %}
+{% if s.notes %}<h2>Ghi chú nghiên cứu (nội bộ)</h2><div class="note">{{ s.notes|paras }}</div>{% endif %}
+{% endblock %}

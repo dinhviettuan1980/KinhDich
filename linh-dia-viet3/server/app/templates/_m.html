@@ -1,0 +1,12 @@
+{% macro verify(st) -%}
+{% set cls = {'da_tham_dinh':'ok','cho_xac_nhan':'warn','can_doi_chieu':'red'}[st] %}<span class="badge {{ cls }}">{{ VERIFY[st] }}</span>
+{%- endmacro %}
+{% macro csrf() %}<input type="hidden" name="csrf_token" value="{{ csrf_token }}">{% endmacro %}
+{% macro status(r) -%}
+{% set cls = {'dang_ky':'warn','xac_nhan':'blue','thuc_hien':'blue','hoan_thanh':'ok','tu_choi':'red','huy':''}[r.status] %}<span class="badge {{ cls }}">{{ r.status_label }}</span>
+{%- endmacro %}
+{% macro shrine_item(s) -%}
+<a class="item chev" href="{{ u('/diem-tho/' ~ s.code) }}"><b>{{ s.name }}</b>
+<span>{{ s.province.name if s.province }}{% if s.deities %} – Thờ {{ s.deities[0].name }}{% endif %}{% if s.code == 'LDV-001' %} – Điểm thờ trung tâm{% endif %}</span>
+<span class="small">{{ s.code }} · {{ s.address }}{% if not s.has_coords %} · chưa có tọa độ{% endif %}{% if s.is_managed %} · <b style="display:inline;font-size:inherit;color:var(--ok)">có cổng quản lý</b>{% endif %}</span></a>
+{%- endmacro %}

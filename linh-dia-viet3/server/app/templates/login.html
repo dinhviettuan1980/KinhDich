@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% from "_m.html" import csrf with context %}{% block title %}Đăng nhập{% endblock %}{% block h1 %}Đăng nhập{% endblock %}
+{% block content %}
+<form class="box" method="post" action="{{ u('/dang-nhap') }}">{{ csrf() }}<input type="hidden" name="next" value="{{ next }}">
+<label for="un">Tên đăng nhập</label><input id="un" type="text" name="username" required autocomplete="username">
+<label for="pw">Mật khẩu</label><input id="pw" type="password" name="password" required autocomplete="current-password">
+<button class="btn block" style="margin-top:12px">Đăng nhập</button></form>
+<p class="center">Chưa có tài khoản? <a href="{{ u('/dang-ky') }}">Tạo tài khoản khách lễ</a></p>
+{% if demo %}<h2>Dùng thử nhanh</h2>
+{% for un, label in demo %}<form method="post" action="{{ u('/dang-nhap/demo') }}">{{ csrf() }}<input type="hidden" name="username" value="{{ un }}"><input type="hidden" name="next" value="{{ next }}">
+<button class="card chev" style="width:100%;text-align:left;font:inherit;cursor:pointer"><b>{{ label }}</b><span>{{ un }}</span></button></form>{% endfor %}{% endif %}
+{% endblock %}
